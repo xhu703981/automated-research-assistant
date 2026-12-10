@@ -34,6 +34,7 @@ class Config:
     max_passages_to_extractor: int = 8
     answered_threshold: float = 0.7   # verifier: P(answered) needed for Achieved
     covered_threshold: float = 0.5    # verifier: P(sub-question covered)
+    order_by_score: bool = os.environ.get("ORDER_BY_SCORE", "0") in ("1", "true", "yes")  # sort kept notes by Jev relevance for the synthesizer; default off (discovery order), see README "Disentangling"
     concurrency: int = 8              # parallel sub-questions / LLM calls / judge batches
     exclude_url_substrings: list = field(default_factory=lambda: [
         "huggingface.co", "frames-benchmark", "google/frames", "kaggle.com"])  # eval leakage guard

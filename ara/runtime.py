@@ -51,7 +51,7 @@ def run_goal(objective, cfg: Config, clients, kind="open", trace_path=None) -> d
                 n.seq = len(notes)
                 notes.append(n)
             m.event("subq_done", round=rnd, subq=s.id, text=s.text, **r.stats)
-        ordered = order_notes_by_score(notes)
+        ordered = order_notes_by_score(notes) if cfg.order_by_score else list(notes)
         urls = []
         for n in ordered:
             if n.url not in urls:

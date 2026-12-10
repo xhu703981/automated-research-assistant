@@ -188,7 +188,7 @@ def test_notes_ordered_by_jev_score(tmp_path):
                 seen["prompt"] = prompt
             return super().chat(prompt, metrics, **kw)
 
-    res = run_goal(TOPIC, Config(filter="cosine+judge"), make_clients(CORPUS, llm=L()), "factual",
+    res = run_goal(TOPIC, Config(filter="cosine+judge", order_by_score=True), make_clients(CORPUS, llm=L()), "factual",
                    tmp_path / "t.jsonl")
     scores = [n["relevance"] for n in res["notes"]]
     assert scores and all(s is not None for s in scores)
@@ -200,3 +200,21 @@ def test_notes_ordered_by_jev_score(tmp_path):
     trace = [json.loads(l) for l in open(tmp_path / "t.jsonl")]
     assert any(e["event"] == "page_kept" and "jev_relevance" in e for e in trace)
     assert any(e["event"] == "notes_ordered" for e in trace)
+
+
+def test_score_ordering_can_be_disabled(tmp_path):
+    class L(MockLLM):
+        def jev(self, state, questions, metrics=None):
+            out = super().jev(state, questions, metrics)
+            for k in out:
+                if k.startswith("doc_") and "founded by Rufus" in json.dumps(state["documents"][k]):
+                    out[k] = {"type": "score", "score": 1.2}
+            return out
+    on = run_goal(TOPIC, Config(filter="cosine+judge", order_by_score=True), make_clients(CORPUS, llm=L()),
+                  "factual", tmp_path / "on.jsonl")
+    off = run_goal(TOPIC, Config(filter="cosine+judge", order_by_score=False), make_clients(CORPUS, llm=L()),
+                   "factual", tmp_path / "off.jsonl")
+    assert [n["seq"] for n in on["notes"]] != sorted(n["seq"] for n in on["notes"])      # reordered
+    assert [n["seq"] for n in off["notes"]] == sorted(n["seq"] for n in off["notes"])    # discovery order
+    assert off["config"]["order_by_score"] is False
+    assert Config().order_by_score is False   # default: discovery order

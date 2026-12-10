@@ -1,0 +1,309 @@
+{
+ "parallel": {
+  "queries": 89,
+  "errors": 0,
+  "retried_ok": 0,
+  "avg_results_per_query": 20.0,
+  "avg_latency_s": 1.29,
+  "per_item": {
+   "frames_654": {
+    "snippet_hit": true,
+    "page_hit": true,
+    "urls": 123,
+    "cached_pages": 39
+   },
+   "frames_114": {
+    "snippet_hit": true,
+    "page_hit": true,
+    "urls": 47,
+    "cached_pages": 18
+   },
+   "frames_25": {
+    "snippet_hit": false,
+    "page_hit": true,
+    "urls": 87,
+    "cached_pages": 32
+   },
+   "frames_759": {
+    "snippet_hit": true,
+    "page_hit": true,
+    "urls": 90,
+    "cached_pages": 35
+   },
+   "frames_281": {
+    "snippet_hit": true,
+    "page_hit": true,
+    "urls": 103,
+    "cached_pages": 30
+   },
+   "frames_250": {
+    "snippet_hit": true,
+    "page_hit": true,
+    "urls": 52,
+    "cached_pages": 31
+   },
+   "frames_228": {
+    "snippet_hit": true,
+    "page_hit": true,
+    "urls": 102,
+    "cached_pages": 46
+   },
+   "frames_142": {
+    "snippet_hit": true,
+    "page_hit": true,
+    "urls": 152,
+    "cached_pages": 16
+   },
+   "frames_754": {
+    "snippet_hit": false,
+    "page_hit": false,
+    "urls": 98,
+    "cached_pages": 44
+   },
+   "frames_104": {
+    "snippet_hit": false,
+    "page_hit": false,
+    "urls": 46,
+    "cached_pages": 17
+   },
+   "frames_692": {
+    "snippet_hit": false,
+    "page_hit": false,
+    "urls": 63,
+    "cached_pages": 39
+   },
+   "frames_758": {
+    "snippet_hit": true,
+    "page_hit": true,
+    "urls": 103,
+    "cached_pages": 47
+   },
+   "frames_558": {
+    "snippet_hit": true,
+    "page_hit": false,
+    "urls": 135,
+    "cached_pages": 21
+   },
+   "frames_89": {
+    "snippet_hit": true,
+    "page_hit": true,
+    "urls": 109,
+    "cached_pages": 31
+   },
+   "frames_604": {
+    "snippet_hit": true,
+    "page_hit": true,
+    "urls": 82,
+    "cached_pages": 34
+   }
+  },
+  "snippet_recall": 0.73,
+  "page_recall": 0.73,
+  "page_recall_strict": 0.69,
+  "snippet_recall_strict": 0.69,
+  "cache_coverage": 0.34
+ },
+ "duckduckgo": {
+  "queries": 89,
+  "errors": 0,
+  "retried_ok": 22,
+  "avg_results_per_query": 4.2,
+  "avg_latency_s": 3.32,
+  "per_item": {
+   "frames_654": {
+    "snippet_hit": false,
+    "page_hit": false,
+    "urls": 26,
+    "cached_pages": 8
+   },
+   "frames_114": {
+    "snippet_hit": false,
+    "page_hit": true,
+    "urls": 7,
+    "cached_pages": 3
+   },
+   "frames_25": {
+    "snippet_hit": false,
+    "page_hit": true,
+    "urls": 20,
+    "cached_pages": 9
+   },
+   "frames_759": {
+    "snippet_hit": false,
+    "page_hit": false,
+    "urls": 24,
+    "cached_pages": 12
+   },
+   "frames_281": {
+    "snippet_hit": true,
+    "page_hit": true,
+    "urls": 20,
+    "cached_pages": 5
+   },
+   "frames_250": {
+    "snippet_hit": false,
+    "page_hit": true,
+    "urls": 13,
+    "cached_pages": 7
+   },
+   "frames_228": {
+    "snippet_hit": false,
+    "page_hit": true,
+    "urls": 12,
+    "cached_pages": 5
+   },
+   "frames_142": {
+    "snippet_hit": false,
+    "page_hit": false,
+    "urls": 51,
+    "cached_pages": 6
+   },
+   "frames_754": {
+    "snippet_hit": false,
+    "page_hit": false,
+    "urls": 37,
+    "cached_pages": 14
+   },
+   "frames_104": {
+    "snippet_hit": false,
+    "page_hit": false,
+    "urls": 2,
+    "cached_pages": 0
+   },
+   "frames_692": {
+    "snippet_hit": false,
+    "page_hit": false,
+    "urls": 22,
+    "cached_pages": 10
+   },
+   "frames_758": {
+    "snippet_hit": true,
+    "page_hit": true,
+    "urls": 16,
+    "cached_pages": 10
+   },
+   "frames_558": {
+    "snippet_hit": false,
+    "page_hit": true,
+    "urls": 38,
+    "cached_pages": 10
+   },
+   "frames_89": {
+    "snippet_hit": false,
+    "page_hit": false,
+    "urls": 15,
+    "cached_pages": 5
+   },
+   "frames_604": {
+    "snippet_hit": true,
+    "page_hit": true,
+    "urls": 26,
+    "cached_pages": 10
+   }
+  },
+  "snippet_recall": 0.2,
+  "page_recall": 0.53,
+  "page_recall_strict": 0.46,
+  "snippet_recall_strict": 0.08,
+  "cache_coverage": 0.35
+ },
+ "tavily_recorded": {
+  "per_item": {
+   "frames_654": {
+    "snippet_hit": null,
+    "page_hit": true,
+    "urls": 205,
+    "cached_pages": 89
+   },
+   "frames_114": {
+    "snippet_hit": null,
+    "page_hit": true,
+    "urls": 97,
+    "cached_pages": 48
+   },
+   "frames_25": {
+    "snippet_hit": null,
+    "page_hit": true,
+    "urls": 162,
+    "cached_pages": 68
+   },
+   "frames_759": {
+    "snippet_hit": null,
+    "page_hit": true,
+    "urls": 148,
+    "cached_pages": 65
+   },
+   "frames_281": {
+    "snippet_hit": null,
+    "page_hit": true,
+    "urls": 175,
+    "cached_pages": 95
+   },
+   "frames_250": {
+    "snippet_hit": null,
+    "page_hit": true,
+    "urls": 116,
+    "cached_pages": 52
+   },
+   "frames_228": {
+    "snippet_hit": null,
+    "page_hit": true,
+    "urls": 177,
+    "cached_pages": 75
+   },
+   "frames_142": {
+    "snippet_hit": null,
+    "page_hit": true,
+    "urls": 249,
+    "cached_pages": 73
+   },
+   "frames_754": {
+    "snippet_hit": null,
+    "page_hit": false,
+    "urls": 153,
+    "cached_pages": 81
+   },
+   "frames_104": {
+    "snippet_hit": null,
+    "page_hit": false,
+    "urls": 107,
+    "cached_pages": 52
+   },
+   "frames_692": {
+    "snippet_hit": null,
+    "page_hit": false,
+    "urls": 94,
+    "cached_pages": 50
+   },
+   "frames_758": {
+    "snippet_hit": null,
+    "page_hit": true,
+    "urls": 146,
+    "cached_pages": 84
+   },
+   "frames_558": {
+    "snippet_hit": null,
+    "page_hit": true,
+    "urls": 238,
+    "cached_pages": 77
+   },
+   "frames_89": {
+    "snippet_hit": null,
+    "page_hit": true,
+    "urls": 158,
+    "cached_pages": 75
+   },
+   "frames_604": {
+    "snippet_hit": null,
+    "page_hit": true,
+    "urls": 184,
+    "cached_pages": 85
+   }
+  },
+  "snippet_recall": null,
+  "page_recall": 0.8,
+  "page_recall_strict": 0.77,
+  "snippet_recall_strict": null,
+  "cache_coverage": 0.44
+ }
+}

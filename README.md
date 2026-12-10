@@ -289,7 +289,7 @@ The Jev relevance step (stage C) is a `score` question on a 0-2 scale (not relev
 * after filtering, the kept notes of all rounds are sorted by that score descending, with discovery order as the stable tiebreak (`order_notes_by_score`), and only the synthesizer gets this ordered list (the verifier and rewriter see the notes as before);
 * citation numbers `[1], [2], ...` are assigned by first appearance of the source in that list, so they follow the score order too.
 
-This is **not a separate reranker**: it is free ordering from the judge's own score, with no extra model call. A pairwise Jev comparison was rejected because it costs O(n²) calls and is unnecessary: the synthesizer's context is not truncated, so only the order of the evidence matters, which the pointwise score already gives. The citation validator, Pydantic extraction and stop rules are unchanged. Offline test: `test_notes_ordered_by_jev_score`.
+This is **not a separate reranker**: it is free ordering from the judge's own score, with no extra model call. A pairwise Jev comparison was rejected because it costs O(n²) calls and is unnecessary: the synthesizer's context is not truncated, so only the order of the evidence matters, which the pointwise score already gives. The citation validator, Pydantic extraction and stop rules are unchanged. Offline test: `test_notes_ordered_by_jev_score`. **Update:** the follow-up comparison below did not show a benefit, so ordering is now **off by default** (`Config.order_by_score`, env `ORDER_BY_SCORE=1` enables it); see [Disentangling score-ordering from the search provider](#disentangling-score-ordering-from-the-search-provider).
 
 ### Measured effect (cosine+judge only, same 21 items; `runs/eval_scored/`)
 
@@ -312,6 +312,60 @@ This is **not a separate reranker**: it is free ordering from the judge's own sc
 Per item on FRAMES: gained frames_604, frames_654; lost frames_228, frames_25, frames_281, frames_754, frames_758.
 
 **Reading:** accuracy went down by 3 items, but with n = 15 and a changed search backend this is not evidence that ordering hurts. Scores are also compressed: 677 of 1578 kept notes scored ≥ 1.95 (Jev 0-2, and only pages above 1.0 are kept), so many ties are broken by discovery order. Another caveat: the score is Jev's relevance to the *sub-question* that retrieved the page, so pages from different sub-questions are ranked on slightly different yardsticks. A clean measurement would replay the exact search results of the previous run (a recorded-search provider) so only the note order changes; that was not done here.
+
+## Disentangling score-ordering from the search provider
+
+The score-ordering re-run above switched to Parallel search because Tavily ran out of credits. To separate the two effects, cosine+judge was re-run on the same 21 items with **Parallel search and score-ordering OFF** (`ORDER_BY_SCORE=0`, discovery order), using the disk page cache (335 cache hits). Tavily was not used.
+
+| cosine+judge | Tavily + no ordering (previous after-run) | Parallel + ordering (`runs/eval_scored`) | Parallel + no ordering (`runs/eval_parallel_noorder`) |
+|---|---|---|---|
+| FRAMES accuracy | 8/15 | 5/15 | 8/15 |
+| FRAMES accuracy after round 1 | 3/15 | 2/15 | 5/15 |
+| FRAMES faithfulness | 0.87 | 0.87 | 0.89 |
+| FRAMES latency mean / p50 / p90 (s) | 99 / 69 / 234 | 75 / 79 / 95 | 63 / 58 / 97 |
+| FRAMES $ / question | 0.0086 | 0.0099 | 0.0106 |
+| open rubric coverage | 0.87 | 0.80 | 0.90 |
+| open faithfulness | 0.98 | 0.97 | 0.97 |
+
+Per-item FRAMES correctness (T = Tavily/no-order, Po = Parallel/ordering, Pn = Parallel/no-order):
+
+| item | T | Po | Pn |
+|---|---|---|---|
+| frames_104 | ✓ | ✓ | ✓ |
+| frames_114 | ✓ | ✓ | ✓ |
+| frames_89 | ✓ | ✓ | ✓ |
+| frames_228 | ✓ | ✗ | ✓ |
+| frames_281 | ✓ | ✗ | ✓ |
+| frames_558 | ✗ | ✗ | ✓ |
+| frames_604 | ✗ | ✓ | ✓ |
+| frames_654 | ✗ | ✓ | ✓ |
+| frames_25 | ✓ | ✗ | ✗ |
+| frames_754 | ✓ | ✗ | ✗ |
+| frames_758 | ✓ | ✗ | ✗ |
+| frames_142, 250, 692, 759 | ✗ | ✗ | ✗ |
+
+**What can be concluded:**
+* The earlier drop from 8/15 to 5/15 is **not explained by switching to Parallel search**: with Parallel and ordering off, accuracy is back at 8/15, and open-topic coverage is 0.90 (Tavily 0.87). Parallel is a viable replacement for Tavily as the search provider.
+* With the same search provider, ordering on scored 5/15 and ordering off 8/15. The three flips (frames_228, 281, 558) all went against ordering. That points in the direction of "ordering by the judge score does not help, and may hurt", but it is **not conclusive**: n = 15, one run per cell, and the two Parallel runs retrieved different evidence (per-item overlap of note source pages, Jaccard, is 0.11-0.88, mean ~0.4). Run-to-run variation of the web and of the generator is of the same order as a 3-item difference.
+* Round-1 accuracy (3 → 2 → 5) and latency vary similarly between runs; the latency of the Parallel runs is lower partly because of the warm page cache.
+* Possible mechanism to check: the Jev relevance score is relative to the sub-question that retrieved the page and is compressed near 2.0, so a global sort can push notes for one hop of a multi-hop question below notes for another hop.
+
+**Default:** score-ordering stays available but is **off by default** (`order_by_score=False`, env `ORDER_BY_SCORE=1` to enable) until a controlled comparison (replayed search results, several repeats) shows a benefit.
+
+### Search-provider recall bake-off (no LLM)
+
+The same 89 planner sub-queries from the Tavily after-run were sent to Parallel and keyless DuckDuckGo; Tavily recall is computed from its recorded pages (no new Tavily calls). Details: `results/search_bakeoff.md`, script `eval/search_bakeoff.py`.
+
+| provider | queries with 0 results | avg results/query | latency/query mean s | snippet recall (gold alias in titles+snippets) | page-text recall (disk cache) |
+|---|---|---|---|---|---|
+| Parallel | 0/89 | 20.0 | 1.29 | 11/15 | 11/15 |
+| DuckDuckGo (keyless) | 28/89 (22 more only after retry) | 4.2 | 3.32 | 3/15 | 8/15 |
+| Tavily (recorded) | - | - | - | not recorded | 12/15 |
+
+* Page-text recall is a lower bound: only 34-44 % of retrieved URLs are in the disk cache, and no new Extract calls were made.
+* Three items have computed answers (frames_104: 103 = 1984 − 1881; frames_692: 2,452 ft; frames_754: 228 times) whose gold string need not appear in any page; frames_692's 2,452 appears for no provider. So ~12-14/15 is the practical ceiling.
+
+**Search provider recommendation:** use **Parallel** as the primary search provider while Tavily is out of credits. It matches Tavily on end-to-end FRAMES accuracy (8/15 vs 8/15 with ordering off) and is close on recorded page recall (11/15 vs 12/15), with fast, complete result lists (20 results/query, 1.3 s). Keep keyless DuckDuckGo only as an emergency fallback: it returned nothing for 28/89 queries and had the lowest recall. When Tavily credits are available again, an interleaved Tavily-vs-Parallel run would settle whether either is better.
 
 ## Cost and latency breakdown
 
@@ -358,7 +412,7 @@ Offline, no network, no keys (`MockSearchProvider`, `MockExtractor`, `MockLLM`, 
 ```bash
 python3 -m venv .venv && . .venv/bin/activate
 pip install requests httpx trafilatura readability-lxml beautifulsoup4 lxml_html_clean pypdf pydantic fastembed numpy ddgs pytest
-python -m pytest -q                     # 8 offline tests, no network
+python -m pytest -q                     # 9 offline tests, no network
 export OPENROUTER_API_KEY=...           # generator + Jev; TAVILY_API_KEY for Tavily (else PARALLEL_API_KEY, else DuckDuckGo)
 python run.py "your research topic" --kind open --filter cosine+judge --out report.md
 python eval/build_dataset.py            # FRAMES sample + open topics -> eval/data
