@@ -7,8 +7,10 @@ from statistics import mean, median
 RUNS = Path(sys.argv[1] if len(sys.argv) > 1 else "runs/eval")
 OUT = Path("results")
 OUT.mkdir(exist_ok=True)
-NAMES = {"cosine_judge": "loop + cosine+judge", "judge_only": "loop + judge_only"}
-ORDER = ["cosine_judge", "judge_only"]
+NAMES = {"baseline": "baseline (one-shot) †", "cosine_judge": "loop + cosine+judge", "judge_only": "loop + judge_only"}
+# The baseline code was removed; runs/eval/baseline/ is the archived output of the
+# earlier run and is only displayed here (never re-run).
+ORDER = ["baseline", "cosine_judge", "judge_only"]
 
 grades = {(g["config"], g["id"]): g for g in map(json.loads, open(RUNS / "grades.jsonl"))}
 runs = defaultdict(dict)
@@ -51,7 +53,7 @@ for part in ("factual", "open"):
         row["p50_latency_s"] = median([x["total_wall_s"] for x in m])
         row["avg_tokens"] = avg([x["tokens_total"] for x in m])
         row["avg_cost_usd"] = avg([x["cost_usd"] for x in m])
-        if part == "factual":
+        if part == "factual" and c != "baseline":
             pairs = [(g["correct_round1"], g["correct"]) for g, r in zip(gs, rs.values()) if r["rounds"] > 1]
             row["rewrite_helped"] = sum(1 for a, b in pairs if not a and b)
             row["rewrite_hurt"] = sum(1 for a, b in pairs if a and not b)
@@ -108,7 +110,7 @@ for c in ORDER:
         stages[c] = {k: avg([r["metrics"]["stage_busy_s"].get(k, 0) for r in rs]) for k in keys}
         stages[c]["total_wall"] = avg([r["metrics"]["total_wall_s"] for r in rs])
 summary["stages"] = stages
-total_run_cost = sum(r["metrics"]["cost_usd"] for c in runs if c in ORDER for r in runs[c].values() if "error" not in r)
+total_run_cost = sum(r["metrics"]["cost_usd"] for c in runs for r in runs[c].values() if "error" not in r)
 summary["total_run_cost_usd"] = total_run_cost
 json.dump(summary, open(OUT / "summary.json", "w"), indent=1)
 
@@ -144,6 +146,7 @@ md.append("\nFetch methods: " + "; ".join(f"{x['config']}: {x['fetch_methods']}"
 md.append("\nFetch failure reasons (a page can log several before a fallback succeeds): " +
           "; ".join(f"{x['config']}: {x['fetch_fail_reasons']}" for x in filt))
 md.append("\nStatus distribution: " + "; ".join(f"{NAMES[r['config']]} [{p}]: {r['status']}" for p in ("factual", "open") for r in summary[p]))
+md.append("\n† baseline (one-shot): archived results of the earlier run; its code has been removed and it is not re-run.")
 md.append(f"\nTotal model spend of these runs: ${total_run_cost:.4f}")
 open(OUT / "summary.md", "w").write("\n".join(md) + "\n")
 print("\n".join(md))

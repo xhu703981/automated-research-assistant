@@ -4,4 +4,3 @@ __pycache__/
 .env
 cache/
 runs/dev/
-runs/eval/baseline/
