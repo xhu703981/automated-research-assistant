@@ -237,7 +237,7 @@ python -m pytest -q                     # 7 offline tests, no network
 export OPENROUTER_API_KEY=...           # generator + Jev; TAVILY_API_KEY for Tavily (else PARALLEL_API_KEY, else DuckDuckGo)
 python run.py "your research topic" --kind open --filter cosine+judge --out report.md
 python eval/build_dataset.py            # FRAMES sample + open topics -> eval/data
-python eval/run_eval.py                 # all 3 configs x 21 items -> runs/eval (resumable)
+python eval/run_eval.py                 # both configs x 21 items -> runs/eval (resumable)
 python eval/grade.py && python eval/report.py runs/eval   # RAGAS-style grading -> results/summary.md
 python eval/bench_embed.py              # embedding benchmark -> results/embed_bench.json
 ```
