@@ -156,3 +156,47 @@ def test_validator_unit():
     assert "[2]" in rep and "[5" not in rep and "z.example" not in rep and "[7]" not in rep
     assert check_report(rep, ["https://a.example/x", "https://b.example/y"]) == []
     assert check_report("x [3]\n\n## Sources\n[3] T - https://not-fetched.example\n", ["https://a.example"]) != []
+
+
+def test_notes_ordered_by_jev_score(tmp_path):
+    """Kept notes are ordered by the Jev relevance score (desc, stable), citation numbers follow."""
+    from ara.filtering import Note, order_notes_by_score
+    from ara.synthesizer import number_sources
+
+    def N(fact, url, rel, seq):
+        return Note(fact, url, url, "sq1", "sq1", relevance=rel, seq=seq)
+    notes = [N("a1", "https://a", 1.2, 0), N("a2", "https://a", 1.2, 1), N("b", "https://b", 1.9, 2),
+             N("c", "https://c", 1.5, 3), N("d", "https://d", 1.5, 4)]
+    ordered = order_notes_by_score(notes)
+    assert [n.fact for n in ordered] == ["b", "c", "d", "a1", "a2"]   # ties keep discovery order
+    idx, _ = number_sources(ordered)
+    assert idx == {"https://b": 1, "https://c": 2, "https://d": 3, "https://a": 4}
+
+    # end to end: the score is stored on notes, logged in the trace, and the synthesizer sees it ordered
+    seen = {}
+
+    class L(MockLLM):
+        def jev(self, state, questions, metrics=None):
+            out = super().jev(state, questions, metrics)
+            for k in out:
+                if k.startswith("doc_") and "founded by Rufus" in json.dumps(state["documents"][k]):
+                    out[k] = {"type": "score", "score": 1.2}      # still above the relevance bar
+            return out
+
+        def chat(self, prompt, metrics=None, **kw):
+            if "structured research report" in prompt:
+                seen["prompt"] = prompt
+            return super().chat(prompt, metrics, **kw)
+
+    res = run_goal(TOPIC, Config(filter="cosine+judge"), make_clients(CORPUS, llm=L()), "factual",
+                   tmp_path / "t.jsonl")
+    scores = [n["relevance"] for n in res["notes"]]
+    assert scores and all(s is not None for s in scores)
+    assert scores == sorted(scores, reverse=True)
+    atlas = [n for n in res["notes"] if "atlas" in n["url"]]
+    assert atlas and all(n["relevance"] == 1.2 for n in atlas)
+    srcs = list(res["sources"].values())
+    assert "atlas" not in srcs[0]["url"]                      # [1] is the highest-scored page
+    trace = [json.loads(l) for l in open(tmp_path / "t.jsonl")]
+    assert any(e["event"] == "page_kept" and "jev_relevance" in e for e in trace)
+    assert any(e["event"] == "notes_ordered" for e in trace)

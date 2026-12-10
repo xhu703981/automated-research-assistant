@@ -1,0 +1,786 @@
+{
+ "objective": "How many times larger was the population of the city of Paris, 19 years after the year designated as The International Year for the Culture of Peace by the United Nations, than the population of Brown County, Kansas according to its 2020 census? Round the answer to the nearest whole number.",
+ "kind": "factual",
+ "config": {
+  "filter": "cosine+judge",
+  "max_rounds": 3,
+  "max_fetches": 100,
+  "min_notes_per_subq": 2,
+  "stall_threshold": 2,
+  "min_subq": 3,
+  "max_subq": 5,
+  "search_results": 20,
+  "cosine_top_k": 6,
+  "passages_per_page": 3,
+  "chunk_chars": 1000,
+  "page_max_chars": 12000,
+  "judge_batch": 16,
+  "relevance_threshold": 1.0,
+  "max_passages_to_extractor": 8,
+  "answered_threshold": 0.7,
+  "covered_threshold": 0.5,
+  "concurrency": 8,
+  "exclude_url_substrings": [
+   "huggingface.co",
+   "frames-benchmark",
+   "google/frames",
+   "kaggle.com"
+  ]
+ },
+ "provider": "parallel",
+ "extractor": "chained",
+ "embedder": "local:BAAI/bge-small-en-v1.5",
+ "status": "complete",
+ "rounds": 2,
+ "answer": "The population of the city of Paris in 2019 was approximately 227 times larger than the population of Brown County, Kansas, according to its 2020 census.",
+ "report": "# Paris vs. Brown County Population Comparison\n\n**Answer:** The population of the city of Paris in 2019 was approximately 227 times larger than the population of Brown County, Kansas, according to its 2020 census.\n\n## Summary\nThe International Year for the Culture of Peace was designated as the year 2000 [1, 2, 3, 4, 11, 14]. Nineteen years after 2000 is 2019 [14]. The population of Paris in 2019 was 2,165,423 individuals [10, 12, 13, 14]. Brown County, Kansas, had a population of 9,508 according to the 2020 Decennial Census [6, 8, 9, 15]. Therefore, to determine how many times larger Paris's population was than Brown County's, the population of Paris in 2019 was divided by the population of Brown County in 2020.\n\n## Key findings\n*   The International Year for the Culture of Peace was designated as the year 2000 [1, 2, 3, 4, 11, 14].\n*   Nineteen years after the year 2000 is the year 2019 [14].\n*   The population of Paris on January 1, 2019, was 2,165,423 [10, 12, 13, 14].\n*   The population of Brown County, Kansas, according to the 2020 Census, was 9,508 [6, 8, 9, 15].\n\n## Gaps and caveats\nThe population data for Paris is for January 1, 2019 [10, 12, 14], while the population data for Brown County, Kansas, is from the 2020 Census [6, 8, 9, 15]. While the question asks for the population of Paris 19 years after the designated year (which is 2019), the Brown County data is from 2020. However, the evidence notes provide a 2020 census count for Brown County, which is the closest available data point to the 19-year mark after 2000. Some notes provide slightly different population figures for Brown County (e.g., 9,509 [5, 16]), but the most consistently cited figure from the 2020 Decennial Census is 9,508 [6, 8, 9, 15].\n\n## Sources\n[1] International Year for the Culture of Peace - Wikipedia - https://en.wikipedia.org/wiki/International_Year_for_the_Culture_of_Peace\n[2] Proclamation of the year 2000 as the International Year for the Culture of Peace : - https://digitallibrary.un.org/record/249807?ln=en\n[3] \nA/RES/52/15 - Proclamation of the year 2000 as the International Year for the Culture of Peace - UN Documents: Gathering a body of global agreements\n - http://un-documents.net/a52r15.htm\n[4] Proclamation of the year 2000 as the International Year for the Culture of Peace : - https://digitallibrary.un.org/record/249807?v=%5B%27pdf%27%5D\n[5] Brown (County, Kansas, USA) - Population Statistics, Charts, Map and Location - https://www.citypopulation.de/en/usa/admin/kansas/20013__brown/\n[6] Census Bureau Search - https://data.census.gov/all?g=050XX00US20013\n[8] Brown County, Kansas - Census Bureau Profile - https://data.census.gov/profile/Brown_County,_Kansas?g=050XX00US20013\n[9] Brown County, Kansas: population 9,104 (2025), places and census tracts - https://plaincities.com/county/ks/brown-county\n[10] 2,165,423 inhabitants in Paris on 1st January 2019 | Apur - https://www.apur.org/en/our-works/2-165-423-inhabitants-paris-1st-january-2019\n[11] Proclamation of the year 2000 as the International Year for the Culture of Peace : - https://digitallibrary.un.org/record/249807?ln=en&v=%5B%27%5B%22%5B%5C%27pdf%5C%27%5D%22%5D%27%5D\n[12] 2,165,423 inhabitants in Paris on 1st January 2019 | Apur - https://www.apur.org/en/population-society/demography/2165423-inhabitants-paris-1st-january-2019\n[13] Estimations de population - Ensemble - Ville de Paris | Insee - https://www.insee.fr/fr/statistiques/serie/001760155\n[14] Population estimates - All - Ville de Paris Identifier 001760155 - https://www.insee.fr/en/statistiques/serie/001760155\n[15] U.S. Census Bureau QuickFacts: Brown County, Kansas; Kansas - https://www.census.gov/quickfacts/fact/table/browncountykansas,KS/LND110210\n[16] U.S. Census Bureau QuickFacts: Brown County, Kansas - https://www.census.gov/quickfacts/browncountykansas\n",
+ "sources": {
+  "1": {
+   "url": "https://en.wikipedia.org/wiki/International_Year_for_the_Culture_of_Peace",
+   "title": "International Year for the Culture of Peace - Wikipedia"
+  },
+  "2": {
+   "url": "https://digitallibrary.un.org/record/249807?ln=en",
+   "title": "Proclamation of the year 2000 as the International Year for the Culture of Peace :"
+  },
+  "3": {
+   "url": "http://un-documents.net/a52r15.htm",
+   "title": "\nA/RES/52/15 - Proclamation of the year 2000 as the International Year for the Culture of Peace - UN Documents: Gathering a body of global agreements\n"
+  },
+  "4": {
+   "url": "https://digitallibrary.un.org/record/249807?v=%5B%27pdf%27%5D",
+   "title": "Proclamation of the year 2000 as the International Year for the Culture of Peace :"
+  },
+  "5": {
+   "url": "https://www.citypopulation.de/en/usa/admin/kansas/20013__brown/",
+   "title": "Brown (County, Kansas, USA) - Population Statistics, Charts, Map and Location"
+  },
+  "6": {
+   "url": "https://data.census.gov/all?g=050XX00US20013",
+   "title": "Census Bureau Search"
+  },
+  "7": {
+   "url": "https://www.census.gov/quickfacts/fact/dashboard/browncountykansas/POP010220",
+   "title": "U.S. Census Bureau QuickFacts: Brown County, Kansas"
+  },
+  "8": {
+   "url": "https://data.census.gov/profile/Brown_County,_Kansas?g=050XX00US20013",
+   "title": "Brown County, Kansas - Census Bureau Profile"
+  },
+  "9": {
+   "url": "https://plaincities.com/county/ks/brown-county",
+   "title": "Brown County, Kansas: population 9,104 (2025), places and census tracts"
+  },
+  "10": {
+   "url": "https://www.apur.org/en/our-works/2-165-423-inhabitants-paris-1st-january-2019",
+   "title": "2,165,423 inhabitants in Paris on 1st January 2019 | Apur"
+  },
+  "11": {
+   "url": "https://digitallibrary.un.org/record/249807?ln=en&v=%5B%27%5B%22%5B%5C%27pdf%5C%27%5D%22%5D%27%5D",
+   "title": "Proclamation of the year 2000 as the International Year for the Culture of Peace :"
+  },
+  "12": {
+   "url": "https://www.apur.org/en/population-society/demography/2165423-inhabitants-paris-1st-january-2019",
+   "title": "2,165,423 inhabitants in Paris on 1st January 2019 | Apur"
+  },
+  "13": {
+   "url": "https://www.insee.fr/fr/statistiques/serie/001760155",
+   "title": "Estimations de population - Ensemble - Ville de Paris | Insee"
+  },
+  "14": {
+   "url": "https://www.insee.fr/en/statistiques/serie/001760155",
+   "title": "Population estimates - All - Ville de Paris Identifier 001760155"
+  },
+  "15": {
+   "url": "https://www.census.gov/quickfacts/fact/table/browncountykansas,KS/LND110210",
+   "title": "U.S. Census Bureau QuickFacts: Brown County, Kansas; Kansas"
+  },
+  "16": {
+   "url": "https://www.census.gov/quickfacts/browncountykansas",
+   "title": "U.S. Census Bureau QuickFacts: Brown County, Kansas"
+  },
+  "17": {
+   "url": "http://censusreporter.org/profiles/05000US20013-brown-county-ks",
+   "title": "Brown County, KS - Profile data - Census Reporter"
+  },
+  "18": {
+   "url": "https://www.census.gov/quickfacts/fact/BrowncountyKansas/PST045217",
+   "title": "U.S. Census Bureau QuickFacts: Brown County, Kansas"
+  },
+  "19": {
+   "url": "https://uscivicdata.com/kansas/brown-county",
+   "title": "Brown County, KS Population & Demographics (2024) | US Census ..."
+  }
+ },
+ "notes": [
+  {
+   "fact": "The International Year for the Culture of Peace was designated by the United Nations as the year 2000.",
+   "url": "https://en.wikipedia.org/wiki/International_Year_for_the_Culture_of_Peace",
+   "title": "International Year for the Culture of Peace - Wikipedia",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 0
+  },
+  {
+   "fact": "Proclaims the year 2000 as the International Year for the Culture of Peace.",
+   "url": "https://digitallibrary.un.org/record/249807?ln=en",
+   "title": "Proclamation of the year 2000 as the International Year for the Culture of Peace :",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 1
+  },
+  {
+   "fact": "The year 2000 is proclaimed as the International Year for the Culture of Peace.",
+   "url": "http://un-documents.net/a52r15.htm",
+   "title": "\nA/RES/52/15 - Proclamation of the year 2000 as the International Year for the Culture of Peace - UN Documents: Gathering a body of global agreements\n",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 2
+  },
+  {
+   "fact": "Proclaims the year 2000 as the International Year for the Culture of Peace.",
+   "url": "https://digitallibrary.un.org/record/249807?v=%5B%27pdf%27%5D",
+   "title": "Proclamation of the year 2000 as the International Year for the Culture of Peace :",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 3
+  },
+  {
+   "fact": "Brown County had a population of 9,509 according to the Census 2020-04-01.",
+   "url": "https://www.citypopulation.de/en/usa/admin/kansas/20013__brown/",
+   "title": "Brown (County, Kansas, USA) - Population Statistics, Charts, Map and Location",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 2.0,
+   "seq": 10
+  },
+  {
+   "fact": "The population development table includes Census 2020-04-01 data for Brown County.",
+   "url": "https://www.citypopulation.de/en/usa/admin/kansas/20013__brown/",
+   "title": "Brown (County, Kansas, USA) - Population Statistics, Charts, Map and Location",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 2.0,
+   "seq": 11
+  },
+  {
+   "fact": "The source for the population data is the U.S. Census Bureau.",
+   "url": "https://www.citypopulation.de/en/usa/admin/kansas/20013__brown/",
+   "title": "Brown (County, Kansas, USA) - Population Statistics, Charts, Map and Location",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 2.0,
+   "seq": 12
+  },
+  {
+   "fact": "The page title indicates it covers Brown County, Kansas, USA population statistics.",
+   "url": "https://www.citypopulation.de/en/usa/admin/kansas/20013__brown/",
+   "title": "Brown (County, Kansas, USA) - Population Statistics, Charts, Map and Location",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 2.0,
+   "seq": 13
+  },
+  {
+   "fact": "The table shows Brown County's status as a County in Kansas with a 2020 census population of 9,509.",
+   "url": "https://www.citypopulation.de/en/usa/admin/kansas/20013__brown/",
+   "title": "Brown (County, Kansas, USA) - Population Statistics, Charts, Map and Location",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 2.0,
+   "seq": 14
+  },
+  {
+   "fact": "Total Population in Brown County, Kansas is 9,508.",
+   "url": "https://data.census.gov/all?g=050XX00US20013",
+   "title": "Census Bureau Search",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 2.0,
+   "seq": 15
+  },
+  {
+   "fact": "2020 Decennial Census",
+   "url": "https://data.census.gov/all?g=050XX00US20013",
+   "title": "Census Bureau Search",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 2.0,
+   "seq": 16
+  },
+  {
+   "fact": "County: Brown County, Kansas",
+   "url": "https://data.census.gov/all?g=050XX00US20013",
+   "title": "Census Bureau Search",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 2.0,
+   "seq": 17
+  },
+  {
+   "fact": "Total Population: 9,508",
+   "url": "https://data.census.gov/all?g=050XX00US20013",
+   "title": "Census Bureau Search",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 2.0,
+   "seq": 18
+  },
+  {
+   "fact": "Population, Census, April 1, 2020 is 9,508.",
+   "url": "https://www.census.gov/quickfacts/fact/dashboard/browncountykansas/POP010220",
+   "title": "U.S. Census Bureau QuickFacts: Brown County, Kansas",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 2.0,
+   "seq": 19
+  },
+  {
+   "fact": "Brown County, Kansas population, Census, April 1, 2020 is 9,508.",
+   "url": "https://www.census.gov/quickfacts/fact/dashboard/browncountykansas/POP010220",
+   "title": "U.S. Census Bureau QuickFacts: Brown County, Kansas",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 2.0,
+   "seq": 20
+  },
+  {
+   "fact": "The Total Population for Brown County, Kansas is 9,508.",
+   "url": "https://data.census.gov/profile/Brown_County,_Kansas?g=050XX00US20013",
+   "title": "Brown County, Kansas - Census Bureau Profile",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 2.0,
+   "seq": 21
+  },
+  {
+   "fact": "Total Population: 9,508.",
+   "url": "https://data.census.gov/profile/Brown_County,_Kansas?g=050XX00US20013",
+   "title": "Brown County, Kansas - Census Bureau Profile",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 2.0,
+   "seq": 22
+  },
+  {
+   "fact": "The 2020 Census counted 9,508 residents in Brown County.",
+   "url": "https://plaincities.com/county/ks/brown-county",
+   "title": "Brown County, Kansas: population 9,104 (2025), places and census tracts",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 2.0,
+   "seq": 23
+  },
+  {
+   "fact": "Brown County had 9,104 residents in 2025 by the Census Bureau's estimate.",
+   "url": "https://plaincities.com/county/ks/brown-county",
+   "title": "Brown County, Kansas: population 9,104 (2025), places and census tracts",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 2.0,
+   "seq": 24
+  },
+  {
+   "fact": "2020 Census count: 9,508.",
+   "url": "https://plaincities.com/county/ks/brown-county",
+   "title": "Brown County, Kansas: population 9,104 (2025), places and census tracts",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 2.0,
+   "seq": 25
+  },
+  {
+   "fact": "From 10,724 in 2000 to 9,104 in 2025: down 15.1%.",
+   "url": "https://plaincities.com/county/ks/brown-county",
+   "title": "Brown County, Kansas: population 9,104 (2025), places and census tracts",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 2.0,
+   "seq": 26
+  },
+  {
+   "fact": "The 2000, 2010 and 2020 figures are census counts.",
+   "url": "https://plaincities.com/county/ks/brown-county",
+   "title": "Brown County, Kansas: population 9,104 (2025), places and census tracts",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 2.0,
+   "seq": 27
+  },
+  {
+   "fact": "2,165,423 inhabitants in Paris on 1st January 2019.",
+   "url": "https://www.apur.org/en/our-works/2-165-423-inhabitants-paris-1st-january-2019",
+   "title": "2,165,423 inhabitants in Paris on 1st January 2019 | Apur",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 2.0,
+   "seq": 37
+  },
+  {
+   "fact": "Each year, INSEE publishes the new French population figures, municipality by municipality.",
+   "url": "https://www.apur.org/en/our-works/2-165-423-inhabitants-paris-1st-january-2019",
+   "title": "2,165,423 inhabitants in Paris on 1st January 2019 | Apur",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 2.0,
+   "seq": 38
+  },
+  {
+   "fact": "At the end of December 2021, the 2019 yearly figures were published.",
+   "url": "https://www.apur.org/en/our-works/2-165-423-inhabitants-paris-1st-january-2019",
+   "title": "2,165,423 inhabitants in Paris on 1st January 2019 | Apur",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 2.0,
+   "seq": 39
+  },
+  {
+   "fact": "This note provides an initial commentary on the 1st January 2019 census results for Paris.",
+   "url": "https://www.apur.org/en/our-works/2-165-423-inhabitants-paris-1st-january-2019",
+   "title": "2,165,423 inhabitants in Paris on 1st January 2019 | Apur",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 2.0,
+   "seq": 40
+  },
+  {
+   "fact": "On the 1st January 2019, 2,165,423 people were living in Paris.",
+   "url": "https://www.apur.org/en/our-works/2-165-423-inhabitants-paris-1st-january-2019",
+   "title": "2,165,423 inhabitants in Paris on 1st January 2019 | Apur",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 2.0,
+   "seq": 41
+  },
+  {
+   "fact": "Proclaims the year 2000 as the International Year for the Culture of Peace.",
+   "url": "https://digitallibrary.un.org/record/249807?ln=en&v=%5B%27%5B%22%5B%5C%27pdf%5C%27%5D%22%5D%27%5D",
+   "title": "Proclamation of the year 2000 as the International Year for the Culture of Peace :",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.99,
+   "seq": 4
+  },
+  {
+   "fact": "On the 1st January 2019, 2,165,423 people were living in Paris.",
+   "url": "https://www.apur.org/en/population-society/demography/2165423-inhabitants-paris-1st-january-2019",
+   "title": "2,165,423 inhabitants in Paris on 1st January 2019 | Apur",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 1.99,
+   "seq": 42
+  },
+  {
+   "fact": "Each year, INSEE publishes the new French population figures, municipality by municipality.",
+   "url": "https://www.apur.org/en/population-society/demography/2165423-inhabitants-paris-1st-january-2019",
+   "title": "2,165,423 inhabitants in Paris on 1st January 2019 | Apur",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 1.99,
+   "seq": 43
+  },
+  {
+   "fact": "At the end of December 2021, the 2019 yearly figures were published.",
+   "url": "https://www.apur.org/en/population-society/demography/2165423-inhabitants-paris-1st-january-2019",
+   "title": "2,165,423 inhabitants in Paris on 1st January 2019 | Apur",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 1.99,
+   "seq": 44
+  },
+  {
+   "fact": "This note provides an initial commentary on the 1st January 2019 census results for Paris and Grand Paris Metropolis.",
+   "url": "https://www.apur.org/en/population-society/demography/2165423-inhabitants-paris-1st-january-2019",
+   "title": "2,165,423 inhabitants in Paris on 1st January 2019 | Apur",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 1.99,
+   "seq": 45
+  },
+  {
+   "fact": "The population of Paris in 2019 was 2,165,423.",
+   "url": "https://www.insee.fr/fr/statistiques/serie/001760155",
+   "title": "Estimations de population - Ensemble - Ville de Paris | Insee",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 1.99,
+   "seq": 46
+  },
+  {
+   "fact": "The International Year for the Culture of Peace was designated by the United Nations in 2000.",
+   "url": "https://www.insee.fr/en/statistiques/serie/001760155",
+   "title": "Population estimates - All - Ville de Paris Identifier 001760155",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.67,
+   "seq": 5
+  },
+  {
+   "fact": "19 years after 2000 is 2019.",
+   "url": "https://www.insee.fr/en/statistiques/serie/001760155",
+   "title": "Population estimates - All - Ville de Paris Identifier 001760155",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.67,
+   "seq": 6
+  },
+  {
+   "fact": "The population of Paris in 2019 was 2,165,423 individuals.",
+   "url": "https://www.insee.fr/en/statistiques/serie/001760155",
+   "title": "Population estimates - All - Ville de Paris Identifier 001760155",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.67,
+   "seq": 7
+  },
+  {
+   "fact": "The data is for Ville de Paris (Paris city).",
+   "url": "https://www.insee.fr/en/statistiques/serie/001760155",
+   "title": "Population estimates - All - Ville de Paris Identifier 001760155",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.67,
+   "seq": 8
+  },
+  {
+   "fact": "The value for 2019 is listed without provisional or revised markers.",
+   "url": "https://www.insee.fr/en/statistiques/serie/001760155",
+   "title": "Population estimates - All - Ville de Paris Identifier 001760155",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.67,
+   "seq": 9
+  },
+  {
+   "fact": "Population, Census, April 1, 2020 for Brown County, Kansas is 9,508.",
+   "url": "https://www.census.gov/quickfacts/fact/table/browncountykansas,KS/LND110210",
+   "title": "U.S. Census Bureau QuickFacts: Brown County, Kansas; Kansas",
+   "subq_id": "sq4",
+   "root": "sq4",
+   "relevance": 1.41,
+   "seq": 28
+  },
+  {
+   "fact": "Total Population for Brown County, Kansas is 9,508.",
+   "url": "https://data.census.gov/profile/Brown_County,_Kansas?g=050XX00US20013",
+   "title": "Brown County, Kansas - Census Bureau Profile",
+   "subq_id": "sq4",
+   "root": "sq4",
+   "relevance": 1.41,
+   "seq": 29
+  },
+  {
+   "fact": "The Total Population for Brown County, Kansas is 9,508 from the 2020 Decennial Census.",
+   "url": "https://data.census.gov/profile/Brown_County,_Kansas?g=050XX00US20013",
+   "title": "Brown County, Kansas - Census Bureau Profile",
+   "subq_id": "sq4",
+   "root": "sq4",
+   "relevance": 1.41,
+   "seq": 30
+  },
+  {
+   "fact": "Population estimates base, April 1, 2020, (V2025) is 9,509 for Brown County, Kansas.",
+   "url": "https://www.census.gov/quickfacts/browncountykansas",
+   "title": "U.S. Census Bureau QuickFacts: Brown County, Kansas",
+   "subq_id": "sq4",
+   "root": "sq4",
+   "relevance": 1.22,
+   "seq": 31
+  },
+  {
+   "fact": "Brown County, KS has a population of 9,343.",
+   "url": "http://censusreporter.org/profiles/05000US20013-brown-county-ks",
+   "title": "Brown County, KS - Profile data - Census Reporter",
+   "subq_id": "sq4",
+   "root": "sq4",
+   "relevance": 1.13,
+   "seq": 32
+  },
+  {
+   "fact": "Population, Census, April 1, 2010: 9,984",
+   "url": "https://www.census.gov/quickfacts/fact/BrowncountyKansas/PST045217",
+   "title": "U.S. Census Bureau QuickFacts: Brown County, Kansas",
+   "subq_id": "sq4",
+   "root": "sq4",
+   "relevance": 1.09,
+   "seq": 33
+  },
+  {
+   "fact": "Population estimates, July 1, 2024, (V2024): 9,142",
+   "url": "https://www.census.gov/quickfacts/fact/BrowncountyKansas/PST045217",
+   "title": "U.S. Census Bureau QuickFacts: Brown County, Kansas",
+   "subq_id": "sq4",
+   "root": "sq4",
+   "relevance": 1.09,
+   "seq": 34
+  },
+  {
+   "fact": "Brown County, Kansas had 9,104 residents on July 1, 2025.",
+   "url": "https://uscivicdata.com/kansas/brown-county",
+   "title": "Brown County, KS Population & Demographics (2024) | US Census ...",
+   "subq_id": "sq4",
+   "root": "sq4",
+   "relevance": 1.04,
+   "seq": 35
+  },
+  {
+   "fact": "US Civic Data estimates about 9,080 for 2026.",
+   "url": "https://uscivicdata.com/kansas/brown-county",
+   "title": "Brown County, KS Population & Demographics (2024) | US Census ...",
+   "subq_id": "sq4",
+   "root": "sq4",
+   "relevance": 1.04,
+   "seq": 36
+  }
+ ],
+ "drafts": [
+  {
+   "round": 1,
+   "answer": "The population of the city of Paris in 2019 was approximately 227 times larger than the population of Brown County, Kansas, according to its 2020 census.",
+   "p_answered": 0.88,
+   "coverage": {
+    "sq1": 0.99,
+    "sq2": 0.95,
+    "sq3": 0.97,
+    "sq4": 0.95
+   },
+   "gaps": [
+    [
+     "sq2",
+     "What was the population of the city of Paris 19 years after the year designated as The International Year for the Culture of Peace?  [only 1 supporting page(s), need 2]"
+    ]
+   ],
+   "gate_failed": [
+    "sq2"
+   ],
+   "verdict": "not_achieved",
+   "notes": 37,
+   "fetches_used": 20,
+   "round_wall_s": 37.02
+  },
+  {
+   "round": 2,
+   "answer": "The population of the city of Paris in 2019 was approximately 227 times larger than the population of Brown County, Kansas, according to its 2020 census.",
+   "p_answered": 0.76,
+   "coverage": {
+    "sq1": 0.99,
+    "sq2": 0.97,
+    "sq3": 0.97,
+    "sq4": 0.97
+   },
+   "gaps": [],
+   "gate_failed": [],
+   "verdict": "achieved",
+   "notes": 47,
+   "fetches_used": 25,
+   "round_wall_s": 23.06
+  }
+ ],
+ "goal": {
+  "objective": "How many times larger was the population of the city of Paris, 19 years after the year designated as The International Year for the Culture of Peace by the United Nations, than the population of Brown County, Kansas according to its 2020 census? Round the answer to the nearest whole number.",
+  "status": "complete",
+  "phase": "executing",
+  "rounds": 2,
+  "stall_count": 1,
+  "sub_questions": [
+   {
+    "id": "sq1",
+    "root": "sq1",
+    "text": "What year was designated as The International Year for the Culture of Peace by the United Nations?",
+    "round": 0
+   },
+   {
+    "id": "sq2",
+    "root": "sq2",
+    "text": "What was the population of the city of Paris 19 years after the year designated as The International Year for the Culture of Peace?",
+    "round": 0
+   },
+   {
+    "id": "sq3",
+    "root": "sq3",
+    "text": "What was the population of Brown County, Kansas according to the 2020 US census?",
+    "round": 0
+   },
+   {
+    "id": "sq4",
+    "root": "sq4",
+    "text": "Calculate the ratio of the population of Paris to the population of Brown County, Kansas, rounding to the nearest whole number.",
+    "round": 0
+   },
+   {
+    "id": "sq2.r1",
+    "root": "sq2",
+    "text": "Paris population 2019 INSEE official data",
+    "round": 1
+   }
+  ],
+  "history": [
+   {
+    "event": "goal_created",
+    "round": 0,
+    "objective": "How many times larger was the population of the city of Paris, 19 years after the year designated as The International Year for the Culture of Peace by the United Nations, than the population of Brown County, Kansas according to its 2020 census? Round the answer to the nearest whole number."
+   },
+   {
+    "event": "planned",
+    "round": 0,
+    "sub_questions": [
+     "What year was designated as The International Year for the Culture of Peace by the United Nations?",
+     "What was the population of the city of Paris 19 years after the year designated as The International Year for the Culture of Peace?",
+     "What was the population of Brown County, Kansas according to the 2020 US census?",
+     "Calculate the ratio of the population of Paris to the population of Brown County, Kansas, rounding to the nearest whole number."
+    ]
+   },
+   {
+    "event": "round_started",
+    "round": 1,
+    "open": [
+     "sq1",
+     "sq2",
+     "sq3",
+     "sq4"
+    ]
+   },
+   {
+    "event": "verdict",
+    "round": 1,
+    "verdict": "not_achieved",
+    "p_answered": 0.88,
+    "gaps": [
+     "sq2"
+    ]
+   },
+   {
+    "event": "rewritten",
+    "round": 1,
+    "sub_questions": [
+     "Paris population 2019 INSEE official data"
+    ]
+   },
+   {
+    "event": "round_started",
+    "round": 2,
+    "open": [
+     "sq2.r1"
+    ]
+   },
+   {
+    "event": "verdict",
+    "round": 2,
+    "verdict": "achieved",
+    "p_answered": 0.76,
+    "gaps": []
+   }
+  ]
+ },
+ "metrics": {
+  "total_wall_s": 70.31,
+  "stage_busy_s": {
+   "plan": 7.79,
+   "search": 6.82,
+   "embed_snippets": 10.94,
+   "embed_chunks": 25.8,
+   "fetch": 69.4,
+   "judge_relevance": 0.63,
+   "extract": 17.06,
+   "synthesize": 10.44,
+   "verify": 0.18,
+   "rewrite": 2.44
+  },
+  "stage_calls": {
+   "plan": 1,
+   "search": 5,
+   "embed_snippets": 5,
+   "embed_chunks": 34,
+   "fetch": 5,
+   "judge_relevance": 5,
+   "extract": 5,
+   "synthesize": 2,
+   "verify": 2,
+   "rewrite": 1
+  },
+  "models": {
+   "deepseek/deepseek-v3.2": {
+    "calls": 27,
+    "prompt_tokens": 24348,
+    "completion_tokens": 2110,
+    "cost_usd": 0.007438967999999999,
+    "latency_s": 72.10427594184875
+   },
+   "jev:typesafe/jev-1.14-20261014": {
+    "calls": 13,
+    "prompt_tokens": 45789,
+    "completion_tokens": 1443,
+    "cost_usd": 0.001923138,
+    "latency_s": 1.3732562065124512
+   },
+   "google/gemini-2.5-flash-lite": {
+    "calls": 2,
+    "prompt_tokens": 2606,
+    "completion_tokens": 1141,
+    "cost_usd": 0.000717,
+    "latency_s": 10.441344738006592
+   }
+  },
+  "tokens_total": 77437,
+  "cost_usd": 0.010079,
+  "counters": {
+   "searches": 5,
+   "duplicate_urls_skipped": 1,
+   "snippets_embedded": 99,
+   "fetch_method:tavily_extract": 4,
+   "disk_cache_hits": 4,
+   "page_cache_hits": 1,
+   "fetch_method:parallel_extract": 20,
+   "pages_fetch_attempted": 25,
+   "pages_fetched_ok": 22,
+   "chunks_embedded": 232,
+   "judge_calls": 11,
+   "passages_judged": 80,
+   "embedding_cache_hits": 1,
+   "pages_kept": 20,
+   "fetch_method:excerpt": 3,
+   "pages_snippet_fallback": 3,
+   "fetch_fail_reason:tavily_extract_error_http_432_detail_er": 5,
+   "fetch_fail_reason:too_short": 3,
+   "fetch_fail_reason:jina_timeout": 3,
+   "fetch_method:jina": 2,
+   "fetch_fail_reason:empty_extract": 1,
+   "fetch_fail_reason:net_RemoteProtocolError": 1,
+   "illegal_citations_removed": 0,
+   "illegal_urls_removed": 0,
+   "rewrites": 1
+  }
+ },
+ "page_text": {
+  "https://en.wikipedia.org/wiki/International_Year_for_the_Culture_of_Peace": "# International Year for the Culture of Peace\n\n![](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Peace_dove_%283329620077%29.jpg/250px-Peace_dove_%283329620077%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)\n\n**The International Year for the Culture of Peace** was designated by the [United Nations](https://en.wikipedia.org/wiki/United_Nations) as the year 2000, with the aim of celebrating and encouraging a [culture of peace](https://en.wikipedia.org/wiki/Culture_of_peace).\n\n## Origins\n\n[\n\n[edit](https://en.wikipedia.org/w/index.php?title=International_Year_for_the_Culture_of_Peace&action=edit&section=1)]\n\nSince 1959 the [United Nations](https://en.wikipedia.org/wiki/United_Nations) has designated specific years to emphasize issues which are part of the mission of the organization. The International Year for the Culture of Peace was proclaimed in a [United Nations General Assembly](https://en.wikipedia.org/wiki/United_Nations_General_Assembly) resolution in 1997 on the basis of an [Economic and Social Council](https://en.wikipedia.org/wiki/United_Nations_Economic_and_Social_Council) resolution.[\\[1\\]](#cite_note-UN_ARES5215-1) The General Assembly invited a **Declaration and Programme of Action** from UNESCO and adopted it after ten months of difficult negotiation.[\\[2\\]](#cite_note-UN_ARES53243-2)\n\n## The IYCP Taskforce\n\n[\n\n[edit](https://en.wikipedia.org/w/index.php?title=International_Year_for_the_Culture_of_Peace&action=edit&section=2)]\n\nThe lead organization for the International Year was [UNESCO](https://en.wikipedia.org/wiki/UNESCO). There was a logic to this, in that UNESCO is the [United Nations](https://en.wikipedia.org/wiki/United_Nations) organization dealing with [education](https://en.wikipedia.org/wiki/Peace_education), and also in that the constitutional mandate of UNESCO involves the encouragement of a global culture of peace. Within the UNESCO Secretariat in Paris, a specific International Year for the Culture of Peace Taskforce was established from 1998 to 2000, with the aim of co-ordinating the activities to publicize the International Year. Members of the Taskforce included: [David Adams](https://en.wikipedia.org/wiki/David_Adams_%28peace_activist%29) (chair), Enzo Fazzino,[\\[3\\]](#cite_note-3) Katherine Stoessel,[\\[4\\]](#cite_note-culture-of-peace.info-4) Di Bretherton,[\\[4\\]](#cite_note-culture-of-peace.info-4) Zeynep Varoglu[\\[4\\]](#cite_note-culture-of-peace.info-4) and Jan Visser.[\\[4\\]](#cite_note-culture-of-peace.info-4)\n\n## International Year Strategies and Results\n\n[\n\n[edit](https://en.wikipedia.org/w/index.php?title=International_Year_for_the_Culture_of_Peace&action=edit&section=3)]\n\nThe strategies behind the International Year centred upon involving civil society as much as possible. The specific initiatives included the collection of some 75 million signatures worldwide in support of a culture of peace, with the Manifesto 2000 Project.[\\[5\\]](#cite_note-5) Another initiative was the [Culture of Peace News Network](https://en.wikipedia.org/wiki/Culture_of_Peace_News_Network), otherwise known as the CPNN, a web-based news service reporting news in support of a culture of peace.\n\nAn extensive description of the results obtained during the International Year was published by UNESCO.[\\[6\\]](#cite_note-6)\n\n## Assessment of the International Year\n\n[\n\n[edit](https://en.wikipedia.org/w/index.php?title=International_Year_for_the_Culture_of_Peace&action=edit&section=4)]\n\nOpinion is divided as to how effective the International Year was. It is possible to argue that there was much rhetoric in the International Year, and yet often the impact of such events can only be discerned many years later.[\\[7\\]](#cite_note-7)\n\n## Ongoing Commitment of the United Nations\n\n[\n\n[edit](https://en.wikipedia.org/w/index.php?title=International_Year_for_the_Culture_of_Peace&action=edit&section=5)]\n\nThe work of supporting and encouraging a culture of peace continues through the [International Decade for the Promotion of a Culture of Peace and Non-Violence for the Children of the World](https://en.wikipedia.org/wiki/International_Decade_for_the_Promotion_of_a_Culture_of_Peace_and_Non-Violence_for_the_Children_of_the_World), and the ongoing [Culture of Peace News Network](https://en.wikipedia.org/wiki/Culture_of_Peace_News_Network).\n\n## See also\n\n[\n\n[edit](https://en.wikipedia.org/w/index.php?title=International_Year_for_the_Culture_of_Peace&action=edit&section=6)]\n\n## References\n\n[\n\n[edit](https://en.wikipedia.org/w/index.php?title=International_Year_for_the_Culture_of_Peace&action=edit&section=7)]\n\n1. [\u2191](#cite_ref-UN_ARES5215_1-0) [United Nations General Assembly](https://en.wikipedia.org/wiki/United_Nations_General_Assembly) Session 52 *Resolution* [A/RES/52/15](https://undocs.org/en/A/RES/52/15) 20 November 1997. Retrieved 2007-08-10.\n2. [\u2191](#cite_ref-UN_ARES53243_2-0) [United Nations General Assembly](https://en.wikipedia.org/wiki/United_Nations_General_Assembly) Session 53 *Resolution* [A/RES/53/243](https://undocs.org/en/A/RES/53/243) 13 September 1999. Retrieved 2007-08-10.\n3. [\u2191](#cite_ref-3) [https://www.youtube.com/watch?v=6a3DJYVq-fM](https://www.youtube.com/watch?v=6a3DJYVq-fM) Vincenzo Fazzino Talks about the History of the Culture of Peace\n4. [1](#cite_ref-culture-of-peace.info_4-0) [2](#cite_ref-culture-of-peace.info_4-1) [3](#cite_ref-culture-of-peace.info_4-2) [4](#cite_ref-culture-of-peace.info_4-3) [\"Early History of the Culture of Peace\"](https://www.culture-of-peace.info/history/page32.html). *culture-of-peace.info*. Retrieved 24 October 2009.\n5. [\u2191](#cite_ref-5) [\"World Information Board\"](https://decade-culture-of-peace.org/iycp/iycp-uk/uk_sum_monde.htm). Website for Culture of Peace Decade. Retrieved 2018-09-18.\n6. [\u2191](#cite_ref-6) [http://unesdoc.unesco.org/images/0012/001223/122350e.pdf](http://unesdoc.unesco.org/images/0012/001223/122350e.pdf) REPORT ON THE PROGRESS MADE BY UNESCO IN THE IMPLEMENTATION OF THE PROGRAMME OF ACTION ON A CULTURE OF PEACE\n7. [\u2191](#cite_ref-7) Page, James S. (September 2001). [\"Page, James S. (2001) 'The International Year for the Culture of Peace: Was It Worthwhile?'. *International Journal of Cultural Studies*. 4(3): 348-351\"](http://eprints.qut.edu.au/archive/00002945/). *International Journal of Cultural Studies*. **4** (3): 348\u2013351. [doi](https://en.wikipedia.org/wiki/Doi_%28identifier%29):[10.1177/136787790100400305](https://doi.org/10.1177%2F136787790100400305).\n\n## External links\n\n[\n\n[edit](https://en.wikipedia.org/w/index.php?title=International_Year_for_the_Culture_of_Peace&action=edit&section=8)]",
+  "https://www.citypopulation.de/en/usa/admin/kansas/20013__brown/": "![](/images/icons/de.svg \"Deutsch\")\n![Show Map](/images/smaps/usa-cities.png \"Show Map\")\n\n# Brown\n\nCounty in Kansas (USA)\n\n## Contents: Population\n\nThe population development of Brown as well as related information and services (Wikipedia, Google, images).\n\n| [Name](javascript:sort('ts',0,false)) | [Status](javascript:sort('ts',1,false)) | [Population](javascript:sort('ts',2,true)) Census 1990-04-01 | [Population](javascript:sort('ts',3,true)) Census 2000-04-01 | [Population](javascript:sort('ts',4,true)) Census 2010-04-01 | [Population](javascript:sort('ts',5,true)) Census 2020-04-01 | [Population](javascript:sort('ts',6,true)) Estimate 2025-07-01 |  |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| [Brown](javascript:sym('20013')) | County | 11,128 | 10,724 | 9,984 | 9,509 | 9,104 |  |\n| USA [United States of America] | Federal Republic | 248,709,873 | 281,421,906 | 308,745,538 | 331,516,113 | 341,784,857 |  |\n\n**Source:** U.S. Census Bureau.\n\n**Explanation:** Latest available rebased total population figures are tabulated.\n\n### Further information about the population structure:\n\n| Gender (E 2024) | |\n| --- | --- |\n| Males | 4,560 |\n| Females | 4,582 |\n\n| Age Groups (E 2024) | |\n| --- | --- |\n| 0-17 years | 2,207 |\n| 18-64 years | 4,793 |\n| 65+ years | 2,142 |\n\n| Age Distribution (E 2024) | |\n| --- | --- |\n| 80+ years | 470 |\n| 70-79 years | 973 |\n| 60-69 years | 1,366 |\n| 50-59 years | 978 |\n| 40-49 years | 1,036 |\n| 30-39 years | 1,052 |\n| 20-29 years | 874 |\n| 10-19 years | 1,267 |\n| 0-9 years | 1,126 |\n\n| Urbanization (C 2020) | |\n| --- | --- |\n| Rural | 9,508 |\n\n| \u00bbRace\u00ab (C 2020) | |\n| --- | --- |\n| White | 7,772 |\n| Black/African American | 100 |\n| Indigenous | 872 |\n| Asian | 45 |\n| Pacific Islander | 7 |\n| Some other | 105 |\n| 2 or more | 607 |\n\n| Ethnicity (C 2020) | |\n| --- | --- |\n| Hispanic or Latino | 352 |\n| Other | 9,156 |\n\n### See also:\n\n### Located in:",
+  "https://www.census.gov/quickfacts/fact/BrowncountyKansas/PST045217": "U.S. flag\n\nAn official website of the United States government\n\nHere's how you know\n\nGoverment building icon\n\n**Official websites use .gov**  \nA **.gov** website belongs to an official government\norganization in the United States.\n\nClosed lock icon\n\n**Secure .gov websites use HTTPS**  \nA **lock** ( ) or **https://** means you\u2019ve safely connected to\nthe .gov website. Share sensitive information only on official,\nsecure websites.\n\n[United States Census Bureau](https://www.census.gov/)\n\n* * *\n\n[What's New & FAQs](https://www.census.gov/quickfacts/fact/faq/browncountykansas/PST045225)\n\n# QuickFacts\n\n## Brown County, Kansas\n\nQuickFacts provides statistics for all states and counties. Also for cities and towns with a _**population of 5,000 or more**_ .\n\n\\-- Select a fact -- Population estimates, July 1, 2025, (V2025) Population estimates, July 1, 2024, (V2024) Population estimates base, April 1, 2020, (V2025) Population estimates base, April 1, 2020, (V2024) Population, percent change - April 1, 2020 (estimates base) to July 1, 2025, (V2025) Population, percent change - April 1, 2020 (estimates base) to July 1, 2024, (V2024) Population, Census, April 1, 2020 Population, Census, April 1, 2010 Persons under 5 years, percent Persons under 18 years, percent Persons 65 years and over, percent Female persons, percent White alone, percent Black alone, percent (a) American Indian and Alaska Native alone, percent (a) Asian alone, percent (a) Native Hawaiian and Other Pacific Islander alone, percent (a) Two or More Races, percent Hispanic or Latino, percent (b) White alone, not Hispanic or Latino, percent Veterans, 2020-2024 Foreign born persons, percent, 2020-2024 Housing Units, July 1, 2024, (V2024) Owner-occupied housing unit rate, 2020-2024 Median value of owner-occupied housing units, 2020-2024 Median selected monthly owner costs - with a mortgage, 2020-2024 Median selected monthly owner costs - without a mortage, 2020-2024 Median gross rent, 2020-2024 Building Permits, 2024 Households, 2020-2024 Persons per household, 2020-2024 Living in the same house 1 year ago, percent of persons age 1 year+ , 2020-2024 Language other than English spoken at home, percent of persons age 5 years+, 2020-2024 Households with a computer, percent, 2020-2024 Households with a broadband Internet subscription, percent, 2020-2024 High school graduate or higher, percent of persons age 25 years+, 2020-2024 Bachelor's degree or higher, percent of persons age 25 years+, 2020-2024 With a disability, under age 65 years, percent, 2020-2024 Persons without health insurance, under age 65 years, percent In civilian labor force, total, percent of population age 16 years+, 2020-2024 In civilian labor force, female, percent of population age 16 years+, 2020-2024 Total accommodation and food services sales, 2022 ($1,000) (c) Total health care and social assistance receipts/revenue, 2022 ($1,000) (c) Total transportation and warehousing receipts/revenue, 2022 ($1,000) (c) Total retail sales, 2022 ($1,000) (c) Total retail sales per capita, 2022 (c) Mean travel time to work (minutes), workers age 16 years+, 2020-2024 Median households income (in 2024 dollars), 2020-2024 Per capita income in past 12 months (in 2024 dollars), 2020-2024 Persons in poverty, percent Total employer establishments, 2023 Total employment, 2023 Total annual payroll, 2023 ($1,000) Total employment, percent change, 2022-2023 Total nonemployer establishments, 2023 All employer firms, Reference year 2022 Men-owned employer firms, Reference year 2022 Women-owned employer firms, Reference year 2022 Minority-owned employer firms, Reference year 2022 Nonminority-owned employer firms, Reference year 2022 Veteran-owned employer firms, Reference year 2022 Nonveteran-owned employer firms, Reference year 2022 Population per square mile, 2020 Population per square mile, 2010 Land area in square miles, 2020 Land area in square miles, 2010\n\n[Clear](https://www.census.gov/quickfacts/ \"Reset selection to the US\")\n\n\uf111 \uf10c 1 [Table](https://www.census.gov/quickfacts/fact/table/browncountykansas/PST045225 \"Table\")\n\n[Map](https://www.census.gov/quickfacts/fact/map/browncountykansas/PST045225 \"Map\")\n\n[Chart](https://www.census.gov/quickfacts/geo/chart/browncountykansas/PST045225 \"Chart\")\n\nMore\n\nPrint\n\n[CSV](https://www.census.gov/quickfacts/fact/csv/browncountykansas/PST045225 \"Download CSV File\")\n\n### Table\n\n|All Topics Population Age and Sex Race and Hispanic Origin Population Characteristics Housing Families & Living Arrangements Computer and Internet Use Education Health Economy Transportation Income & Poverty Businesses Geography |[](https://www.census.gov/quickfacts/quicklinks/20013 \"Browse Quicklinks for Brown County, Kansas Related Surveys, Characteristics, Estimates, Datasets\") Brown County, Kansas |\n| --- | --- |\n|[](https://www.census.gov/quickfacts/note/PST045225 \"Quick Info: Sources, Definitions, Methodology\") Population estimates, July 1, 2025, (V2025) |\ue840 \ue83f NA |\n\n|Population | |\n| --- | --- |\n|[](https://www.census.gov/quickfacts/note/PST045225 \"Quick Info: Sources, Definitions, Methodology\") Population estimates, July 1, 2025, (V2025) |\ue840 \ue83f NA |\n|[](https://www.census.gov/quickfacts/note/PST045224 \"Quick Info: Sources, Definitions, Methodology\") Population estimates, July 1, 2024, (V2024) |\ue840 \ue83f 9,142 |\n|[](https://www.census.gov/quickfacts/note/PST040225 \"Quick Info: Sources, Definitions, Methodology\") Population estimates base, April 1, 2020, (V2025) |\ue840 \ue83f NA |\n|[](https://www.census.gov/quickfacts/note/PST040224 \"Quick Info: Sources, Definitions, Methodology\") Population estimates base, April 1, 2020, (V2024) |\ue840 \ue83f 9,507 |\n|[](https://www.census.gov/quickfacts/note/PST120225 \"Quick Info: Sources, Definitions, Methodology\") Population, percent change - April 1, 2020 (estimates base) to July 1, 2025, (V2025) |\ue840 \ue83f NA |\n|[](https://www.census.gov/quickfacts/note/PST120224 \"Quick Info: Sources, Definitions, Methodology\") Population, percent change - April 1, 2020 (estimates base) to July 1, 2024, (V2024) |\ue840 \ue83f \\-3.8% |\n|[](https://www.census.gov/quickfacts/note/POP010220 \"Quick Info: Sources, Definitions, Methodology\") Population, Census, April 1, 2020 |9,508 |\n|[](https://www.census.gov/quickfacts/note/POP010210 \"Quick Info: Sources, Definitions, Methodology\") Population, Census, April 1, 2010 |9,984 |\n|Age and Sex | |\n|[](https://www.census.gov/quickfacts/note/AGE135224 \"Quick Info: Sources, Definitions, Methodology\") Persons under 5 years, percent |\ue840 \ue83f 5\\.5% |\n|[](https://www.census.gov/quickfacts/note/AGE295224 \"Quick Info: Sources, Definitions, Methodology\") Persons under 18 years, percent |\ue840 \ue83f 24\\.1% |\n|[](https://www.census.gov/quickfacts/note/AGE775224 \"Quick Info: Sources, Definitions, Methodology\") Persons 65 years and over, percent |\ue840 \ue83f 23\\.4% |\n|[](https://www.census.gov/quickfacts/note/SEX255224 \"Quick Info: Sources, Definitions, Methodology\") Female persons, percent |\ue840 \ue83f 50\\.1% |\n|Race and Hispanic Origin | |\n|[](https://www.census.gov/quickfacts/note/RHI125224 \"Quick Info: Sources, Definitions, Methodology\") White alone, percent |\ue840 \ue83f 85\\.4% |\n|[](https://www.census.gov/quickfacts/note/RHI225224 \"Quick Info: Sources, Definitions, Methodology\") Black alone, percent (a) |\ue840 \ue83f 2\\.0% |\n|[](https://www.census.gov/quickfacts/note/RHI325224 \"Quick Info: Sources, Definitions, Methodology\") American Indian and Alaska Native alone, percent (a) |\ue840 \ue83f 7\\.9% |\n|[](https://www.census.gov/quickfacts/note/RHI425224 \"Quick Info: Sources, Definitions, Methodology\") Asian alone, percent (a) |\ue840 \ue83f 0\\.9% |\n|[](https://www.census.gov/quickfacts/note/RHI525224 \"Quick Info: Sources, Definitions, Methodology\") Native Hawaiian and Other Pacific Islander alone, percent (a) |\ue840 \ue83f 0\\.1% |\n|[](https://www.census.gov/quickfacts/note/RHI625224 \"Quick Info: Sources, Definitions, Methodology\") Two or More Races, percent |\ue840 \ue83f 3\\.7% |\n|[](https://www.census.gov/quickfacts/note/RHI725224 \"Quick Info: Sources, Definitions, Methodology\") Hispanic or Latino, percent (b) |\ue840 \ue83f 5\\.3% |\n|[](https://www.census.gov/quickfacts/note/RHI825224 \"Quick Info: Sources, Definitions, Methodology\") White alone, not Hispanic or Latino, percent |\ue840 \ue83f 82\\.5% |\n|Population Characteristics | |\n|[](https://www.census.gov/quickfacts/note/VET605224 \"Quick Info: Sources, Definitions, Methodology\") Veterans, 2020-2024 |526 |\n|[](https://www.census.gov/quickfacts/note/POP645224 \"Quick Info: Sources, Definitions, Methodology\") Foreign born persons, percent, 2020-2024 |1\\.2% |\n|Housing | |\n|[](https://www.census.gov/quickfacts/note/HSG010224 \"Quick Info: Sources, Definitions, Methodology\") Housing Units, July 1, 2024, (V2024) |4,460 |\n|[](https://www.census.gov/quickfacts/note/HSG445224 \"Quick Info: Sources, Definitions, Methodology\") Owner-occupied housing unit rate, 2020-2024 |76\\.3% |\n|[](https://www.census.gov/quickfacts/note/HSG495224 \"Quick Info: Sources, Definitions, Methodology\") Median value of owner-occupied housing units, 2020-2024 |$118,100 |\n|[](https://www.census.gov/quickfacts/note/HSG650224 \"Quick Info: Sources, Definitions, Methodology\") Median selected monthly owner costs - with a mortgage, 2020-2024 |$1,293 |\n|[](https://www.census.gov/quickfacts/note/HSG651224 \"Quick Info: Sources, Definitions, Methodology\") Median selected monthly owner costs - without a mortage, 2020-2024 |$529 |\n|[](https://www.census.gov/quickfacts/note/HSG860224 \"Quick Info: Sources, Definitions, Methodology\") Median gross rent, 2020-2024 |$646 |\n|[](https://www.census.gov/quickfacts/note/BPS030224 \"Quick Info: Sources, Definitions, Methodology\") Building Permits, 2024 |0 |\n|Families & Living Arrangements | |\n|[](https://www.census.gov/quickfacts/note/HSD410224 \"Quick Info: Sources, Definitions, Methodology\") Households, 2020-2024 |3,794 |\n|[](https://www.census.gov/quickfacts/note/HSD310224 \"Quick Info: Sources, Definitions, Methodology\") Persons per household, 2020-2024 |2\\.43 |\n|[](https://www.census.gov/quickfacts/note/POP715224 \"Quick Info: Sources, Definitions, Methodology\") Living in the same house 1 year ago, percent of persons age 1 year+ , 2020-2024 |90\\.1% |\n|[](https://www.census.gov/quickfacts/note/POP815224 \"Quick Info: Sources, Definitions, Methodology\") Language other than English spoken at home, percent of persons age 5 years+, 2020-2024 |2\\.0% |\n|Computer and Internet Use | |\n|[](https://www.census.gov/quickfacts/note/COM100224 \"Quick Info: Sources, Definitions, Methodology\") Households with a computer, percent, 2020-2024 |89\\.9% |\n|[](https://www.census.gov/quickfacts/note/INT100224 \"Quick Info: Sources, Definitions, Methodology\") Households with a broadband Internet subscription, percent, 2020-2024 |87\\.0% |\n|Education | |\n|[](https://www.census.gov/quickfacts/note/EDU635224 \"Quick Info: Sources, Definitions, Methodology\") High school graduate or higher, percent of persons age 25 years+, 2020-2024 |94\\.4% |\n|[](https://www.census.gov/quickfacts/note/EDU685224 \"Quick Info: Sources, Definitions, Methodology\") Bachelor's degree or higher, percent of persons age 25 years+, 2020-2024 |19\\.6% |\n|Health | |\n|[](https://www.census.gov/quickfacts/note/DIS010224 \"Quick Info: Sources, Definitions, Methodology\") With a disability, under age 65 years, percent, 2020-2024 |12\\.2% |\n|[](https://www.census.gov/quickfacts/note/HEA775224 \"Quick Info: Sources, Definitions, Methodology\") Persons without health insurance, under age 65 years, percent |\ue840 \ue83f 10\\.5% |\n|Economy | |\n|[](https://www.census.gov/quickfacts/note/LFE041224 \"Quick Info: Sources, Definitions, Methodology\") In civilian labor force, total, percent of population age 16 years+, 2020-2024 |63\\.0% |\n|[](https://www.census.gov/quickfacts/note/LFE046224 \"Quick Info: Sources, Definitions, Methodology\") In civilian labor force, female, percent of population age 16 years+, 2020-2024 |58\\.1% |\n|[](https://www.census.gov/quickfacts/note/AFN120222 \"Quick Info: Sources, Definitions, Methodology\") Total accommodation and food services sales, 2022 ($1,000) (c) |13,722 |\n|[](https",
+  "https://www.census.gov/quickfacts/fact/table/browncountykansas,KS/LND110210": "U.S. flag\n\nAn official website of the United States government\n\nHere's how you know\n\nGoverment building icon\n\n**Official websites use .gov**  \nA **.gov** website belongs to an official government\norganization in the United States.\n\nClosed lock icon\n\n**Secure .gov websites use HTTPS**  \nA **lock** ( ) or **https://** means you\u2019ve safely connected to\nthe .gov website. Share sensitive information only on official,\nsecure websites.\n\n[United States Census Bureau](https://www.census.gov/)\n\n* * *\n\n[What's New & FAQs](https://www.census.gov/quickfacts/fact/faq/browncountykansas,KS/LND110210)\n\n# QuickFacts\n\n## Brown County, Kansas; Kansas\n\nQuickFacts provides statistics for all states and counties. Also for cities and towns with a _**population of 5,000 or more**_ .\n\n\\-- Select a fact -- Population estimates, July 1, 2025, (V2025) Population estimates base, April 1, 2020, (V2025) Population, percent change - April 1, 2020 (estimates base) to July 1, 2025, (V2025) Population, Census, April 1, 2020 Population, Census, April 1, 2010 Persons under 5 years, percent Persons under 18 years, percent Persons 65 years and over, percent Female persons, percent White alone, percent Black alone, percent (a) American Indian and Alaska Native alone, percent (a) Asian alone, percent (a) Native Hawaiian and Other Pacific Islander alone, percent (a) Two or More Races, percent Hispanic or Latino, percent (b) White alone, not Hispanic or Latino, percent Veterans, 2020-2024 Foreign-born persons, percent, 2020-2024 Housing Units, July 1, 2025, (V2025) Owner-occupied housing unit rate, 2020-2024 Median value of owner-occupied housing units, 2020-2024 Median selected monthly owner costs - with a mortgage, 2020-2024 Median selected monthly owner costs - without a mortage, 2020-2024 Median gross rent, 2020-2024 Building Permits, 2025 Households, 2020-2024 Persons per household, 2020-2024 Living in the same house 1 year ago, percent of persons age 1 year+ , 2020-2024 Language other than English spoken at home, percent of persons age 5 years+, 2020-2024 Households with a computer, percent, 2020-2024 Households with a broadband Internet subscription, percent, 2020-2024 High school graduate or higher, percent of persons age 25 years+, 2020-2024 Bachelor's degree or higher, percent of persons age 25 years+, 2020-2024 With a disability, under age 65 years, percent, 2020-2024 Persons without health insurance, under age 65 years, percent In civilian labor force, total, percent of population age 16 years+, 2020-2024 In civilian labor force, female, percent of population age 16 years+, 2020-2024 Total accommodation and food services sales, 2022 ($1,000) (c) Total health care and social assistance receipts/revenue, 2022 ($1,000) (c) Total transportation and warehousing receipts/revenue, 2022 ($1,000) (c) Total retail sales, 2022 ($1,000) (c) Total retail sales per capita, 2022 (c) Mean travel time to work (minutes), workers age 16 years+, 2020-2024 Median households income (in 2024 dollars), 2020-2024 Per capita income in past 12 months (in 2024 dollars), 2020-2024 Persons in poverty, percent Total employer establishments, 2023 Total employment, 2023 Total annual payroll, 2023 ($1,000) Total employment, percent change, 2022-2023 Total nonemployer establishments, 2023 All employer firms, Reference year 2023 Male-owned employer firms, Reference year 2023 Female-owned employer firms, Reference year 2023 Minority-owned employer firms, Reference year 2023 Nonminority-owned employer firms, Reference year 2023 Veteran-owned employer firms, Reference year 2023 Nonveteran-owned employer firms, Reference year 2023 Population per square mile, 2020 Population per square mile, 2010 Land area in square miles, 2020 Land area in square miles, 2010\n\n[Clear](https://www.census.gov/quickfacts/ \"Reset selection to the US\")\n\n\uf111 \uf10c 2 [Table](https://www.census.gov/quickfacts/fact/table/browncountykansas,KS/LND110210 \"Table\")\n\nMore\n\nPrint\n\n[CSV](https://www.census.gov/quickfacts/fact/csv/browncountykansas,KS/LND110210 \"Download CSV File\")\n\n### Table\n\n|All Topics Population Age and Sex Race and Hispanic Origin Population Characteristics Housing Families & Living Arrangements Computer and Internet Use Education Health Economy Transportation Income & Poverty Businesses Geography |[](https://www.census.gov/quickfacts/quicklinks/20013 \"Browse Quicklinks for Brown County, Kansas Related Surveys, Characteristics, Estimates, Datasets\") Brown County, Kansas [](https://www.census.gov/quickfacts/fact/table/KS/LND110210 \"Remove Brown County, Kansas\") |[](https://www.census.gov/quickfacts/quicklinks/20 \"Browse Quicklinks for Kansas Related Surveys, Characteristics, Estimates, Datasets\") Kansas [](https://www.census.gov/quickfacts/fact/table/browncountykansas/LND110210 \"Remove Kansas\") |\n| --- | --- | --- |\n|[](https://www.census.gov/quickfacts/note/LND110210 \"Quick Info: Sources, Definitions, Methodology: Land area in square miles, 2010\") Land area in square miles, 2010 |570\\.87 |81,758.72 |\n\n|Population | | |\n| --- | --- | --- |\n|[](https://www.census.gov/quickfacts/note/PST045225 \"Quick Info: Sources, Definitions, Methodology: Population estimates, July 1, 2025, (V2025)\") Population estimates, July 1, 2025, (V2025) |\ue840 \ue83f 9,104 |\ue840 \ue83f 2,977,220 |\n|[](https://www.census.gov/quickfacts/note/PST040225 \"Quick Info: Sources, Definitions, Methodology: Population estimates base, April 1, 2020, (V2025)\") Population estimates base, April 1, 2020, (V2025) |\ue840 \ue83f 9,509 |\ue840 \ue83f 2,937,986 |\n|[](https://www.census.gov/quickfacts/note/PST120225 \"Quick Info: Sources, Definitions, Methodology: Population, percent change - April 1, 2020 (estimates base) to July 1, 2025, (V2025)\") Population, percent change - April 1, 2020 (estimates base) to July 1, 2025, (V2025) |\ue840 \ue83f \\-4.3% |\ue840 \ue83f 1\\.3% |\n|[](https://www.census.gov/quickfacts/note/POP010220 \"Quick Info: Sources, Definitions, Methodology: Population, Census, April 1, 2020\") Population, Census, April 1, 2020 |9,508 |2,937,880 |\n|[](https://www.census.gov/quickfacts/note/POP010210 \"Quick Info: Sources, Definitions, Methodology: Population, Census, April 1, 2010\") Population, Census, April 1, 2010 |9,984 |2,853,118 |\n|Age and Sex | | |\n|[](https://www.census.gov/quickfacts/note/AGE135225 \"Quick Info: Sources, Definitions, Methodology: Persons under 5 years, percent\") Persons under 5 years, percent |\ue840 \ue83f 6\\.0% |\ue840 \ue83f 5\\.8% |\n|[](https://www.census.gov/quickfacts/note/AGE295225 \"Quick Info: Sources, Definitions, Methodology: Persons under 18 years, percent\") Persons under 18 years, percent |\ue840 \ue83f 24\\.1% |\ue840 \ue83f 22\\.9% |\n|[](https://www.census.gov/quickfacts/note/AGE775225 \"Quick Info: Sources, Definitions, Methodology: Persons 65 years and over, percent\") Persons 65 years and over, percent |\ue840 \ue83f 24\\.2% |\ue840 \ue83f 18\\.9% |\n|[](https://www.census.gov/quickfacts/note/SEX255225 \"Quick Info: Sources, Definitions, Methodology: Female persons, percent\") Female persons, percent |\ue840 \ue83f 50\\.0% |\ue840 \ue83f 50\\.2% |\n|Race and Hispanic Origin | | |\n|[](https://www.census.gov/quickfacts/note/RHI125225 \"Quick Info: Sources, Definitions, Methodology: White alone, percent\") White alone, percent |\ue840 \ue83f 84\\.6% |\ue840 \ue83f 83\\.2% |\n|[](https://www.census.gov/quickfacts/note/RHI225225 \"Quick Info: Sources, Definitions, Methodology: Black alone, percent\") Black alone, percent (a) |\ue840 \ue83f 1\\.3% |\ue840 \ue83f 6\\.1% |\n|[](https://www.census.gov/quickfacts/note/RHI325225 \"Quick Info: Sources, Definitions, Methodology: American Indian and Alaska Native alone, percent\") American Indian and Alaska Native alone, percent (a) |\ue840 \ue83f 8\\.3% |\ue840 \ue83f 1\\.5% |\n|[](https://www.census.gov/quickfacts/note/RHI425225 \"Quick Info: Sources, Definitions, Methodology: Asian alone, percent\") Asian alone, percent (a) |\ue840 \ue83f 0\\.5% |\ue840 \ue83f 3\\.3% |\n|[](https://www.census.gov/quickfacts/note/RHI525225 \"Quick Info: Sources, Definitions, Methodology: Native Hawaiian and Other Pacific Islander alone, percent\") Native Hawaiian and Other Pacific Islander alone, percent (a) |\ue840 \ue83f 0\\.1% |\ue840 \ue83f 0\\.2% |\n|[](https://www.census.gov/quickfacts/note/RHI625225 \"Quick Info: Sources, Definitions, Methodology: Two or More Races, percent\") Two or More Races, percent |\ue840 \ue83f 5\\.3% |\ue840 \ue83f 5\\.6% |\n|[](https://www.census.gov/quickfacts/note/RHI725225 \"Quick Info: Sources, Definitions, Methodology: Hispanic or Latino, percent\") Hispanic or Latino, percent (b) |\ue840 \ue83f 5\\.3% |\ue840 \ue83f 14\\.6% |\n|[](https://www.census.gov/quickfacts/note/RHI825225 \"Quick Info: Sources, Definitions, Methodology: White alone, not Hispanic or Latino, percent\") White alone, not Hispanic or Latino, percent |\ue840 \ue83f 81\\.2% |\ue840 \ue83f 71\\.2% |\n|Population Characteristics | | |\n|[](https://www.census.gov/quickfacts/note/VET605224 \"Quick Info: Sources, Definitions, Methodology: Veterans, 2020-2024\") Veterans, 2020-2024 |526 |151,597 |\n|[](https://www.census.gov/quickfacts/note/POP645224 \"Quick Info: Sources, Definitions, Methodology: Foreign-born persons, percent, 2020-2024\") Foreign-born persons, percent, 2020-2024 |1\\.2% |7\\.4% |\n|Housing | | |\n|[](https://www.census.gov/quickfacts/note/HSG010225 \"Quick Info: Sources, Definitions, Methodology: Housing Units, July 1, 2025, (V2025)\") Housing Units, July 1, 2025, (V2025) |4,458 |1,319,219 |\n|[](https://www.census.gov/quickfacts/note/HSG445224 \"Quick Info: Sources, Definitions, Methodology: Owner-occupied housing unit rate, 2020-2024\") Owner-occupied housing unit rate, 2020-2024 |76\\.3% |67\\.2% |\n|[](https://www.census.gov/quickfacts/note/HSG495224 \"Quick Info: Sources, Definitions, Methodology: Median value of owner-occupied housing units, 2020-2024\") Median value of owner-occupied housing units, 2020-2024 |$118,100 |$217,200 |\n|[](https://www.census.gov/quickfacts/note/HSG650224 \"Quick Info: Sources, Definitions, Methodology: Median selected monthly owner costs - with a mortgage, 2020-2024\") Median selected monthly owner costs - with a mortgage, 2020-2024 |$1,293 |$1,689 |\n|[](https://www.census.gov/quickfacts/note/HSG651224 \"Quick Info: Sources, Definitions, Methodology: Median selected monthly owner costs - without a mortage, 2020-2024\") Median selected monthly owner costs - without a mortage, 2020-2024 |$529 |$641 |\n|[](https://www.census.gov/quickfacts/note/HSG860224 \"Quick Info: Sources, Definitions, Methodology: Median gross rent, 2020-2024\") Median gross rent, 2020-2024 |$646 |$1,060 |\n|[](https://www.census.gov/quickfacts/note/BPS030225 \"Quick Info: Sources, Definitions, Methodology: Building Permits, 2025\") Building Permits, 2025 |0 |10,299 |\n|Families & Living Arrangements | | |\n|[](https://www.census.gov/quickfacts/note/HSD410224 \"Quick Info: Sources, Definitions, Methodology: Households, 2020-2024\") Households, 2020-2024 |3,794 |1,174,060 |\n|[](https://www.census.gov/quickfacts/note/HSD310224 \"Quick Info: Sources, Definitions, Methodology: Persons per household, 2020-2024\") Persons per household, 2020-2024 |2\\.43 |2\\.44 |\n|[](https://www.census.gov/quickfacts/note/POP715224 \"Quick Info: Sources, Definitions, Methodology: Living in the same house 1 year ago, percent of persons age 1 year+ , 2020-2024\") Living in the same house 1 year ago, percent of persons age 1 year+ , 2020-2024 |90\\.1% |85\\.7% |\n|[](https://www.census.gov/quickfacts/note/POP815224 \"Quick Info: Sources, Definitions, Methodology: Language other than English spoken at home, percent of persons age 5 years+, 2020-2024\") Language other than English spoken at home, percent of persons age 5 years+, 2020-2024 |2\\.0% |12\\.1% |\n|Computer and Internet Use | | |\n|[](https://www.census.gov/quickfacts/note/COM100224 \"Quick Info: Sources, Definitions, Methodology: Households with a computer, percent, 2020-2024\") Households with a computer, percent, 2020-2024 |89\\.9% |95\\.6% |\n|[](https://www.census.gov/quickfacts/note/INT100224 \"Quick Info: Sources, Definitions, Methodology: Households with a broadband Internet subscription, percent, 2020-2024\") Households with a broadband Internet subscription, percent, 2020-2024 |87\\.0% |90\\.7% |\n|Education | | |\n|[](https://www.census.gov/quickfacts/note/EDU635224 \"",
+  "https://www.census.gov/quickfacts/browncountykansas": "U.S. flag\n\nAn official website of the United States government\n\nHere's how you know\n\nGoverment building icon\n\n**Official websites use .gov**  \nA **.gov** website belongs to an official government\norganization in the United States.\n\nClosed lock icon\n\n**Secure .gov websites use HTTPS**  \nA **lock** ( ) or **https://** means you\u2019ve safely connected to\nthe .gov website. Share sensitive information only on official,\nsecure websites.\n\n[United States Census Bureau](https://www.census.gov/)\n\n* * *\n\n[What's New & FAQs](https://www.census.gov/quickfacts/fact/faq/browncountykansas/PST045225)\n\n# QuickFacts\n\n## Brown County, Kansas\n\nQuickFacts provides statistics for all states and counties. Also for cities and towns with a _**population of 5,000 or more**_ .\n\n\\-- Select a fact -- Population estimates, July 1, 2025, (V2025) Population estimates base, April 1, 2020, (V2025) Population, percent change - April 1, 2020 (estimates base) to July 1, 2025, (V2025) Population, Census, April 1, 2020 Population, Census, April 1, 2010 Persons under 5 years, percent Persons under 18 years, percent Persons 65 years and over, percent Female persons, percent White alone, percent Black alone, percent (a) American Indian and Alaska Native alone, percent (a) Asian alone, percent (a) Native Hawaiian and Other Pacific Islander alone, percent (a) Two or More Races, percent Hispanic or Latino, percent (b) White alone, not Hispanic or Latino, percent Veterans, 2020-2024 Foreign-born persons, percent, 2020-2024 Housing Units, July 1, 2025, (V2025) Owner-occupied housing unit rate, 2020-2024 Median value of owner-occupied housing units, 2020-2024 Median selected monthly owner costs - with a mortgage, 2020-2024 Median selected monthly owner costs - without a mortage, 2020-2024 Median gross rent, 2020-2024 Building Permits, 2025 Households, 2020-2024 Persons per household, 2020-2024 Living in the same house 1 year ago, percent of persons age 1 year+ , 2020-2024 Language other than English spoken at home, percent of persons age 5 years+, 2020-2024 Households with a computer, percent, 2020-2024 Households with a broadband Internet subscription, percent, 2020-2024 High school graduate or higher, percent of persons age 25 years+, 2020-2024 Bachelor's degree or higher, percent of persons age 25 years+, 2020-2024 With a disability, under age 65 years, percent, 2020-2024 Persons without health insurance, under age 65 years, percent In civilian labor force, total, percent of population age 16 years+, 2020-2024 In civilian labor force, female, percent of population age 16 years+, 2020-2024 Total accommodation and food services sales, 2022 ($1,000) (c) Total health care and social assistance receipts/revenue, 2022 ($1,000) (c) Total transportation and warehousing receipts/revenue, 2022 ($1,000) (c) Total retail sales, 2022 ($1,000) (c) Total retail sales per capita, 2022 (c) Mean travel time to work (minutes), workers age 16 years+, 2020-2024 Median households income (in 2024 dollars), 2020-2024 Per capita income in past 12 months (in 2024 dollars), 2020-2024 Persons in poverty, percent Total employer establishments, 2023 Total employment, 2023 Total annual payroll, 2023 ($1,000) Total employment, percent change, 2022-2023 Total nonemployer establishments, 2024 All employer firms, Reference year 2023 Male-owned employer firms, Reference year 2023 Female-owned employer firms, Reference year 2023 Minority-owned employer firms, Reference year 2023 Nonminority-owned employer firms, Reference year 2023 Veteran-owned employer firms, Reference year 2023 Nonveteran-owned employer firms, Reference year 2023 Population per square mile, 2020 Population per square mile, 2010 Land area in square miles, 2020 Land area in square miles, 2010\n\n[Clear](https://www.census.gov/quickfacts/ \"Reset selection to the US\")\n\n\uf111 \uf10c 1 [Table](https://www.census.gov/quickfacts/fact/table/browncountykansas/PST045225 \"Table\")\n\n[Chart](https://www.census.gov/quickfacts/geo/chart/browncountykansas/PST045225 \"Chart\")\n\nMore\n\nPrint\n\n[CSV](https://www.census.gov/quickfacts/fact/csv/browncountykansas/PST045225 \"Download CSV File\")\n\n### Table\n\n|All Topics Population Age and Sex Race and Hispanic Origin Population Characteristics Housing Families & Living Arrangements Computer and Internet Use Education Health Economy Transportation Income & Poverty Businesses Geography |[](https://www.census.gov/quickfacts/quicklinks/20013 \"Browse Quicklinks for Brown County, Kansas Related Surveys, Characteristics, Estimates, Datasets\") Brown County, Kansas |\n| --- | --- |\n|[](https://www.census.gov/quickfacts/note/PST045225 \"Quick Info: Sources, Definitions, Methodology: Population estimates, July 1, 2025, (V2025)\") Population estimates, July 1, 2025, (V2025) |\ue840 \ue83f 9,104 |\n\n|Population | |\n| --- | --- |\n|[](https://www.census.gov/quickfacts/note/PST045225 \"Quick Info: Sources, Definitions, Methodology: Population estimates, July 1, 2025, (V2025)\") Population estimates, July 1, 2025, (V2025) |\ue840 \ue83f 9,104 |\n|[](https://www.census.gov/quickfacts/note/PST040225 \"Quick Info: Sources, Definitions, Methodology: Population estimates base, April 1, 2020, (V2025)\") Population estimates base, April 1, 2020, (V2025) |\ue840 \ue83f 9,509 |\n|[](https://www.census.gov/quickfacts/note/PST120225 \"Quick Info: Sources, Definitions, Methodology: Population, percent change - April 1, 2020 (estimates base) to July 1, 2025, (V2025)\") Population, percent change - April 1, 2020 (estimates base) to July 1, 2025, (V2025) |\ue840 \ue83f \\-4.3% |\n|[](https://www.census.gov/quickfacts/note/POP010220 \"Quick Info: Sources, Definitions, Methodology: Population, Census, April 1, 2020\") Population, Census, April 1, 2020 |9,508 |\n|[](https://www.census.gov/quickfacts/note/POP010210 \"Quick Info: Sources, Definitions, Methodology: Population, Census, April 1, 2010\") Population, Census, April 1, 2010 |9,984 |\n|Age and Sex | |\n|[](https://www.census.gov/quickfacts/note/AGE135225 \"Quick Info: Sources, Definitions, Methodology: Persons under 5 years, percent\") Persons under 5 years, percent |\ue840 \ue83f 6\\.0% |\n|[](https://www.census.gov/quickfacts/note/AGE295225 \"Quick Info: Sources, Definitions, Methodology: Persons under 18 years, percent\") Persons under 18 years, percent |\ue840 \ue83f 24\\.1% |\n|[](https://www.census.gov/quickfacts/note/AGE775225 \"Quick Info: Sources, Definitions, Methodology: Persons 65 years and over, percent\") Persons 65 years and over, percent |\ue840 \ue83f 24\\.2% |\n|[](https://www.census.gov/quickfacts/note/SEX255225 \"Quick Info: Sources, Definitions, Methodology: Female persons, percent\") Female persons, percent |\ue840 \ue83f 50\\.0% |\n|Race and Hispanic Origin | |\n|[](https://www.census.gov/quickfacts/note/RHI125225 \"Quick Info: Sources, Definitions, Methodology: White alone, percent\") White alone, percent |\ue840 \ue83f 84\\.6% |\n|[](https://www.census.gov/quickfacts/note/RHI225225 \"Quick Info: Sources, Definitions, Methodology: Black alone, percent\") Black alone, percent (a) |\ue840 \ue83f 1\\.3% |\n|[](https://www.census.gov/quickfacts/note/RHI325225 \"Quick Info: Sources, Definitions, Methodology: American Indian and Alaska Native alone, percent\") American Indian and Alaska Native alone, percent (a) |\ue840 \ue83f 8\\.3% |\n|[](https://www.census.gov/quickfacts/note/RHI425225 \"Quick Info: Sources, Definitions, Methodology: Asian alone, percent\") Asian alone, percent (a) |\ue840 \ue83f 0\\.5% |\n|[](https://www.census.gov/quickfacts/note/RHI525225 \"Quick Info: Sources, Definitions, Methodology: Native Hawaiian and Other Pacific Islander alone, percent\") Native Hawaiian and Other Pacific Islander alone, percent (a) |\ue840 \ue83f 0\\.1% |\n|[](https://www.census.gov/quickfacts/note/RHI625225 \"Quick Info: Sources, Definitions, Methodology: Two or More Races, percent\") Two or More Races, percent |\ue840 \ue83f 5\\.3% |\n|[](https://www.census.gov/quickfacts/note/RHI725225 \"Quick Info: Sources, Definitions, Methodology: Hispanic or Latino, percent\") Hispanic or Latino, percent (b) |\ue840 \ue83f 5\\.3% |\n|[](https://www.census.gov/quickfacts/note/RHI825225 \"Quick Info: Sources, Definitions, Methodology: White alone, not Hispanic or Latino, percent\") White alone, not Hispanic or Latino, percent |\ue840 \ue83f 81\\.2% |\n|Population Characteristics | |\n|[](https://www.census.gov/quickfacts/note/VET605224 \"Quick Info: Sources, Definitions, Methodology: Veterans, 2020-2024\") Veterans, 2020-2024 |526 |\n|[](https://www.census.gov/quickfacts/note/POP645224 \"Quick Info: Sources, Definitions, Methodology: Foreign-born persons, percent, 2020-2024\") Foreign-born persons, percent, 2020-2024 |1\\.2% |\n|Housing | |\n|[](https://www.census.gov/quickfacts/note/HSG010225 \"Quick Info: Sources, Definitions, Methodology: Housing Units, July 1, 2025, (V2025)\") Housing Units, July 1, 2025, (V2025) |4,458 |\n|[](https://www.census.gov/quickfacts/note/HSG445224 \"Quick Info: Sources, Definitions, Methodology: Owner-occupied housing unit rate, 2020-2024\") Owner-occupied housing unit rate, 2020-2024 |76\\.3% |\n|[](https://www.census.gov/quickfacts/note/HSG495224 \"Quick Info: Sources, Definitions, Methodology: Median value of owner-occupied housing units, 2020-2024\") Median value of owner-occupied housing units, 2020-2024 |$118,100 |\n|[](https://www.census.gov/quickfacts/note/HSG650224 \"Quick Info: Sources, Definitions, Methodology: Median selected monthly owner costs - with a mortgage, 2020-2024\") Median selected monthly owner costs - with a mortgage, 2020-2024 |$1,293 |\n|[](https://www.census.gov/quickfacts/note/HSG651224 \"Quick Info: Sources, Definitions, Methodology: Median selected monthly owner costs - without a mortage, 2020-2024\") Median selected monthly owner costs - without a mortage, 2020-2024 |$529 |\n|[](https://www.census.gov/quickfacts/note/HSG860224 \"Quick Info: Sources, Definitions, Methodology: Median gross rent, 2020-2024\") Median gross rent, 2020-2024 |$646 |\n|[](https://www.census.gov/quickfacts/note/BPS030225 \"Quick Info: Sources, Definitions, Methodology: Building Permits, 2025\") Building Permits, 2025 |0 |\n|Families & Living Arrangements | |\n|[](https://www.census.gov/quickfacts/note/HSD410224 \"Quick Info: Sources, Definitions, Methodology: Households, 2020-2024\") Households, 2020-2024 |3,794 |\n|[](https://www.census.gov/quickfacts/note/HSD310224 \"Quick Info: Sources, Definitions, Methodology: Persons per household, 2020-2024\") Persons per household, 2020-2024 |2\\.43 |\n|[](https://www.census.gov/quickfacts/note/POP715224 \"Quick Info: Sources, Definitions, Methodology: Living in the same house 1 year ago, percent of persons age 1 year+ , 2020-2024\") Living in the same house 1 year ago, percent of persons age 1 year+ , 2020-2024 |90\\.1% |\n|[](https://www.census.gov/quickfacts/note/POP815224 \"Quick Info: Sources, Definitions, Methodology: Language other than English spoken at home, percent of persons age 5 years+, 2020-2024\") Language other than English spoken at home, percent of persons age 5 years+, 2020-2024 |2\\.0% |\n|Computer and Internet Use | |\n|[](https://www.census.gov/quickfacts/note/COM100224 \"Quick Info: Sources, Definitions, Methodology: Households with a computer, percent, 2020-2024\") Households with a computer, percent, 2020-2024 |89\\.9% |\n|[](https://www.census.gov/quickfacts/note/INT100224 \"Quick Info: Sources, Definitions, Methodology: Households with a broadband Internet subscription, percent, 2020-2024\") Households with a broadband Internet subscription, percent, 2020-2024 |87\\.0% |\n|Education | |\n|[](https://www.census.gov/quickfacts/note/EDU635224 \"Quick Info: Sources, Definitions, Methodology: High school graduate or higher, percent of persons age 25 years+, 2020-2024\") High school graduate or higher, percent of persons age 25 years+, 2020-2024 |94\\.4% |\n|[](https://www.census.gov/quickfacts/note/EDU685224 \"Quick Info: Sources, Definitions, Methodology: Bachelor's degree or higher, percent of persons age 25 years+, 2020-2024\") Bachelor's degree or higher, percent of persons age 25 years+, 2020-2024 |19\\.6% |\n|Health | |\n|[](https://www.census.gov/quickfacts/note/DIS010224 \"Quick Info: Sources, Definitions, Methodology: With a disabi",
+  "https://data.census.gov/profile/Brown_County,_Kansas?g=050XX00US20013": "### Skip to main content\n\nU.S flag An official website of the United States government\n\nHere\u2019s how you know\n\n[United States Census Bureau - Census Data Homepage](https://www.census.gov/)\n\nSearch for an area, a topic, or both\n\n[Explore Filters](https://data.census.gov/advanced?g=050XX00US20013)\n\n[All](https://data.census.gov/all?g=050XX00US20013) [Tables](https://data.census.gov/table?g=050XX00US20013) [Maps](https://data.census.gov/map/050XX00US20013) [Charts](https://data.census.gov/chart?g=050XX00US20013) [Profiles](https://data.census.gov/profile?g=050XX00US20013) [Pages](https://data.census.gov/webpages?g=050XX00US20013)\n\n[data.census.gov](https://data.census.gov/) [Apps](https://data.census.gov/app?g=050XX00US20013) Help\n\nThere is no map available right now Unfortunately, this section cannot display a map right now. Visit our [FAQ](https://www.census.gov/data/what-is-data-census-gov/guidance-for-data-users/frequently-asked-questions.html) for more information.\n\nThere is no map available right now Unfortunately, this section cannot display a map right now. Visit our [FAQ](https://www.census.gov/data/what-is-data-census-gov/guidance-for-data-users/frequently-asked-questions.html) for more information.\n\nCounty\n\n# Brown County, Kansas X\n\nBrown County, Kansas has 570.9 square miles of land area and is the 92nd largest county in [Kansas](https://data.census.gov/profile/Kansas?g=040XX00US20) by total  \narea. Brown County, Kansas is bordered by [Atchison County, Kansas](https://data.census.gov/profile/Atchison_County,_Kansas?g=050XX00US20005) , [Jackson County, Kansas](https://data.census.gov/profile/Jackson_County,_Kansas?g=050XX00US20085) , [Doniphan County, Kansas](https://data.census.gov/profile/Doniphan_County,_Kansas?g=050XX00US20043) , [Nemaha County, Kansas](https://data.census.gov/profile/Nemaha_County,_Kansas?g=050XX00US20131) , and [Richardson County, Nebraska](https://data.census.gov/profile/Richardson_County,_Nebraska?g=050XX00US31147) .  \n[](https://data.census.gov/profile/Brown_County,_Kansas?g=050XX00US20131) [](https://data.census.gov/profile/Brown_County,_Kansas?g=050XX00US31147)\n\nShare Profile\n\nCounty\n\n# Brown County, Kansas\n\nBrown County, Kansas has 570.9 square miles of land area and is the 92nd largest county in [Kansas](https://data.census.gov/cedsci/profile?g=040XX00US20) by total area. Brown County, Kansas is bordered by [Atchison County, Kansas](https://data.census.gov/cedsci/profile?g=050XX00US20005) , [Jackson County, Kansas](https://data.census.gov/cedsci/profile?g=050XX00US20085) , [Doniphan County, Kansas](https://data.census.gov/cedsci/profile?g=050XX00US20043) , [Nemaha County, Kansas](https://data.census.gov/cedsci/profile?g=050XX00US20131) , and [Richardson County, Nebraska](https://data.census.gov/cedsci/profile?g=050XX00US31147) .\n\n// [United States](https://data.census.gov/profile/United_States?g=010XX00US) / [Kansas](https://data.census.gov/profile/Kansas?g=040XX00US20) / Brown County, Kansas\n\nDisplay Sources. toggle switch. on\n\nOFF ON\n\nDisplay Sources\n\nPopulations and People\n\nTotal Population\n\n9,508\n\nThe Total Population for Brown County, Kansas is 9,508\n\n[P1](https://data.census.gov/table/DECENNIALPL2020.P1?g=050XX00US20013) | [2020 Decennial Census](https://www.census.gov/programs-surveys/decennial-census.html)\n\nIncome and Poverty\n\nMedian Household Income\n\n$62,233\n\nThe Median Household Income for Brown County, Kansas is $62,233\n\n[S1901](https://data.census.gov/table/ACSST5Y2024.S1901?g=050XX00US20013) | [2024 American Community Survey 5-Year Estimates](https://www.census.gov/programs-surveys/acs.html)\n\nEducation\n\nBachelor's Degree or Higher\n\n19\\.6%\n\nThe Bachelor's Degree or Higher for Brown County, Kansas is 19.6%\n\n[S1501](https://data.census.gov/table/ACSST5Y2024.S1501?g=050XX00US20013) | [2024 American Community Survey 5-Year Estimates](https://www.census.gov/programs-surveys/acs.html)\n\nEmployment\n\nEmployment Rate\n\n59\\.8%\n\nThe Employment Rate for Brown County, Kansas is 59.8%\n\n[DP03](https://data.census.gov/table/ACSDP5Y2024.DP03?g=050XX00US20013) | [2024 American Community Survey 5-Year Estimates](https://www.census.gov/programs-surveys/acs.html)\n\nHousing\n\nTotal Housing Units\n\n4,478\n\nThe Total Housing Units for Brown County, Kansas is 4,478\n\n[B25002](https://data.census.gov/table/ACSDT5Y2024.B25002?g=050XX00US20013) | [2024 American Community Survey 5-Year Estimates](https://www.census.gov/programs-surveys/acs.html)\n\nHealth\n\nWithout Health Care Coverage\n\n10\\.2%\n\nThe Without Health Care Coverage for Brown County, Kansas is 10.2%\n\n[S2701](https://data.census.gov/table/ACSST5Y2024.S2701?g=050XX00US20013) | [2024 American Community Survey 5-Year Estimates](https://www.census.gov/programs-surveys/acs.html)\n\nBusiness and Economy\n\nTotal Employer Establishments\n\n277\n\nThe Total Employer Establishments for Brown County, Kansas is 277\n\n[CB2300CBP](https://data.census.gov/table/CBP2023.CB2300CBP?g=050XX00US20013) | [2023 Economic Surveys Business Patterns](https://www.census.gov/programs-surveys/cbp.html)\n\nFamilies and Living Arrangements\n\nTotal Households\n\n3,794\n\nThe Total Households for Brown County, Kansas is 3,794\n\n[DP02](https://data.census.gov/table/ACSDP5Y2024.DP02?g=050XX00US20013) | [2024 American Community Survey 5-Year Estimates](https://www.census.gov/programs-surveys/acs.html)\n\nRace and Ethnicity\n\nHispanic or Latino (of any race)\n\n352\n\nThe Hispanic or Latino (of any race) for Brown County, Kansas is 352\n\n[P9](https://data.census.gov/table/DECENNIALDHC2020.P9?g=050XX00US20013) | [2020 Decennial Census](https://www.census.gov/programs-surveys/decennial-census.html)\n\n## Populations and People\n\n[Section link](https://data.census.gov/profile/Brown_County,_Kansas?g=050XX00US20013)\n\n## Income and Poverty\n\n[Section link](https://data.census.gov/profile/Brown_County,_Kansas?g=050XX00US20013)\n\n## Education\n\n[Section link](https://data.census.gov/profile/Brown_County,_Kansas?g=050XX00US20013)\n\n## Employment\n\n[Section link](https://data.census.gov/profile/Brown_County,_Kansas?g=050XX00US20013)\n\n## Housing\n\n[Section link](https://data.census.gov/profile/Brown_County,_Kansas?g=050XX00US20013)\n\n## Health\n\n[Section link](https://data.census.gov/profile/Brown_County,_Kansas?g=050XX00US20013)\n\n## Business and Economy\n\n[Section link](https://data.census.gov/profile/Brown_County,_Kansas?g=050XX00US20013)\n\n## Families and Living Arrangements\n\n[Section link](https://data.census.gov/profile/Brown_County,_Kansas?g=050XX00US20013)\n\n## Race and Ethnicity\n\n[Section link](https://data.census.gov/profile/Brown_County,_Kansas?g=050XX00US20013)\n\n## Nearby Counties\n\n[Section link](https://data.census.gov/profile/Brown_County,_Kansas?g=050XX00US20013)\n\n[Accessibility](https://www.census.gov/about/policies/section-508.html) | [Information Quality](https://www.census.gov/quality/) | [FOIA](https://www.census.gov/foia/) | [Data Protection and Privacy Policy](https://www.census.gov/privacy/) | [U.S. Department of Commerce](https://www.commerce.gov/) | [Release Notes](https://www2.census.gov/data/api-documentation/data-census-gov-release-notes.pdf?#)\n\n### Skip to main content",
+  "https://uscivicdata.com/kansas/brown-county": "[US Civic Data](https://uscivicdata.com/)\n\n[States](https://uscivicdata.com/states) [Rankings](https://uscivicdata.com/rankings) [Compare](https://uscivicdata.com/compare)\n\n[Home](https://uscivicdata.com/) / [Kansas](https://uscivicdata.com/kansas) / Brown County\n\n# Brown County, Kansas\n\nBrown County, Kansas had 9,104 residents on July 1, 2025, according to the US Census Bureau's population estimates. US Civic Data estimates about 9,080 for 2026, carrying the latest official one-year change forward; that figure is ours, not the Census Bureau's. 15 cities and places have their primary county here. The median household income of $62,233 is below the Kansas median ($74,275).\n\n2026 population (est.)\n    9,080\n    US Civic Data estimate\n\nPopulation, July 1, 2025\n    9,104\n    US Census Bureau (official)\n\n\u25bc \\-4.0% \u201920\u2013\u201925\n\nMedian household income\n    $62,233\n    Census ACS 2020\u20132024\n\n\u25b2 \\+22.9% \u201920\u2013\u201924\n\nThe 2026 figure is a US Civic Data estimate: the Census Bureau's July 1, 2025 figure plus its official 2024\u20132025 change, carried forward one year and rounded. It is not a Census Bureau figure.\n\nAccording to Census Bureau estimates, Brown County's population declined 4.0% between July 1, 2020 (9,480) and July 1, 2025 (9,104). In the ACS 5-year estimates, its median household income rose 22.9% from $50,649 (2020) to $62,233 (2024).\n\nHouseholds average 2.43 people. The median gross rent is $646.\n\n## Demographics\n\nACS 2020\u20132024\n\nPopulation (ACS 5-year)\n    9,343\n\nMedian age\n    41\\.7 yrs\n\nMedian household income\n    $62,233\n\nMedian home value\n    $118,100\n\nMedian gross rent\n    $646\n\nHousing units\n    4,478\n\nHomeownership rate\n    76\\.3%\n\nBachelor's degree or higher\n    19\\.6%\n\nUnemployment rate\n    5\\.2%\n\n## Population estimates\n\nCensus Bureau \u00b7 July 1, 2020\u20132025\n\nPopulation (July 1)\n\n9,480 9,104\n\n|July 1 |Population |Change |\n| --- | --- | --- |\n|2020 |9,480 |\u2014 |\n|2021 |9,458 |\u221222 |\n|2022 |9,375 |\u221283 |\n|2023 |9,282 |\u221293 |\n|2024 |9,133 |\u2212149 |\n|2025 |9,104 |\u221229 |\n\n\u2014 not shown: suppressed by the Census Bureau, or withheld because the group is too small for a reliable percentage. [How small places are handled](https://uscivicdata.com/sources)\n\nOfficial US Census Bureau population estimates (Vintage 2025), resident population on July 1 of each year. The 2026 figure shown above is a US Civic Data estimate, not part of this series.\n\n## Income & housing trends\n\nACS 5-year \u00b7 2020\u20132024\n\nMedian household income\n\n$50,649 $62,233 Median home value\n\n$87,000 $118,100 Median gross rent\n\n$647 $646\n\n|ACS release |Median household income |Median home value |Median gross rent |\n| --- | --- | --- | --- |\n|2020 |$50,649 |$87,000 |$647 |\n|2021 |$52,314 |$92,300 |$640 |\n|2022 |$55,876 |$108,700 |$662 |\n|2023 |$58,886 |$111,100 |$675 |\n|2024 |$62,233 |$118,100 |$646 |\n\nEach row is a US Census Bureau ACS 5-year release, labelled by its final year (2024 = 2020\u20132024).\n\n## Age distribution\n\nUnder 5 6\\.0%\n\n5 to 17 19\\.0%\n\n18 to 24 5\\.9%\n\n25 to 34 10\\.3%\n\n35 to 44 12\\.3%\n\n45 to 54 10\\.1%\n\n55 to 64 14\\.1%\n\n65 to 74 13\\.5%\n\n75 and over 8\\.8%\n\n| |Count |Share |\n| --- | --- | --- |\n|Under 5 |560 |6\\.0% |\n|5 to 17 |1,773 |19\\.0% |\n|18 to 24 |554 |5\\.9% |\n|25 to 34 |965 |10\\.3% |\n|35 to 44 |1,145 |12\\.3% |\n|45 to 54 |942 |10\\.1% |\n|55 to 64 |1,316 |14\\.1% |\n|65 to 74 |1,265 |13\\.5% |\n|75 and over |823 |8\\.8% |\n\n## Race & ethnicity\n\n| |Count |Share |\n| --- | --- | --- |\n|White (non-Hispanic) |7,616 |81\\.5% |\n|Black or African American |148 |1\\.6% |\n|American Indian & Alaska Native |584 |6\\.3% |\n|Asian |24 |0\\.3% |\n|Native Hawaiian & Pacific Islander |2 |0\\.0% |\n|Some other race |92 |1\\.0% |\n|Two or more races |442 |4\\.7% |\n|Hispanic or Latino (any race) |435 |4\\.7% |\n\n## Educational attainment (age 25+)\n\nNo high school diploma 5\\.6%\n\nHigh school graduate 38\\.9%\n\nSome college or associate's 35\\.8%\n\nBachelor's degree 13\\.6%\n\nGraduate or professional degree 6\\.0%\n\n| |Count |Share |\n| --- | --- | --- |\n|No high school diploma |363 |5\\.6% |\n|High school graduate |2,513 |38\\.9% |\n|Some college or associate's |2,313 |35\\.8% |\n|Bachelor's degree |881 |13\\.6% |\n|Graduate or professional degree |386 |6\\.0% |\n\n## Commute to work\n\nMean travel time to work\n    17 min\n\nDrove alone 76\\.5%\n\nCarpooled 11\\.3%\n\nPublic transit 0\\.0%\n\nWalked 3\\.4%\n\nBicycle 0\\.0%\n\nWorked from home 7\\.1%\n\nOther means 1\\.7%\n\nHow workers get to work\n\n| |Count |Share |\n| --- | --- | --- |\n|Drove alone |3,284 |76\\.5% |\n|Carpooled |484 |11\\.3% |\n|Public transit |2 |0\\.0% |\n|Walked |148 |3\\.4% |\n|Bicycle |0 |0\\.0% |\n|Worked from home |303 |7\\.1% |\n|Other means |71 |1\\.7% |\n\nTravel time\n\n| |Count |Share |\n| --- | --- | --- |\n|Under 15 min |2,095 |52\\.5% |\n|15 to 29 min |1,269 |31\\.8% |\n|30 to 44 min |347 |8\\.7% |\n|45 to 59 min |91 |2\\.3% |\n|60+ min |187 |4\\.7% |\n\n## Households\n\nAverage household size\n    2\\.43\n\nPoverty rate\n    13\\.8% (1,253 of 9,104)\n\n| |Count |Share |\n| --- | --- | --- |\n|Family households |2,331 |61\\.4% |\n|Nonfamily households |1,463 |38\\.6% |\n\n## Housing\n\nMedian year structure built\n    1964\n\nOccupancy\n\n| |Count |Share |\n| --- | --- | --- |\n|Occupied |3,794 |84\\.7% |\n|Vacant |684 |15\\.3% |\n\nTenure (of occupied units)\n\n| |Count |Share |\n| --- | --- | --- |\n|Owner-occupied |2,896 |76\\.3% |\n|Renter-occupied |898 |23\\.7% |\n\n1-unit, detached 84\\.2%\n\n1-unit, attached 0\\.8%\n\n2 to 4 units 7\\.8%\n\n5 to 19 units 2\\.8%\n\n20 or more units 1\\.8%\n\nMobile home & other 2\\.6%\n\nUnits in structure\n\n| |Count |Share |\n| --- | --- | --- |\n|1-unit, detached |3,771 |84\\.2% |\n|1-unit, attached |36 |0\\.8% |\n|2 to 4 units |350 |7\\.8% |\n|5 to 19 units |124 |2\\.8% |\n|20 or more units |81 |1\\.8% |\n|Mobile home & other |116 |2\\.6% |\n\n## Geography\n\nCounty GEOID\n    20013\n\nState\n    Kansas\n\nLand area\n    571 sq mi\n\nWater area\n    1\\.23 sq mi\n\nCenter point\n    39\\.8259, -95.5699\n\n[All 7 ZIP codes in Brown County](https://uscivicdata.com/kansas/brown-county/zips)\n\n## Cities & places\n\n15\n\n* [Everest](https://uscivicdata.com/kansas/brown-county/everest)\n* [Fairview](https://uscivicdata.com/kansas/brown-county/fairview)\n* [Hamlin](https://uscivicdata.com/kansas/brown-county/hamlin)\n* [Hiawatha](https://uscivicdata.com/kansas/brown-county/hiawatha)\n* [Horton](https://uscivicdata.com/kansas/brown-county/horton)\n* [Kickapoo Site 1](https://uscivicdata.com/kansas/brown-county/kickapoo-site-1)\n* [Kickapoo Site 2](https://uscivicdata.com/kansas/brown-county/kickapoo-site-2)\n* [Kickapoo Site 5](https://uscivicdata.com/kansas/brown-county/kickapoo-site-5)\n* [Kickapoo Site 7](https://uscivicdata.com/kansas/brown-county/kickapoo-site-7)\n* [Kickapoo Tribal Center](https://uscivicdata.com/kansas/brown-county/kickapoo-tribal-center)\n* [Morrill](https://uscivicdata.com/kansas/brown-county/morrill)\n* [Powhattan](https://uscivicdata.com/kansas/brown-county/powhattan)\n* [Reserve](https://uscivicdata.com/kansas/brown-county/reserve)\n* [Robinson](https://uscivicdata.com/kansas/brown-county/robinson)\n* [Willis](https://uscivicdata.com/kansas/brown-county/willis)\n\n## Kansas rankings\n\n21\n\n* [Largest by population in Kansas](https://uscivicdata.com/kansas/rankings/population)\n* [Most densely populated in Kansas](https://uscivicdata.com/kansas/rankings/population-density)\n* [Highest median household income in Kansas](https://uscivicdata.com/kansas/rankings/household-income)\n* [Highest median home value in Kansas](https://uscivicdata.com/kansas/rankings/home-value)\n* [Most affordable home values in Kansas](https://uscivicdata.com/kansas/rankings/home-value-low)\n* [Highest median gross rent in Kansas](https://uscivicdata.com/kansas/rankings/rent)\n* [Cheapest median gross rent in Kansas](https://uscivicdata.com/kansas/rankings/rent-low)\n* [Oldest by median age in Kansas](https://uscivicdata.com/kansas/rankings/oldest)\n* [Youngest by median age in Kansas](https://uscivicdata.com/kansas/rankings/youngest)\n* [Most college-educated in Kansas](https://uscivicdata.com/kansas/rankings/bachelors-degree)\n* [Highest poverty rate in Kansas](https://uscivicdata.com/kansas/rankings/poverty-rate)\n* [Lowest poverty rate in Kansas](https://uscivicdata.com/kansas/rankings/poverty-rate-low)\n* [Highest homeownership rate in Kansas](https://uscivicdata.com/kansas/rankings/homeownership)\n* [Lowest homeownership rate in Kansas](https://uscivicdata.com/kansas/rankings/homeownership-low)\n* [Longest commutes in Kansas](https://uscivicdata.com/kansas/rankings/commute-long)\n* [Shortest commutes in Kansas](https://uscivicdata.com/kansas/rankings/commute-short)\n* [Largest households in Kansas](https://uscivicdata.com/kansas/rankings/household-size)\n* [Newest housing in Kansas](https://uscivicdata.com/kansas/rankings/newest-homes)\n* [Oldest housing in Kansas](https://uscivicdata.com/kansas/rankings/oldest-homes)\n* [Fastest-growing in Kansas](https://uscivicdata.com/kansas/rankings/population-growth)\n* [Fastest-shrinking in Kansas](https://uscivicdata.com/kansas/rankings/population-decline)\n\n## Other counties in Kansas\n\n104\n\n* [Allen County](https://uscivicdata.com/kansas/allen-county)\n* [Anderson County](https://uscivicdata.com/kansas/anderson-county)\n* [Atchison County](https://uscivicdata.com/kansas/atchison-county)\n* [Barber County](https://uscivicdata.com/kansas/barber-county)\n* [Barton County](https://uscivicdata.com/kansas/barton-county)\n* [Bourbon County](https://uscivicdata.com/kansas/bourbon-county)\n* [Butler County](https://uscivicdata.com/kansas/butler-county)\n* [Chase County](https://uscivicdata.com/kansas/chase-county)\n* [Chautauqua County](https://uscivicdata.com/kansas/chautauqua-county)\n* [Cherokee County](https://uscivicdata.com/kansas/cherokee-county)\n* [Cheyenne County](https://uscivicdata.com/kansas/cheyenne-county)\n* [Clark County](https://uscivicdata.com/kansas/clark-county)\n* [Clay County](https://uscivicdata.com/kansas/clay-county)\n* [Cloud County](https://uscivicdata.com/kansas/cloud-county)\n* [Coffey County](https://uscivicdata.com/kansas/coffey-county)\n* [Comanche County](https://uscivicdata.com/kansas/comanche-county)\n* [Cowley County](https://uscivicdata.com/kansas/cowley-county)\n* [Crawford County](https://uscivicdata.com/kansas/crawford-county)\n* [Decatur County](https://uscivicdata.com/kansas/decatur-county)\n* [Dickinson County](https://uscivicdata.com/kansas/dickinson-county)\n* [Doniphan County](https://uscivicdata.com/kansas/doniphan-county)\n* [Douglas County](https://uscivicdata.com/kansas/douglas-county)\n* [Edwards County](https://uscivicdata.com/kansas/edwards-county)\n* [Elk County](https://uscivicdata.com/kansas/elk-county)\n* [Ellis County](https://uscivicdata.com/kansas/ellis-county)\n* [Ellsworth County](https://uscivicdata.com/kansas/ellsworth-county)\n* [Finney County](https://uscivicdata.com/kansas/finney-county)\n* [Ford County](https://uscivicdata.com/kansas/ford-county)\n* [Franklin County](https://uscivicdata.com/kansas/franklin-county)\n* [Geary County](https://uscivicdata.com/kansas/geary-county)\n* [Gove County](https://uscivicdata.com/kansas/gove-county)\n* [Graham County](https://uscivicdata.com/kansas/graham-county)\n* [Grant County](https://uscivicdata.com/kansas/grant-county)\n* [Gray County](https://uscivicdata.com/kansas/gray-county)\n* [Greeley County](https://uscivicdata.com/kansas/greeley-county)\n* [Greenwood County](https://uscivicdata.com/kansas/greenwood-county)\n* [Hamilton County](https://uscivicdata.com/kansas/hamilton-county)\n* [Harper County](https://uscivicdata.com/kansas/harper-county)\n* [Harvey County](https://uscivicdata.com/kansas/harvey-county)\n* [Haskell County](https://uscivicdata.com/kansas/haskell-county)\n* [Hodgeman County](https://uscivicdata.com/kansas/hodgeman-county)\n* [Jackson County](https://uscivicdata.com/kansas/jackson-county)\n* [Jefferson County](https://uscivicdata.com/kansas/jefferson-county)\n* [Jewell County](https://uscivicdata.com/kansas/jewell-county)\n* [Johnson County](https://uscivicdata.com/kansas/johnson-county)\n* [Kearny County](https://uscivicdata.com/kansas/kearny-county)\n* [Kingman County](https://uscivicdata.com/kansas/kingman-county)\n* [Kiowa C",
+  "http://censusreporter.org/profiles/05000US20013-brown-county-ks": "[Census Reporter Logo Census Reporter](http://censusreporter.org/)\n\nSearch\n\n# Brown County, KS\n\n9,343 Population\n\n570\\.9 square miles 16\\.4 people per square mile\n\n**Census data:** ACS 2024 5-year unless noted\n\n## Find data for this place\n\nHover for margins of error and contextual data.\n\n# Demographics\n\n## Age\n\n41\\.7 \u00b10.4 Median age * **about 10 percent higher** than the figure in Kansas: 37.4 \u00b10.1\n* **about 10 percent higher** than the figure in United States: 38.9 \u00b10.1\n\n## Sex\n\n## Race & Ethnicity\n\n# Economics\n\n## Income\n\n$35,762 \u00b1$2,814 Per capita income * **about 90 percent** of the amount in Kansas: $40,978 \u00b1$367\n* **about 80 percent** of the amount in United States: $44,673 \u00b1$122\n\n$62,233 \u00b1$7,582 Median household income * **about 80 percent** of the amount in Kansas: $74,275 \u00b1$475\n* **about three-quarters** of the amount in United States: $80,734 \u00b1$166\n\n## Poverty\n\n13\\.8% \u00b12.3% (1,253 \u00b1209) Persons below poverty line * **about 25 percent higher** than the rate in Kansas: 11.3% 322,842 (\u00b10.2% / \u00b16,298)\n* **about 10 percent higher** than the rate in United States: 12.5% 40,735,660 (\u00b10.1% / \u00b1275,861)\n\n## Transportation to work\n\n17\\.4 minutes \u00b11.3 (69,295 \u00b16,052) Mean travel time to work * **about 90 percent** of the figure in Kansas: 19.7 25,281,270 (\u00b10.1 / \u00b1223,485)\n* **about two-thirds** of the figure in United States: 26.4 3,569,606,700 (\u00b10 / \u00b15,719,373)\n\n# Families\n\n## Households\n\n3,794 \u00b1154 Number of households * **Kansas** : 1,174,060 \u00b14,246\n* **United States** : 129,227,496 \u00b1209,365\n\n2\\.4 \u00b10.1 (9,213 \u00b15) Persons per household * **about the same as** the figure in Kansas: 2.4 2,860,505\n* **a little less** than the figure in United States: 2.5 326,722,430\n\n## Marital status\n\n## Fertility\n\n7\\.5% \u00b13.2% (130 \u00b155) Women 15-50 who gave birth during past year * **about 25 percent higher** than the rate in Kansas: 6% 40,213 (\u00b10.2% / \u00b11,603)\n* **about 1.5 times** the rate in United States: 5.1% 4,009,203 (\u00b10% / \u00b120,898)\n\n# Housing\n\n## Units & Occupancy\n\n4,478 \u00b137 Number of housing units * **Kansas** : 1,293,635 \u00b1880\n* **United States** : 143,775,360 \u00b110,234\n\n## Value\n\n$118,100 \u00b1$8,559 Median value of owner-occupied housing units * **about half** the amount in Kansas: $217,200 \u00b1$1,343\n* **about one-third** of the amount in United States: $332,700 \u00b1$236\n\n## Geographical mobility\n\n9\\.9% \u00b12.1% (918 \u00b1193.7) Moved since previous year * **about two-thirds** of the rate in Kansas: 14.3% 415,368 (\u00b10.3% / \u00b17,805.5)\n* **about 80 percent** of the rate in United States: 12.3% 40,747,183 (\u00b10% / \u00b1136,530.8)\n\n# Social\n\n## Educational attainment\n\n94\\.4% \u00b15% (6,093 \u00b1325.7) High school grad or higher * **a little higher** than the rate in Kansas: 92% 1,789,971 (\u00b10.5% / \u00b19,582.6)\n* **a little higher** than the rate in United States: 89.6% 206,814,894 (\u00b10.1% / \u00b1283,951.7)\n\n19\\.6% \u00b12.3% (1,267 \u00b1149.1) Bachelor's degree or higher * **about half** the rate in Kansas: 35.6% 693,081 (\u00b10.3% / \u00b15,952.8)\n* **about half** the rate in United States: 35.7% 82,363,217 (\u00b10.1% / \u00b1182,857.7)\n\n## Language\n\nN/A Persons with language other than English spoken at home\n\n## Place of birth\n\n1\\.2% (108 \u00b149) Foreign-born population * **less than a fifth** of the rate in Kansas: 7.4% 216,817\n* **about 10 percent** of the rate in United States: 14.1% 47,349,080\n\n## Veteran status\n\n7\\.5% \u00b11.2% (526 \u00b187) Population with veteran status * **about 10 percent higher** than the rate in Kansas: 6.8% 151,597 (\u00b10.1% / \u00b12,605)\n* **about 20 percent higher** than the rate in United States: 6.2% 16,185,883 (\u00b10% / \u00b145,251)\n\n526 Total veterans \u00b187 474 Male \u00b184 52 Female \u00b131\n\nHover for margins of error and contextual data.\n\n* [Learn about the Census](http://censusreporter.org/topics/)\n* [About Census Reporter](http://censusreporter.org/about/)\n\n* [Census terms & definitions](http://censusreporter.org/glossary/)\n* [@CensusReporter](http://twitter.com/CensusReporter)\n\n* [Help & feedback](https://censusreporter.uservoice.com/)\n* [Census Reporter on GitHub](https://github.com/censusreporter/)\n\nCensus Reporter is a free, open-source project. [Your donations](https://opencollective.com/censusreporter) help us add new data to the site and keep it running.\n\nData on Census Reporter comes from the US Census Bureau and is not copyrighted.\n\nOriginal text and data visualizations on [CensusReporter.org](https://censusreporter.org/) by the Census Reporter project are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/?ref=chooser-v1)",
+  "https://data.census.gov/all?g=050XX00US20013": "### Skip to main content\n\nU.S flag An official website of the United States government\n\nHere\u2019s how you know\n\n[United States Census Bureau - Census Data Homepage](https://www.census.gov/)\n\nSearch for an area, a topic, or both\n\n[Explore Filters](https://data.census.gov/advanced?g=050XX00US20013)\n\n[All](https://data.census.gov/all?g=050XX00US20013) [Tables](https://data.census.gov/table?g=050XX00US20013) [Maps](https://data.census.gov/map/050XX00US20013) [Charts](https://data.census.gov/chart?g=050XX00US20013) [Profiles](https://data.census.gov/profile?g=050XX00US20013) [Pages](https://data.census.gov/webpages?g=050XX00US20013)\n\n[data.census.gov](https://data.census.gov/) [Apps](https://data.census.gov/app?g=050XX00US20013) Help\n\n1\n\nFilters\n\n## 1 Filter\n\nBrown County, Kansas\n\nClear all filters\n\n* Geographies\n  \n    + Nation\n    + State\n    + County\n    + County Subdivision\n    + Place\n    + ZIP Code Tabulation Area\n    + Metropolitan/Micropolitan Statistical Area\n    + Census Tract\n    + Block\n    + Block Group\n    + All Geographies\n* Topics\n  \n    + Business and Economy\n    + Education\n    + Employment\n    + Families and Living Arrangements\n    + Government\n    + Health\n    + Housing\n    + Income and Poverty\n    + Populations and People\n    + Race and Ethnicity\n* Surveys\n  \n    + American Community Survey\n    + Community Resilience Estimates\n    + Decennial Census\n    + Economic Census\n    + Economic Surveys\n    + Geography\n    + Population Estimates\n* Years\n  \n    + 2025\n    + 2024\n    + 2023\n    + 2022\n    + 2021\n    + 2020\n    + 2019\n    + 2018\n    + 2017\n    + 2016\n    + 2015\n    + 2014\n    + 2013\n    + 2012\n    + 2011\n    + 2010\n    + 2000\n* Codes\n\n    + Product and Service Codes\n    + Commodity Codes\n    + Material/Fuel\n    + NAPCS Collection\n    + EEO Occupation Codes\n    + International Trade Codes\n\n# Search Results\n\n## Total Population in Brown County, Kansas is 9,508\n\n2020 Decennial Census\n\n[View This Result](https://data.census.gov/table/DECENNIALPL2020.P1?g=050XX00US20013)\n\n3,041 Datasets , 14 Profiles\n\n## [Data](https://data.census.gov/table?g=050XX00US20013)\n\nView:\n\n10 25 50\n\nDecennial Census\n\n[### P1 RACE](https://data.census.gov/table/DECENNIALPL2020.P1?g=050XX00US20013)\n\n[Table](https://data.census.gov/table/DECENNIALPL2020.P1?g=050XX00US20013) [Map](https://data.census.gov/map/050XX00US20013/DECENNIALPL2020/P1) [Chart](https://data.census.gov/chart/DECENNIALPL2020.P1?g=050XX00US20013)\n\nView All 4 Products\n\nAmerican Community Survey\n\n[### DP05 ACS Demographic and Housing Estimates](https://data.census.gov/table/ACSDP5Y2024.DP05?g=050XX00US20013)\n\n[Table](https://data.census.gov/table/ACSDP5Y2024.DP05?g=050XX00US20013) [Map](https://data.census.gov/map/050XX00US20013/ACSDP5Y2024/DP05) [Chart](https://data.census.gov/chart/ACSDP5Y2024.DP05?g=050XX00US20013)\n\nView All 16 Products\n\nGeography\n\n[### GEOINFO Annual Geographic Information Table](https://data.census.gov/table/GEOINFO2025.GEOINFO?g=050XX00US20013)\n\n[Table](https://data.census.gov/table/GEOINFO2025.GEOINFO?g=050XX00US20013) [Map](https://data.census.gov/map/050XX00US20013/GEOINFO2025/GEOINFO) [Chart](https://data.census.gov/chart/GEOINFO2025.GEOINFO?g=050XX00US20013)\n\nView All 6 Products\n\nAmerican Community Survey\n\n[### S0101 Age and Sex](https://data.census.gov/table/ACSST5Y2024.S0101?g=050XX00US20013)\n\n[Table](https://data.census.gov/table/ACSST5Y2024.S0101?g=050XX00US20013) [Map](https://data.census.gov/map/050XX00US20013/ACSST5Y2024/S0101) [Chart](https://data.census.gov/chart/ACSST5Y2024.S0101?g=050XX00US20013)\n\nView All 15 Products\n\nAmerican Community Survey\n\n[### S0601 Selected Characteristics of the Total and Native Populations in the United States](https://data.census.gov/table/ACSST5Y2024.S0601?g=050XX00US20013)\n\n[Table](https://data.census.gov/table/ACSST5Y2024.S0601?g=050XX00US20013) [Map](https://data.census.gov/map/050XX00US20013/ACSST5Y2024/S0601) [Chart](https://data.census.gov/chart/ACSST5Y2024.S0601?g=050XX00US20013)\n\nView All 15 Products\n\nAmerican Community Survey\n\n[### S0701 Geographic Mobility by Selected Characteristics in the United States](https://data.census.gov/table/ACSST5Y2024.S0701?g=050XX00US20013)\n\n[Table](https://data.census.gov/table/ACSST5Y2024.S0701?g=050XX00US20013) [Map](https://data.census.gov/map/050XX00US20013/ACSST5Y2024/S0701) [Chart](https://data.census.gov/chart/ACSST5Y2024.S0701?g=050XX00US20013)\n\nView All 15 Products\n\nAmerican Community Survey\n\n[### S0801 Commuting Characteristics by Sex](https://data.census.gov/table/ACSST5Y2024.S0801?g=050XX00US20013)\n\n[Table](https://data.census.gov/table/ACSST5Y2024.S0801?g=050XX00US20013) [Map](https://data.census.gov/map/050XX00US20013/ACSST5Y2024/S0801) [Chart](https://data.census.gov/chart/ACSST5Y2024.S0801?g=050XX00US20013)\n\nView All 15 Products\n\nAmerican Community Survey\n\n[### S0802 Means of Transportation to Work by Selected Characteristics](https://data.census.gov/table/ACSST5Y2024.S0802?g=050XX00US20013)\n\n[Table](https://data.census.gov/table/ACSST5Y2024.S0802?g=050XX00US20013) [Map](https://data.census.gov/map/050XX00US20013/ACSST5Y2024/S0802) [Chart](https://data.census.gov/chart/ACSST5Y2024.S0802?g=050XX00US20013)\n\nView All 15 Products\n\nAmerican Community Survey\n\n[### S0804 Means of Transportation to Work by Selected Characteristics for Workplace Geography](https://data.census.gov/table/ACSST5Y2024.S0804?g=050XX00US20013)\n\n[Table](https://data.census.gov/table/ACSST5Y2024.S0804?g=050XX00US20013) [Map](https://data.census.gov/map/050XX00US20013/ACSST5Y2024/S0804) [Chart](https://data.census.gov/chart/ACSST5Y2024.S0804?g=050XX00US20013)\n\nView All 15 Products\n\nAmerican Community Survey\n\n[### S1002 Grandparents](https://data.census.gov/table/ACSST5Y2024.S1002?g=050XX00US20013)\n\n[Table](https://data.census.gov/table/ACSST5Y2024.S1002?g=050XX00US20013) [Map](https://data.census.gov/map/050XX00US20013/ACSST5Y2024/S1002) [Chart](https://data.census.gov/chart/ACSST5Y2024.S1002?g=050XX00US20013)\n\nView All 15 Products\n\n[VIEW ALL Datasets (3041)](https://data.census.gov/table?g=050XX00US20013)\n\n## [Profiles](https://data.census.gov/profile?g=050XX00US20013)\n\nView:\n\n10 25 50\n\n[County ### Brown County, Kansas Brown County, Kansas has 570.9 square miles of land area and is the 92nd largest county in Kansas by total area.](https://data.census.gov/profile/Brown_County,_Kansas?g=050XX00US20013)\n\n[County Subdivision ### Hamlin township, Brown County, Kansas Hamlin township, Brown County, Kansas is a city, town, place equivalent, or township located in Brown County, Kansas. Hamlin township, Brown County, Kansas has a land area of 40.8 square miles.](https://data.census.gov/profile/Hamlin_township,_Brown_County,_Kansas?g=060XX00US2001329725)\n\n[County Subdivision ### Hiawatha city, Brown County, Kansas Hiawatha city, Brown County, Kansas is a city, town, place equivalent, or township located in Brown County, Kansas. Hiawatha city, Brown County, Kansas has a land area of 2.6 square miles.](https://data.census.gov/profile/Hiawatha_city,_Brown_County,_Kansas?g=060XX00US2001331675)\n\n[County Subdivision ### Hiawatha township, Brown County, Kansas Hiawatha township, Brown County, Kansas is a city, town, place equivalent, or township located in Brown County, Kansas. Hiawatha township, Brown County, Kansas has a land area of 63.1 square miles.](https://data.census.gov/profile/Hiawatha_township,_Brown_County,_Kansas?g=060XX00US2001331700)\n\n[County Subdivision ### Horton city, Brown County, Kansas Horton city, Brown County, Kansas is a city, town, place equivalent, or township located in Brown County, Kansas. Horton city, Brown County, Kansas has a land area of 1.7 square miles.](https://data.census.gov/profile/Horton_city,_Brown_County,_Kansas?g=060XX00US2001333200)\n\n[County Subdivision ### Irving township, Brown County, Kansas Irving township, Brown County, Kansas is a city, town, place equivalent, or township located in Brown County, Kansas. Irving township, Brown County, Kansas has a land area of 53.0 square miles.](https://data.census.gov/profile/Irving_township,_Brown_County,_Kansas?g=060XX00US2001334500)\n\n[County Subdivision ### Mission township, Brown County, Kansas Mission township, Brown County, Kansas is a city, town, place equivalent, or township located in Brown County, Kansas. Mission township, Brown County, Kansas has a land area of 84.7 square miles.](https://data.census.gov/profile/Mission_township,_Brown_County,_Kansas?g=060XX00US2001347200)\n\n[County Subdivision ### Morrill township, Brown County, Kansas Morrill township, Brown County, Kansas is a city, town, place equivalent, or township located in Brown County, Kansas. Morrill township, Brown County, Kansas has a land area of 40.8 square miles.](https://data.census.gov/profile/Morrill_township,_Brown_County,_Kansas?g=060XX00US2001348325)\n\n[County Subdivision ### Padonia township, Brown County, Kansas Padonia township, Brown County, Kansas is a city, town, place equivalent, or township located in Brown County, Kansas.](https://data.census.gov/profile/Padonia_township,_Brown_County,_Kansas?g=060XX00US2001354025)\n\n[County Subdivision ### Powhattan township, Brown County, Kansas Powhattan township, Brown County, Kansas is a city, town, place equivalent, or township located in Brown County, Kansas.](https://data.census.gov/profile/Powhattan_township,_Brown_County,_Kansas?g=060XX00US2001357375)\n\n[VIEW ALL Profiles (14)](https://data.census.gov/profile?g=050XX00US20013)\n\n[](https://data.census.gov/profile/Brown_County,_Kansas?g=050XX00US20013)\n\nThere is no map available right now Unfortunately, this section cannot display a map right now. Visit our [FAQ](https://www.census.gov/data/what-is-data-census-gov/guidance-for-data-users/frequently-asked-questions.html) for more information.\n\nCounty\n\n## Brown County, Kansas\n\nTotal Population: 9,508\n\nView Profile\n\n[Accessibility](https://www.census.gov/about/policies/section-508.html) | [Information Quality](https://www.census.gov/quality/) | [FOIA](https://www.census.gov/foia/) | [Data Protection and Privacy Policy](https://www.census.gov/privacy/) | [U.S. Department of Commerce](https://www.commerce.gov/) | [Release Notes](https://www2.census.gov/data/api-documentation/data-census-gov-release-notes.pdf?#)\n\n### Skip to main content",
+  "https://www.census.gov/quickfacts/fact/dashboard/browncountykansas/POP010220": "U.S. flag\n\nAn official website of the United States government\n\nHere's how you know\n\nGoverment building icon\n\n**Official websites use .gov**  \nA **.gov** website belongs to an official government\norganization in the United States.\n\nClosed lock icon\n\n**Secure .gov websites use HTTPS**  \nA **lock** ( ) or **https://** means you\u2019ve safely connected to\nthe .gov website. Share sensitive information only on official,\nsecure websites.\n\n[United States Census Bureau](https://www.census.gov/)\n\n* * *\n\n[What's New & FAQs](https://www.census.gov/quickfacts/fact/faq/browncountykansas/POP010220)\n\n# QuickFacts\n\n## Brown County, Kansas\n\nQuickFacts provides statistics for all states and counties. Also for cities and towns with a _**population of 5,000 or more**_ .\n\n\\-- Select a fact -- Population estimates, July 1, 2025, (V2025) Population estimates base, April 1, 2020, (V2025) Population, percent change - April 1, 2020 (estimates base) to July 1, 2025, (V2025) Population, Census, April 1, 2020 Population, Census, April 1, 2010 Persons under 5 years, percent Persons under 18 years, percent Persons 65 years and over, percent Female persons, percent White alone, percent Black alone, percent (a) American Indian and Alaska Native alone, percent (a) Asian alone, percent (a) Native Hawaiian and Other Pacific Islander alone, percent (a) Two or More Races, percent Hispanic or Latino, percent (b) White alone, not Hispanic or Latino, percent Veterans, 2020-2024 Foreign-born persons, percent, 2020-2024 Housing Units, July 1, 2025, (V2025) Owner-occupied housing unit rate, 2020-2024 Median value of owner-occupied housing units, 2020-2024 Median selected monthly owner costs - with a mortgage, 2020-2024 Median selected monthly owner costs - without a mortage, 2020-2024 Median gross rent, 2020-2024 Building Permits, 2025 Households, 2020-2024 Persons per household, 2020-2024 Living in the same house 1 year ago, percent of persons age 1 year+ , 2020-2024 Language other than English spoken at home, percent of persons age 5 years+, 2020-2024 Households with a computer, percent, 2020-2024 Households with a broadband Internet subscription, percent, 2020-2024 High school graduate or higher, percent of persons age 25 years+, 2020-2024 Bachelor's degree or higher, percent of persons age 25 years+, 2020-2024 With a disability, under age 65 years, percent, 2020-2024 Persons without health insurance, under age 65 years, percent In civilian labor force, total, percent of population age 16 years+, 2020-2024 In civilian labor force, female, percent of population age 16 years+, 2020-2024 Total accommodation and food services sales, 2022 ($1,000) (c) Total health care and social assistance receipts/revenue, 2022 ($1,000) (c) Total transportation and warehousing receipts/revenue, 2022 ($1,000) (c) Total retail sales, 2022 ($1,000) (c) Total retail sales per capita, 2022 (c) Mean travel time to work (minutes), workers age 16 years+, 2020-2024 Median households income (in 2024 dollars), 2020-2024 Per capita income in past 12 months (in 2024 dollars), 2020-2024 Persons in poverty, percent Total employer establishments, 2023 Total employment, 2023 Total annual payroll, 2023 ($1,000) Total employment, percent change, 2022-2023 Total nonemployer establishments, 2024 All employer firms, Reference year 2023 Male-owned employer firms, Reference year 2023 Female-owned employer firms, Reference year 2023 Minority-owned employer firms, Reference year 2023 Nonminority-owned employer firms, Reference year 2023 Veteran-owned employer firms, Reference year 2023 Nonveteran-owned employer firms, Reference year 2023 Population per square mile, 2020 Population per square mile, 2010 Land area in square miles, 2020 Land area in square miles, 2010\n\n[Clear](https://www.census.gov/quickfacts/ \"Reset selection to the US\")\n\n\uf111 \uf10c 1 [Table](https://www.census.gov/quickfacts/fact/table/browncountykansas/POP010220 \"Table\")\n\n[Chart](https://www.census.gov/quickfacts/geo/chart/browncountykansas/POP010220 \"Chart\")\n\nMore\n\nPrint\n\n[CSV](https://www.census.gov/quickfacts/fact/csv/browncountykansas/POP010220 \"Download CSV File\")\n\n### Table\n\n|All Topics Population Age and Sex Race and Hispanic Origin Population Characteristics Housing Families & Living Arrangements Computer and Internet Use Education Health Economy Transportation Income & Poverty Businesses Geography |[](https://www.census.gov/quickfacts/quicklinks/20013 \"Browse Quicklinks for Brown County, Kansas\nRelated Surveys, Characteristics, Estimates, Datasets\") Brown County, Kansas |\n| --- | --- |\n|[](https://www.census.gov/quickfacts/note/POP010220 \"Quick Info: Sources, Definitions, Methodology: Population, Census, April 1, 2020\") Population, Census, April 1, 2020 |9,508 |\n\n|Population | |\n| --- | --- |\n|[](https://www.census.gov/quickfacts/note/PST045225 \"Quick Info: Sources, Definitions, Methodology: Population estimates, July 1, 2025, (V2025)\") Population estimates, July 1, 2025, (V2025) |\ue840 \ue83f\n\n9,104 |\n|[](https://www.census.gov/quickfacts/note/PST040225 \"Quick Info: Sources, Definitions, Methodology: Population estimates base, April 1, 2020, (V2025)\") Population estimates base, April 1, 2020, (V2025) |\ue840 \ue83f\n\n9,509 |\n|[](https://www.census.gov/quickfacts/note/PST120225 \"Quick Info: Sources, Definitions, Methodology: Population, percent change - April 1, 2020 (estimates base) to July 1, 2025, (V2025)\") Population, percent change - April 1, 2020 (estimates base) to July 1, 2025, (V2025) |\ue840 \ue83f\n\n\\-4.3% |\n|[](https://www.census.gov/quickfacts/note/POP010220 \"Quick Info: Sources, Definitions, Methodology: Population, Census, April 1, 2020\") Population, Census, April 1, 2020 |9,508 |\n|[](https://www.census.gov/quickfacts/note/POP010210 \"Quick Info: Sources, Definitions, Methodology: Population, Census, April 1, 2010\") Population, Census, April 1, 2010 |9,984 |\n|Age and Sex | |\n|[](https://www.census.gov/quickfacts/note/AGE135225 \"Quick Info: Sources, Definitions, Methodology: Persons under 5 years, percent\") Persons under 5 years, percent |\ue840 \ue83f\n\n6\\.0% |\n|[](https://www.census.gov/quickfacts/note/AGE295225 \"Quick Info: Sources, Definitions, Methodology: Persons under 18 years, percent\") Persons under 18 years, percent |\ue840 \ue83f\n\n24\\.1% |\n|[](https://www.census.gov/quickfacts/note/AGE775225 \"Quick Info: Sources, Definitions, Methodology: Persons 65 years and over, percent\") Persons 65 years and over, percent |\ue840 \ue83f\n\n24\\.2% |\n|[](https://www.census.gov/quickfacts/note/SEX255225 \"Quick Info: Sources, Definitions, Methodology: Female persons, percent\") Female persons, percent |\ue840 \ue83f\n\n50\\.0% |\n|Race and Hispanic Origin | |\n|[](https://www.census.gov/quickfacts/note/RHI125225 \"Quick Info: Sources, Definitions, Methodology: White alone, percent\") White alone, percent |\ue840 \ue83f\n\n84\\.6% |\n|[](https://www.census.gov/quickfacts/note/RHI225225 \"Quick Info: Sources, Definitions, Methodology: Black alone, percent\") Black alone, percent (a) |\ue840 \ue83f\n\n1\\.3% |\n|[](https://www.census.gov/quickfacts/note/RHI325225 \"Quick Info: Sources, Definitions, Methodology: American Indian and Alaska Native alone, percent\") American Indian and Alaska Native alone, percent (a) |\ue840 \ue83f\n\n8\\.3% |\n|[](https://www.census.gov/quickfacts/note/RHI425225 \"Quick Info: Sources, Definitions, Methodology: Asian alone, percent\") Asian alone, percent (a) |\ue840 \ue83f\n\n0\\.5% |\n|[](https://www.census.gov/quickfacts/note/RHI525225 \"Quick Info: Sources, Definitions, Methodology: Native Hawaiian and Other Pacific Islander alone, percent\") Native Hawaiian and Other Pacific Islander alone, percent (a) |\ue840 \ue83f\n\n0\\.1% |\n|[](https://www.census.gov/quickfacts/note/RHI625225 \"Quick Info: Sources, Definitions, Methodology: Two or More Races, percent\") Two or More Races, percent |\ue840 \ue83f\n\n5\\.3% |\n|[](https://www.census.gov/quickfacts/note/RHI725225 \"Quick Info: Sources, Definitions, Methodology: Hispanic or Latino, percent\") Hispanic or Latino, percent (b) |\ue840 \ue83f\n\n5\\.3% |\n|[](https://www.census.gov/quickfacts/note/RHI825225 \"Quick Info: Sources, Definitions, Methodology: White alone, not Hispanic or Latino, percent\") White alone, not Hispanic or Latino, percent |\ue840 \ue83f\n\n81\\.2% |\n|Population Characteristics | |\n|[](https://www.census.gov/quickfacts/note/VET605224 \"Quick Info: Sources, Definitions, Methodology: Veterans, 2020-2024\") Veterans, 2020-2024 |526 |\n|[](https://www.census.gov/quickfacts/note/POP645224 \"Quick Info: Sources, Definitions, Methodology: Foreign-born persons, percent, 2020-2024\") Foreign-born persons, percent, 2020-2024 |1\\.2% |\n|Housing | |\n|[](https://www.census.gov/quickfacts/note/HSG010225 \"Quick Info: Sources, Definitions, Methodology: Housing Units, July 1, 2025, (V2025)\") Housing Units, July 1, 2025, (V2025) |4,458 |\n|[](https://www.census.gov/quickfacts/note/HSG445224 \"Quick Info: Sources, Definitions, Methodology: Owner-occupied housing unit rate, 2020-2024\") Owner-occupied housing unit rate, 2020-2024 |76\\.3% |\n|[](https://www.census.gov/quickfacts/note/HSG495224 \"Quick Info: Sources, Definitions, Methodology: Median value of owner-occupied housing units, 2020-2024\") Median value of owner-occupied housing units, 2020-2024 |$118,100 |\n|[](https://www.census.gov/quickfacts/note/HSG650224 \"Quick Info: Sources, Definitions, Methodology: Median selected monthly owner costs - with a mortgage, 2020-2024\") Median selected monthly owner costs - with a mortgage, 2020-2024 |$1,293 |\n|[](https://www.census.gov/quickfacts/note/HSG651224 \"Quick Info: Sources, Definitions, Methodology: Median selected monthly owner costs - without a mortage, 2020-2024\") Median selected monthly owner costs - without a mortage, 2020-2024 |$529 |\n|[](https://www.census.gov/quickfacts/note/HSG860224 \"Quick Info: Sources, Definitions, Methodology: Median gross rent, 2020-2024\") Median gross rent, 2020-2024 |$646 |\n|[](https://www.census.gov/quickfacts/note/BPS030225 \"Quick Info: Sources, Definitions, Methodology: Building Permits, 2025\") Building Permits, 2025 |0 |\n|Families & Living Arrangements | |\n|[](https://www.census.gov/quickfacts/note/HSD410224 \"Quick Info: Sources, Definitions, Methodology: Households, 2020-2024\") Households, 2020-2024 |3,794 |\n|[](https://www.census.gov/quickfacts/note/HSD310224 \"Quick Info: Sources, Definitions, Methodology: Persons per household, 2020-2024\") Persons per household, 2020-2024 |2\\.43 |\n|[](https://www.census.gov/quickfacts/note/POP715224 \"Quick Info: Sources, Definitions, Methodology: Living in the same house 1 year ago, percent of persons age 1 year+ , 2020-2024\") Living in the same house 1 year ago, percent of persons age 1 year+ , 2020-2024 |90\\.1% |\n|[](https://www.census.gov/quickfacts/note/POP815224 \"Quick Info: Sources, Definitions, Methodology: Language other than English spoken at home, percent of persons age 5 years+, 2020-2024\") Language other than English spoken at home, percent of persons age 5 years+, 2020-2024 |2\\.0% |\n|Computer and Internet Use | |\n|[](https://www.census.gov/quickfacts/note/COM100224 \"Quick Info: Sources, Definitions, Methodology: Households with a computer, percent, 2020-2024\") Households with a computer, percent, 2020-2024 |89\\.9% |\n|[](https://www.census.gov/quickfacts/note/INT100224 \"Quick Info: Sources, Definitions, Methodology: Households with a broadband Internet subscription, percent, 2020-2024\") Households with a broadband Internet subscription, percent, 2020-2024 |87\\.0% |\n|Education | |\n|[](https://www.census.gov/quickfacts/note/EDU635224 \"Quick Info: Sources, Definitions, Methodology: High school graduate or higher, percent of persons age 25 years+, 2020-2024\") High school graduate or higher, percent of persons age 25 years+, 2020-2024 |94\\.4% |\n|[](https://www.census.gov/quickfacts/note/EDU685224 \"Quick Info: Sources, Definitions, Methodology: Bachelor's degree or higher, percent of persons age 25 years+, 2020-2024\") Bachelor's degree or higher, percent of persons age 25 years+, 2020-2024 |19\\.6% |\n|Health | |\n|[](https://www.census.gov/quickfacts/note/DIS010224 \"Quick Info: Sources, Definitions, Methodology: With a disability, und",
+  "https://plaincities.com/county/ks/brown-county": "1. [United States](https://plaincities.com/states)\n2. [Kansas](https://plaincities.com/state/ks)\n3. Brown County\n\nCounty \u00b7 Kansas\n\n# Brown County , Kansas\n\nBrown County , _Kansas_ . Brown County had 9,104 residents in 2025 by the Census Bureau's estimate, down 4.3% since 2020, while Kansas grew 1.3%. It holds 27 places (11 cities, villages and boroughs, 10 towns and townships and 6 census-designated) and 3 census tracts. GEOID 20013 .\n\nResidents, July 2025 estimate\n\n9,104\n\nCensus Bureau estimate (no margin published)  \n2020 Census count: 9,508 \u00b7 ACS 2020-2024: 9,343\n\nMedian household income\n\n$62,233\n\n\u00b1$7,582 (90% margin)  \nKansas: $74,275\n\nMedian home value\n\n$118,100\n\n\u00b1$8,559 (90% margin)  \nKansas: $217,200\n\nMedian gross rent\n\n$646\n\n\u00b1$98 (90% margin)  \nKansas: $1,060\n\nOn this page\n\n1. How many people live in Brown County, and is it growing?\n2. What cities and towns are in Brown County?\n3. Who lives in Brown County?\n4. What do households in Brown County earn?\n5. What does housing cost in Brown County?\n6. How many new homes is Brown County building?\n7. How do people in Brown County get to work?\n8. What are Brown County's census tracts?\n9. How does Brown County compare with Kansas's other counties?\n\n## How many people live in Brown County, and is it growing?\n\nThe 2020 Census counted 9,508 residents in Brown County. The Census Bureau estimates 9,104 for July 1, 2025, down 4.3% since 2020, while Kansas grew 1.3%. The 2020-2024 American Community Survey puts the population at 9,343 over 571 square miles of land.\n\n* July 2020\u21922021 \u221222 (9,458)\n* 2021\u21922022 \u221283 (9,375)\n* 2022\u21922023 \u221293 (9,282)\n* 2023\u21922024 \u2212149 (9,133)\n* 2024\u21922025 \u221229 (9,104)\n\nBrown County in Kansas. Boundaries: Census Bureau 2024.\n\n|Measure |Brown County |Kansas |Change since 2015-2019 |\n| --- | --- | --- | --- |\n|Total population |9,343 |2,947,197 |\u2212283 |\n|Households |3,794 \u00b1154 |1,174,060 |no clear change |\n|Average household size |2\\.43 \u00b10.10 |2\\.44 |no clear change |\n|Housing units |4,478 \u00b137 |1,293,635 |\u2212273 |\n\n### Brown County's population since 2000\n\nFrom 10,724 in 2000 to 9,104 in 2025: down 15.1%. The 2000, 2010 and 2020 figures are census counts. The 2005 figure is the Census Bureau's intercensal estimate, revised to fit the 2000 and 2010 counts and drawn on 2010 boundaries; 2015 and 2025 are July 1 estimates made from the census before them.\n\n* 2000 Census 10,724\n* 2005 (estimate) 10,087\n* 2010 Census 9,984\n* 2015 (estimate) 9,710\n* 2020 Census 9,508\n* 2025 (estimate) 9,104\n\nSource: The 2000, 2010 and 2020 Census counts and the Census Bureau's population estimates (intercensal 2000-2010, Vintage 2020, Vintage 2025) \u00b7 [Census population estimates](https://www.census.gov/programs-surveys/popest/data/data-sets.html)\n\nSource: American Community Survey 2020-2024 5-year estimates, U.S. Census Bureau (released January 2026); PEP Vintage 2025 (CO-EST2025); 2020 Census \u00b7 [Check it at data.census.gov](https://data.census.gov/profile?g=050XX00US20013)\n\n## What cities and towns are in Brown County?\n\nBrown County holds 27 places: 11 cities, villages and boroughs (incorporated places), 10 towns and townships (county subdivisions with their own government) and 6 census-designated places. The largest is Hiawatha with 3,124 residents (2025 estimate). Places that cross a county line are listed with the share of their 2020 residents who live in this county.\n\n|Place |Kind |Residents, 2020 Census |Residents, 2020-2024 |Median household income Median income |Median home value |Poverty rate |In this county |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n|[Hiawatha](https://plaincities.com/city/ks/hiawatha-ks) |city |3,280 |3,197 \u00b126 |$68,750 |$121,800 |14\\.7% |100% |\n|[Horton](https://plaincities.com/city/ks/horton-ks) |city |1,523 |1,610 \u00b1169 |$41,471 |$79,600 |22\\.4% |100% |\n|[Powhattan Township](https://plaincities.com/city/ks/powhattan-township-ks) |township |849 |767 \u00b1118 |$51,477 |$61,600 |19\\.8% |100% |\n|Hiawatha Township GEOID 2001331700 |township |616 |584 \u00b1156 |$107,000 |$313,800 |0\\.4% |100% |\n|[Walnut Township, Brown County](https://plaincities.com/city/ks/walnut-township-brown-county-ks) |township |560 |718 \u00b1196 |$61,892 |$119,100 |8\\.6% |100% |\n|[Mission Township, Brown County](https://plaincities.com/city/ks/mission-township-brown-county-ks) |township |550 |641 \u00b196 |$59,688 |$116,200 |3\\.8% |100% |\n|Morrill Township GEOID 2001348325 |township |491 |359 \u00b1121 |$88,438 |$99,400 |3\\.1% |100% |\n|[Washington Township, Brown County](https://plaincities.com/city/ks/washington-township-brown-county-ks) |township |471 |478 \u00b1109 |$59,079 |$120,800 |25\\.5% |100% |\n|Robinson Township GEOID 2001360350 |township |363 |242 \u00b172 |$57,188 |$105,100 |6\\.8% |100% |\n|[Irving Township](https://plaincities.com/city/ks/irving-township-ks) |township |315 |388 \u00b187 |$82,386 |$201,400 |13\\.0% |100% |\n|Hamlin Township GEOID 2001329725 |township |275 |156 \u00b171 |not published |$112,500 |2\\.6% |100% |\n|[Everest](https://plaincities.com/city/ks/everest-ks) |city |265 |356 \u00b181 |$47,813 |$92,200 |34\\.3% |100% |\n|Fairview GEOID 2022425 |city |240 |342 \u00b1117 |$61,018 |$109,200 |16\\.4% |100% |\n|Morrill GEOID 2048300 |city |218 |210 \u00b185 |$67,750 |$65,000 |5\\.2% |100% |\n|Padonia Township GEOID 2001354025 |township |204 |203 \u00b177 |$98,750 |$169,100 |5\\.4% |100% |\n|Robinson GEOID 2060325 |city |183 |154 \u00b143 |$59,167 |$70,000 |10\\.8% |100% |\n|[Kickapoo Tribal Center](https://plaincities.com/city/ks/kickapoo-tribal-center-ks) |CDP |177 |128 \u00b141 |$35,000 |$43,800 |47\\.5% |100% |\n|Kickapoo Site 1 GEOID 2036735 |CDP |110 |48 \u00b132 |$24,722 |not published |37\\.5% |100% |\n|Kickapoo Site 7 GEOID 2036741 |CDP |104 |64 \u00b137 |$86,071 |not published |18\\.8% |100% |\n|Powhattan GEOID 2057350 |city |69 |74 \u00b140 |$45,313 |$47,500 |50\\.0% |100% |\n|Reserve GEOID 2059050 |city |67 |48 \u00b124 |$41,250 |$83,300 |8\\.3% |100% |\n|Kickapoo Site 5 GEOID 2036739 |CDP |59 |161 \u00b147 |$70,977 |$43,000 |8\\.7% |100% |\n|Kickapoo Site 2 GEOID 2036736 |CDP |27 |15 \u00b113 |not published |not published |0\\.0% |100% |\n|Hamlin GEOID 2029700 |city |25 |14 \u00b114 |$81,250 |$73,300 |0\\.0% |100% |\n|Willis GEOID 2079400 |city |24 |35 \u00b120 |$88,125 |$50,000 |6\\.1% |100% |\n|Kickapoo Site 6 GEOID 2036740 |CDP |13 |0 \u00b111 |not published |not published |\u2013 |100% |\n|[Sabetha](https://plaincities.com/city/ks/sabetha-ks) |city |2,545 |2,471 \u00b1237 |$70,464 |$170,800 |10\\.6% |0% |\n\nSource: American Community Survey 2020-2024 5-year estimates, U.S. Census Bureau (released January 2026); 2020 place-by-county parts \u00b7 [Check it at data.census.gov](https://data.census.gov/profile?g=050XX00US20013)\n\n## Who lives in Brown County?\n\nThe median resident of Brown County is 41.7 years old; 25.0% are under 18 and 22.3% are 65 or older. The largest group is non-Hispanic white residents at 81.5%, then non-Hispanic American Indian and Alaska Native residents at 6.3%. 1.2% of residents were born outside the United States.\n\n|Measure |Brown County |Kansas |Change since 2015-2019 |\n| --- | --- | --- | --- |\n|Median age |41\\.7 \u00b10.4 |37\\.4 |no clear change |\n|Under 18 years |25\\.0% |23\\.8% |\u2013 |\n|65 years and over |22\\.3% \u00b10.3 pts |17\\.0% |\u2013 |\n|Hispanic or Latino (any race) |4\\.7% |13\\.6% |\\+0.1 pts |\n|White alone, not Hispanic |81\\.5% \u00b10.9 pts |72\\.7% |\u22121.5 pts |\n|Black or African American alone, not Hispanic |1\\.6% \u00b10.4 pts |5\\.2% |\\+0.9 pts |\n|Asian alone, not Hispanic |0\\.3% \u00b10.2 pts |2\\.9% |\u2013 |\n|American Indian and Alaska Native alone, not Hispanic |6\\.3% \u00b10.7 pts |0\\.4% |\u2013 |\n|Native Hawaiian and Other Pacific Islander alone, not Hispanic |0\\.0% \u00b10.1 pts |0\\.1% |\u2013 |\n|Two or more races, not Hispanic |4\\.7% \u00b10.8 pts |4\\.8% |\u2013 |\n|Some other race alone, not Hispanic |1\\.0% \u00b10.8 pts |0\\.4% |\u2013 |\n|Born outside the United States |1\\.2% \u00b10.5 pts |7\\.4% |no clear change |\n|Speak a language other than English at home (age 5+) |2\\.0% \u00b10.6 pts |12\\.1% |\u2013 |\n|Civilian veterans (age 18+) |7\\.5% \u00b11.2 pts |6\\.8% |\u2013 |\n|With a disability |16\\.6% \u00b11.8 pts |13\\.5% |\u2013 |\n|No health insurance coverage |10\\.2% \u00b11.9 pts |8\\.8% |\\+3.0 pts |\n|High school graduate or higher (age 25+) |94\\.4% \u00b11.3 pts |92\\.0% |\u2013 |\n|Bachelor's degree or higher (age 25+) |19\\.6% \u00b12.6 pts |35\\.6% |no clear change |\n|Graduate or professional degree (age 25+) |6\\.0% \u00b11.2 pts |13\\.4% |\u2013 |\n|Moved from another state in the past year |2\\.0% \u00b10.8 pts |3\\.0% |\u2013 |\n\nSource: American Community Survey 2020-2024 5-year estimates, U.S. Census Bureau (released January 2026) (Data Profiles DP02, DP05) \u00b7 [Check it at data.census.gov](https://data.census.gov/profile?g=050XX00US20013)\n\n## What do households in Brown County earn?\n\nHalf of Brown County's 3,794 households earn less than $62,233 a year (\u00b1$7,582), against $74,275 in Kansas. In 2015-2019 it was $59,483 in 2024 dollars; the margins of error cannot tell the two periods apart. 13.8% of residents live below the poverty line.\n\n|Measure |Brown County |Kansas |Change since 2015-2019 |\n| --- | --- | --- | --- |\n|Median household income |$62,233 \u00b1$7,582 |$74,275 |no clear change |\n|Mean household income |$86,032 \u00b1$7,409 |$100,417 |\u2013 |\n|Per capita income |$35,762 \u00b1$2,814 |$40,978 |\\+$4,739 |\n|People below the poverty line |13\\.8% \u00b12.3 pts |11\\.3% |no clear change |\n|Children under 18 below the poverty line |14\\.8% \u00b14.8 pts |13\\.1% |no clear change |\n|Households receiving SNAP |11\\.6% \u00b12.3 pts |6\\.8% |\u2013 |\n|Households with a broadband subscription |87\\.0% \u00b13.4 pts |90\\.7% |\u2013 |\n\nSource: American Community Survey 2020-2024 5-year estimates, U.S. Census Bureau (released January 2026) (Data Profile DP03) \u00b7 [Check it at data.census.gov](https://data.census.gov/profile?g=050XX00US20013)\n\n## What does housing cost in Brown County?\n\nOwners occupy 76.3% of Brown County's occupied homes and renters 23.7%. The median owner-occupied home is valued at $118,100 by its owner (\u00b1$8,559). The median renter pays $646 a month including utilities, and 23.1% of renters pay 35% or more of their income on rent.\n\n|Measure |Brown County |Kansas |Change since 2015-2019 |\n| --- | --- | --- | --- |\n|Median home value (owner-occupied) |$118,100 \u00b1$8,559 |$217,200 |no clear change |\n|Median gross rent |$646 \u00b1$98 |$1,060 |\u2212$133 |\n|Renters paying 35% or more of income on rent |23\\.1% \u00b15.9 pts |34\\.5% |no clear change |\n|Median monthly owner costs, with a mortgage |$1,293 \u00b1$131 |$1,689 |\u2013 |\n|Owner-occupied homes |76\\.3% \u00b13.4 pts |67\\.2% |\\+6.1 pts |\n|Housing units |4,478 \u00b137 |1,293,635 |\u2212273 |\n|Homeowner vacancy rate |1\\.1% \u00b11.5 pts |0\\.9% |\u2013 |\n|Rental vacancy rate |6\\.7% \u00b15.0 pts |6\\.2% |\u2013 |\n|Single-family detached homes |84\\.2% \u00b12.8 pts |71\\.8% |\u2013 |\n|Mobile homes |2\\.6% \u00b10.8 pts |4\\.0% |\u2013 |\n|Built 2020 or later |0\\.6% \u00b10.6 pts |1\\.4% |\u2013 |\n|Built 1939 or earlier |32\\.4% \u00b13.3 pts |15\\.4% |\u2013 |\n\nSource: American Community Survey 2020-2024 5-year estimates, U.S. Census Bureau (released January 2026) (Data Profile DP04) \u00b7 [Check it at data.census.gov](https://data.census.gov/profile?g=050XX00US20013)\n\n## How many new homes is Brown County building?\n\nBuilders took permits for 0 new housing units across Brown County in 2025 (0 single-family), 0.0 per 1,000 residents.\n\n* 2019 2 units\n* 2020 2 units\n* 2021 0 units\n* 2022 2 units\n* 2023 1 units\n* 2024 0 units\n* 2025 0 units\n\nSource: Building Permits Survey, annual county files 2019-2025, U.S. Census Bureau \u00b7 [Census Building Permits Survey](https://www.census.gov/construction/bps/)\n\n## How do people in Brown County get to work?\n\n76\\.5% of Brown County's workers drive alone and 7.1% work from home. The average trip to work takes 17.4 minutes. The unemployment rate in 2020-2024 averaged 5.2%.\n\n|Measure |Brown County |Kansas |Change since 2015-2019 |\n| --- | --- | --- | --- |\n|In the labor force (age 16+) |63\\.0% \u00b12.2 pts |66\\.1% |\u2013 |\n|Unemployment rate |5\\.2% \u00b11.6 pts |3\\.9% |no clear change |\n|Drove alone to work |76\\.5% \u00b12.6 pts |75\\.4% |\u2013 |\n|Carpooled |11\\.3% \u00b12.0 pts |8\\.7% |\u2013 |\n|Public transportation |0\\.0% \u00b10.1 pts |0\\.4% |\u2013 |\n|Walked |3\\.4% \u00b11.2 pts |2\\.3% |\u2013 |\n|Worked from home |7\\.1% \u00b11.9 pts |11\\.8% |no clear change |\n|Mean travel time to work |",
+  "https://www.insee.fr/en/statistiques/serie/001760155": "Veuillez-patienter...\n\n1. [Home](https://www.insee.fr/en/accueil)\n2. [Statistics and studies](https://www.insee.fr/en/statistiques)\n3. [Population estimates](https://www.insee.fr/en/statistiques/series/102775111)\n4. Population estimates - All - Ville de Paris 001760155\n\n# Population estimates - All - Ville de Paris Identifier 001760155\n\nTime series\n\nPublished on: 14/01/2026\n\n* **Table**\n* **Graphic**\n* **Documentation**\n* **Download**\n\nTable\n\n\u200b\n\nTranspose table\n\n### tableau Population estimates - All - Ville de Paris\n\nindividuals\n\n|Year |Value |\n| --- | --- |\n|2026 |(p) 2,047,602 |\n|2025 |(p) (r) 2,065,560 |\n|2024 |(p) (r) 2,084,894 |\n|2023 |(r) 2,103,778 |\n|2022 |(r) 2,113,705 |\n|2021 |(r) 2,133,111 |\n|2020 |2,145,906 |\n|2019 |2,165,423 |\n|2018 |2,175,601 |\n|2017 |2,187,526 |\n|2016 |2,190,327 |\n|2015 |2,206,488 |\n|2014 |2,220,445 |\n|2013 |2,229,621 |\n|2012 |2,240,621 |\n|2011 |2,249,975 |\n|2010 |2,243,833 |\n|2009 |2,234,105 |\n|2008 |2,211,297 |\n|2007 |2,193,030 |\n|2006 |2,181,371 |\n|2005 |2,172,186 |\n|2004 |2,161,932 |\n|2003 |2,154,521 |\n|2002 |2,145,472 |\n|2001 |2,137,442 |\n|2000 |2,129,731 |\n|1999 |2,123,686 |\n|1998 |2,111,315 |\n|1997 |2,110,869 |\n|1996 |2,116,512 |\n|1995 |2,120,545 |\n|1994 |2,129,856 |\n|1993 |2,132,475 |\n|1992 |2,139,928 |\n|1991 |2,145,912 |\n|1990 |2,150,147 |\n|1989 |2,156,455 |\n|1988 |2,158,732 |\n|1987 |2,164,159 |\n|1986 |2,165,394 |\n|1985 |2,165,978 |\n|1984 |2,168,999 |\n|1983 |2,178,277 |\n|1982 |2,180,321 |\n|1981 |2,195,328 |\n|1980 |2,211,156 |\n|1979 |2,229,529 |\n|1978 |2,249,644 |\n|1977 |2,267,113 |\n|1976 |2,286,548 |\n|1975 |2,309,074 |\n\n* **p** : Provisional value\n* **r** : Revised value\n\n* Scope: 75 - Paris\n* Source: See documentation view",
+  "https://digitallibrary.un.org/record/249807?ln=en": "**English:** _A\\_RES\\_52\\_15-EN_ \\- [PDF](https://digitallibrary.un.org/record/249807/files/A_RES_52_15-EN.pdf) ; **Espa\u00f1ol:** _A\\_RES\\_52\\_15-ES_ \\- [PDF](https://digitallibrary.un.org/record/249807/files/A_RES_52_15-ES.pdf) ; **Fran\u00e7ais:** _A\\_RES\\_52\\_15-FR_ \\- [PDF](https://digitallibrary.un.org/record/249807/files/A_RES_52_15-FR.pdf) ; **Other:** _A\\_RES\\_52\\_15-DE_ \\- [PDF](https://digitallibrary.un.org/record/249807/files/A_RES_52_15-DE.pdf) ; **\u0420\u0443\u0441\u0441\u043a\u0438\u0439:** _A\\_RES\\_52\\_15-RU_ \\- [PDF](https://digitallibrary.un.org/record/249807/files/A_RES_52_15-RU.pdf) ; **\u0627\u0644\u0639\u0631\u0628\u064a\u0629:** _A\\_RES\\_52\\_15-AR_ \\- [PDF](https://digitallibrary.un.org/record/249807/files/A_RES_52_15-AR.pdf) ; **\u4e2d\u6587:** _A\\_RES\\_52\\_15-ZH_ \\- [PDF](https://digitallibrary.un.org/record/249807/files/A_RES_52_15-ZH.pdf) ;\n\nSummary\n\nProclaims the year 2000 as the International Year for the Culture of Peace.\n\nAction note\n\n1997-11-20\n\nVote summary\n\nAdopted without vote, 50th meeting",
+  "http://un-documents.net/a52r15.htm": "![Image 1:  ](http://un-documents.net/clear.gif)United Nations A/RES/52/15![Image 2:  ](http://un-documents.net/clear.gif)\n![Image 3](http://un-documents.net/black.gif)\n![Image 4: un logo](http://un-documents.net/un.gif)General Assembly   \n![Image 5:  ](http://un-documents.net/clear.gif)![Image 6:  ](http://un-documents.net/clear.gif) Distr: General   \n 20 November 1997   \n Original: English\n![Image 7: black line](http://un-documents.net/black.gif)\n\n![Image 8:  ](http://un-documents.net/clear.gif)Fifty-second session   \n Agenda item 12   \n  \n Resolution adopted by the General Assembly \n[without reference to a Main Committee (A/52/L.15 and Add.1)]\n\n 52/15. Proclamation of the year 2000 as the International Year for the Culture of Peace![Image 9:  ](http://un-documents.net/clear.gif)\n![Image 10:  ](http://un-documents.net/clear.gif)![Image 11:  ](http://un-documents.net/clear.gif)_The General Assembly_, \n![Image 12:  ](http://un-documents.net/clear.gif)_Recalling_ Economic and Social Council [resolution 1997/47](http://un-documents.net/e1997r47.htm) of 22 July 1997,\n\n![Image 13:  ](http://un-documents.net/clear.gif)_Proclaims_ the year 2000 as the **International Year for the Culture of Peace**.\n\n50th plenary meeting   \n20 November 1997\n![Image 14:  ](http://un-documents.net/clear.gif)\n",
+  "https://digitallibrary.un.org/record/249807?v=%5B%27pdf%27%5D": "[United Nations Digital Library System](https://digitallibrary.un.org/?ln=en)\n\n# Proclamation of the year 2000 as the International Year for the Culture of Peace : resolution / adopted by the General Assembly.\n\n[UN. General Assembly (52nd sess. : 1997-1998)](https://digitallibrary.un.org/search?f1=author&as=1&sf=title&so=a&rm=&m1=e&p1=UN.+General+Assembly+%2852nd+sess.+%3A+1997-1998%29&ln=en)\n\n1997\n\n[Download](#files)\n\n## Files\n\n## Details\n\nSymbol\n\nA/RES/52/15\n\nTitle\n\nProclamation of the year 2000 as the International Year for the Culture of Peace : resolution / adopted by the General Assembly.\n\nOther titles\n\nProclamation of the year 2000 as the International Year for the Culture of Peace\n\nAccess\n\n...\n\nSummary\n\nProclaims the year 2000 as the International Year for the Culture of Peace.\n\nAction note\n\n1997-11-20\n\nVote summary\n\nAdopted without vote, 50th meeting\n\nMeeting record\n\n[A/52/PV.50](https://digitallibrary.un.org/record/248783?ln=en)\n\nAuthors\n\n[UN. General Assembly (52nd sess. : 1997-1998)](https://digitallibrary.un.org/search?f1=author&as=1&sf=title&so=a&rm=&m1=p&p1=UN.%20General%20Assembly%20%2852nd%20sess.%20%3A%201997-1998%29&ln=en)\n\nAgenda information\n\n[A/52/251 12 Report of the Economic and Social Council. UN. ECONOMIC AND SOCIAL COUNCIL--REPORTS](https://digitallibrary.un.org/search?f1=991&as=1&sf=title&so=a&rm=&m1=e&p1=%28DHLAUTH%29476839&ln=en)\n\nDate",
+  "https://digitallibrary.un.org/record/249807?ln=en&v=%5B%27%5B%22%5B%5C%27pdf%5C%27%5D%22%5D%27%5D": "[Go to main content](#main-content)\n\n# Proclamation of the year 2000 as the International Year for the Culture of Peace : resolution / adopted by the General Assembly.\n\n[UN. General Assembly (52nd sess. : 1997-1998)](/search?f1=author&as=1&sf=title&so=a&rm=&m1=e&p1=UN.+General+Assembly+%2852nd+sess.+%3A+1997-1998%29&ln=en)\n\n1997\n\n[Download](#files)\n\n...\n\nSummary\n\nProclaims the year 2000 as the International Year for the Culture of Peace.\n\nAction note\n\n1997-11-20\n\nVote summary\n\nAdopted without vote, 50th meeting\n\nMeeting record\n\n[A/52/PV.50](https://digitallibrary.un.org/record/248783?ln=en)\n\nAuthors\n\n[UN. General Assembly (52nd sess. : 1997-1998)](/search?f1=author&as=1&sf=title&so=a&rm=&m1=p&p1=UN.%20General%20Assembly%20%2852nd%20sess.%20%3A%201997-1998%29&ln=en)\n\nAgenda information\n\n[A/52/251 12 Report of the Economic and Social Council. UN. ECONOMIC AND SOCIAL COUNCIL--REPORTS](https://digitallibrary.un.org/search?f1=991&as=1&sf=title&so=a&rm=&m1=e&p1=%28DHLAUTH%29476839&ln=en)\n\nDate\n\n[New York] : UN, 15 Jan. 1998.\n\nDescription\n\n[1] p.\n\nNotes\n\nAdopted at the 50th plenary meeting, 20 Nov. 1997.\n\nCollections",
+  "https://www.apur.org/en/population-society/demography/2165423-inhabitants-paris-1st-january-2019": "Each year, INSEE publishes the new French population figures, municipality by municipality. At the end of December 2021, the 2019 yearly figures were published. This note provides an initial commentary on the 1st January 2019 census results for Paris and Grand Paris Metropolis.\n\n## THE DECREASING POPULATION CONTINUES AT THE SAME RATE IN PARIS\n\nOn the 1st January 2019, 2,165,423 people were living in Paris. This number shows a decrease of 64,200 inhabitants compared with the 2013 population of 2,229,621.\n\nThe population of Paris has been decreasing since 2012. Between 2013 and 2019, the drop was of 10,700 inhabitants per year. Between 2008 and 2013, the population rose by 3,700 per yearly average. The decline observed since 2012 can be explained mainly by the widening of the apparent migratory deficit\u00b9, between these two periods, it rose from - 0.6% to - 1.1% on average per year.\n\n[Continued on the French version of the site...](https://www.apur.org/fr/nos-travaux/2165423-habitants-paris-1er-janvier-2019)\n\n![Infographie - 2 165 423 habitants \u00e0 Paris au 1er janvier 2019](https://www.apur.org/sites/default/files/images/infographie/8p207_en_chiffres.png \"Infographie - 2 165 423 habitants \u00e0 paris au 1er janvier 2019 \u00a9 Apur\")",
+  "https://www.insee.fr/fr/statistiques/serie/001760155": "Veuillez-patienter...\n\n1. [Accueil](https://www.insee.fr/fr/accueil)\n2. [Statistiques et \u00e9tudes](https://www.insee.fr/fr/statistiques)\n3. [TCRED - Estimations de population](https://www.insee.fr/fr/statistiques/series/102775111)\n4. Estimations de population - Ensemble - Ville de Paris 001760155\n\n# Estimations de population - Ensemble - Ville de Paris Identifiant 001760155\n\nS\u00e9ries chronologiques\n\nParu le : 14/01/2026\n\n* **Tableau**\n* **Graphique**\n* **Documentation**\n* **T\u00e9l\u00e9chargement**\n\nTableau\n\n\u200b\n\nTransposer le tableau\n\n### tableau Estimations de population - Ensemble - Ville de Paris\n\nindividus\n\n|Ann\u00e9e |Valeur |\n| --- | --- |\n|2026 |(p) 2 047 602 |\n|2025 |(p) (r) 2 065 560 |\n|2024 |(p) (r) 2 084 894 |\n|2023 |(r) 2 103 778 |\n|2022 |(r) 2 113 705 |\n|2021 |(r) 2 133 111 |\n|2020 |2 145 906 |\n|2019 |2 165 423 |\n|2018 |2 175 601 |\n|2017 |2 187 526 |\n|2016 |2 190 327 |\n|2015 |2 206 488 |\n|2014 |2 220 445 |\n|2013 |2 229 621 |\n|2012 |2 240 621 |\n|2011 |2 249 975 |\n|2010 |2 243 833 |\n|2009 |2 234 105 |\n|2008 |2 211 297 |\n|2007 |2 193 030 |\n|2006 |2 181 371 |\n|2005 |2 172 186 |\n|2004 |2 161 932 |\n|2003 |2 154 521 |\n|2002 |2 145 472 |\n|2001 |2 137 442 |\n|2000 |2 129 731 |\n|1999 |2 123 686 |\n|1998 |2 111 315 |\n|1997 |2 110 869 |\n|1996 |2 116 512 |\n|1995 |2 120 545 |\n|1994 |2 129 856 |\n|1993 |2 132 475 |\n|1992 |2 139 928 |\n|1991 |2 145 912 |\n|1990 |2 150 147 |\n|1989 |2 156 455 |\n|1988 |2 158 732 |\n|1987 |2 164 159 |\n|1986 |2 165 394 |\n|1985 |2 165 978 |\n|1984 |2 168 999 |\n|1983 |2 178 277 |\n|1982 |2 180 321 |\n|1981 |2 195 328 |\n|1980 |2 211 156 |\n|1979 |2 229 529 |\n|1978 |2 249 644 |\n|1977 |2 267 113 |\n|1976 |2 286 548 |\n|1975 |2 309 074 |\n\n* **p** : Donn\u00e9e provisoire\n* **r** : Donn\u00e9e r\u00e9vis\u00e9e\n\n* Champ : 75 - Paris\n* Source : Voir onglet Documentation",
+  "https://www.apur.org/en/our-works/2-165-423-inhabitants-paris-1st-january-2019": "Go to :\n\n* content\n* footer\n\nAccessibility settings\n\nText size\n\nXS S M L XL\n\nLine spacing\n\n1 1\\.2 1\\.4 1\\.6 1\\.8 2\n\nUnderline action buttons\n\nView table of contents\n\nReset the default values.\n\nHaving trouble using our site? Contact us !\n\nTable of contents\n\nApur, The Parisian urban planning workshop on the scale of Paris and Greater Paris documents, deciphers, supports, illuminates, projects, explores and shares diversity.\n\n[](https://www.apur.org/en)\n\nRechercher\n\n(test\\_facets) Th\u00e9matique \\- Any - mobility | public space (402) urban planning (398) population | society (365) climate | environment (279) economy | employment (270) housing | dwelling (268) open data | maps (170)\n\n(test\\_facets) Sous th\u00e9matique \\- Any - mobility evolution (262) public space usages (189) housing stock evolution (174) planning area (171) social | inclusion (155) nature (150) employment (138) planning (133) map library (128) demography (120) business (112) urban form (112) facilities | services to residents (97) soil | water (90) station neighbourhood (86) health | well-being (78) air | noise (66) energy | network (63) Seine | rivers | canals (60) social housing stock (59) dwelling (46) Paris ring-road | highway (42) logistics (41) private housing stock (41) planting (40) material (34) olympics and paralympics games (31) tourism | hospitality (28) city policy (27) datavizualisation (25) agriculture | food (23) office (23) waste (23) manufacturing | social and solidarity economy (23) temporary urban planning (18) station | railway network (17) observatory (11) affordable housing (8) citizen participation (8) open data (7)\n\nOrder by Date de tri Pertinence\n\nRechercher ...\n\nHeader contact\n\n* [Contact](https://www.apur.org/en/contact)\n\nSelect your language en fr\n\n1. [Apur](https://www.apur.org/en)\n2. [population | society](https://www.apur.org/en/population-society)\n3. [demography](https://www.apur.org/en/population-society/demography)\n4. 2,165,423 inhabitants in Paris on 1st January 2019\n\n[population | society](https://www.apur.org/en/population-society)\n\n[demography](https://www.apur.org/en/population-society/demography)\n\n# 2,165,423 inhabitants in Paris on 1st January 2019\n\nThe population of Paris decreased on a yearly average of -0.5% between 2013 and 2019. On a metropolitan scale, the population grew on a yearly average of + 0.3%. Areas where the population grew most were Plaine Commune, Est Ensemble and Paris Terres d\u2019Envol.\n\nDownload documents in French\n\n[Ic\u00f4ne de la cat\u00e9gorie 2,165,423 inhabitants in Paris on 1st January 2019](https://www.apur.org/sites/default/files/8p207_habitants_paris_2019.pdf?openfile_analytics=4933)\n\nPrint the page\n\n* \n* \n* \n* \n* [](mailto:?body=https%3A%2F%2Fwww.apur.org%2Fen%2Fpopulation-society%2Fdemography%2F2165423-inhabitants-paris-1st-january-2019 \"Share by email\")\n\nJanuary 2022\n\nRue des Rosiers, Paris 4e \u00a9 istockphoto.com / Jacques Vandinteren\n\nEach year, INSEE publishes the new French population figures, municipality by municipality. At the end of December 2021, the 2019 yearly figures were published. This note provides an initial commentary on the 1st January 2019 census results for Paris and Grand Paris Metropolis.\n\n## THE DECREASING POPULATION CONTINUES AT THE SAME RATE IN PARIS\n\nOn the 1st January 2019, 2,165,423 people were living in Paris. This number shows a decrease of 64,200 inhabitants compared with the 2013 population of 2,229,621.\n\nThe population of Paris has been decreasing since 2012. Between 2013 and 2019, the drop was of 10,700 inhabitants per year. Between 2008 and 2013, the population rose by 3,700 per yearly average. The decline observed since 2012 can be explained mainly by the widening of the apparent migratory deficit\u00b9, between these two periods, it rose from - 0.6% to - 1.1% on average per year.\n\n[Continued on the French version of the site...](https://www.apur.org/fr/nos-travaux/2165423-habitants-paris-1er-janvier-2019)\n\nInfographie - 2 165 423 habitants \u00e0 Paris au 1er janvier 2019\n\n### learn more...\n\n* [### Grand Paris Data Portraits - Metropolis, administrative departments, territories, municipalities The redesigned \"Data Portraits\" platform has a new more fluid interface,\u2026](https://www.apur.org/en/open-data-maps/datavizualisation/grand-paris-data-portraits-metropolis-administrative-departments)\n* [### Families, childcare and parenting in Paris This study updates information on Parisian families and enables one to\u2026](https://www.apur.org/en/population-society/demography/families-childcare-and-parenting-paris)\n\nthe agency\n\n* [who are we ?](https://www.apur.org/en/agency)\n* [governance](https://www.apur.org/en/governance)\n* [teams](https://www.apur.org/en/teams)\n* [partners](https://www.apur.org/en/member-partners)\n\ncontact us\n\n* [practical info](https://www.apur.org/en/contact)\n* [documentation center](https://www.apur.org/en/documentation-center)\n* [job offers](https://www.apur.org/en/jobs)\n* [press](https://www.apur.org/en/press)\n\nterms and conditions\n\n* [legal information](https://www.apur.org/en/legal-information)\n* [data protection](https://www.apur.org/en/personal-data-protection-policy)\n* [gender equality](https://www.apur.org/en/gender-parity)\n* access : non compliant\n* [sitemap](https://www.apur.org/en/sitemap)\n\nkeep informed\n\n* [events](https://www.apur.org/en/agenda)\n\n* [linkedin](https://www.linkedin.com/company/apur---atelier-parisien-d%27urbanisme)\n* [instagram](https://www.instagram.com/atelierparisienurbanisme/)\n* [Bluesky](https://bsky.app/profile/apur-urbanisme.bsky.social)\n* [facebook](https://www.facebook.com/apur.atelier.parisien.d.urbanisme?fref=ts)\n* [youtube](https://www.youtube.com/channel/UC-SQ7LanIpAdJeDP81aNtSQ)\n* [x](https://twitter.com/__apur__)\n* [rss](https://www.apur.org/en/rss-feeds)\n\n[](https://www.apur.org/en)"
+ },
+ "item": {
+  "id": "frames_754",
+  "question": "How many times larger was the population of the city of Paris, 19 years after the year designated as The International Year for the Culture of Peace by the United Nations, than the population of Brown County, Kansas according to its 2020 census? Round the answer to the nearest whole number.",
+  "gold": "228 times larger",
+  "reasoning_types": "Numerical reasoning | Post processing | Temporal reasoning",
+  "kind": "factual"
+ }
+}

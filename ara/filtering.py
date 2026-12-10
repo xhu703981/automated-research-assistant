@@ -49,6 +49,8 @@ class Note:
     title: str
     subq_id: str
     root: str
+    relevance: float | None = None   # Jev relevance score (0..2) of the page this note came from
+    seq: int = 0                     # discovery order (round, sub-question, page); stable tiebreak
 
 
 @dataclass
@@ -268,10 +270,13 @@ def research_subquestion(sq, topic, cfg, clients, cache: RunCache, metrics) -> S
         with metrics.stage("extract"):
             with ThreadPoolExecutor(min(cfg.concurrency, len(relevant))) as pool:
                 outs = list(pool.map(ex, relevant))
-        for url, title, a in outs:
+        for (best, k, _), (url, title, a) in zip(relevant, outs):
             if a.is_relevant:
-                res.notes += [Note(f, url, title, sq.id, sq.root) for f in a.key_facts]
+                res.notes += [Note(f, url, title, sq.id, sq.root, relevance=round(best, 3))
+                              for f in a.key_facts]
                 metrics.inc("pages_kept")
+                metrics.event("page_kept", subq=sq.id, url=url, jev_relevance=round(best, 3),
+                              notes=len(a.key_facts))
             else:
                 res.discarded.append({"url": url, "stage": "extract", "reason": a.reason})
     res.stats.update({"passages_judged": len(items), "pages_relevant": len(relevant),
@@ -279,3 +284,10 @@ def research_subquestion(sq, topic, cfg, clients, cache: RunCache, metrics) -> S
     for d in res.discarded:
         metrics.event("discarded", subq=sq.id, **d)
     return res
+
+
+def order_notes_by_score(notes):
+    """Order kept notes for the synthesizer: Jev relevance descending, discovery order as the
+    stable tiebreak. Notes of one page stay together, so citation numbers [1], [2], ... (assigned
+    by first appearance of the source URL) follow the same score order. No extra model call."""
+    return sorted(notes, key=lambda n: (-(n.relevance if n.relevance is not None else 0.0), n.seq))

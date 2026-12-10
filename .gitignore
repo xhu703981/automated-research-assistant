@@ -4,3 +4,4 @@ __pycache__/
 .env
 cache/
 runs/dev/
+runs/eval_scored_failed_tavily/

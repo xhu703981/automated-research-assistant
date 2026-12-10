@@ -17,7 +17,7 @@ import json, os, time
 from concurrent.futures import ThreadPoolExecutor
 
 from .config import Config, SYNTH_MODEL
-from .filtering import RunCache, research_subquestion
+from .filtering import RunCache, order_notes_by_score, research_subquestion
 from .goal import GoalTracker, GoalStatus
 from .metrics import Metrics
 from .planner import plan, rewrite
@@ -47,11 +47,22 @@ def run_goal(objective, cfg: Config, clients, kind="open", trace_path=None) -> d
         with ThreadPoolExecutor(min(cfg.concurrency, len(open_q))) as ex:
             results = list(ex.map(lambda s: research_subquestion(s, objective, cfg, clients, cache, m), open_q))
         for s, r in zip(open_q, results):
-            notes += r.notes
+            for n in r.notes:
+                n.seq = len(notes)
+                notes.append(n)
             m.event("subq_done", round=rnd, subq=s.id, text=s.text, **r.stats)
+        ordered = order_notes_by_score(notes)
+        urls = []
+        for n in ordered:
+            if n.url not in urls:
+                urls.append(n.url)
+        m.event("notes_ordered", round=rnd, order=[
+            {"rank": i + 1, "url": u,
+             "jev_relevance": max((n.relevance or 0.0) for n in ordered if n.url == u),
+             "notes": sum(1 for n in ordered if n.url == u)} for i, u in enumerate(urls)])
 
         with m.stage("synthesize"):
-            report, answer, sources, cstats = synthesize(clients.llm, objective, notes, m, model=SYNTH_MODEL)
+            report, answer, sources, cstats = synthesize(clients.llm, objective, ordered, m, model=SYNTH_MODEL)
         with m.stage("verify"):
             v = verify(clients.llm, goal, kind, report, notes, cfg, m)
         status = goal.record_verdict(v)
@@ -84,7 +95,7 @@ def run_goal(objective, cfg: Config, clients, kind="open", trace_path=None) -> d
         "embedder": getattr(clients.embedder, "name", None),
         "status": goal.status.value, "rounds": goal.round, "answer": answer, "report": report,
         "sources": {n: {"url": u, "title": t} for n, (u, t) in sources.items()},
-        "notes": [n.__dict__ for n in notes],
+        "notes": [n.__dict__ for n in ordered],   # in the order the synthesizer saw them
         "drafts": drafts, "goal": goal.snapshot(), "metrics": summary,
         # page text for the grader (claim faithfulness / context metrics); not shown to the user
         "page_text": {u: t for (u, _, t) in cache.pages.values() if u in used},

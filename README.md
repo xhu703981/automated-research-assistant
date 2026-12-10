@@ -281,6 +281,38 @@ Per-stage busy seconds per run, all 21 items, p50 / p90 (summed over concurrent 
 
 Net accuracy is unchanged within noise (16/30 correct before, 16/30 after, across both configs). The items flipped in both directions: cosine+judge lost 4 (frames_142, 250, 604, 654) and gained 3 (frames_25, 754, 758). Looking at the losses: frames_654 is retrieval drift (round-1 synthesis said "no information", and the rewriter wrongly placed the mosque in Ohrid instead of Sarajevo, so the evidence never contained the heights); frames_250 and frames_604 are synthesis slips (1849 instead of 1858; 2010 instead of 2011 for the Oscar year); frames_142 picked the wrong statute. Round-1 accuracy dropped (0.40 → 0.20) while rewrites recovered more (6 helped vs 4), so the faster synthesizer seems more willing to answer from partial evidence and the verifier/rewrite loop compensates. Faithfulness went up in both configs. With n = 15, none of these differences is significant; a careful next step is to keep DeepSeek as synthesizer for factual questions only and re-check.
 
+## Score-ordered notes
+
+The Jev relevance step (stage C) is a `score` question on a 0-2 scale (not relevant / partially relevant / highly relevant), so it already returns a numeric relevance score per passage. Before, only the keep/drop threshold used it. Now:
+
+* each kept page's best Jev passage score is stored on its notes (`Note.relevance`) and logged in the trace (`page_kept` with `jev_relevance`, plus a `notes_ordered` event per round listing the sources in the order the synthesizer saw them);
+* after filtering, the kept notes of all rounds are sorted by that score descending, with discovery order as the stable tiebreak (`order_notes_by_score`), and only the synthesizer gets this ordered list (the verifier and rewriter see the notes as before);
+* citation numbers `[1], [2], ...` are assigned by first appearance of the source in that list, so they follow the score order too.
+
+This is **not a separate reranker**: it is free ordering from the judge's own score, with no extra model call. A pairwise Jev comparison was rejected because it costs O(n²) calls and is unnecessary: the synthesizer's context is not truncated, so only the order of the evidence matters, which the pointwise score already gives. The citation validator, Pydantic extraction and stop rules are unchanged. Offline test: `test_notes_ordered_by_jev_score`.
+
+### Measured effect (cosine+judge only, same 21 items; `runs/eval_scored/`)
+
+**Confound, read first:** the Tavily plan ran out of credits (976 / 1000 used, HTTP 432 "exceeds your plan's set usage limit") after 3 items of the first attempt. Those 3 items were discarded (kept locally, gitignored, in `runs/eval_scored_failed_tavily/`). The full re-run used **Parallel search** instead of Tavily (`SEARCH_PROVIDER=parallel`); extraction stayed the chained extractor, served mostly from the disk page cache (117 cache hits) or Parallel Extract, because Tavily Extract was also over quota. The previous after-run used Tavily search. The evidence therefore differs a lot between the two runs: the overlap of note source pages per item (Jaccard) is 0.03 on average, versus 0.16 between the two earlier Tavily runs. So the comparison below mixes the ordering change with a different search engine and cannot isolate the effect of score-ordering.
+
+| cosine+judge | previous after-run (Tavily search) | score-ordered (Parallel search) |
+|---|---|---|
+| FRAMES accuracy | 8/15 (0.53) | 5/15 (0.33) |
+| FRAMES accuracy after round 1 | 3/15 | 2/15 |
+| FRAMES faithfulness | 0.87 | 0.87 |
+| FRAMES context precision / recall | 0.61 / 0.66 | 0.56 / 0.75 |
+| FRAMES avg rounds | 2.13 | 2.27 |
+| FRAMES latency mean / p50 / p90 (s) | 99 / 69 / 234 | 75 / 79 / 95 |
+| FRAMES $ / question | 0.0086 | 0.0099 |
+| open rubric coverage | 0.87 | 0.80 |
+| open faithfulness | 0.98 | 0.97 |
+| open latency mean (s) | 71 | 80 |
+| status `complete` (of 21) | 16 | 13 |
+
+Per item on FRAMES: gained frames_604, frames_654; lost frames_228, frames_25, frames_281, frames_754, frames_758.
+
+**Reading:** accuracy went down by 3 items, but with n = 15 and a changed search backend this is not evidence that ordering hurts. Scores are also compressed: 677 of 1578 kept notes scored ≥ 1.95 (Jev 0-2, and only pages above 1.0 are kept), so many ties are broken by discovery order. Another caveat: the score is Jev's relevance to the *sub-question* that retrieved the page, so pages from different sub-questions are ranked on slightly different yardsticks. A clean measurement would replay the exact search results of the previous run (a recorded-search provider) so only the note order changes; that was not done here.
+
 ## Cost and latency breakdown
 
 Stage busy-seconds per run before the latency work (summed across concurrent threads; the wall clock is the last column). The after-numbers are in [Latency optimisation](#latency-optimisation).
@@ -306,6 +338,7 @@ Offline, no network, no keys (`MockSearchProvider`, `MockExtractor`, `MockLLM`, 
 | budget reached → clean `BudgetLimited` stop, report still produced | `test_budget_reached_clean_stop` |
 | round cap → clean `BackOffPaused` stop | `test_round_cap_clean_stop` |
 | illegal citation / invented URL blocked, report passes `check_report` | `test_illegal_citation_blocked`, `test_validator_unit` |
+| kept notes ordered by Jev relevance score, citation numbers follow | `test_notes_ordered_by_jev_score` |
 
 ## Limitations and next steps
 
@@ -317,14 +350,15 @@ Offline, no network, no keys (`MockSearchProvider`, `MockExtractor`, `MockLLM`, 
 * judge_only was budget-limited at 100 fetches in 5/21 runs (2/21 after the latency work, thanks to the page cache); a budget sweep would separate "quality of the filter" from "budget".
 * Jev thresholds (0.7 answered, 0.5 coverage, 1.0 relevance) were set once from smoke runs and not tuned.
 * The faster synthesizer (Gemini 2.5 Flash Lite) cut the synthesis step from ~26 s to ~5 s per run but made two arithmetic/date slips on FRAMES that DeepSeek got right; accuracy is unchanged overall at n = 15, but this is worth a larger A/B.
-* Next: query-level cache across questions, reranker instead of cosine for stage A, pass the verifier's *evidence* (not only gaps) to the rewriter, ask the verifier per claim.
+* Next: query-level cache across questions, pass the verifier's *evidence* (not only gaps) to the rewriter, ask the verifier per claim.
+* **Ordering by the judge's own score (implemented, see [Score-ordered notes](#score-ordered-notes)):** the Jev relevance step already returns a 0-2 score per passage; it is now stored on each kept note and the kept notes are sorted by it (descending, discovery order as stable tiebreak) before synthesis, so the synthesizer reads the most important evidence first and citation numbers follow that order. No extra model call and no separate reranker model. A pairwise Jev comparison (which of two passages is more relevant, for every pair) was considered and rejected: it is O(n²) calls and unnecessary, because the synthesizer's context is not truncated, so only the *order* of the evidence matters, and the pointwise score already gives an order.
 
 ## Run it
 
 ```bash
 python3 -m venv .venv && . .venv/bin/activate
 pip install requests httpx trafilatura readability-lxml beautifulsoup4 lxml_html_clean pypdf pydantic fastembed numpy ddgs pytest
-python -m pytest -q                     # 7 offline tests, no network
+python -m pytest -q                     # 8 offline tests, no network
 export OPENROUTER_API_KEY=...           # generator + Jev; TAVILY_API_KEY for Tavily (else PARALLEL_API_KEY, else DuckDuckGo)
 python run.py "your research topic" --kind open --filter cosine+judge --out report.md
 python eval/build_dataset.py            # FRAMES sample + open topics -> eval/data
