@@ -1,0 +1,1077 @@
+{
+ "objective": "I am the narrator character in the final novel written by the recipient of the 1963 Hugo Award for Best Novel. Who am I?",
+ "kind": "factual",
+ "config": {
+  "filter": "cosine+judge",
+  "max_rounds": 3,
+  "max_fetches": 100,
+  "min_notes_per_subq": 2,
+  "stall_threshold": 2,
+  "min_subq": 3,
+  "max_subq": 5,
+  "search_results": 20,
+  "cosine_top_k": 6,
+  "passages_per_page": 3,
+  "chunk_chars": 1000,
+  "page_max_chars": 12000,
+  "judge_batch": 16,
+  "relevance_threshold": 1.0,
+  "max_passages_to_extractor": 8,
+  "answered_threshold": 0.7,
+  "covered_threshold": 0.5,
+  "quality_drop_max": 0.5,
+  "order_by_score": false,
+  "concurrency": 8,
+  "exclude_url_substrings": [
+   "huggingface.co",
+   "frames-benchmark",
+   "google/frames",
+   "kaggle.com"
+  ]
+ },
+ "provider": "parallel",
+ "extractor": "chained",
+ "embedder": "local:BAAI/bge-small-en-v1.5",
+ "status": "complete",
+ "rounds": 2,
+ "answer": "You are Angel Archer, the narrator of Philip K. Dick's final novel, *The Transmigration of Timothy Archer*.",
+ "report": "# Narrator of Philip K. Dick's Final Novel\n\n**Answer:** You are Angel Archer, the narrator of Philip K. Dick's final novel, *The Transmigration of Timothy Archer*.\n\n## Summary\nThe question asks to identify the narrator of the final novel written by the recipient of the 1963 Hugo Award for Best Novel. The 1963 Hugo Award for Best Novel was won by *The Man in the High Castle* by Philip K. Dick [1, 2, 3, 4, 5, 6]. Therefore, the recipient of the award is Philip K. Dick. The evidence indicates that Philip K. Dick's final novel was *The Transmigration of Timothy Archer* [7, 8, 9, 10]. The narrator of *The Transmigration of Timothy Archer* is identified as Angel Archer [8, 9].\n\n## Key findings\n*   The 1963 Hugo Award for Best Novel was awarded to *The Man in the High Castle* by Philip K. Dick [1, 2, 3, 4, 5, 6].\n*   Philip K. Dick is identified as the author of the 1963 Hugo Award-winning novel [1, 2, 3, 4, 5, 6].\n*   Philip K. Dick's final novel is *The Transmigration of Timothy Archer* [7, 8, 9, 10].\n*   Angel Archer is the narrator of *The Transmigration of Timothy Archer* [8, 9].\n*   Angel Archer is described as Jeff's wife and Timothy's daughter-in-law [8].\n\n## Gaps and caveats\nThe evidence clearly identifies Philip K. Dick as the recipient of the 1963 Hugo Award for Best Novel and *The Transmigration of Timothy Archer* as his final novel, with Angel Archer as its narrator. There are no apparent gaps or caveats in the provided evidence regarding this specific question.\n\n## Sources\n[1] 1963 Hugo Awards \u2013 Novel Winner and Nominees \u2013 Awards Archive - https://www.awardsarchive.com/1963-hugo-awards-novel-winner-and-nominees\n[2] sfadb: Hugo Awards 1963 - https://sfadb.com/db/Hugo_Awards_1963\n[3] sfadb: Hugo Awards 1963 - https://www.sfadb.com/Hugo_Awards_1963\n[4] 1963 Hugo Awards | The Hugo Award - https://www.thehugoawards.org/hugo-history/1963-hugo-awards/\n[5] \n            1963 Hugo Award Winners | FictionDB         - https://www.fictiondb.com/awards/1963~hugo-award~116.htm\n[6] Hugo Award | Novel | 1963 | Awards and Honors | LibraryThing - https://www.librarything.com/award/127.0.2156.1963/Hugo-Award\n[7] Philip K. Dick - The Transmigration of Timothy Archer - https://2013philipkdick.philipdick.com/works_novels_transmigration.html\n[8] The Transmigration of Timothy Archer | notes on the best and worst novels and short stories by Philip K. Dick - https://theworlddickmade.com/the-transmigration-of-timothy-archer\n[9] Philip K. Dick: The Transmigration of Timothy Archer - https://detlevfischer.substack.com/p/philip-k-dick-the-transmigration\n[10] A review of Philip K. Dick\u2019s last novel, The Transmigration of Timothy Archer \u2013 Biblioklept - https://biblioklept.org/2016/12/16/a-review-of-philip-k-dicks-last-novel-the-transmigration-of-timothy-archer\n",
+ "sources": {
+  "1": {
+   "url": "https://www.awardsarchive.com/1963-hugo-awards-novel-winner-and-nominees",
+   "title": "1963 Hugo Awards \u2013 Novel Winner and Nominees \u2013 Awards Archive"
+  },
+  "2": {
+   "url": "https://sfadb.com/db/Hugo_Awards_1963",
+   "title": "sfadb: Hugo Awards 1963"
+  },
+  "3": {
+   "url": "https://www.sfadb.com/Hugo_Awards_1963",
+   "title": "sfadb: Hugo Awards 1963"
+  },
+  "4": {
+   "url": "https://www.thehugoawards.org/hugo-history/1963-hugo-awards/",
+   "title": "1963 Hugo Awards | The Hugo Award"
+  },
+  "5": {
+   "url": "https://www.fictiondb.com/awards/1963~hugo-award~116.htm",
+   "title": "\n            1963 Hugo Award Winners | FictionDB        "
+  },
+  "6": {
+   "url": "https://www.librarything.com/award/127.0.2156.1963/Hugo-Award",
+   "title": "Hugo Award | Novel | 1963 | Awards and Honors | LibraryThing"
+  },
+  "7": {
+   "url": "https://www.theguardian.com/books/2013/jun/15/iain-banks-the-final-interview",
+   "title": "Iain Banks: the final interview | Iain Banks | The Guardian"
+  },
+  "8": {
+   "url": "https://www.scotsman.com/arts-and-culture/final-iain-banks-novel-the-quarry-released-1570579",
+   "title": "Final Iain Banks novel The Quarry released"
+  },
+  "9": {
+   "url": "https://www.bbc.co.uk/news/uk-scotland-edinburgh-east-fife-22985374",
+   "title": "Iain Banks' final novel The Quarry published - BBC News"
+  },
+  "10": {
+   "url": "https://thenabokovian.org/sites/default/files/2018-01/NABOKV-L-0018493___body.html",
+   "title": "Penguin announce publication of Vladimir Nabokovs final novel"
+  },
+  "11": {
+   "url": "https://2013philipkdick.philipdick.com/works_novels_transmigration.html",
+   "title": "Philip K. Dick - The Transmigration of Timothy Archer"
+  },
+  "12": {
+   "url": "https://2013philipkdick.philipdick.com/works_novels_radiofree.html",
+   "title": "Philip K. Dick - Radio Free Albemuth"
+  },
+  "13": {
+   "url": "https://philipdick.com/pkd-and-me/about",
+   "title": "About Philip K. Dick | PKD and Me | Philip K. Dick"
+  },
+  "14": {
+   "url": "https://electricliterature.com/philip-k-dicks-unfinished-novel-was-a-faustian-fever-dream/",
+   "title": "Philip K. Dick's Unfinished Novel Was a Faustian Fever Dream"
+  },
+  "15": {
+   "url": "https://www.atlasobscura.com/articles/the-shifting-realities-of-philip-k-dicks-final-unfinished-novel",
+   "title": "The Shifting Realities of Philip K. Dick's Final Unfinished Novel"
+  },
+  "16": {
+   "url": "https://theworlddickmade.com/the-transmigration-of-timothy-archer",
+   "title": "The Transmigration of Timothy Archer | notes on the best and worst novels and short stories by Philip K. Dick"
+  },
+  "17": {
+   "url": "https://detlevfischer.substack.com/p/philip-k-dick-the-transmigration",
+   "title": "Philip K. Dick: The Transmigration of Timothy Archer"
+  },
+  "18": {
+   "url": "https://books.google.com/books/about/The_Transmigration_of_Timothy_Archer.html?id=jLDqDwAAQBAJ",
+   "title": "The Transmigration of Timothy Archer - Philip K. Dick - Google Books"
+  },
+  "19": {
+   "url": "https://biblioklept.org/2016/12/16/a-review-of-philip-k-dicks-last-novel-the-transmigration-of-timothy-archer",
+   "title": "A review of Philip K. Dick\u2019s last novel, The Transmigration of Timothy Archer \u2013 Biblioklept"
+  }
+ },
+ "notes": [
+  {
+   "fact": "The Man in the High Castle won the 1963 Hugo Award for Best Novel.",
+   "url": "https://www.awardsarchive.com/1963-hugo-awards-novel-winner-and-nominees",
+   "title": "1963 Hugo Awards \u2013 Novel Winner and Nominees \u2013 Awards Archive",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 0,
+   "source_quality": 0.71
+  },
+  {
+   "fact": "The Man in the High Castle is by Philip K. Dick.",
+   "url": "https://www.awardsarchive.com/1963-hugo-awards-novel-winner-and-nominees",
+   "title": "1963 Hugo Awards \u2013 Novel Winner and Nominees \u2013 Awards Archive",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 1,
+   "source_quality": 0.71
+  },
+  {
+   "fact": "Winner: The Man in the High Castle , Philip K. Dick (Putnam's).",
+   "url": "https://sfadb.com/db/Hugo_Awards_1963",
+   "title": "sfadb: Hugo Awards 1963",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 2,
+   "source_quality": 1.6
+  },
+  {
+   "fact": "Winner: The Man in the High Castle , Philip K. Dick (Putnam's)",
+   "url": "https://www.sfadb.com/Hugo_Awards_1963",
+   "title": "sfadb: Hugo Awards 1963",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 3,
+   "source_quality": 1.64
+  },
+  {
+   "fact": "The Man in the High Castle by Philip K. Dick won the Best Novel award in 1963.",
+   "url": "https://www.thehugoawards.org/hugo-history/1963-hugo-awards/",
+   "title": "1963 Hugo Awards | The Hugo Award",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 4,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "The 1963 Hugo Awards were presented at Discon I, Washington DC, August 31 \u2013 September 2, 1963.",
+   "url": "https://www.thehugoawards.org/hugo-history/1963-hugo-awards/",
+   "title": "1963 Hugo Awards | The Hugo Award",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 5,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "The toastmaster for the 1963 Hugo Awards was Isaac Asimov.",
+   "url": "https://www.thehugoawards.org/hugo-history/1963-hugo-awards/",
+   "title": "1963 Hugo Awards | The Hugo Award",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 6,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "Other finalists for Best Novel in 1963 included Sword of Aldones by Marion Zimmer Bradley.",
+   "url": "https://www.thehugoawards.org/hugo-history/1963-hugo-awards/",
+   "title": "1963 Hugo Awards | The Hugo Award",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 7,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "Another finalist for Best Novel in 1963 was A Fall of Moondust by Arthur C. Clarke.",
+   "url": "https://www.thehugoawards.org/hugo-history/1963-hugo-awards/",
+   "title": "1963 Hugo Awards | The Hugo Award",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 8,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "Winner: The Man in the High Castle",
+   "url": "https://www.fictiondb.com/awards/1963~hugo-award~116.htm",
+   "title": "\n            1963 Hugo Award Winners | FictionDB        ",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 9,
+   "source_quality": 1.13
+  },
+  {
+   "fact": "Dick, Philip K.",
+   "url": "https://www.fictiondb.com/awards/1963~hugo-award~116.htm",
+   "title": "\n            1963 Hugo Award Winners | FictionDB        ",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 10,
+   "source_quality": 1.13
+  },
+  {
+   "fact": "1963 Hugo Award winner",
+   "url": "https://www.fictiondb.com/awards/1963~hugo-award~116.htm",
+   "title": "\n            1963 Hugo Award Winners | FictionDB        ",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 11,
+   "source_quality": 1.13
+  },
+  {
+   "fact": "The Man in the High Castle is the winner for the Novel category.",
+   "url": "https://www.fictiondb.com/awards/1963~hugo-award~116.htm",
+   "title": "\n            1963 Hugo Award Winners | FictionDB        ",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 12,
+   "source_quality": 1.13
+  },
+  {
+   "fact": "Jan-1962 1963 Hugo Award winner",
+   "url": "https://www.fictiondb.com/awards/1963~hugo-award~116.htm",
+   "title": "\n            1963 Hugo Award Winners | FictionDB        ",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 13,
+   "source_quality": 1.13
+  },
+  {
+   "fact": "The Man in the High Castle by Philip K. Dick is listed as the winner for 1963.",
+   "url": "https://www.librarything.com/award/127.0.2156.1963/Hugo-Award",
+   "title": "Hugo Award | Novel | 1963 | Awards and Honors | LibraryThing",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.37,
+   "seq": 14,
+   "source_quality": 1.18
+  },
+  {
+   "fact": "The Hugo Award for Best Novel in 1963 was given to The Man in the High Castle.",
+   "url": "https://www.librarything.com/award/127.0.2156.1963/Hugo-Award",
+   "title": "Hugo Award | Novel | 1963 | Awards and Honors | LibraryThing",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.37,
+   "seq": 15,
+   "source_quality": 1.18
+  },
+  {
+   "fact": "Philip K. Dick is the author of the 1963 Hugo Award-winning novel.",
+   "url": "https://www.librarything.com/award/127.0.2156.1963/Hugo-Award",
+   "title": "Hugo Award | Novel | 1963 | Awards and Honors | LibraryThing",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.37,
+   "seq": 16,
+   "source_quality": 1.18
+  },
+  {
+   "fact": "The 1963 Hugo Award winner is The Man in the High Castle.",
+   "url": "https://www.librarything.com/award/127.0.2156.1963/Hugo-Award",
+   "title": "Hugo Award | Novel | 1963 | Awards and Honors | LibraryThing",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.37,
+   "seq": 17,
+   "source_quality": 1.18
+  },
+  {
+   "fact": "The page shows The Man in the High Castle as the winner for the 1963 Hugo Award.",
+   "url": "https://www.librarything.com/award/127.0.2156.1963/Hugo-Award",
+   "title": "Hugo Award | Novel | 1963 | Awards and Honors | LibraryThing",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.37,
+   "seq": 18,
+   "source_quality": 1.18
+  },
+  {
+   "fact": "Iain Banks died last Sunday, just before the publication of his final novel The Quarry.",
+   "url": "https://www.theguardian.com/books/2013/jun/15/iain-banks-the-final-interview",
+   "title": "Iain Banks: the final interview | Iain Banks | The Guardian",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.5,
+   "seq": 19,
+   "source_quality": 1.95
+  },
+  {
+   "fact": "The final novel by Iain Banks is The Quarry.",
+   "url": "https://www.scotsman.com/arts-and-culture/final-iain-banks-novel-the-quarry-released-1570579",
+   "title": "Final Iain Banks novel The Quarry released",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.47,
+   "seq": 20,
+   "source_quality": 1.56
+  },
+  {
+   "fact": "Iain Banks died on 9 June, aged 59.",
+   "url": "https://www.scotsman.com/arts-and-culture/final-iain-banks-novel-the-quarry-released-1570579",
+   "title": "Final Iain Banks novel The Quarry released",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.47,
+   "seq": 21,
+   "source_quality": 1.56
+  },
+  {
+   "fact": "The Quarry was released 11 days after the author died.",
+   "url": "https://www.scotsman.com/arts-and-culture/final-iain-banks-novel-the-quarry-released-1570579",
+   "title": "Final Iain Banks novel The Quarry released",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.47,
+   "seq": 22,
+   "source_quality": 1.56
+  },
+  {
+   "fact": "The book details the final days of a man with terminal cancer, as seen through the eyes of his son.",
+   "url": "https://www.scotsman.com/arts-and-culture/final-iain-banks-novel-the-quarry-released-1570579",
+   "title": "Final Iain Banks novel The Quarry released",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.47,
+   "seq": 23,
+   "source_quality": 1.56
+  },
+  {
+   "fact": "The Quarry has been in the top-ten best-sellers lists on Amazon and Waterstones for two weeks.",
+   "url": "https://www.scotsman.com/arts-and-culture/final-iain-banks-novel-the-quarry-released-1570579",
+   "title": "Final Iain Banks novel The Quarry released",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.47,
+   "seq": 24,
+   "source_quality": 1.56
+  },
+  {
+   "fact": "The final novel by Iain Banks has been published, 11 days after his death.",
+   "url": "https://www.bbc.co.uk/news/uk-scotland-edinburgh-east-fife-22985374",
+   "title": "Iain Banks' final novel The Quarry published - BBC News",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.39,
+   "seq": 25,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "His last novel, The Quarry, has already been one of the top 10 best-sellers on Amazon for two weeks as a result of pre-orders.",
+   "url": "https://www.bbc.co.uk/news/uk-scotland-edinburgh-east-fife-22985374",
+   "title": "Iain Banks' final novel The Quarry published - BBC News",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.39,
+   "seq": 26,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "Iain Banks' final novel The Quarry published.",
+   "url": "https://www.bbc.co.uk/news/uk-scotland-edinburgh-east-fife-22985374",
+   "title": "Iain Banks' final novel The Quarry published - BBC News",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.39,
+   "seq": 27,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "He had asked his publishers Little, Brown to bring forward the release date of The Quarry after telling fans about his illness.",
+   "url": "https://www.bbc.co.uk/news/uk-scotland-edinburgh-east-fife-22985374",
+   "title": "Iain Banks' final novel The Quarry published - BBC News",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.39,
+   "seq": 28,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "After his death his publisher said Banks had been able to celebrate The Quarry when he received early copies.",
+   "url": "https://www.bbc.co.uk/news/uk-scotland-edinburgh-east-fife-22985374",
+   "title": "Iain Banks' final novel The Quarry published - BBC News",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.39,
+   "seq": 29,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "The final novel is \"The Original of Laura\".",
+   "url": "https://thenabokovian.org/sites/default/files/2018-01/NABOKV-L-0018493___body.html",
+   "title": "Penguin announce publication of Vladimir Nabokovs final novel",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.32,
+   "seq": 30,
+   "source_quality": 1.06
+  },
+  {
+   "fact": "Vladimir Nabokov died before he could translate his vision onto paper.",
+   "url": "https://thenabokovian.org/sites/default/files/2018-01/NABOKV-L-0018493___body.html",
+   "title": "Penguin announce publication of Vladimir Nabokovs final novel",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.32,
+   "seq": 31,
+   "source_quality": 1.06
+  },
+  {
+   "fact": "The manuscript existed on 138 index cards.",
+   "url": "https://thenabokovian.org/sites/default/files/2018-01/NABOKV-L-0018493___body.html",
+   "title": "Penguin announce publication of Vladimir Nabokovs final novel",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.32,
+   "seq": 32,
+   "source_quality": 1.06
+  },
+  {
+   "fact": "The novel was published after three decades in a Swiss vault.",
+   "url": "https://thenabokovian.org/sites/default/files/2018-01/NABOKV-L-0018493___body.html",
+   "title": "Penguin announce publication of Vladimir Nabokovs final novel",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.32,
+   "seq": 33,
+   "source_quality": 1.06
+  },
+  {
+   "fact": "The publication was announced on Wednesday, August 05, 2009.",
+   "url": "https://thenabokovian.org/sites/default/files/2018-01/NABOKV-L-0018493___body.html",
+   "title": "Penguin announce publication of Vladimir Nabokovs final novel",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.32,
+   "seq": 34,
+   "source_quality": 1.06
+  },
+  {
+   "fact": "The Transmigration of Timothy Archer is the final novel in the trilogy that also includes VALIS and The Divine Invasion.",
+   "url": "https://2013philipkdick.philipdick.com/works_novels_transmigration.html",
+   "title": "Philip K. Dick - The Transmigration of Timothy Archer",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 1.99,
+   "seq": 35,
+   "source_quality": 0.95
+  },
+  {
+   "fact": "The Transmigration of Timothy Archer was originally published in 1982.",
+   "url": "https://2013philipkdick.philipdick.com/works_novels_transmigration.html",
+   "title": "Philip K. Dick - The Transmigration of Timothy Archer",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 1.99,
+   "seq": 36,
+   "source_quality": 0.95
+  },
+  {
+   "fact": "The Transmigration of Timothy Archer is by Philip K. Dick.",
+   "url": "https://2013philipkdick.philipdick.com/works_novels_transmigration.html",
+   "title": "Philip K. Dick - The Transmigration of Timothy Archer",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 1.99,
+   "seq": 37,
+   "source_quality": 0.95
+  },
+  {
+   "fact": "In Radio Free Albemuth, his last novel, Philip K. Dick morphed and recombined themes that had informed his fiction.",
+   "url": "https://2013philipkdick.philipdick.com/works_novels_radiofree.html",
+   "title": "Philip K. Dick - Radio Free Albemuth",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 1.95,
+   "seq": 38,
+   "source_quality": 1.38
+  },
+  {
+   "fact": "Radio Free Albemuth is proof of Dick's stature as our century's greatest prankster-prophet.",
+   "url": "https://2013philipkdick.philipdick.com/works_novels_radiofree.html",
+   "title": "Philip K. Dick - Radio Free Albemuth",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 1.95,
+   "seq": 39,
+   "source_quality": 1.38
+  },
+  {
+   "fact": "Radio Free Albemuth By Philip K. Dick.",
+   "url": "https://2013philipkdick.philipdick.com/works_novels_radiofree.html",
+   "title": "Philip K. Dick - Radio Free Albemuth",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 1.95,
+   "seq": 40,
+   "source_quality": 1.38
+  },
+  {
+   "fact": "Originally published in 1985.",
+   "url": "https://2013philipkdick.philipdick.com/works_novels_radiofree.html",
+   "title": "Philip K. Dick - Radio Free Albemuth",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 1.95,
+   "seq": 41,
+   "source_quality": 1.38
+  },
+  {
+   "fact": "Trade paperback published by Vintage.",
+   "url": "https://2013philipkdick.philipdick.com/works_novels_radiofree.html",
+   "title": "Philip K. Dick - Radio Free Albemuth",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 1.95,
+   "seq": 42,
+   "source_quality": 1.38
+  },
+  {
+   "fact": "The Transmigration Of Timothy Archer (Timescape 1982, written 1981) is one of his last four novels.",
+   "url": "https://philipdick.com/pkd-and-me/about",
+   "title": "About Philip K. Dick | PKD and Me | Philip K. Dick",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 1.83,
+   "seq": 43,
+   "source_quality": 1.18
+  },
+  {
+   "fact": "The last four novels are Radio Free Albemuth, VALIS, The Divine Invasion and The Transmigration Of Timothy Archer.",
+   "url": "https://philipdick.com/pkd-and-me/about",
+   "title": "About Philip K. Dick | PKD and Me | Philip K. Dick",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 1.83,
+   "seq": 44,
+   "source_quality": 1.18
+  },
+  {
+   "fact": "The Transmigration Of Timothy Archer was written in 1981.",
+   "url": "https://philipdick.com/pkd-and-me/about",
+   "title": "About Philip K. Dick | PKD and Me | Philip K. Dick",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 1.83,
+   "seq": 45,
+   "source_quality": 1.18
+  },
+  {
+   "fact": "The Transmigration Of Timothy Archer was published in 1982.",
+   "url": "https://philipdick.com/pkd-and-me/about",
+   "title": "About Philip K. Dick | PKD and Me | Philip K. Dick",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 1.83,
+   "seq": 46,
+   "source_quality": 1.18
+  },
+  {
+   "fact": "The last four novels comprise what is known as 'The VALIS Trilogy' even though there are four books.",
+   "url": "https://philipdick.com/pkd-and-me/about",
+   "title": "About Philip K. Dick | PKD and Me | Philip K. Dick",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 1.83,
+   "seq": 47,
+   "source_quality": 1.18
+  },
+  {
+   "fact": "Philip K. Dick's unfinished novel was titled The Owl in Daylight.",
+   "url": "https://electricliterature.com/philip-k-dicks-unfinished-novel-was-a-faustian-fever-dream/",
+   "title": "Philip K. Dick's Unfinished Novel Was a Faustian Fever Dream",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 1.79,
+   "seq": 48,
+   "source_quality": 1.03
+  },
+  {
+   "fact": "The idea for The Owl in Daylight came to him as he finished his previous novel, The Transmigration of Timothy Archer.",
+   "url": "https://electricliterature.com/philip-k-dicks-unfinished-novel-was-a-faustian-fever-dream/",
+   "title": "Philip K. Dick's Unfinished Novel Was a Faustian Fever Dream",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 1.79,
+   "seq": 49,
+   "source_quality": 1.03
+  },
+  {
+   "fact": "He discussed The Owl in Daylight in an interview on January 10, 1982.",
+   "url": "https://electricliterature.com/philip-k-dicks-unfinished-novel-was-a-faustian-fever-dream/",
+   "title": "Philip K. Dick's Unfinished Novel Was a Faustian Fever Dream",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 1.79,
+   "seq": 50,
+   "source_quality": 1.03
+  },
+  {
+   "fact": "He died a few weeks after the interview without finishing The Owl in Daylight.",
+   "url": "https://electricliterature.com/philip-k-dicks-unfinished-novel-was-a-faustian-fever-dream/",
+   "title": "Philip K. Dick's Unfinished Novel Was a Faustian Fever Dream",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 1.79,
+   "seq": 51,
+   "source_quality": 1.03
+  },
+  {
+   "fact": "The Owl in Daylight was a novel he had been composing in his mind since May of the previous year.",
+   "url": "https://electricliterature.com/philip-k-dicks-unfinished-novel-was-a-faustian-fever-dream/",
+   "title": "Philip K. Dick's Unfinished Novel Was a Faustian Fever Dream",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 1.79,
+   "seq": 52,
+   "source_quality": 1.03
+  },
+  {
+   "fact": "The title of Philip K. Dick's next novel was to be The Owl In Daylight.",
+   "url": "https://www.atlasobscura.com/articles/the-shifting-realities-of-philip-k-dicks-final-unfinished-novel",
+   "title": "The Shifting Realities of Philip K. Dick's Final Unfinished Novel",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 1.6,
+   "seq": 53,
+   "source_quality": 1.05
+  },
+  {
+   "fact": "Philip K. Dick passed away on March 2, 1982.",
+   "url": "https://www.atlasobscura.com/articles/the-shifting-realities-of-philip-k-dicks-final-unfinished-novel",
+   "title": "The Shifting Realities of Philip K. Dick's Final Unfinished Novel",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 1.6,
+   "seq": 54,
+   "source_quality": 1.05
+  },
+  {
+   "fact": "He suffered a stroke on February 18, 1982.",
+   "url": "https://www.atlasobscura.com/articles/the-shifting-realities-of-philip-k-dicks-final-unfinished-novel",
+   "title": "The Shifting Realities of Philip K. Dick's Final Unfinished Novel",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 1.6,
+   "seq": 55,
+   "source_quality": 1.05
+  },
+  {
+   "fact": "The Owl In Daylight was his final unfinished novel.",
+   "url": "https://www.atlasobscura.com/articles/the-shifting-realities-of-philip-k-dicks-final-unfinished-novel",
+   "title": "The Shifting Realities of Philip K. Dick's Final Unfinished Novel",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 1.6,
+   "seq": 56,
+   "source_quality": 1.05
+  },
+  {
+   "fact": "He never wrote the book The Owl In Daylight.",
+   "url": "https://www.atlasobscura.com/articles/the-shifting-realities-of-philip-k-dicks-final-unfinished-novel",
+   "title": "The Shifting Realities of Philip K. Dick's Final Unfinished Novel",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 1.6,
+   "seq": 57,
+   "source_quality": 1.05
+  },
+  {
+   "fact": "The Transmigration of Timothy Archer is the last book Dick wrote.",
+   "url": "https://theworlddickmade.com/the-transmigration-of-timothy-archer",
+   "title": "The Transmigration of Timothy Archer | notes on the best and worst novels and short stories by Philip K. Dick",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.99,
+   "seq": 58,
+   "source_quality": 0.95
+  },
+  {
+   "fact": "Our narrator, a woman named Angel Archer, tells about her father-in-law Bishop Tim Archer.",
+   "url": "https://theworlddickmade.com/the-transmigration-of-timothy-archer",
+   "title": "The Transmigration of Timothy Archer | notes on the best and worst novels and short stories by Philip K. Dick",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.99,
+   "seq": 59,
+   "source_quality": 0.95
+  },
+  {
+   "fact": "Angel Archer is our narrator.",
+   "url": "https://theworlddickmade.com/the-transmigration-of-timothy-archer",
+   "title": "The Transmigration of Timothy Archer | notes on the best and worst novels and short stories by Philip K. Dick",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.99,
+   "seq": 60,
+   "source_quality": 0.95
+  },
+  {
+   "fact": "Angel Archer is Jeff's wife and Timothy's daughter-in-law.",
+   "url": "https://theworlddickmade.com/the-transmigration-of-timothy-archer",
+   "title": "The Transmigration of Timothy Archer | notes on the best and worst novels and short stories by Philip K. Dick",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.99,
+   "seq": 61,
+   "source_quality": 0.95
+  },
+  {
+   "fact": "_The Transmigration of Timothy Archer_ is Dick\u2019s last published novel.",
+   "url": "https://detlevfischer.substack.com/p/philip-k-dick-the-transmigration",
+   "title": "Philip K. Dick: The Transmigration of Timothy Archer",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.97,
+   "seq": 62,
+   "source_quality": 0.96
+  },
+  {
+   "fact": "The first-person narrator is Angel Archer.",
+   "url": "https://detlevfischer.substack.com/p/philip-k-dick-the-transmigration",
+   "title": "Philip K. Dick: The Transmigration of Timothy Archer",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.97,
+   "seq": 63,
+   "source_quality": 0.96
+  },
+  {
+   "fact": "The Transmigration of Timothy Archer is the final novel in the trilogy that also includes VALIS and The Divine Invasion.",
+   "url": "https://2013philipkdick.philipdick.com/works_novels_transmigration.html",
+   "title": "Philip K. Dick - The Transmigration of Timothy Archer",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.16,
+   "seq": 64,
+   "source_quality": 1.13
+  },
+  {
+   "fact": "The Transmigration of Timothy Archer is the final novel by Philip K. Dick.",
+   "url": "https://2013philipkdick.philipdick.com/works_novels_transmigration.html",
+   "title": "Philip K. Dick - The Transmigration of Timothy Archer",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.16,
+   "seq": 65,
+   "source_quality": 1.13
+  },
+  {
+   "fact": "The Transmigration of Timothy Archer was originally published in 1982.",
+   "url": "https://2013philipkdick.philipdick.com/works_novels_transmigration.html",
+   "title": "Philip K. Dick - The Transmigration of Timothy Archer",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.16,
+   "seq": 66,
+   "source_quality": 1.13
+  },
+  {
+   "fact": "The final book in Philip K. Dick's VALIS trilogy is The Transmigration of Timothy Archer.",
+   "url": "https://books.google.com/books/about/The_Transmigration_of_Timothy_Archer.html?id=jLDqDwAAQBAJ",
+   "title": "The Transmigration of Timothy Archer - Philip K. Dick - Google Books",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.09,
+   "seq": 67,
+   "source_quality": 1.17
+  },
+  {
+   "fact": "The Transmigration of Timothy Archer is one of Dick's final works.",
+   "url": "https://books.google.com/books/about/The_Transmigration_of_Timothy_Archer.html?id=jLDqDwAAQBAJ",
+   "title": "The Transmigration of Timothy Archer - Philip K. Dick - Google Books",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.09,
+   "seq": 68,
+   "source_quality": 1.17
+  },
+  {
+   "fact": "The novel follows Bishop Timothy Archer.",
+   "url": "https://books.google.com/books/about/The_Transmigration_of_Timothy_Archer.html?id=jLDqDwAAQBAJ",
+   "title": "The Transmigration of Timothy Archer - Philip K. Dick - Google Books",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.09,
+   "seq": 69,
+   "source_quality": 1.17
+  },
+  {
+   "fact": "The Transmigration of Timothy Archer is Philip K. Dick\u2019s last novel.",
+   "url": "https://biblioklept.org/2016/12/16/a-review-of-philip-k-dicks-last-novel-the-transmigration-of-timothy-archer",
+   "title": "A review of Philip K. Dick\u2019s last novel, The Transmigration of Timothy Archer \u2013 Biblioklept",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.0,
+   "seq": 70,
+   "source_quality": 0.99
+  }
+ ],
+ "drafts": [
+  {
+   "round": 1,
+   "answer": "The narrator character in the final novel written by the recipient of the 1963 Hugo Award for Best Novel is the son of a man with terminal cancer, as detailed in \"The Quarry\" by Iain Banks.",
+   "p_answered": 0.05,
+   "coverage": {
+    "sq1": 0.99,
+    "sq2": 0.3,
+    "sq3": 0.53
+   },
+   "gaps": [
+    [
+     "sq2",
+     "What was the final novel written by this author?  [verifier coverage 0.30]"
+    ],
+    [
+     "sq3",
+     "Who is the narrator character in this final novel?  [only 0 supporting page(s), need 2]"
+    ]
+   ],
+   "gate_failed": [
+    "sq3"
+   ],
+   "verdict": "not_achieved",
+   "notes": 35,
+   "fetches_used": 12,
+   "round_wall_s": 21.32
+  },
+  {
+   "round": 2,
+   "answer": "You are Angel Archer, the narrator of Philip K. Dick's final novel, *The Transmigration of Timothy Archer*.",
+   "p_answered": 0.88,
+   "coverage": {
+    "sq1": 0.99,
+    "sq2": 0.83,
+    "sq3": 0.98
+   },
+   "gaps": [],
+   "gate_failed": [],
+   "verdict": "achieved",
+   "notes": 71,
+   "fetches_used": 16,
+   "round_wall_s": 22.38
+  }
+ ],
+ "goal": {
+  "objective": "I am the narrator character in the final novel written by the recipient of the 1963 Hugo Award for Best Novel. Who am I?",
+  "status": "complete",
+  "phase": "executing",
+  "rounds": 2,
+  "stall_count": 1,
+  "sub_questions": [
+   {
+    "id": "sq1",
+    "root": "sq1",
+    "text": "Who won the Hugo Award for Best Novel in 1963?",
+    "round": 0
+   },
+   {
+    "id": "sq2",
+    "root": "sq2",
+    "text": "What was the final novel written by this author?",
+    "round": 0
+   },
+   {
+    "id": "sq3",
+    "root": "sq3",
+    "text": "Who is the narrator character in this final novel?",
+    "round": 0
+   },
+   {
+    "id": "sq2.r1",
+    "root": "sq2",
+    "text": "What was the final novel written by Philip K. Dick?",
+    "round": 1
+   },
+   {
+    "id": "sq3.r1",
+    "root": "sq3",
+    "text": "Who narrates Philip K. Dick's final novel?",
+    "round": 1
+   }
+  ],
+  "history": [
+   {
+    "event": "goal_created",
+    "round": 0,
+    "objective": "I am the narrator character in the final novel written by the recipient of the 1963 Hugo Award for Best Novel. Who am I?"
+   },
+   {
+    "event": "planned",
+    "round": 0,
+    "sub_questions": [
+     "Who won the Hugo Award for Best Novel in 1963?",
+     "What was the final novel written by this author?",
+     "Who is the narrator character in this final novel?"
+    ]
+   },
+   {
+    "event": "round_started",
+    "round": 1,
+    "open": [
+     "sq1",
+     "sq2",
+     "sq3"
+    ]
+   },
+   {
+    "event": "verdict",
+    "round": 1,
+    "verdict": "not_achieved",
+    "p_answered": 0.05,
+    "gaps": [
+     "sq2",
+     "sq3"
+    ]
+   },
+   {
+    "event": "rewritten",
+    "round": 1,
+    "sub_questions": [
+     "What was the final novel written by Philip K. Dick?",
+     "Who narrates Philip K. Dick's final novel?"
+    ]
+   },
+   {
+    "event": "round_started",
+    "round": 2,
+    "open": [
+     "sq2.r1",
+     "sq3.r1"
+    ]
+   },
+   {
+    "event": "verdict",
+    "round": 2,
+    "verdict": "achieved",
+    "p_answered": 0.88,
+    "gaps": []
+   }
+  ]
+ },
+ "metrics": {
+  "total_wall_s": 46.69,
+  "stage_busy_s": {
+   "plan": 1.59,
+   "search": 7.02,
+   "embed_snippets": 8.57,
+   "embed_chunks": 33.75,
+   "fetch": 52.33,
+   "judge_relevance": 0.67,
+   "extract": 17.17,
+   "synthesize": 3.03,
+   "verify": 0.21,
+   "rewrite": 1.39
+  },
+  "stage_calls": {
+   "plan": 1,
+   "search": 5,
+   "embed_snippets": 5,
+   "embed_chunks": 34,
+   "fetch": 5,
+   "judge_relevance": 5,
+   "extract": 5,
+   "synthesize": 2,
+   "verify": 2,
+   "rewrite": 1
+  },
+  "models": {
+   "deepseek/deepseek-v3.2": {
+    "calls": 24,
+    "prompt_tokens": 19970,
+    "completion_tokens": 2246,
+    "cost_usd": 0.006800612,
+    "latency_s": 58.1907172203064
+   },
+   "jev:typesafe/jev-1.14-20261014": {
+    "calls": 13,
+    "prompt_tokens": 54159,
+    "completion_tokens": 2738,
+    "cost_usd": 0.0022746779999999996,
+    "latency_s": 1.4051620960235596
+   },
+   "google/gemini-2.5-flash-lite": {
+    "calls": 2,
+    "prompt_tokens": 2777,
+    "completion_tokens": 986,
+    "cost_usd": 0.0006721,
+    "latency_s": 3.028306007385254
+   }
+  },
+  "tokens_total": 82876,
+  "cost_usd": 0.009747,
+  "counters": {
+   "searches": 5,
+   "duplicate_urls_skipped": 0,
+   "snippets_embedded": 100,
+   "fetch_method:parallel_extract": 23,
+   "pages_fetch_attempted": 16,
+   "pages_fetched_ok": 14,
+   "disk_cache_hits": 13,
+   "fetch_method:tavily_extract": 2,
+   "chunks_embedded": 245,
+   "judge_calls": 11,
+   "passages_judged": 84,
+   "fetch_method:direct_html:trafilatura": 2,
+   "fetch_fail_reason:parallel_extract_empty": 3,
+   "fetch_method:excerpt": 2,
+   "pages_snippet_fallback": 2,
+   "fetch_fail_reason:http_403": 2,
+   "fetch_fail_reason:jina_timeout": 2,
+   "pages_kept": 20,
+   "pages_dropped_low_quality": 2,
+   "illegal_citations_removed": 0,
+   "illegal_urls_removed": 0,
+   "rewrites": 1,
+   "page_cache_hits": 1,
+   "embedding_cache_hits": 1
+  }
+ },
+ "page_text": {
+  "https://thenabokovian.org/sites/default/files/2018-01/NABOKV-L-0018493___body.html": "[![WebWire - Press Release Distribution Services](http://www.webwire.com/imgs/webwire_logo.gif \"Press Release Distribution Services Provided By WebWire\")](http://www.webwire.com/)  \n \u00a0  \n \u00a0 http://www.webwire.com/ViewPressRel.asp?aId=100675\u00a0  \n \u00a0  \n\n# **Penguin announce publication of Vladimir Nabokovs final novel**\n\n[WEBWIRE](http://www.webwire.com/)  Wednesday, August 05, 2009\n\n<dl><dt>Contact Information</dt>\n<dd>Jenny Fry</dd>\n<dd>PR Contact</dd>\n<dd>Penguin</dd>\n<dd>020 7010 3466</dd>\n<dd><a href=\"mailto:enquiries@pr-sending.co.uk\">enquiries@pr-sending.co.uk</a></dd>\n</dl> \n\nPenguin has announced the publication of \"The Original of Laura\", the final book by novelist Vladimir Nabokov, a novel which has been the source of much anxiety and contention for Nabokovs fans and his family.  \n\u00a0  \nThe Original of Laura which exists on 138 index cards, was complete in Nabokovs mind, though he died before he could translate his vision onto paper. He asked for the manuscript to be destroyed, so his wife Vera, and later his son Dmitri, faced an agonising choice whether to publish the book or not. After three decades in a Swiss vault, \"The Original of Laura\", an extraordinarily beautiful novel, unprecedented in structure and style, will be published for the first time.  \n\u00a0  \nIn Dmitris introduction to his fathers last novel, he recalls that it was only chance that saved an earlier book, \"Lolita\", from the incinerator. He has been guided by the precedent of that other books survival in choosing to see \"The Original of Laura\" published.  \n\u00a0  \nDmitri Nabokov, the son of Vladimir said: \"When the task passed to me, I did a great deal of thinking. I have said and written more than once that, to me, my parents, in a sense, had never died, but lived on, looking over my shoulder in a kind of virtual limbo, available to offer a thought or counsel in order to assist me with a vital decision, were it a crucial mot juste or some more mundane concern. I decided at this juncture, that, in putative retrospect, Nabokov would not have wanted me to allow a new \"Juanita Dark\" - for that was an early working title of \"Lolita\", destined for cremation - to burn like a latter-day Jeanne dArc\"  \nPenguin is celebrating all Vladimir Nabokovs writing in three tranches with beautiful new jackets for the entire backlist.  \n\u00a0  \nAlexis Kirschbaum, Editor for Penguin Classics said: \"Penguin Classics is thrilled that after over 30 years of deliberation, Dmitri Nabokov has at last agreed to let his fathers unfinished final novel, \"The Original of Laura\" be published. To make the most of this historic literary moment, Penguin Classics plans to republish Nabokovs entire backlist, as if for the first time, to introduce the public to novels which they may not have heard of before. \"Lolita\" is only the beginning; from the humour of \"Pnin\", to the satire on tyranny in \"Bend Sinister\" to the transcendent novel of first love in \"Mary\"; there already exists a Nabokov novel to be discovered for the first time\"  \n\u00a0  \nVladimir Nabokov was born in St Petersburg. He wrote his first literary works in Russian, but rose to international prominence as a masterly prose stylist for the novels he composed in English, most famously Lolita. Between 1923 and 1940 he published novels, short stories, plays, poems and translations in the Russian language and established himself as one of the most outstanding Russian migr writers.  \n\u00a0  \nPenguin will publish \"The Original of Laura\", as well as Nabokovs other titles about childhood and young love in November 2009, with the authors experimental novels and nonfiction, including a collection of unpublished poems to follow in spring 2010.  \nNabokovs satirical works and a previously unpublished collection of letters to his wife will be published in autumn 2010.  \n\u00a0  \nAbout Penguin:  \n  \nPenguin was established in 1935 and is one of the worlds leading consumer publishing businesses. Penguin publishing comprises the following imprints: Allen Lane, Fig Tree, Hamish Hamilton, Michael Joseph, Penguin, Penguin Classics, Puffin and Viking.\u00a0Penguin has offices in 15 countries and is part of the international media company Pearson.  \n \u00a0  \n PR Contact:  \nJenny Fry  \nPenguin Group UK  \n80 Strand  \nLondon  \nWC2R 0RL  \n020 7010 3466  \n \u00a0  \n \u00a0  \n \u00a0  \n\n| [Search the archive](http://www.google.com/advanced_search?q=site:listserv.ucsb.edu&HL=en) | [Contact the Editors](mailto:nabokv-l@utk.edu,nabokv-l@holycross.edu) | [Visit \"Nabokov Online Journal\"](http://www.nabokovonline.com) |\n| --- | --- | --- |\n| [Visit Zembla](http://www.libraries.psu.edu/nabokov/zembla.htm) | [View Nabokv-L Policies](http://web.utk.edu/~sblackwe/EDNote.htm) | [Manage subscription options](http://listserv.ucsb.edu/) |\n\nAll private editorial communications, without exception, are read by both co-editors.",
+  "https://www.librarything.com/award/127.0.2156.1963/Hugo-Award": "[Come try out Shelf Read](https://www.librarything.com/shelfread) and [discuss it on Talk!](https://www.librarything.com/topic/387505)\n\nDismiss\n\n[Awards and Honors](https://www.librarything.com/award) Awards\n\n# [Hugo Award](https://www.librarything.com/award/127/Hugo-Award) [Novel](https://www.librarything.com/award/127.0.2156/Hugo-Award-Novel) 1963\n\n## Given by [World Science Fiction Society (WSFS)](https://www.librarything.com/award/organization/97/World-Science-Fiction-Society-WSFS)\n\nOther Names: Retrospective Hugo (German)\n\n5 Works 20,477 Books 515 Reviews _\u00bd_ 3\\.7\n\nThe Hugo Award is given for excellence in the field of science fiction and fantasy. The Hugo Awards are awarded each year at the World Science Fiction Convention (Worldcon). Voting for the awards show more is open to all members of the World Science Fiction Society (WSFS), and to become a member all you have to do is buy a membership in that year\u2019s Worldcon.  \n  \nThe Retro-Hugos began in 1996 and are awarded retrospectively for years in which no Hugos were originally awarded.  \n  \n show less\n\nStages:\n    All , [Winner](https://www.librarything.com/award/127.1/Hugo-Award-Winner) (419) , [Nominee](https://www.librarything.com/award/127.2/Hugo-Award-Nominee) (2,089) , [No Stage](https://www.librarything.com/award/127.x/Hugo-Award) (5)\nCategories:\n    [All](https://www.librarything.com/award/127/Hugo-Award) , [All-Time Series](https://www.librarything.com/award/127.0.20094/Hugo-Award-All-Time-Series) (6) , [Art Book](https://www.librarything.com/award/127.0.2496/Hugo-Award-Art-Book) (6) , [Dramatic Presentation](https://www.librarything.com/award/127.0.2471/Hugo-Award-Dramatic-Presentation) (138) , [Dramatic Presentation - Long Form](https://www.librarything.com/award/127.0.2487/Hugo-Award-Dramatic-Presentation-Long-Form) (120) , [Dramatic Presentation - Short Form](https://www.librarything.com/award/127.0.2946/Hugo-Award-Dramatic-Presentation-Short-Form) (29) , [Game or Interactive Work](https://www.librarything.com/award/127.0.25119/Hugo-Award-Game-or-Interactive-Work) (3) , [Graphic Story](https://www.librarything.com/award/127.0.2488/Hugo-Award-Graphic-Story) (86) , [Graphic Story or Comic](https://www.librarything.com/award/127.0.25118/Hugo-Award-Graphic-Story-or-Comic) (12) , [Lodestar Award](https://www.librarything.com/award/127.0.25121/Hugo-Award-Lodestar-Award) (12) , [Non-Fiction](https://www.librarything.com/award/127.0.10/Hugo-Award-Non-Fiction) (77) , Novel (402) , [Novel withdrawn](https://www.librarything.com/award/127.0.2944/Hugo-Award-Novel-withdrawn) (2) , [Novelette](https://www.librarything.com/award/127.0.2433/Hugo-Award-Novelette) (338) , [Novella](https://www.librarything.com/award/127.0.2431/Hugo-Award-Novella) (321) , [Novella withdrawn](https://www.librarything.com/award/127.0.2943/Hugo-Award-Novella-withdrawn) (1) , [Other Forms](https://www.librarything.com/award/127.0.2482/Hugo-Award-Other-Forms) (5) , [Poem](https://www.librarything.com/award/127.0.25120/Hugo-Award-Poem) (7) , [Related Book](https://www.librarything.com/award/127.0.2480/Hugo-Award-Related-Book) (78) , [Related Work](https://www.librarything.com/award/127.0.2491/Hugo-Award-Related-Work) (74) , [Retrospective -- Novel](https://www.librarything.com/award/127.0.28627/Hugo-Award-Retrospective-Novel) (3) , [Retrospective -- Novella](https://www.librarything.com/award/127.0.28628/Hugo-Award-Retrospective-Novella) (1) , [Short Fiction](https://www.librarything.com/award/127.0.2472/Hugo-Award-Short-Fiction) (31) , [Short Story](https://www.librarything.com/award/127.0.2432/Hugo-Award-Short-Story) (344)\nYears:\n    [All](https://www.librarything.com/award/127.0.2156/Hugo-Award-Novel) , [2026](https://www.librarything.com/award/127.0.2156.2026/Hugo-Award-Novel-2026) (6) , [2025](https://www.librarything.com/award/127.0.2156.2025/Hugo-Award-Novel-2025) (6) , [2024](https://www.librarything.com/award/127.0.2156.2024/Hugo-Award-Novel-2024) (6) , [2023](https://www.librarything.com/award/127.0.2156.2023/Hugo-Award-Novel-2023) (6) , [2022](https://www.librarything.com/award/127.0.2156.2022/Hugo-Award-Novel-2022) (6) , [2021](https://www.librarything.com/award/127.0.2156.2021/Hugo-Award-Novel-2021) (6) , [2020](https://www.librarything.com/award/127.0.2156.2020/Hugo-Award-Novel-2020) (6) , [2019](https://www.librarything.com/award/127.0.2156.2019/Hugo-Award-Novel-2019) (6) , [2018](https://www.librarything.com/award/127.0.2156.2018/Hugo-Award-Novel-2018) (6) , [2017](https://www.librarything.com/award/127.0.2156.2017/Hugo-Award-Novel-2017) (6) , [2016](https://www.librarything.com/award/127.0.2156.2016/Hugo-Award-Novel-2016) (5) , [2015](https://www.librarything.com/award/127.0.2156.2015/Hugo-Award-Novel-2015) (5) , [2014](https://www.librarything.com/award/127.0.2156.2014/Hugo-Award-Novel-2014) (5) , [2013](https://www.librarything.com/award/127.0.2156.2013/Hugo-Award-Novel-2013) (5) , [2012](https://www.librarything.com/award/127.0.2156.2012/Hugo-Award-Novel-2012) (5) , [2011](https://www.librarything.com/award/127.0.2156.2011/Hugo-Award-Novel-2011) (6) , [2010](https://www.librarything.com/award/127.0.2156.2010/Hugo-Award-Novel-2010) (6) , [2009](https://www.librarything.com/award/127.0.2156.2009/Hugo-Award-Novel-2009) (5) , [2008](https://www.librarything.com/award/127.0.2156.2008/Hugo-Award-Novel-2008) (5) , [2007](https://www.librarything.com/award/127.0.2156.2007/Hugo-Award-Novel-2007) (5) , [2006](https://www.librarything.com/award/127.0.2156.2006/Hugo-Award-Novel-2006) (5) , [2005](https://www.librarything.com/award/127.0.2156.2005/Hugo-Award-Novel-2005) (5) , [2004](https://www.librarything.com/award/127.0.2156.2004/Hugo-Award-Novel-2004) (5) , [2003](https://www.librarything.com/award/127.0.2156.2003/Hugo-Award-Novel-2003) (5) , [2002](https://www.librarything.com/award/127.0.2156.2002/Hugo-Award-Novel-2002) (6) , [2001](https://www.librarything.com/award/127.0.2156.2001/Hugo-Award-Novel-2001) (5) , [2000](https://www.librarything.com/award/127.0.2156.2000/Hugo-Award-Novel-2000) (5) , [1999](https://www.librarything.com/award/127.0.2156.1999/Hugo-Award-Novel-1999) (5) , [1998](https://www.librarything.com/award/127.0.2156.1998/Hugo-Award-Novel-1998) (5) , [1997](https://www.librarything.com/award/127.0.2156.1997/Hugo-Award-Novel-1997) (5) , [1996](https://www.librarything.com/award/127.0.2156.1996/Hugo-Award-Novel-1996) (5) , [1995](https://www.librarything.com/award/127.0.2156.1995/Hugo-Award-Novel-1995) (5) , [1994](https://www.librarything.com/award/127.0.2156.1994/Hugo-Award-Novel-1994) (5) , [1993](https://www.librarything.com/award/127.0.2156.1993/Hugo-Award-Novel-1993) (5) , [1992](https://www.librarything.com/award/127.0.2156.1992/Hugo-Award-Novel-1992) (6) , [1991](https://www.librarything.com/award/127.0.2156.1991/Hugo-Award-Novel-1991) (5) , [1990](https://www.librarything.com/award/127.0.2156.1990/Hugo-Award-Novel-1990) (5) , [1989](https://www.librarything.com/award/127.0.2156.1989/Hugo-Award-Novel-1989) (6) , [1988](https://www.librarything.com/award/127.0.2156.1988/Hugo-Award-Novel-1988) (5) , [1987](https://www.librarything.com/award/127.0.2156.1987/Hugo-Award-Novel-1987) (5) , [1986](https://www.librarything.com/award/127.0.2156.1986/Hugo-Award-Novel-1986) (4) , [1985](https://www.librarything.com/award/127.0.2156.1985/Hugo-Award-Novel-1985) (5) , [1984](https://www.librarything.com/award/127.0.2156.1984/Hugo-Award-Novel-1984) (5) , [1983](https://www.librarything.com/award/127.0.2156.1983/Hugo-Award-Novel-1983) (6) , [1982](https://www.librarything.com/award/127.0.2156.1982/Hugo-Award-Novel-1982) (5) , [1981](https://www.librarything.com/award/127.0.2156.1981/Hugo-Award-Novel-1981) (5) , [1980](https://www.librarything.com/award/127.0.2156.1980/Hugo-Award-Novel-1980) (5) , [1979](https://www.librarything.com/award/127.0.2156.1979/Hugo-Award-Novel-1979) (4) , [1978](https://www.librarything.com/award/127.0.2156.1978/Hugo-Award-Novel-1978) (5) , [1977](https://www.librarything.com/award/127.0.2156.1977/Hugo-Award-Novel-1977) (5) , [1976](https://www.librarything.com/award/127.0.2156.1976/Hugo-Award-Novel-1976) (5) , [1975](https://www.librarything.com/award/127.0.2156.1975/Hugo-Award-Novel-1975) (5) , [1974](https://www.librarything.com/award/127.0.2156.1974/Hugo-Award-Novel-1974) (5) , [1973](https://www.librarything.com/award/127.0.2156.1973/Hugo-Award-Novel-1973) (6) , [1972](https://www.librarything.com/award/127.0.2156.1972/Hugo-Award-Novel-1972) (5) , [1971](https://www.librarything.com/award/127.0.2156.1971/Hugo-Award-Novel-1971) (5) , [1970](https://www.librarything.com/award/127.0.2156.1970/Hugo-Award-Novel-1970) (5) , [1969](https://www.librarything.com/award/127.0.2156.1969/Hugo-Award-Novel-1969) (5) , [1968](https://www.librarything.com/award/127.0.2156.1968/Hugo-Award-Novel-1968) (5) , [1967](https://www.librarything.com/award/127.0.2156.1967/Hugo-Award-Novel-1967) (6) , [1966](https://www.librarything.com/award/127.0.2156.1966/Hugo-Award-Novel-1966) (5) , [1965](https://www.librarything.com/award/127.0.2156.1965/Hugo-Award-Novel-1965) (4) , [1964](https://www.librarything.com/award/127.0.2156.1964/Hugo-Award-Novel-1964) (5) , 1963 (5) , [1962](https://www.librarything.com/award/127.0.2156.1962/Hugo-Award-Novel-1962) (5) , [1961](https://www.librarything.com/award/127.0.2156.1961/Hugo-Award-Novel-1961) (5) , [1960](https://www.librarything.com/award/127.0.2156.1960/Hugo-Award-Novel-1960) (5) , [1959](https://www.librarything.com/award/127.0.2156.1959/Hugo-Award-Novel-1959) (5) , [1958](https://www.librarything.com/award/127.0.2156.1958/Hugo-Award-Novel-1958) (1) , [1956](https://www.librarything.com/award/127.0.2156.1956/Hugo-Award-Novel-1956) (5) , [1955](https://www.librarything.com/award/127.0.2156.1955/Hugo-Award-Novel-1955) (1) , [1954](https://www.librarything.com/award/127.0.2156.1954/Hugo-Award-Novel-1954) (4) , [1953](https://www.librarything.com/award/127.0.2156.1953/Hugo-Award-Novel-1953) (1) , [1951](https://www.librarything.com/award/127.0.2156.1951/Hugo-Award-Novel-1951) (5) , [1946](https://www.librarything.com/award/127.0.2156.1946/Hugo-Award-Novel-1946) (5) , [1945](https://www.librarything.com/award/127.0.2156.1945/Hugo-Award-Novel-1945) (6) , [1944](https://www.librarything.com/award/127.0.2156.1944/Hugo-Award-Novel-1944) (6) , [1943](https://www.librarything.com/award/127.0.2156.1943/Hugo-Award-Novel-1943) (6) , [1941](https://www.librarything.com/award/127.0.2156.1941/Hugo-Award-Novel-1941) (2) , [1939](https://www.librarything.com/award/127.0.2156.1939/Hugo-Award-Novel-1939) (5)\nAnnounced:\n    August 30: [Winner 2026](https://www.librarything.com/award/127.1.0.2026/Hugo-Award-Winner-2026) Recent\n\n[The Man in the High Castle](https://www.librarything.com/work/16570/t/The-Man-in-the-High-Castle)\n\n1963\n\n[The Sword of Aldones](https://www.librarything.com/work/2623316/t/The-Sword-of-Aldones)\n\n1963\n\n[A Fall of Moondust](https://www.librarything.com/work/20496/t/A-Fall-of-Moondust)\n\n1963\n\n[Little Fuzzy](https://www.librarything.com/work/158321/t/Little-Fuzzy)\n\n1963\n\n[Sylva](https://www.librarything.com/work/974138/t/Sylva)\n\n1963\n\n* [The Man in the High Castle](https://www.librarything.com/work/16570/t/The-Man-in-the-High-Castle) by [Philip K. Dick](https://www.librarything.com/a/57/Philip-K-Dick)\n* [The Sword of Aldones](https://www.librarything.com/work/2623316/t/The-Sword-of-Aldones) by [Marion Zimmer Bradley](https://www.librarything.com/a/71/Marion-Zimmer-Bradley)\n* [A Fall of Moondust](https://www.librarything.com/work/20496/t/A-Fall-of-Moondust) by [Arthur C. Clarke](https://www.librarything.com/a/78/Arthur-C-Clarke)\n* [Little Fuzzy](https://www.librarything.com/work/158321/t/Little-Fuzzy) by [H. Beam Piper](https://www.librarything.com/a/1402/H-Beam-Piper)\n* [Sylva](https://www.librarything.com/work/974138/t/Sylva) by [Vercors](https://www.librarything.com/a/19607/Vercors)\n\n5 items\n\nshow more show less\n\nStages List\n\n## Winner 1\n\n|Work |Year |\n| --- | --- |\n|[The Man ",
+  "https://www.awardsarchive.com/1963-hugo-awards-novel-winner-and-nominees": "## 1963 Hugo Awards \u2013 Novel Winner\n\n![The Man in the High Castle](https://www.awardsarchive.com/wp-content/uploads/2020/03/1580981952-3776-image-3.jpg)\n\n## The Man in the High Castle\n\n### *Philip K. Dick*\n\n\u201cThe single most resonant and carefully imagined book of Dick\u2019s career.\u201d \u2014New York Times It\u2019s America in 1962. Slavery is legal once again. The few Jews who still survive hide under assumed names. In San Francisco, the I Ching is as common as the Yellow Pa\u2026\n\n## 1963 Hugo Awards \u2013 Novel Shortlist\n\n![A Fall of Moondust](https://www.awardsarchive.com/wp-content/uploads/2020/03/1580864170-96-image-3.jpg)\n\n##### A Fall of Moondust\n\n###### *Arthur C. Clarke*\n\n![Little Fuzzy](https://www.awardsarchive.com/wp-content/uploads/2020/03/1581031823-6463-image-3.jpg)\n\n##### Little Fuzzy\n\n###### *H. Beam Piper*\n\n![Sylva](https://www.awardsarchive.com/wp-content/uploads/2020/03/1580955268-1610-image-3.jpg)\n\n##### Sylva\n\n###### *Vercors*\n\n![The Sword of Aldones](https://www.awardsarchive.com/wp-content/uploads/2020/03/1580955353-1617-image-3.jpg)",
+  "https://sfadb.com/db/Hugo_Awards_1963": "[](https://sfadb.com/)\n\nHugo Awards 1963\n\n  \nscience fiction awards database  \n  \n  \n[](http://www.amazon.com/gp/search?keywords=Dick+The+Man+in+the+High+Castle&index=books&linkCode=qs&tag=sciefictaward-20)  \n  \n[](http://www.amazon.com/gp/search?keywords=Clarke+A+Fall+of+Moondust&index=books&linkCode=qs&tag=sciefictaward-20)  \n  \n[](http://www.amazon.com/gp/search?keywords=Piper+Little+Fuzzy&index=books&linkCode=qs&tag=sciefictaward-20)  \n  \n[](http://www.amazon.com/gp/search?keywords=Bradley+The+Sword+of+Aldones&index=books&linkCode=qs&tag=sciefictaward-20)  \n  \n[](http://www.amazon.com/gp/search?keywords=Vercors+Sylva&index=books&linkCode=qs&tag=sciefictaward-20)\n\n|\u2014 |<\u2014 1963 thread \u2014> |[Big Heart](https://sfadb.com/db/Big_Heart_Award_1963) |\n| --- | --- | --- |\n\n|* * * |\n| --- |\n\n|[1964](https://sfadb.com/db/Hugo_Awards_1964) |<\u2014 **Hugo Awards** \u2014> |[1962](https://sfadb.com/db/Hugo_Awards_1962) |\n| --- | --- | --- |\n\n* [Overview](https://sfadb.com/db/Hugo_Awards)\n* [Winners by Year](https://sfadb.com/db/Hugo_Awards_Winners_By_Year)\n* [Winners By Name](https://sfadb.com/db/Hugo_Awards_Winners_By_Name)\n* [Winners by Category](https://sfadb.com/db/Hugo_Awards_Winners_By_Category)\n* [All Nominees](https://sfadb.com/db/Hugo_Awards_All_Nominees)\n* [Tallies](https://sfadb.com/db/Hugo_Awards_Tallies)\n\n**Where and When** : Discon I, Washington DC : August 31, 1963\n\\- September 2, 1963  \n**Eligibility Year** : 1962  \n**Associated Awards** : [Worldcon Special Convention Award](http://www.sfadb.com/Worldcon_Special_Convention_Award_1963) (also listed below)\n\nNovel\n\n* Winner: **The Man in the High Castle** , [Philip K. Dick](https://sfadb.com/db/Philip_K_Dick) (Putnam's)\n* **A Fall of Moondust** , [Arthur C. Clarke](https://sfadb.com/db/Arthur_C_Clarke) (Harcourt, Brace & World)\n* **Little Fuzzy** , [H. Beam Piper](https://sfadb.com/db/H_Beam_Piper) (Avon)\n* **The Sword of Aldones** , [Marion Zimmer Bradley](https://sfadb.com/db/Marion_Zimmer_Bradley) (Ace)\n* **Sylva** , [Vercors](https://sfadb.com/db/Vercors) (Putnam's)\n\nShort Fiction\n\n* Winner: \u201cThe Dragon Masters\u201d, [Jack Vance](https://sfadb.com/db/Jack_Vance) ( _Galaxy_ Aug 1962)\n* \u201cMyrrha\u201d, [Gary Jennings](https://sfadb.com/db/Gary_Jennings) ( _F&SF_ Sep 1962)\n* \u201cThe Unholy Grail\u201d, [Fritz Leiber](https://sfadb.com/db/Fritz_Leiber) ( _Fantastic_ Oct 1962)\n* \u201cWhen You Care, When You Love\u201d, [Theodore Sturgeon](https://sfadb.com/db/Theodore_Sturgeon) ( _F&SF_ Sep 1962)\n* \u201cWhere Is the Bird of Fire?\u201d, [Thomas Burnett Swann](https://sfadb.com/db/Thomas_Burnett_Swann) ( _Science Fantasy_ Apr 1962)\n\nDramatic Presentation\n\n* Winner: no award\n* _**Burn, Witch, Burn**_\n* _**The Day the Earth Caught Fire**_\n* _**Last Year at Marienbad**_\n* _The Twilight Zone_ (TV series)\n\nProfessional Magazine\n\n* Winner: _F&SF_ , [Robert P. Mills](https://sfadb.com/db/Robert_P_Mills) & [Avram Davidson](https://sfadb.com/db/Avram_Davidson) , eds.\n* _Analog_ , [John W. Campbell, Jr.](https://sfadb.com/db/John_W_Campbell_Jr) , ed.\n* _Fantastic_ , [Cele Goldsmith](https://sfadb.com/db/Cele_Goldsmith) , ed.\n* _Galaxy_ , [Frederik Pohl](https://sfadb.com/db/Frederik_Pohl) , ed.\n* _Science Fantasy_ , [John Carnell](https://sfadb.com/db/John_\\(Ted\\)_Carnell) , ed.\n\nProfessional Artist\n\n* Winner: [Roy Krenkel](https://sfadb.com/db/Roy_G_Krenkel)\n* [Ed Emshwiller](https://sfadb.com/db/Ed_Emshwiller)\n* [Virgil Finlay](https://sfadb.com/db/Virgil_Finlay)\n* [Jack Gaughan](https://sfadb.com/db/Jack_Gaughan)\n* [John Schoenherr](https://sfadb.com/db/John_Schoenherr)\n\nAmateur Magazine\n\n* Winner: _Xero_ , [Pat Lupoff](https://sfadb.com/db/Pat_Lupoff) & [Richard A. Lupoff](https://sfadb.com/db/Richard_A_Lupoff) , eds.\n* _Mirage_ , [Jack L. Chalker](https://sfadb.com/db/Jack_L_Chalker) , ed.\n* _Shangri L'Affaires_ , [Fred Patten](https://sfadb.com/db/Fred_Patten) , [Albert Lewis](https://sfadb.com/db/Albert_Lewis) , [Bjo Trimble](https://sfadb.com/db/Bjo_Trimble) & [John Trimble](https://sfadb.com/db/John_Trimble) , eds.\n* _Warhoon_ , [Richard Bergeron](https://sfadb.com/db/Richard_Bergeron) , ed.\n* _Yandro_ , [Robert Coulson](https://sfadb.com/db/Robert_Coulson) & [Juanita Coulson](https://sfadb.com/db/Juanita_Coulson) , eds.\n\n\u2014 **_Associated Awards_** \u2014\n\n  \n  \n[Worldcon Special Convention Award](http://www.sfadb.com/Worldcon_Special_Convention_Award_1963) \u2014\n\n  \n  \nSpecial Award\n\n* Winner: [P. Schuyler Miller](https://sfadb.com/db/P_Schuyler_Miller) , for book reviews in _Analog_\n* Winner: [Isaac Asimov](https://sfadb.com/db/Isaac_Asimov) , for science articles in _F&SF_\n\nRemarks:  \nThe 1963 convention was the first to restrict nomination to members of the current convention, or the prior year's convention, with final voting open only to members of the current convention.\n\n  \n\nThis page last updated Friday 15 May 2015 at 10:03 PT",
+  "https://www.sfadb.com/Hugo_Awards_1963": "Names\n\n|[A-Am](http://www.sfadb.com/Names_Aa-Am) |[An-Ar](http://www.sfadb.com/Names_An-Ar) |[As-Az](http://www.sfadb.com/Names_As-Az) |[Ba](http://www.sfadb.com/Names_Ba) |[Be](http://www.sfadb.com/Names_Be) |[Bi-Bo](http://www.sfadb.com/Names_Bi-Bo) |[Br](http://www.sfadb.com/Names_Br) |[Bu-By](http://www.sfadb.com/Names_Bu-By) |[Ca-Ce](http://www.sfadb.com/Names_Ca-Ce) |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|[Ch-Cl](http://www.sfadb.com/Names_Ch-Cl) |[Co](http://www.sfadb.com/Names_Co) |[Cr-Cz](http://www.sfadb.com/Names_Cr-Cz) |[Da](http://www.sfadb.com/Names_Da) |[De](http://www.sfadb.com/Names_De) |[Di-Do](http://www.sfadb.com/Names_Di-Do) |[Dr-Dz](http://www.sfadb.com/Names_Dr-Dz) |[E](http://www.sfadb.com/Names_E) |[Fa-Fl](http://www.sfadb.com/Names_Fa-Fl) |\n|[Fo-Fu](http://www.sfadb.com/Names_Fo-Fu) |[Ga-Gi](http://www.sfadb.com/Names_Ga-Gi) |[Gl-Go](http://www.sfadb.com/Names_Gl-Go) |[Gr-Gw](http://www.sfadb.com/Names_Gr-Gw) |[H-Han](http://www.sfadb.com/Names_Ha-Han) |[Har-Haz](http://www.sfadb.com/Names_Har-Haz) |[He-Hl](http://www.sfadb.com/Names_He-Hl) |[Ho-Hr](http://www.sfadb.com/Names_Ho-Hr) |[Hu-Hy](http://www.sfadb.com/Names_Hu-Hy) |\n|[I](http://www.sfadb.com/Names_I) |[Ja-Ji](http://www.sfadb.com/Names_Ja-Ji) |[Jo-Ju](http://www.sfadb.com/Names_Jo-Ju) |[Ka-Ke](http://www.sfadb.com/Names_Ka-Ke) |[Kh-Km](http://www.sfadb.com/Names_Kh-Km) |[Kn-Ky](http://www.sfadb.com/Names_Kn-Ky) |[La](http://www.sfadb.com/Names_La) |[Le-Ll](http://www.sfadb.com/Names_Le-Ll) |[Lo-Ly](http://www.sfadb.com/Names_Lo-Ly) |\n|[M-Map](http://www.sfadb.com/Names_M-Map) |[Mar-May](http://www.sfadb.com/Names_Mar-May) |[Mc](http://www.sfadb.com/Names_Mc) |[Me-Mi](http://www.sfadb.com/Names_Me-Mi) |[Mo](http://www.sfadb.com/Names_Mo) |[Mu-My](http://www.sfadb.com/Names_Mu-My) |[N](http://www.sfadb.com/Names_N) |[O](http://www.sfadb.com/Names_O) |[Pa](http://www.sfadb.com/Names_Pa) |\n|[Pe-Pf](http://www.sfadb.com/Names_Pe-Pf) |[Ph-Py](http://www.sfadb.com/Names_Ph-Py) |[Q-Ri](http://www.sfadb.com/Names_Q-Ri) |[Ro](http://www.sfadb.com/Names_Ro) |[Ru-Rz](http://www.sfadb.com/Names_Ru-Rz) |[Sa](http://www.sfadb.com/Names_Sa) |[Sc-Sf](http://www.sfadb.com/Names_Sc-Sf) |[Sh-Sl](http://www.sfadb.com/Names_Sh-Sl) |[Sm-Sq](http://www.sfadb.com/Names_Sm-Sq) |\n|[St](http://www.sfadb.com/Names_St) |[Su-Sz](http://www.sfadb.com/Names_Su-Sz) |[Ta-Te](http://www.sfadb.com/Names_Ta-Te) |[Th-To](http://www.sfadb.com/Names_Th-To) |[Tr-Ty](http://www.sfadb.com/Names_Tr-Ty) |[U-V](http://www.sfadb.com/Names_U-V) |[Wa](http://www.sfadb.com/Names_Wa) |[We](http://www.sfadb.com/Names_We) |[Wh-Wl](http://www.sfadb.com/Names_Wh-Wl) |\n|[Wo-Wy](http://www.sfadb.com/Names_Wo-Wy) |[X-Z](http://www.sfadb.com/Names_X-Z) |\n\nAwards\n\n[Complete Awards Directory](http://www.sfadb.com/Awards_Directory)\n\n|[\u2014 SF Hall of Fame \u2014](http://www.sfadb.com/Science_Fiction_Hall_of_Fame) |[\u2014 SFWA Grand Master \u2014](http://www.sfadb.com/SFWA_Grand_Master_Award) |\n| --- | --- |\n\n|[\u2014 Hugo \u2014](http://www.sfadb.com/Hugo_Awards) |[\u2014 Nebula \u2014](http://www.sfadb.com/Nebula_Awards) |[\u2014 World Fantasy \u2014](http://www.sfadb.com/World_Fantasy_Awards) |\n| --- | --- | --- |\n\n|[Andre Norton](http://www.sfadb.com/Andre_Norton_Award) |[Arthur C. Clarke](http://www.sfadb.com/Arthur_C_Clarke_Award) |[Bram Stoker](http://www.sfadb.com/Bram_Stoker_Awards) |[British Fantasy](http://www.sfadb.com/British_Fantasy_Awards) |[British SF](http://www.sfadb.com/British_SF_Association_Awards) |[Dragon](http://www.sfadb.com/Dragon_Awards) |[Ignyte](http://www.sfadb.com/Ignyte_Award) |\n| --- | --- | --- | --- | --- | --- | --- |\n|[Le Guin](http://www.sfadb.com/Le_Guin_Prize) |[Lodestar](http://www.sfadb.com/Lodestar_Award) |[Otherwise](http://www.sfadb.com/Otherwise_Award) |[Philip K. Dick](http://www.sfadb.com/Philip_K_Dick_Award) |[Ray Bradbury](http://www.sfadb.com/Ray_Bradbury_Award) |[Shirley Jackson](http://www.sfadb.com/Shirley_Jackson_Awards) |[Theodore **Sturgeon**](http://www.sfadb.com/Theodore_Sturgeon_Memorial_Award) |\n\n|[\u2014 Locus Poll and Awards \u2014](http://www.sfadb.com/Locus_Awards) |\n| --- |\n\n| |[Aurealis](http://www.sfadb.com/Aurealis_Awards) |[Aurora](http://www.sfadb.com/Aurora_Awards) |[Ditmar](http://www.sfadb.com/Ditmar_Awards) |[Endeavour](http://www.sfadb.com/Endeavour_Award) | |\n| --- | --- | --- | --- | --- | --- |\n| |[Mythopoeic](http://www.sfadb.com/Mythopoeic_Awards) |[Prometheus](http://www.sfadb.com/Prometheus_Awards) |[Sidewise](http://www.sfadb.com/Sidewise_Awards) |[Sunburst](http://www.sfadb.com/Sunburst_Award) | |\n\nCitations\n\n[Citations Directory](http://www.sfadb.com/Citations_Directory)\n\nAnthologies\n\n[Anthologies Directory](http://www.sfadb.com/Anthologies_Directory)\n\nRankings and Timeline\n\n[Intro & Scoring Methodology](http://www.sfadb.com/ShfScoringMethodology) [Short Stories](http://www.sfadb.com/TopShortStories) [Novelettes](http://www.sfadb.com/TopNovelettes) [Novellas](http://www.sfadb.com/TopNovellas) [Timeline](http://www.sfadb.com/Timeline)\n\nMore\n\n[Introduction](http://www.sfadb.com/Introduction) [FAQS & Stats](http://www.sfadb.com/FAQs_and_Stats_Directory) [Awards Results by Publisher](http://www.sfadb.com/PublishersIndex) [Awards Results by Periodical](http://www.sfadb.com/PeriodicalsIndex)\n\n[](https://www.sfadb.com/)\n\nHugo Awards 1963\n\n  \nscience fiction awards database  \n  \n  \n[](http://www.amazon.com/gp/search?keywords=Dick+The+Man+in+the+High+Castle&index=books&linkCode=qs&tag=sciefictaward-20)  \n  \n[](http://www.amazon.com/gp/search?keywords=Clarke+A+Fall+of+Moondust&index=books&linkCode=qs&tag=sciefictaward-20)  \n  \n[](http://www.amazon.com/gp/search?keywords=Piper+Little+Fuzzy&index=books&linkCode=qs&tag=sciefictaward-20)  \n  \n[](http://www.amazon.com/gp/search?keywords=Bradley+The+Sword+of+Aldones&index=books&linkCode=qs&tag=sciefictaward-20)  \n  \n[](http://www.amazon.com/gp/search?keywords=Vercors+Sylva&index=books&linkCode=qs&tag=sciefictaward-20)\n\n|\u2014 |<\u2014 1963 thread \u2014> |[Big Heart](https://www.sfadb.com/Big_Heart_Award_1963) |\n| --- | --- | --- |\n\n|* * * |\n| --- |\n\n|[1964](https://www.sfadb.com/Hugo_Awards_1964) |<\u2014 **Hugo Awards** \u2014> |[1962](https://www.sfadb.com/Hugo_Awards_1962) |\n| --- | --- | --- |\n\n* [Overview](https://www.sfadb.com/Hugo_Awards)\n* [Winners by Year](https://www.sfadb.com/Hugo_Awards_Winners_By_Year)\n* [Winners By Name](https://www.sfadb.com/Hugo_Awards_Winners_By_Name)\n* [Winners by Category](https://www.sfadb.com/Hugo_Awards_Winners_By_Category)\n* [All Nominees](https://www.sfadb.com/Hugo_Awards_All_Nominees)\n* [Tallies](https://www.sfadb.com/Hugo_Awards_Tallies)\n\n2030 2029 2028 2027 [2026](https://www.sfadb.com/Hugo_Awards_2026) [2025](https://www.sfadb.com/Hugo_Awards_2025) [2024](https://www.sfadb.com/Hugo_Awards_2024) [2023](https://www.sfadb.com/Hugo_Awards_2023) [2022](https://www.sfadb.com/Hugo_Awards_2022) [2021](https://www.sfadb.com/Hugo_Awards_2021)  \n[2020](https://www.sfadb.com/Hugo_Awards_2020) [2019](https://www.sfadb.com/Hugo_Awards_2019) [2018](https://www.sfadb.com/Hugo_Awards_2018) [2017](https://www.sfadb.com/Hugo_Awards_2017) [2016](https://www.sfadb.com/Hugo_Awards_2016) [2015](https://www.sfadb.com/Hugo_Awards_2015) [2014](https://www.sfadb.com/Hugo_Awards_2014) [2013](https://www.sfadb.com/Hugo_Awards_2013) [2012](https://www.sfadb.com/Hugo_Awards_2012) [2011](https://www.sfadb.com/Hugo_Awards_2011)  \n[2010](https://www.sfadb.com/Hugo_Awards_2010) [2009](https://www.sfadb.com/Hugo_Awards_2009) [2008](https://www.sfadb.com/Hugo_Awards_2008) [2007](https://www.sfadb.com/Hugo_Awards_2007) [2006](https://www.sfadb.com/Hugo_Awards_2006) [2005](https://www.sfadb.com/Hugo_Awards_2005) [2004](https://www.sfadb.com/Hugo_Awards_2004) [2003](https://www.sfadb.com/Hugo_Awards_2003) [2002](https://www.sfadb.com/Hugo_Awards_2002) [2001](https://www.sfadb.com/Hugo_Awards_2001)  \n[2000](https://www.sfadb.com/Hugo_Awards_2000) [1999](https://www.sfadb.com/Hugo_Awards_1999) [1998](https://www.sfadb.com/Hugo_Awards_1998) [1997](https://www.sfadb.com/Hugo_Awards_1997) [1996](https://www.sfadb.com/Hugo_Awards_1996) [1995](https://www.sfadb.com/Hugo_Awards_1995) [1994](https://www.sfadb.com/Hugo_Awards_1994) [1993](https://www.sfadb.com/Hugo_Awards_1993) [1992](https://www.sfadb.com/Hugo_Awards_1992) [1991](https://www.sfadb.com/Hugo_Awards_1991)  \n[1990](https://www.sfadb.com/Hugo_Awards_1990) [1989](https://www.sfadb.com/Hugo_Awards_1989) [1988](https://www.sfadb.com/Hugo_Awards_1988) [1987](https://www.sfadb.com/Hugo_Awards_1987) [1986](https://www.sfadb.com/Hugo_Awards_1986) [1985](https://www.sfadb.com/Hugo_Awards_1985) [1984](https://www.sfadb.com/Hugo_Awards_1984) [1983](https://www.sfadb.com/Hugo_Awards_1983) [1982](https://www.sfadb.com/Hugo_Awards_1982) [1981](https://www.sfadb.com/Hugo_Awards_1981)  \n[1980](https://www.sfadb.com/Hugo_Awards_1980) [1979](https://www.sfadb.com/Hugo_Awards_1979) [1978](https://www.sfadb.com/Hugo_Awards_1978) [1977](https://www.sfadb.com/Hugo_Awards_1977) [1976](https://www.sfadb.com/Hugo_Awards_1976) [1975](https://www.sfadb.com/Hugo_Awards_1975) [1974](https://www.sfadb.com/Hugo_Awards_1974) [1973](https://www.sfadb.com/Hugo_Awards_1973) [1972](https://www.sfadb.com/Hugo_Awards_1972) [1971](https://www.sfadb.com/Hugo_Awards_1971)  \n[1970](https://www.sfadb.com/Hugo_Awards_1970) [1969](https://www.sfadb.com/Hugo_Awards_1969) [1968](https://www.sfadb.com/Hugo_Awards_1968) [1967](https://www.sfadb.com/Hugo_Awards_1967) [1966](https://www.sfadb.com/Hugo_Awards_1966) [1965](https://www.sfadb.com/Hugo_Awards_1965) [1964](https://www.sfadb.com/Hugo_Awards_1964) [1963](https://www.sfadb.com/Hugo_Awards_1963) [1962](https://www.sfadb.com/Hugo_Awards_1962) [1961](https://www.sfadb.com/Hugo_Awards_1961)  \n[1960](https://www.sfadb.com/Hugo_Awards_1960) [1959](https://www.sfadb.com/Hugo_Awards_1959) [1958](https://www.sfadb.com/Hugo_Awards_1958) [1957](https://www.sfadb.com/Hugo_Awards_1957) [1956](https://www.sfadb.com/Hugo_Awards_1956) [1955](https://www.sfadb.com/Hugo_Awards_1955) 1954 [1953](https://www.sfadb.com/Hugo_Awards_1953) 1952 1951\n\n**Where and When** : Discon I, Washington DC : August 31, 1963\n\\- September 2, 1963  \n**Eligibility Year** : 1962  \n**Associated Awards** : [Worldcon Special Convention Award](http://www.sfadb.com/Worldcon_Special_Convention_Award_1963) (also listed below)\n\nNovel\n\n* Winner: **The Man in the High Castle** , [Philip K. Dick](https://www.sfadb.com/Philip_K_Dick) (Putnam's)\n* **A Fall of Moondust** , [Arthur C. Clarke](https://www.sfadb.com/Arthur_C_Clarke) (Harcourt, Brace & World)\n* **Little Fuzzy** , [H. Beam Piper](https://www.sfadb.com/H_Beam_Piper) (Avon)\n* **The Sword of Aldones** , [Marion Zimmer Bradley](https://www.sfadb.com/Marion_Zimmer_Bradley) (Ace)\n* **Sylva** , [Vercors](https://www.sfadb.com/Vercors) (Putnam's)\n\nShort Fiction\n\n* Winner: \u201cThe Dragon Masters\u201d, [Jack Vance](https://www.sfadb.com/Jack_Vance) ( _Galaxy_ Aug 1962)\n* \u201cMyrrha\u201d, [Gary Jennings](https://www.sfadb.com/Gary_Jennings) ( _F&SF_ Sep 1962)\n* \u201cThe Unholy Grail\u201d, [Fritz Leiber](https://www.sfadb.com/Fritz_Leiber) ( _Fantastic_ Oct 1962)\n* \u201cWhen You Care, When You Love\u201d, [Theodore Sturgeon](https://www.sfadb.com/Theodore_Sturgeon) ( _F&SF_ Sep 1962)\n* \u201cWhere Is the Bird of Fire?\u201d, [Thomas Burnett Swann](https://www.sfadb.com/Thomas_Burnett_Swann) ( _Science Fantasy_ Apr 1962)\n\nDramatic Presentation\n\n* Winner: no award\n* _**Burn, Witch, Burn**_\n* _**The Day the Earth Caught Fire**_\n* _**Last Year at Marienbad**_\n* _The Twilight Zone_ (TV series)\n\nProfessional Magazine\n\n* Winner: _F&SF_ , [Robert P. Mills](https://www.sfadb.com/Robert_P_Mills) & [Avram Davidson](https://www.sfadb.com/Avram_Davidson) , eds.\n* _Analog_ , [John W. Campbell, Jr.](https://www.sfadb.com/John_W_Campbell_Jr) , ed.\n* _Fantastic_ , [Cele Goldsmith](https://www.sfadb.com/Cele_Goldsmith) , ed.\n* _Galaxy_ , [Frederik Pohl](https://www.sfadb.com/Frederik_Pohl) , ed.\n* _Science Fantasy_ , [John Carnell](https://www.sfadb.com/John_\\(Ted\\)_Carnell) , ed.\n\n",
+  "https://www.thehugoawards.org/hugo-history/1963-hugo-awards/": "[](https://www.thehugoawards.org/)\n\n# 1963 Hugo Awards\n\n[1963 Hugo Award Trophy](https://www.thehugoawards.org/hugo-history/index.php?page_id=111) **Presented at:** Discon I, Washington DC, August 31 \u2013 September 2, 1963\n\n**Toastmaster:** Isaac Asimov\n\n**Base design:**\n\n**Awards Administration:**\n\n**Best Novel**\n\n* _The Man in the High Castle_ by Philip K. Dick [Putnam, 1962]\n* _Sword of Aldones_ by Marion Zimmer Bradley [Ace, 1961]\n* _A Fall of Moondust_ by Arthur C. Clarke [Harcourt, Brace & World, 1962]\n* _Little Fuzzy_ by H. Beam Piper [Avon, 1962]\n* _Sylva_ by Vercors, translated by Rita Barisse [Putnam, 1961]\n\n**Short Fiction**\n\n* \u201cThe Dragon Masters\u201d by Jack Vance [ _Galaxy_ Aug 1962]\n* \u201cMyrrha\u201d by Gary Jennings [ _F&SF_ Sep 1962]\n* \u201cThe Unholy Grail\u201d by Fritz Leiber [ _Fantastic_ Oct 1962]\n* \u201cWhen You Care, When You Love\u201d by Theodore Sturgeon [ _F&SF_ Sep 1962]\n* \u201cWhere Is the Bird of Fire?\u201d by Thomas Burnett Swann [ _Science Fantasy_ Apr 1962]\n\n**Best Dramatic Presentation**\n\n* No winner chosen this year\n* _Burn, Witch, Burn (1962) (alt: Night of the Eagle)_ [Anglo-Amalgamated/Independent Artists] Directed by Sidney Hayers; Screenplay by Charles Beaumont & Richard Matheson and George Baxt; based on the novel _Conjure Wife_ by Fritz Leiber\n* _The Day the Earth Caught Fire (1961)_ [British Lion/Pax] Directed by Val Guest; Written by Wolf Mankowitz & Val Guest\n* _Last Year at Marienbad (1962)_ [Argos Films] Directed by Alain Resnais; Screenplay by Alain Resnais and Alain Robbe-Grillet; based on the novel _The Invention of Morel_ by Adolfo Bioy Casares\n* _The Twilight Zone (TV series)_ by Rod Serling [CBS]\n\nNote: _Burn, Witch, Burn/Night of the Eagle_ was accidentally left off of the [1963 Hugo Award final ballot](https://www.thehugoawards.org/wp-content/uploads/2021/06/1963HugoAwardBallot.png) but was a finalist, as documented in the [1963 Worldcon Souvenir Book](https://fanac.org/conpubs/Worldcon/Discon%20I/Discon%20Program%20Book.pdf) (page 24). This is further documented in [George Scithers\u2019 _Con-Committee Chairman\u2019s Guide_](https://fancyclopedia.org/Discon_1_Guide:_Introduction.5_HUGOS) , the story of DisCon I, as archived at the Fancyclopedia web site. We extend our thanks to _File 770_ for the historical background and links to this information.\n\n**Best Professional Magazine**\n\n* _The Magazine of Fantasy & Science Fiction_ ed. by Robert P. Mills and Avram Davidson\n* _Analog Science Fiction and Fact_ ed. by John W. Campbell, Jr.\n* _Galaxy_ ed. by H. L. Gold\n* _Fantastic_ ed. by Cele Goldsmith\n* _Science Fantasy_\n\n**Best Professional Artist**\n\n* Roy G. Krenkel\n* Ed Emshwiller\n* Virgil Finlay\n* Jack Gaughan\n* John Schoenherr\n\n**Best Fanzine**\n\n* _Xero_ ed. by Richard A. Lupoff and Pat Lupoff\n* _Warhoon_ ed. by Richard Bergeron\n* _Mirage_ ed. by Jack L. Chalker\n* _Yandro_ ed. by Robert Coulson and Juanita Coulson\n* _Shangri L\u2019Affaires_ ed. by Fred Patten, Albert Lewis, Bjo Trimble and John Trimble\n\n# Search\n\nSearch for:\n\n# Follow Us\n\n* [RSS Feed](http://www.thehugoawards.org/feed/)\n* [BlueSky](https://bsky.app/profile/thehugoawards.bsky.social)\n* [Facebook](http://www.facebook.com/pages/The-Hugo-Awards/206080968187)\n\n# Select Posts\n\nSelect Posts Select Category Announcements Astounding Award Award Ceremonies Data Finalists Free fiction In the News Lodestar Award Logo Competition Publications Results Retrospective Hugo Awards Rule Changes Special Categories Trophies Voter Packet Voting Deadlines Worldcon\n\n# Upcoming Worldcons\n\n* [2026: LAcon V (Anaheim, California)](https://www.lacon.org/ \"Anaheim, California, USA, August 27-31, 2026\")\n* [2027: Montreal 2027](https://bid.montreal2027.ca/en-ca/)\n\n# Other WSFS Sites\n\n* [Worldcon](http://www.worldcon.org/)\n* [WSFS Rules (Constitution & Standing Rules)](http://www.wsfs.org/rules-of-the-world-science-fiction-society/ \"Most recently published versions of the World Science Fiction Society\u2019s rules, including the rules for the Hugo Award.\")\n\n# Third Party Recommendation Sites\n\n* [Hugo Award Eligible Artists](http://hugoeligibleart.tumblr.com/ \"A list that attempts to collect information about artists who have done work making them eligible for the Hugo Awards\")\n* [Lady Business](https://ladybusiness.dreamwidth.org/2016/02/11/hugo-award-recommendations.html \"Award recommendation page from Lady Business\")\n* [NESFA](https://www.nesfa.org/awards/yearly-hugo-lists/)\n* [Recommendations Season](https://hugorecommend.wordpress.com/)\n* [Rocket Stack Rank](http://www.rocketstackrank.com/ \"This site aims to help casual SF fans efficiently identify, obtain, and discuss great original short fiction to nominate for the annual Hugo Awards\")\n* [Science Fact & Science Fiction Concatenation](http://www.concatenation.org/stuff/best-science-fiction-of-the-year.html \"Best works recommendations (mostly books and movies) from SF2 Concatenation\")\n* [Semiprozine Directory](http://semiprozine.org/semiprozine-directory/ \"List of semi-professional publications potentially eligible for Semiprozine Hugo Award and clarifications of other non-eligible publications.\")\n\nNote: links to third party sites are provided because they encourage participation in the Hugo Awards. WSFS does not endorse the recommendations that they make, nor any other content of those sites.\n\n# Archives\n\nArchives Select Month November 2026 August 2026 June 2026 May 2026 April 2026 February 2026 December 2025 August 2025 April 2025 February 2025 September 2024 August 2024 July 2024 May 2024 April 2024 March 2024 February 2024 January 2024 December 2023 October 2023 August 2023 July 2023 May 2023 March 2023 September 2022 August 2022 May 2022 April 2022 March 2022 January 2022 December 2021 May 2021 April 2021 March 2021 January 2021 December 2020 November 2020 August 2020 July 2020 May 2020 April 2020 March 2020 January 2020 December 2019 September 2019 August 2019 July 2019 June 2019 May 2019 April 2019 March 2019 January 2019 November 2018 August 2018 July 2018 May 2018 March 2018 February 2018 January 2018 December 2017 November 2017 October 2017 September 2017 August 2017 July 2017 May 2017 April 2017 March 2017 February 2017 January 2017 September 2016 August 2016 June 2016 May 2016 April 2016 March 2016 February 2016 January 2016 November 2015 September 2015 August 2015 July 2015 May 2015 April 2015 March 2015 February 2015 January 2015 December 2014 August 2014 July 2014 June 2014 May 2014 April 2014 January 2014 September 2013 August 2013 July 2013 June 2013 May 2013 March 2013 February 2013 January 2013 December 2012 October 2012 September 2012 August 2012 May 2012 April 2012 March 2012 January 2012 December 2011 August 2011 July 2011 May 2011 April 2011 March 2011 January 2011 November 2010 September 2010 August 2010 July 2010 May 2010 April 2010 March 2010 January 2010 December 2009 November 2009 September 2009 August 2009 July 2009 June 2009 May 2009 April 2009 March 2009 February 2009 January 2009 August 2008 July 2008 April 2008 March 2008 February 2008 January 2008 October 2007 September 2007 August 2007\n\n# Calendar\n\n|S |M |T |W |T |F |S |\n| --- | --- | --- | --- | --- | --- | --- |\n| | |1 |2 |3 |4 |5 |\n|6 |7 |8 |9 |10 |11 |12 |\n|13 |14 |15 |16 |17 |18 |19 |\n|20 |21 |22 |23 |24 |25 |26 |\n|27 |28 |29 |30 |31 | | |\n\n[\u00ab Nov](https://www.thehugoawards.org/2026/11/)\n\n  \nTo find out more, including how to control cookies, see here: [Cookie Policy](https://automattic.com/cookies/)\n\n\"World Science Fiction Society\", \"WSFS\", \"World Science Fiction Convention\", \"Worldcon\", \"NASFiC\", \"Lodestar Award\", \"The Hugo Award\", the Hugo Award Logo, and the distinctive design of the Hugo Award Rocket are service marks of Worldcon Intellectual Property, a California non-profit corporation managed by the Mark Protection Committee of the World Science Fiction Society, an unincorporated literary society. You can contact the WSFS Mark Protection Committee at [mpc@wsfs.org](mailto:mpc@wsfs.org) .\n\n* * *\n\n[Proudly powered by WordPress](http://wordpress.org/) ~ Theme: Penscratch by [WordPress.com](http://wordpress.com/themes/penscratch/) .",
+  "https://www.fictiondb.com/awards/1963~hugo-award~116.htm": "[FictionDB \u2013 Book Series in Order FictionDB](https://www.fictiondb.com/)\n\n[Series](https://www.fictiondb.com/series/) [Authors](https://www.fictiondb.com/authors/) [New Releases](https://www.fictiondb.com/new-releases/) [Genres](https://www.fictiondb.com/genres/)\n\n[Search](https://www.fictiondb.com/search/) Sign In\n\nSearch FictionDB\n\nBrowse\n\n[Series](https://www.fictiondb.com/series/) [Authors](https://www.fictiondb.com/authors/) [New Releases](https://www.fictiondb.com/new-releases/) [Genres](https://www.fictiondb.com/genres/)\n\nAccount\n\n**Sign In** Track authors, series, and books\n\nHelp\n\n[Help Center](https://www.fictiondb.com/help/) [Contact Support](https://www.fictiondb.com/helpdesk/) [Newsletter](https://www.fictiondb.com/newsletter.htm)\n\n[Home](https://www.fictiondb.com/) / [Awards](https://www.fictiondb.com/awards/) / [Hugo Award](https://www.fictiondb.com/awards/hugo-award~116.htm) / 1963 Winners\n\nAward year\n\n# 1963 Hugo Award Winners\n\nBrowse the 1963 Hugo Award winners and nominees\nby category. Each category starts with the winner,\nfollowed by nominees and other recognized titles.\n\nHugo Award Awarded by World Science Fiction Society 2 categories shown\n\nNovel Short Story Browse more\n\n## Novel\n\nWinner and nominees for the\n1963 Hugo Award Novel category.\n\n[View category archive](https://www.fictiondb.com/awards/hugo-award~116~novel~627.htm)\n\n[The Man in the High Castle cover](https://www.fictiondb.com/book/the-man-in-the-high-castle~philip-k-dick~115773.htm)\n\nWinner\n\n### [The Man in the High Castle](https://www.fictiondb.com/book/the-man-in-the-high-castle~philip-k-dick~115773.htm)\n\n[Dick, Philip K.](https://www.fictiondb.com/author/philip-k-dick~32838.htm)\n\nStandalone\n\u00b7\nScience Fiction\n\nJan-1962 1963 Hugo Award winner\n\n## Short Story\n\nWinner and nominees for the\n1963 Hugo Award Short Story category.\n\n[View category archive](https://www.fictiondb.com/awards/hugo-award~116~short-story~631.htm)\n\n[The Dragon Masters cover](https://www.fictiondb.com/book/the-dragon-masters~jack-vance~119245.htm)\n\nWinner\n\n### [The Dragon Masters](https://www.fictiondb.com/book/the-dragon-masters~jack-vance~119245.htm)\n\n[Vance, Jack](https://www.fictiondb.com/author/jack-vance~24153.htm)\n\nStandalone\n\u00b7\nScience Fiction\n\n1962 1963 Hugo Award winner\n\n## Browse Award Categories\n\n[**Novel** Archive](https://www.fictiondb.com/awards/hugo-award~116~novel~627.htm) [**Novella** Archive](https://www.fictiondb.com/awards/hugo-award~116~novella~629.htm) [**Novelette** Archive](https://www.fictiondb.com/awards/hugo-award~116~novelette~628.htm) [**Short Story** Archive](https://www.fictiondb.com/awards/hugo-award~116~short-story~631.htm) [**Graphic Story** Archive](https://www.fictiondb.com/awards/hugo-award~116~graphic-story~2091.htm) [**Young Adult** Archive](https://www.fictiondb.com/awards/hugo-award~116~young-adult~2300.htm) [**Related Book** Archive](https://www.fictiondb.com/awards/hugo-award~116~related-book~630.htm) [**Dramatic Presentation** Archive](https://www.fictiondb.com/awards/hugo-award~116~dramatic-presentation~625.htm) [**Nonfiction** Archive](https://www.fictiondb.com/awards/hugo-award~116~nonfiction~626.htm)\n\n## Browse Award Years\n\n[**2026** Full results](https://www.fictiondb.com/awards/2026~hugo-award~116.htm) [**2025** Full results](https://www.fictiondb.com/awards/2025~hugo-award~116.htm) [**2024** Full results](https://www.fictiondb.com/awards/2024~hugo-award~116.htm) [**2023** Full results](https://www.fictiondb.com/awards/2023~hugo-award~116.htm) [**2022** Full results](https://www.fictiondb.com/awards/2022~hugo-award~116.htm) [**2021** Full results](https://www.fictiondb.com/awards/2021~hugo-award~116.htm) [**View all** Historical archive](https://www.fictiondb.com/awards/hugo-award~116.htm)\n\n## Year Overview\n\nAward\n\nHugo Award\n\nYear\n\n1963\n\nAwarded by\n\nWorld Science Fiction Society\n\nBrowse next\n\nOlder years or one category archive\n\n[FictionDB](https://www.fictiondb.com/)\n\nFictionDB helps readers find books in order, discover authors,\nbrowse new releases, and explore fiction series by genre.\n\n## Popular Features\n\n[Advanced Search](https://www.fictiondb.com/search/) [Genre List](https://www.fictiondb.com/genres/) [Track Authors & Series](https://www.fictiondb.com/members/login-register.htm) [Compare Member Features](https://www.fictiondb.com/membership/) [Get the Ad-Free Experience](https://www.fictiondb.com/membership/premium.htm)\n\n## Browse\n\n[Series](https://www.fictiondb.com/series/) [Authors](https://www.fictiondb.com/authors/) [New Releases](https://www.fictiondb.com/new-releases/) [Genres](https://www.fictiondb.com/genres/) [Awards](https://www.fictiondb.com/awards/)\n\n## Help & Support\n\n[Contact Us](https://www.fictiondb.com/helpdesk/) [Help Center](https://www.fictiondb.com/help/) [Member Login](https://www.fictiondb.com/members/login-register.htm) [Become a Member](https://www.fictiondb.com/membership/premium.htm) [News & Articles](https://www.fictiondb.com/news/)\n\n## Keep in Touch\n\nFind us on social media\n\n[f](https://www.facebook.com/FictionDB) [\ud835\udd4f](https://twitter.com/fictiondb) [\u25ce](https://www.instagram.com/fictiondb/) [p](https://pinterest.com/fictiondb/)\n\n[Get Our Newsletter](https://www.fictiondb.com/newsletter.htm)\n\nThis page may contain affiliate links and advertising.\nAs an Amazon Associate we earn from qualifying purchases.\nSee the [full disclosure](https://www.fictiondb.com/useragreement.htm) .\n\nPrivacy Manager [Terms & Conditions](https://www.fictiondb.com/useragreement.htm) \u2022 [Privacy](https://www.fictiondb.com/useragreement.htm)",
+  "https://www.scotsman.com/arts-and-culture/final-iain-banks-novel-the-quarry-released-1570579": "Final Iain Banks novel The Quarry released\nTHE final novel by Iain Banks has been released to bittersweet acclaim, 11 days after the author died of the disease around which the plot revolves.\nBanks announced in April that he had been diagnosed with gall bladder cancer and had only months to live. He died on 9 June, aged 59.\nHe asked his publisher, Little, Brown, to bring forward the release date for The Quarry after telling fans about his illness.\nThe book details the physical and emotional strain of cancer and describes the final days of a man with terminal cancer, as seen through the eyes of his son.\nCritics have described it as \u201csad\u201d due to the subject matter and the fact it is Banks\u2019 last novel, but it has also been praised for being \u201cwritten with the life-enhancing verve characteristic of his best work\u201d.\nThe Quarry has been in the top-ten best-sellers lists on Amazon and Waterstones for two weeks, due to pre-orders.\nShortly before his death, Banks said he had almost finished the novel when he was diagnosed with his illness.\nHe said: \u201cI had no inkling. So it wasn\u2019t as though this is a response to the disease or anything \u2013 the book had been kind of ready to go. And then, 10,000 words from the end, as it turned out, I suddenly discovered that I had cancer.\u201d\nA Little, Brown spokesman said: \u201cJust three weeks ago, he was presented with finished copies of his last novel, The Quarry, and enjoyed celebration parties with old friends and fans across the publishing world.",
+  "https://www.theguardian.com/books/2013/jun/15/iain-banks-the-final-interview": "Iain Banks died last Sunday, just before the publication of his final novel The Quarry. Last month he talked to Stuart Kelly about writing, politics and all the things still left to do . . .\n\nSat 15 Jun 2013 03.07 EDT\n\n[Share](mailto:?subject=Iain%20Banks:%20the%20final%20interview&body=https://theguardian.com/books/2013/jun/15/iain-banks-the-final-interview?CMP=share_btn_url)",
+  "https://www.bbc.co.uk/news/uk-scotland-edinburgh-east-fife-22985374": "# Iain Banks' final novel The Quarry published\n\n* Published\n  \n  20 June 2013\n\nShare\n\nImage caption,\n\nIain Banks told fans in April he was suffering from terminal cancer\n\n**The final novel by Iain Banks has been published, 11 days after his death.**\n\nThe Scottish author died on 9 June at the age of 59 after announcing in April that he been diagnosed with terminal gall bladder cancer.\n\nHis last novel, The Quarry, has already been one of the top 10 best-sellers on Amazon for two weeks as a result of pre-orders.\n\nMeanwhile, organisers of the Edinburgh Book Festival have said this year's event will feature a tribute to Banks.\n\nHe had asked his publishers Little, Brown to bring forward the release date of The Quarry after telling fans about his illness.\n\nThe book details the physical and emotional strain of cancer and describes the final days of a man with terminal cancer, as seen through the eyes of his son.\n\nCritics have described it as \"sad\" due to the subject matter and the fact it is Banks' last novel, but it has also been praised for being \"written with the life-enhancing verve characteristic of his best work\".\n\nIn an interview with the BBC, Banks said he was almost finished the novel when he was diagnosed with his own illness.\n\nHe said: \"I had no inkling. So it wasn't as though this is a response to the disease or anything, the book had been kind of ready to go.\n\n\"And then 10,000 words from the end, as it turned out, I suddenly discovered that I had cancer.\"\n\nAfter his death his publisher said Banks had been able to celebrate The Quarry when he received early copies.\n\n\"Just three weeks ago he was presented with finished copies of his last novel, The Quarry, and enjoyed celebration parties with old friends and fans across the publishing world,\" Little, Brown said.\n\n\"Iain Banks' ability to combine the most fertile of imaginations with his own highly distinctive brand of gothic humour made him unique. He is an irreplaceable part of the literary world.\"\n\n## New books\n\nThe Edinburgh International Book Festival said its closing Sunday would feature an event in which crime novelist Ian Rankin and two more of Banks' close friends, Val McDermid and Ken MacLeod, would discuss the author's work.\n\nThe festival, which celebrates its 30th anniversary this year, will feature 700 events between 10 and 26 August.\n\nThose appearing will include authors from each edition of the Granta Best of Young British Novelists List, which is compiled every 10 years.\n\nSalman Rushdie, who was featured on the 1983 list, will look back on his career, while Evie Wyld will discuss her inclusion on the 2013 list.\n\nMargaret Atwood, Gavin Esler, Kate Mosse and Neil Gaiman have been invited to select and chair a series of events on genre, the collapse of trust, women in the 21st Century and the reshaping of modern fantasy respectively.\n\nRoddy Doyle, David Peace, Linda Porter, Simon Sebag Montefiore and DBC Pierre will launch their new books, while BBC presenter Andrew Marr will make his first public appearance since his recovery from a stroke.\n\nMajor strands of the festival will focus on graphic novels and children's literature.\n\nFestival director Nick Barley said: \"This is not just a birthday, but a celebration of an extraordinary generation of talent. The explosion of Scottish culture over the last 30 years has reverberated around the world and our writers, artists and performers have influenced all aspects of our lives.\n\n\"While we have prematurely lost one of our greatest authors just last week, we must also celebrate the next generation of writers who are distilling the world around us.\"\n\nBanks published his first novel The Wasp Factory in 1984 and his debut sci-fi title, Consider Phlebas, came three years later. His novel The Crow Road was adapted for a popular television series in 1996.\n\nIn 2008 Banks was named one of the 50 greatest British writers since 1945 in a list compiled by The Times.\n\n## More on this story\n\n* [Banks: 'Cheerful, witty and generous'](https://www.bbc.co.uk/news/entertainment-arts-22855905)\n  \n+ Published\n        \n        11 June 2013\n* [Tributes paid to Iain Banks](https://www.bbc.co.uk/news/entertainment-arts-22838993)\n  \n+ Published\n        \n        10 June 2013\n* [Author Iain Banks dies aged 59](https://www.bbc.co.uk/news/uk-22835047)\n  \n+ Published\n        \n        9 June 2013\n* [Author Iain Banks: In his own words](https://www.bbc.co.uk/news/uk-scotland-22780003)\n  \n+ Published\n        \n        9 June 2013\n\n## Related internet links\n\n* [Little, Brown](https://www.bbc.co.uk/news/www.littlebrown.co.uk)\n* [Iain Banks](http://www.iain-banks.net/)\n\nThe BBC is not responsible for the content of external sites.\n\n## The video playlist\n\nWatch our pick of standout clips from across the BBC\n\nPrevious Next\n\n* 2:03 Recruitment scammer exposed in undercover filming. 00:02:03, play video Recruitment scammer exposed in undercover filming\n* 1:11 Why is flooding in Gaza so bad? 00:01:11, play video Why is flooding in Gaza so bad?\n* 0:53 Mum told to stop breastfeeding while meeting Santa. 00:00:53, play video Mum told to stop breastfeeding while meeting Santa\n* 0:15 Robert Pattinson says he's only taking 'a few crumbs' 00:00:15, play video Robert Pattinson says he's only taking 'a few crumbs'\n* 1:07 Pregnant women in England to have named midwifery team. 00:01:07, play video Pregnant women in England to have named midwifery team\n* 1:40 Ex-Apprentice star selling unproven health treatments. 00:01:40, play video Ex-Apprentice star selling unproven health treatments\n* 0:59 \u2018All roads have led to this\u2019: Dune cast on red carpet. 00:00:59, play video \u2018All roads have led to this\u2019: Dune cast on red carpet\n* 1:10 Why has this Christmas tree been described as offensive? 00:01:10, play video Why has this Christmas tree been described as offensive?\n* 1:04 2027 'virtually certain' to be world's hottest on record. 00:01:04, play video 2027 'virtually certain' to be world's hottest on record\n* 0:29 What Jensen Huang's $1 Nvidia salary actually means. 00:00:29, play video What Jensen Huang's $1 Nvidia salary actually means\n* 1:04 Student's plea after meningitis left her deaf in one ear. 00:01:04, play video Student's plea after meningitis left her deaf in one ear\n* 1:00 What we know about the new charges against Andrew Tate. 00:01:00, play video What we know about the new charges against Andrew Tate\n* 1:48 Which of these artists would get your vote for the 2026 Turner Prize? 00:01:48, play video Which of these artists would get your vote for the 2026 Turner Prize?\n* 0:48 Highest civilian deaths in Ukraine since 2022, UN says. 00:00:48, play video Highest civilian deaths in Ukraine since 2022, UN says\n* 1:49 Andy Burnham's meetings with Man City to be published. 00:01:49, play video Andy Burnham's meetings with Man City to be published\n* 1:05 Can you trim your Christmas food bill? 00:01:05, play video Can you trim your Christmas food bill?\n* 1:10 Moment Diana's 'revenge dress' sells for $5.8 million at auction. 00:01:10, play video Moment Diana's 'revenge dress' sells for $5.8 million at auction\n* 0:23 Coin toss decides Fury-AJ ring walk order. 00:00:23, play video Coin toss decides Fury-AJ ring walk order\n* 1:23 Why has Iran declared a public shutdown? 00:01:23, play video Why has Iran declared a public shutdown?\n\n## BBC News Services\n\n* [On your mobile](https://www.bbc.co.uk/news/10628994)\n* [On smart speakers](https://www.bbc.co.uk/news/help-50068132)\n* [Get news alerts](https://www.bbc.co.uk/news/10628323)\n* [Contact BBC News](https://www.bbc.co.uk/news/20039682)",
+  "https://electricliterature.com/philip-k-dicks-unfinished-novel-was-a-faustian-fever-dream/": "Subscribe to our newsletter\n\n###### Philip K. Dick\u2019s Unfinished Novel Was a Faustian Fever Dream\n\n0 % of article read\n\n[](https://www.facebook.com/ELlitmag?=site-nav) [](https://bsky.app/profile/electricliterature.com) [](https://www.instagram.com/electricliterature?=site-nav)\n\n###### SEARCH\n\nSearch for:\n\nClose Button\n\n###### SEARCH\n\nSearch for:\n\n###### [essays](https://electricliterature.com/category/essay/)\n\n# Philip K. Dick\u2019s Unfinished Novel Was a Faustian Fever Dream\n\n#### The sci-fi author died before he could write \"The Owl in Daylight,\" but he described trippy plot ideas about aliens, music, and Disneyland\n\nCartoonish mural of a sleepy-looking owl Photo by Chris DiNoto on Unsplash\n\n###### Apr 5, 2019\n\n##### [Kristopher Jansma](https://electricliterature.com/el-author/kristopher-jansma/)\n\n###### Share article\n\nShare on...\n\n* [](http://www.facebook.com/sharer.php?u=https%3A%2F%2Felectricliterature.com%2Fphilip-k-dicks-unfinished-novel-was-a-faustian-fever-dream%2F&t=Philip+K.+Dick%E2%80%99s+Unfinished+Novel+Was+a+Faustian+Fever+Dream \"Share on Facebook.\")\n* [](https://twitter.com/intent/tweet?url=https%3A%2F%2Felectricliterature.com%2Fphilip-k-dicks-unfinished-novel-was-a-faustian-fever-dream%2F&text=Philip+K.+Dick%E2%80%99s+Unfinished+Novel+Was+a+Faustian+Fever+Dream&via=electriclit \"Tweet this!\")\n* [](mailto:?subject=Philip%20K.%20Dick%E2%80%99s%20Unfinished%20Novel%20Was%20a%20Faustian%20Fever%20Dream&body=https%3A%2F%2Felectricliterature.com%2Fphilip-k-dicks-unfinished-novel-was-a-faustian-fever-dream%2F)\n\n###### Share article\n\nShare on...\n\n* [](http://www.facebook.com/sharer.php?u=https%3A%2F%2Felectricliterature.com%2Fphilip-k-dicks-unfinished-novel-was-a-faustian-fever-dream%2F&t=Philip+K.+Dick%E2%80%99s+Unfinished+Novel+Was+a+Faustian+Fever+Dream \"Share on Facebook.\")\n* [](https://twitter.com/intent/tweet?url=https%3A%2F%2Felectricliterature.com%2Fphilip-k-dicks-unfinished-novel-was-a-faustian-fever-dream%2F&text=Philip+K.+Dick%E2%80%99s+Unfinished+Novel+Was+a+Faustian+Fever+Dream&via=electriclit \"Tweet this!\")\n* [](mailto:?subject=Philip%20K.%20Dick%E2%80%99s%20Unfinished%20Novel%20Was%20a%20Faustian%20Fever%20Dream&body=https%3A%2F%2Felectricliterature.com%2Fphilip-k-dicks-unfinished-novel-was-a-faustian-fever-dream%2F)\n\n##### **This article is free to read.** So is every article Electric Literature publishes. No limits, no paywalls\u2014now or ever. Support from readers like you makes that possible.\n\n##### We need to raise $60,000 to start off 2027 strong. [**Donate now**](https://secure.givelively.org/donate/electric-lit-inc/keep-electric-lit-people-powered) to our end of year fundraiser to help ensure the future of free, accessible literature for all.\n\n###### **\u2014\u2014\u2014\u2014\u2014**\n\n_Each \u201c_ [_Unfinished Business_](https://electricliterature.com/category/essay/books/unfinished-business/) _\u201d will examine an unfinished work left behind by one of our greatest authors. What might have been genius, and what might have been better left locked in the drawer? How and why do we read these final words from our favorite writers\u200a\u2014\u200aand what would they have to say about it? We\u2019ll piece together the rumors and fragments and notes to find the real story._\n\nOn January 10, 1982, the science fiction author Philip K. Dick sat down for an interview with journalist and friend Gwen Lee to discuss _The Owl in Daylight_ , a novel that he\u2019d been composing in his mind since May of the previous year. He wouldn\u2019t finish\u2014or even really begin\u2014the book before his death from a stroke a few weeks later, but the novel he outlined to Lee has had as strange an afterlife as Dick himself.\n\nThe title, _The Owl in Daylight_ , derived from an expression Dick had heard used once by a television character from the Ozarks. Away from home and confused, unable to understand the world around him, the man described himself as being like \u201cthe owl in daylight,\u201d and the phrase stuck with Dick thereafter.\n\nAfter explaining the title, Dick told Lee how the idea first came to him as he\u2019d finished his previous novel, _The Transmigration of Timothy Archer_ . At some point he\u2019d realized that that book\u2019s protagonist, a young woman named Angel Archer, was actually smarter than he was. Specifically, Dick felt, she was wittier, better at logical deduction, and more insightful about others.\n\nHow could it be possible for someone to create a character that was more intelligent than themselves? This puzzled him. Dick couldn\u2019t shake the sense that he had not actually created her.\n\n\u201cShe didn\u2019t come from my mind,\u201d he explained. \u201cShe did not come from my mind, because it\u2019s impossible, unless I somehow contain another human being.\u201d\n\nHe had earlier explained to Lee that sometimes this happened to him. He\u2019d write a character, thinking they were from his own imagination, only to meet them in real life later on. Was this just odd coincidence? Clairvoyance? Dick preferred to call it a \u201cprecognition\u201d\u2014an ability he\u2019d had for a long time, and which he\u2019d explored in his early novel, \u201cThe World Jones Made,\u201d and elsewhere.\n\nReal or not, Angel Archer was so close to Dick in his writing that he told Lee he felt real physical anguish upon finishing the novel. \u201cThe pain was so great at losing that woman as my friend [\u2026] after I sent the manuscript off, I discovered that I was hemorrhaging, gastrointestinal bleeding.\u201d (It would turn out there was another, more direct reason.)\n\nThe puzzle over how he could have created Archer, and the real pain he connected with letting her go, inspired him to try and tackle a very difficult challenge in his next novel, which he told Lee would be \u201cthe hardest job of all.\u201d\n\n> Every writer who\u2019s any good is tempted at some time in his career to do a version of the Faust story.\n> \n> \n\n\u201cEvery writer who\u2019s any good is tempted at some time in his career to do a version of the Faust story,\u201d Dick explains, \u201cBecause, I mean, it is almost the paradigm of the writer. Faust and the writer are almost the same person. A good writer is Faustian.\u201d He speculates that this was the same impulse that led James Joyce to write _Finnegans Wake_ , \u201cwhich no one can understand.\u201d\n\nDick proposed to mix Faust together with Beethoven\u2014 \u201cthe greatest genius, creative genius\u2014not intellectual, creative\u2014genius the world has ever seen.\u201d Like Faust, or Beethoven, the central character would therefore have to be pursuing the \u201cabsolute ultimate\u201d of something.\n\nOnly, Dick wondered, how could he figure out what this would even be, without himself being a genius on the level of his character? It seemed analogous to his Angel Archer conundrum.\n\nIn the interview, Dick then diverts into a long discussion of Pythagoras, millimicrons and Fraunhofer lines, and an error he\u2019d detected in a centuries-old analysis of Parminedes that undermined the basis for 2,300 years of Western science\u2026 all to try and explain how, eventually he _did_ come up with an \u201cabsolute ultimate\u201d concept: a way to communicate information simultaneously through color, music, and mathematics.\n\n\u201cAnd I just couldn\u2019t go on anymore,\u201d he says, \u201cI had now thought, I had literally thought of a concept which I could not think of.\u201d\n\nIn an attempt to explain this better, Dick resumes his tangent about Parminedes, moves on to St. Anselm\u2019s ontological arguments for proving the existence of God, the possibility of self-authenticating statements, and their relevance to German codebreakers in World War II\u2026\n\nThe tape cuts off just as he is about to launch into Claude Shannon and the development of information theory.\n\n* * *\n\nReading the transcript of the Lee interview has two simultaneous, conflicting effects. It makes one doubt Dick\u2019s claim that he somehow created a smarter character than himself\u2014for he comes off as incredibly well-read, brilliant, and witty.\n\nBut it also might make one wonder if he is totally out of his mind. His long discursive tangents seem to track logically from sentence to sentence, but looking back they seem to make no sense at all.\n\nWas Dick out of his depth? Or had he gone far deeper than he could describe with words?\n\nIn a 1965 essay called \u201cSchizophrenia and _The Book of Changes,_ \u201d Dick described himself as having a \u201cpreschizophrenic personality [\u2026] generally called \u2018schizoid affective.\u2019\u201d He reflected on the nature of the schizophrenic\u2019s universe as unchained from time, creating causal relationships between things that others don\u2019t experience as being connected.\n\nAt one point he noted that this was not dissimilar from the effect of certain hallucinogenic drugs, which he also knew well.\n\n> \u201cAnyhow, LSD has made this discovery available to everyone, and hence subject to consensual validation, hence within the realm of knowledge, hence a scientific fact (or just plain fact, if you prefer). Anybody can get into this state now, not just the schizophrenic. Yes, friends, you, too, can suffer forever; simply take 150 mg of LSD\u2013and enjoy! If not satisfied, simply mail in\u2013but enough. Because after two thousand years under LSD, participating in the Day of Judgement, one probably will be rather apathetic to asking for one\u2019s five dollars back.\u201d\n> \n> \n\nDick wrote often of his own vivid hallucinations, possibly a result of drug use. In addition to LSD, he experimented with mescaline, PCP, and amphetamines. It was while on doctor-prescribed sodium pentothal (after an impacted wisdom tooth) that he described seeing a \u201cpink beam of light\u201d reflecting off the fish-shaped pendant on a girl\u2019s necklace (the girl was delivering him prescription opioids at the time).\n\n> \u201cIt invaded my mind and assumed control of my motor centers [\u2026] It set about healing me physically and my 4-year-old boy, who had an undiagnosed life-threatening birth defect that no one had been aware of. It had memories dating back over 2,000 years\u2026 there wasn\u2019t anything that it didn\u2019t seem to know.\u201d\n> \n> \n\nAccording to Dick, he brought his son to see a doctor after this, and they confirmed the \u201cpink beam\u2019s\u201d diagnosis. He began to refer to the voice as the \u201cVast Active Living Intelligence System\u201d or VALIS, and wrote a novel inspired by this \u201calien being\u201d in 1981 as well as thousands of pages of a philosophical treatise he called \u201c2-3-74\u201d (the visions having come to him between February and March of 1974) in which he hoped to \u201cfathom\u201d the \u201centire universe transformed into information.\u201d This project was eventually edited and annotated by scholar Pamela Jackson and the novelist Jonathan Lethem and published in 2011 as the 900 page \u201cExegesis of Philip K. Dick.\u201d\n\n\u201cDick wasn\u2019t a legend and he wasn\u2019t mad,\u201d Lethem wrote. \u201cHe lived among us and he was a genius.\u201d\n\n* * *\n\nFive days after Gwen Lee\u2019s initial discussion with Philip K. Dick about _The Owl in Daylight_ , she returned to resume the conversation. This time, Dick dove directly into the form and plot of the novel without getting sidetracked by the philosophical underpinnings.\n\nIt would begin from the viewpoint of an \u201centity that was not human but presumably from another star system.\u201d This entity\u2019s planet would have no earthlike atmosphere but only isolated \u201cpockets\u201d of breathable air and so the beings there would never have developed an ability to speak. They would therefore have \u201cno art that is predicated on sound.\u201d In other words\u2014 no music.\n\nInstead of language, these beings would communicate visually, through their highly advanced abilities to see color and light. Dick notes then that their planet would seem mystical or heavenly to us, as many religions, from Sufism to Zoroastrianism to Judaism to Christianity, strongly associate light with \u201cthe next world.\u201d\n\n\u201cAnd I got to thinking,\u201d Dick says, \u201cWhat if their world is our heaven and our world is their heaven?\u201d (Lee liked this line so much she used part of it as the title to these published interviews.)\n\nDick\u2019s protagonist then would be an entity from this other world\u2014a \u201cmystic\u201d who has visions of this next world\u2014where sound exists, and music was ubiquitous. In other words\u2014Earth.\n\nThe novel will open with this protagonist entity on an intergal",
+  "https://detlevfischer.substack.com/p/philip-k-dick-the-transmigration": "[](https://detlevfischer.substack.com/)\n\n# [Reading Matter](https://detlevfischer.substack.com/)\n\nSubscribe Sign in\n\n# Philip K. Dick: The Transmigration of Timothy Archer\n\n### One hundred novels of 1982 (26)\n\n[](https://substack.com/@detlevfischer)\n\n[Detlev Fischer](https://substack.com/@detlevfischer)\n\nAug 18, 2025\n\n1\n\n3\n\nShare\n\n[](https://substackcdn.com/image/fetch/$s_!NUUo!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F752e4084-31b8-4d99-acd0-655130c38048_2190x3484.heic)\n\nIn my twenties I read several Dick novels in translation; he was something of an insider tip. I remember being intrigued by the idea of people meeting in a role-playing simulation in which they appeared to merge with their \u2018Perky Pat\u2019 characters (not sure whether role playing games were already around at the time this was written). _The Transmigration of Timothy Archer_ is Dick\u2019s last published novel. The first-person narrator is Angel Archer, the depressed wife of Archer\u2019s son (who has taken his own life) and since it is all told from Angel\u2019s at the same time dispassionate and deeply wounded perspective, it feels much more like an implicit portrait of her than the story of Bishop Archer (\u2018Tim\u2019). In portraying the interaction of Angel and her father-in-law, who prepares the publication of a book titled \u2018Here Tyrant Death\u2019 that is about to ruin his theological career, Dick drops a lot of cultural references to Goethe, Schiller\u2019s Wallenstein, Berg\u2019s Wozzeck, Beethoven\u2019s \u2018Grosse Fuge\u2019, Handel\u2019s operas, and old English verse. Bishop Archer believes to have discovered in the Zadokite documents, \u2018an even more important find than the Qumran scrolls,\u2019 that early Christianity may have predated Jesus and relied on anokhi, a word denoting at the same time a hallucinogenic mushroom and pure self-awareness. It is this mushroom that Bishop Archer (Tim) will eventually set out to find in the desert, equipped with nothing but two bottles of Coke and a gas station map, so he dies of dehydration. It is then left to the reader to decide whether Tim in fact supernaturally reappears\u2014this is the transmigration\u2014in the words of Bill, the schizophrenic son of Tim\u2019s late girlfriend Kirsten (she dies of cancer in the course of the book), or whether this is just\u2014well, something else related to Bill\u2019s condition. Bill (maybe the voice of Tim) will explain: \u2018Tim stole that idea from a scholar named John Allegro. Tim\u2019s problem was that he didn\u2019t really think for himself; he picked up other people\u2019s ideas and believed they had come out of his own mind, whereas, in fact, he stole them.\u2019 This may also partly serve as a description of Dick\u2019s last novel; a slowly ruminating, wistful exploration of Angel\u2019s condition and, through her feelings of loss and betrayal, of beliefs, disillusions, and death.\n\n[Share](https://detlevfischer.substack.com/p/philip-k-dick-the-transmigration?utm_source=substack&utm_medium=email&utm_content=share&action=share)\n\n1\n\n3\n\nShare\n\nPrevious Next\n\n#### Discussion about this post\n\nComments Restacks\n\nTop Latest Discussions\n\nNo posts\n\n### Ready for more?\n\nSubscribe\n\n[Start your Substack](https://substack.com/signup?utm_source=substack&utm_medium=web&utm_content=footer) [Get the app](https://substack.com/app/app-store-redirect?utm_campaign=app-marketing&utm_content=web-footer-button)\n\n[Substack](https://substack.com/) is the home for great culture",
+  "https://biblioklept.org/2016/12/16/a-review-of-philip-k-dicks-last-novel-the-transmigration-of-timothy-archer": "Skip to content [](https://biblioklept.org/)\n\n[Biblioklept](https://biblioklept.org/)\n\n\u2630 Menu\n\n* [About](https://biblioklept.org/about/)\n\n# A review of Philip K. Dick\u2019s last novel, The Transmigration of Timothy Archer\n\nPosted on [December 16, 2016](https://biblioklept.org/2016/12/16/a-review-of-philip-k-dicks-last-novel-the-transmigration-of-timothy-archer/) by [noquar](https://biblioklept.org/author/noquar/)\n\nSuffering is the core of **_The Transmigration of Timothy Archer_** , a novel published just months after **Philip Dick\u2019s** death in 1982. This is a book written by an author sure of his abilities, one who could confidently make this novel about big ideas turn on his characters\u2019 struggles to control the trivialities of their day to day lives. While they attempt to make sense of the nature of God and unravel the mysteries of Christian teaching, they confront the questions that must have puzzled even Jesus\u2019 own early advocates: is joy possible when good people are randomly confronted with confusion, pain, and death?  Dick tries to locate a mushy but viable middle ground in this sad, nimble, and touching novel.  Opening on the date of John Lennon\u2019s assassination, Dick writes to commemorate the grinders, the survivors who manage to keep waking up, day after day, despite knowing that life often destroys those who dream too large.\n\nThe book is ostensibly based on the life and times of Timothy Archer, the iconoclastic American Episcopalian bishop of California in the 1960s whose unending search for truth led to his becoming friends with Robert Kennedy and Martin Luther King, Jr., advocating for the rights of women, homosexuals, and the transgendered, and time in the national spotlight.  The quest for knowledge led him also to adopt a number of intellectual positions that conflicted directly with his duties as a representative of the Episcopalian church \u2014 for example, he was brought to trial for heresy for openly questioning the existence of hell and the Holy Ghost.  The character of Bishop Archer was based almost entirely on the life of Bishop James Pike, Dick\u2019s friend, who, like his fictional counterpart, died of exposure in Israel\u2019s Dead Sea Desert searching for the sources of early Christian doctrine.  Bishop Archer is the bright flame in this book, the Gatsby who pulls in everyone he encounters \u2014 not because he\u2019s influential and wealthy, but because his personality is that rare combination of knowledge and empathy, a true man of God who recognizes no difference between the important writer and the indigent cancer patient.  The actions of Bishop Archer form the arc of the book, and his deeds are a mirror to the other characters.  They struggle to shape their own individual visions for their lives because they must work in the shadow cast by a giant they love.\n\nAngel Archer, the bishop\u2019s daughter-in-law and the narrator of the novel, becomes one of Dick\u2019s most realistically drawn characters.  She\u2019s tough, articulate, and well-read.  While those around her succumb to suicidal impulses and mental illness she survives by searching her mind for poems and plays she\u2019s read and committed to memory.  She finds uncomfortable parallels between books and her life.  She values her education and her self-identification as a \u201cBerkeley intellectual\u201d but makes light of her own pretension, telling us that she\u2019s read all the long books but remembers nothing about them.  Do we become apathetic to our own experiences if we\u2019ve read previously about something similar?  Angel fears ennui but describes her own artistic awakening as a ridiculous mixture of pleasure and pain \u2014 an agonizing night spent reading Dante\u2019s _Commedia_ while drinking a bottle of bourbon to dampen the pain of an abscessed tooth.  Aware that intellectual exercises and games both trivial and consequential have led to the deaths of her husband, the bishop, and his mistress, she still can\u2019t escape her own self-made prison of words.  \u201cThe problem with introspection,\u201d she states while contemplating her own death, \u201cis that it has no end.\u201d  When nobody is left, she soldiers on, dedicating herself, a fragile shell, to driving and working and walking and talking, a person \u201cwho records on a notepad the names of those who die.\u201d\n\nLike the narrator, this book reveals its depth rapidly, in spurts of astounding erudition and scholarship.  Dick writes masterfully about nuances of early Judaic law and the formation of Christian thought, illustrates the petty jealousy, kindness, and warmth that seems inherent to certain friendships between between intelligent, rival women, and indicts our perception and treatment of mental illness.  He quotes John Donne, Henry Vaughn, and discusses Virgil and Goethe without arrogance and without disturbing the flow of his story.  Like his best works \u2014 _A Scanner Darkly_ , _The Man in the High Castle_ , and _Do Androids Dream of Electric Sheep?_ \u2014 _The Transmigration of Timothy Archer_ is fully drawn and completely real.  His best works seem to be filled with screwed up people trying to get by in a world that has been arbitrarily fucked up by war or technology or drug abuse.  This one is distinctly alive not because it\u2019s set in an alternative world, but in sunny California that existed just three decades ago, close to the environs we currently abide.  A beautiful, moving coda from a man whose vision and prose changed and continues to challenge American writers.\n\n_[Ed. note: Biblioklept originally published a version of this review in 2011. Today is PKD\u2019s birthday]._\n\n### Share this:\n\n* [X](https://biblioklept.org/2016/12/16/a-review-of-philip-k-dicks-last-novel-the-transmigration-of-timothy-archer/?share=twitter)\n* [Tumblr](https://biblioklept.org/2016/12/16/a-review-of-philip-k-dicks-last-novel-the-transmigration-of-timothy-archer/?share=tumblr)\n* [Reddit](https://biblioklept.org/2016/12/16/a-review-of-philip-k-dicks-last-novel-the-transmigration-of-timothy-archer/?share=reddit)\n* [Pinterest](https://biblioklept.org/2016/12/16/a-review-of-philip-k-dicks-last-novel-the-transmigration-of-timothy-archer/?share=pinterest)\n* [Facebook](https://biblioklept.org/2016/12/16/a-review-of-philip-k-dicks-last-novel-the-transmigration-of-timothy-archer/?share=facebook)\n* [LinkedIn](https://biblioklept.org/2016/12/16/a-review-of-philip-k-dicks-last-novel-the-transmigration-of-timothy-archer/?share=linkedin)\n* [Email](mailto:?subject=%5BShared%20Post%5D%20A%20review%20of%20Philip%20K.%20Dick%27s%20last%20novel%2C%20The%20Transmigration%20of%20Timothy%20Archer&body=https%3A%2F%2Fbiblioklept.org%2F2016%2F12%2F16%2Fa-review-of-philip-k-dicks-last-novel-the-transmigration-of-timothy-archer%2F&share=email)\n* [Print](https://biblioklept.org/2016/12/16/a-review-of-philip-k-dicks-last-novel-the-transmigration-of-timothy-archer/?share=print)\n* [Bluesky](https://biblioklept.org/2016/12/16/a-review-of-philip-k-dicks-last-novel-the-transmigration-of-timothy-archer/?share=bluesky)\n* [Threads](https://biblioklept.org/2016/12/16/a-review-of-philip-k-dicks-last-novel-the-transmigration-of-timothy-archer/?share=threads)\n* [Mastodon](https://biblioklept.org/2016/12/16/a-review-of-philip-k-dicks-last-novel-the-transmigration-of-timothy-archer/?share=mastodon)\n* [WhatsApp](https://biblioklept.org/2016/12/16/a-review-of-philip-k-dicks-last-novel-the-transmigration-of-timothy-archer/?share=jetpack-whatsapp)\n\nLike Loading...\n\n### _Related_\n\nPosted in [Books](https://biblioklept.org/category/books/) , [Literature](https://biblioklept.org/category/literature/) , [Reviews](https://biblioklept.org/category/reviews/) , [Writers](https://biblioklept.org/category/writers/) Tagged [Books](https://biblioklept.org/tag/books/) , [Literature](https://biblioklept.org/tag/literature/) , [Philip K Dick](https://biblioklept.org/tag/philip-k-dick/) , [Reviews](https://biblioklept.org/tag/reviews/) , [The Transmigration of Timothy Archer](https://biblioklept.org/tag/the-transmigration-of-timothy-archer/)\n\nUnknown's avatar\n\n## Published by noquar\n\n[View all posts by noquar](https://biblioklept.org/author/noquar/)\n\n## Post navigation\n\n[Previous Post A kind of Kafka steeped in LSD and rage (Roberto Bola\u00f1o on Philip K. Dick)](https://biblioklept.org/2016/12/16/a-kind-of-kafka-steeped-in-lsd-and-rage-roberto-bolano-on-philip-k-dick/)\n\n[Next Post Kullervo\u2019s Curse \u2014 Akseli Gallen-Kallela](https://biblioklept.org/2016/12/16/kullervos-curse-akseli-gallen-kallela/)\n\n## 2 thoughts on \u201cA review of Philip K. Dick\u2019s last novel, The Transmigration of Timothy Archer\u201d\n\n1. The Kataholos Company Blogs's avatar **[imipresents](http://imipresents.wordpress.com/)** [December 17, 2016 6:34 am](https://biblioklept.org/2016/12/16/a-review-of-philip-k-dicks-last-novel-the-transmigration-of-timothy-archer/) [Reply](https://biblioklept.org/2016/12/16/a-review-of-philip-k-dicks-last-novel-the-transmigration-of-timothy-archer/?replytocom=515850)\n   \n   Excellent!!\u2026\n   \n   [Like](https://biblioklept.org/2016/12/16/a-review-of-philip-k-dicks-last-novel-the-transmigration-of-timothy-archer/?like_comment=515850&_wpnonce=573b5958fa) Like\n2. Unknown's avatar **[A review of Philip K. Dick\u2019s last novel, The Transmigration of Timothy Archer \u2013 Writers Ink\u2014Writing and Stuff](http://lehansen.blog/2016/12/26/a-review-of-philip-k-dicks-last-novel-the-transmigration-of-timothy-archer/)** [December 26, 2016 6:17 pm](https://biblioklept.org/2016/12/16/a-review-of-philip-k-dicks-last-novel-the-transmigration-of-timothy-archer/) [Reply](https://biblioklept.org/2016/12/16/a-review-of-philip-k-dicks-last-novel-the-transmigration-of-timothy-archer/?replytocom=516069)\n   \n   [\u2026] Source: A review of Philip K. Dick\u2019s last novel, The Transmigration of Timothy Archer [\u2026]\n   \n   [Like](https://biblioklept.org/2016/12/16/a-review-of-philip-k-dicks-last-novel-the-transmigration-of-timothy-archer/?like_comment=516069&_wpnonce=24b5c20ae5) Like\n\n### Your thoughts? [Cancel reply](https://biblioklept.org/2016/12/16/a-review-of-philip-k-dicks-last-novel-the-transmigration-of-timothy-archer/)\n\nName\n\nEmail\n\nWebsite\n\nThis site uses Akismet to reduce spam. [Learn how your comment data is processed.](https://akismet.com/privacy/)\n\nSearch\n\nSearch\n\nSearch\n\nSearch\n\n[](https://wordpress.com/?ref=footer_custom_svg \"Create a website or blog at WordPress.com\")\n\n%d",
+  "https://theworlddickmade.com/the-transmigration-of-timothy-archer": "*The Transmigration of Timothy Archer* is the last book Dick wrote, published just after he died in 1982. I thought it was terrific, although I\u2019m someone who enjoys the exploration of theology that makes up most of the plot.\n\nOur narrator, a woman named Angel Archer, tells about her father-in-law Bishop Tim Archer who has a crisis of faith after the discovery of an ancient document casts a doubt on Jesus\u2019s divinity. It opens on the day of John Lennon\u2019s murder in 1980, but the majority of the story is flashbacks.\n\nThis one is considered one of Dick\u2019s \u201cmainstream\u201d novels, and I wish he had been given a chance to write more books like this. It\u2019s funny and smart and grounded in the real world of Berkeley, California.\n\n## Cast of characters\n\n- **Timothy Archer** \u2013 Episcopalian Bishop of California\n- **Jeff Archer** \u2013 Timothy\u2019s son\n- **Angel Archer** \u2013 our narrator. Jeff\u2019s wife and Timothy\u2019s daughter-in-law\n- **Kristen Lundborg** \u2013 Angel\u2019s best friend and Timothy\u2019s mistress\n- **Bill Lundborg** \u2013 Kristen\u2019s schizophrenic son\n- **Edgar Barefoot** \u2013 hosts a radio show about mysticism on KPFA in Berkeley\n- **Fred Hill** \u2013 owner of the Bad Luck restaurant. Possible KGB agent\n- **Dr. Rachel Garret** \u2013 the elderly medium they use in an attempt to talk to Jeff from beyond the grave\n\n## Other things to know\n\n- **The Zadokites** \u2013 an obscure Jewish sect\n- **The Zadokite documents** \u2013 fictional documents that predate Jesus by 200 years.  \n  Supposedly they contain \u201cQ\u201d which is the basis for the synoptic gospels in the Bible. The Zadokite fragments, part of the Dead Sea Scrolls, are a real thing, but the rest was invented by Dick\n\nI picked up this copy at the library. The author photo on the back, credited to Nicole Panter, shows Dick wearing a Rozz Tox t-shirt, a reference to Gary Panter\u2019s Rozz Tox Manifesto that argues artists should embrace capitalism. Nicole Panter was the manager for The Germs, and Gary won three Emmys for his set designs for *Pee-Wee\u2019s Playhouse*.\n\nSome Rozz Tox quotes:\n\n- Capitalism for good or ill is the river in which we sink or swim.\n- Waiting for art talent scouts? There are no art talent scouts. Face it, no one will seek you out. No one gives a shit.\n- Law: If you want better media, go make it.",
+  "https://www.atlasobscura.com/articles/the-shifting-realities-of-philip-k-dicks-final-unfinished-novel": "The Shifting Realities of Philip K. Dick\u2019s Final Unfinished Novel\nIn the weeks before the great sci-fi author Philip K. Dick passed away on March 2, 1982, he had been dreaming of The Owl In Daylight.\nThat was to be the title of his next novel, a work that ultimately didn\u2019t make it beyond the story-planning stages due to Dick suffering a stroke on February 18, 1982. But though he never wrote the book, Dick did leave the world with a few clues about the plot. In line with the rest of his oeuvre, the book was to be a somewhat paranoid exploration of hidden symbols among the landscape of a far future.\nPhilip\u2019s wife, Tessa Dick, told us that \u201cvery little\u201d information remains about Philip\u2019s unfinished final book. The one thing that is known is about the book is the title, which Tessa says he got from a conversation with a Southerner. \u201cIt came up in conversation with a lady from the South,\u201d she says. \u201cShe told him that he was as blind as an owl in the daylight if he could not understand what she was telling him.\u2019\nAs Tessa says, most of what we know about the content of The Owl in Daylight comes not from Philip\u2019s notes, but from a couple of outside sources including a letter to his editors at the time, and from some of his final interviews.\nTessa\u2019s description of the proposed novel as \u201ca clear rip off of a movie called Tron\u201d is corroborated by a lengthy letter sent by Philip to his then-agent, David Hartwell (who just passed away suddenly on January 20, 2016). The protagonist is described as an elderly amusement park designer who creates a high-tech theme park that perfectly recreates Berkeley, California in the early \u201950s. In order to make the park fun, the character develops an advanced computer program to handle the day-to-day operations.\nOf course, when you create a super-smart computer and ask it to do your busy work, it tends to get a bit restless. Philip\u2019s computer in The Owl In Daylight was not to be any different. According to the letter, the main character would have been trapped inside the park, in the body of his teenage self, with no memory of his former life. To escape the park, he would have had to solve a series of puzzles put to him by the computer, rising through the levels of the park, until reaching \u201cThe Eight Level,\u201d at which point he would resume the form of his aged self.\nTron was released on July 9, 1982, a few months after Philip passed away, so the film was not likely to have inspired the author, but the parallels in the narratives are easy to see. In the letter, Philip notes being influenced by such works as Dante\u2019s Commedia, and parts of Goethe\u2019s Faust. The character\u2019s progression through the levels of the park would have mirrored Virgil\u2019s journey in Dante\u2019s work.\nTessa, who often spoke about the novel with Philip, also confirms that he had wanted to create something Dante-esque, although the plot outlined in the letter doesn\u2019t seem to be the one they talked about. \u201cI had seen the letter he\u2019d sent, and that really was not what we had discussed in conversations,\u201d she says. \u201cI know he had wanted to pull in scenes from Dante\u2019s Divine Comedy, as well as Mozart\u2019s Magic Flute, which of course contains some Masonic secrets.\u201d\nAnother possible plot to the novel, described in an interview with Gwen Lee and Doris Elaine Sauter that took place just weeks before Dick\u2019s death, involves a down-on-his-luck music composer who gets a chip implanted in his head that allows him to communicate with a race of aliens who cannot hear. The bio-chip, however, slowly begins to take over its host until he becomes a bio-chip himself.\nWhile Philip himself never got to start work on The Owl In Daylight, Tessa, a writer herself, wrote and published her own version of the unwritten novel in 2009, based on what she believes he would have wanted the book to be like. According to Tessa, she wrote the book at the request of fans, based on what she learned of the novel from talking with Philip. As she told us, Tessa\u2019s novel followed a husband and wife who are being torn apart by a trauma. The husband, an unhappy record executive, gets mugged, ends up in a coma, and begins to have visions inspired by the Divine Comedy. Eventually he wakes up, and gets a new job that leaves him much more fulfilled.\nIn addition to including some of the influences she pulled from her conversations with Philip, Tessa also used stories from the life of Philip\u2019s father, Edgar, who was a messenger in World War I. The inclusion of these was something that Philip had told Tessa he had wanted to do.\nUnfortunately Tessa\u2019s self-published book was forced to be taken down by the Philip K. Dick trust, now managed by a production company called Electric Shepherd, which is operated by three of Philip\u2019s children. They did not respond to our requests for comment, and Tessa says she is not allowed to discuss the nature of the agreement to take the novel down, but used copies can still be purchased on Amazon, although they cost around $200. At one point Tessa was even planning a sequel, to be entitled The Owl In Twilight.\nWe\u2019ll never know for sure exactly what The Owl In Daylight would have looked like had Philip lived to put the story to paper, but it sounds like it would have been a rare happy ending in the Dick canon. \u201cHe considered this a sort of capstone to his career,\u201d Tessa says. \u201cThe first novel that ends on a note of hope and love.\u201d\nCorrection: In a previous version of this story, David Hartwell\u2019s cause of death was stated as a heart attack, but this has been corrected to reflect that he passed away from a fatal fall.",
+  "https://2013philipkdick.philipdick.com/works_novels_radiofree.html": "|### Radio Free Albemuth | |about pkd | |body of work | |films | |media | |content | |links |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n\n| |\n| --- |\n\n|Radio Free Albemuth |\n| --- |\n\n| |\n| --- |\n\n|pkd graphic |\n| --- |\n\n| |\n| --- |\n\n|Radio Free Albemuth | |**Radio Free Albemuth** By Philip K. Dick _Originally published in 1985 Trade paperback published by Vintage Currently available _ |\n| --- | --- | --- |\n| |**Plot Summary:** In the late 1960's, a paranoid incompetent has schemed his way into the White House and convulsed America in a vicious war against imaginary internal enemies. A struggling science fiction writer named Philip K. Dick is trying to keep from becoming one of that war's casualties. And Dick's best friend, a record executive named Nicholas Brady, is receiving transmissions from an extraterrestrial entity that may also happen to be God - an entity that apparently wants him to overthrow the President. In Radio Free Albemuth, his last novel, Philip K. Dick morphed and recombined themes that had informed his fiction from A Scanner Darkly to VALIS and produced a wild, impassioned work that reads like a visionary alternate history of the United States. Agonizingly suspenseful, darkly hilarious, and filled with enough conspiracy theories to thrill the most hardened paranoid, Radio Free Albemuth is proof of Dick's stature as our century's greatest prankster-prophet. |\n\n| |\n| --- |\n\n| |\n| --- |\n\n| |\n| --- |\n\n**Reviews**  \n|\"Dick's writing, technically speaking, got better and better as the years went on, and this being his last book, it's very noticeable. Albemuth is a serious reworking of the themes and characters in Valis, and it just reads better than the latter. It also represents the shifts in viewpoint he underwent in his life, and quite viciously skewers certain aspects of himself and his job. \" _Review by Ian Mathers, PhilipKDickFans.com. January 4, 2000. [Read More >>](http://www.philipkdickfans.com/albemuth.htm)_ |\n| --- |\n  \n  \n**Radio Free Albemuth Cover Art Gallery**  \n  \n|[Radio Free Albemuth](https://2013philipkdick.philipdick.com/covers/albemuth.jpg) [Radio Free Albemuth 2](https://2013philipkdick.philipdick.com/covers/tb-albemuth.jpg) [Radio Free Albemuth 3](https://2013philipkdick.philipdick.com/covers/rfa.jpg) [Radio Free Albemuth 4 (Japan)](https://2013philipkdick.philipdick.com/covers/radio-jp.jpg) [Radio Free Albemuth 5](https://2013philipkdick.philipdick.com/covers/PKD_RADIO_FREE_A.jpg) [Radio Free Albemuth 6 (French)](https://2013philipkdick.philipdick.com/covers/radiofreealbemuth-fr.jpg) |\n| --- |\n\n| |\n| --- |\n\n| |\n| --- |\n\n| |\n| --- |\n\n|[Return to list of all PKD novels](https://2013philipkdick.philipdick.com/works_novels.html) | [See list of all PKD short stories](https://2013philipkdick.philipdick.com/works_novels.html) |\n| --- |\n\n| |\n| --- |\n\n|pkd graphic |\n| --- |\n\n| |\n| --- |\n\n[Home](https://2013philipkdick.philipdick.com/index.html) | [About the Author](https://2013philipkdick.philipdick.com/aa_intro.html) | [Novels](https://2013philipkdick.philipdick.com/works_novels.html) | [Stories](https://2013philipkdick.philipdick.com/works_stories.html) | [Essays and Other Works](https://2013philipkdick.philipdick.com/works_other.html) | [Films](https://2013philipkdick.philipdick.com/films_intro.html)  \n[In the Media](https://2013philipkdick.philipdick.com/media_intro.html) | [Exclusive Content](https://2013philipkdick.philipdick.com/new_intro.html) | [Contacts](https://2013philipkdick.philipdick.com/links_contact.html) | [Fan Site](http://www.philipkdickfans.com/index.html) | [Site Map](https://2013philipkdick.philipdick.com/links_sitemap.html)\n\n| |\n| --- |\n\n| |\n| --- |\n\n| |\n| --- |",
+  "https://philipdick.com/pkd-and-me/about": "* [Home](https://philipdick.com/pkd-and-me)\n* [About Philip K. Dick](https://philipdick.com/pkd-and-me/about)\n* [From the Homeopape](https://philipdick.com/pkd-and-me/updates)\n* [Philip K. Dick Bookshelf](https://pkdickbooks.com/)\n* [Philip K. Dick Site](https://philipdick.com/)\n\n#### Philip K. Dick: A Brief Biography\n\n###### by Lord RC\n\nPhilip K. Dick and his twin sister, Jane, were born on Dec 16, 1928 in Chicago. The twins were a bit premature and on Jan 29, Jane died. The loss of his twin sister was to have a great affect on Phil's life and writing. In 1935 Phil moved with his mother to Washington D.C. and in 1938 they moved to Berkeley, California. Phil would pretty much stay in California for the rest of his life, either in Berkeley, Pt. Reyes or Santa Ana. He died in 1982 and is buried next to Jane in Ft. Morgan, Colorado.\n\nPKD started writing at an early age, sending pseudonymous poems and short stories to the Berkeley Gazette in the mid-40s where they appeared in the \"Young Author's Page.\" Around this time Dick discovered Unknown magazine and a love for science fiction. In 1950 he found that Tony Boucher, a famous science fiction writer from Unknown and, in 1949, the co-founder (with J. Francis McComas) of The Magazine Of Fantasy & Science Fiction, lived nearby in Berkeley. At the time Boucher was conducting a workshop for would-be writers. Although PKD attended few of the actual sessions he did establish a close relationship with Boucher. This resulted in his first short-story sale: \"Roog\" to The Magazine Of Fantasy & Science Fiction in 1951 (after much rewriting). This story didn't appear in F&SF until Feb 1953. His first actual magazine appearance was \"Beyond Lies The Wub\" in the July 1952 Planet Stories.\n\nPhilip K. Dick\n\nIn the Spring of 1952 Phil got serious and enlisted the Scott Meredith Literary Agency in his cause. This agency would represent him for the rest of his writing career. He had already sold 15 short stories by this time and considered himself a professional writer. The early 1950s were a busy time for science fiction writers and PKD wrote and published 82 short stories between 1952 and 1958, as well as three novels.\n\nHis first published novel was Solar Lottery, written in 1954 and published by Ace Books in 1955 as one half of an Ace Double. He was also at this time writing and failing to sell several 'mainstream' novels. Many of these have seen publication since his death. The earliest (1952) and one of the best of these straight novels is Gather Yourselves Together. It is also the last of his novels to be published (1994 WCS Books).\n\nFollowing Solar Lottery came The World Jones Made (Ace 1956), The Man Who Japed (Ace 1956), Eye In The Sky (Ace 1957), The Cosmic Puppets (Ace 1957: expanded from \"A Glass Of Darkness\", written in 1953), Time Out Of Joint (Lippincott 1959), Dr.Futurity (Ace 1960: expanded from \"Time Pawn, written in 1953), Vulcan's Hammer (Ace 1960: expanded from \"Vulcan's Hammer\", written in 1954), and then, in 1962, The Man In The High Castle (Putnam's 1962) -- the novel that would win him the Hugo Award for best novel in that year and decide for once and for all his career as a science fiction writer.\n\nRecognition from the sf fans in the form of the Hugo Award put to rest his dreams of mainstream recognition. Even though he had written several straight novels during the 50s, Confessions Of A Crap Artist (Entwhistle 1975, written in 1959), arguably being the best of these, PKD could not sell any of them to a large publishing house. He couldn't sell any of them anywhere, in fact, until Paul Williams at Entwhistle books snapped up Crap Artist in 1975. So he decided to concentrate on writing science fiction novels from this point on (they paid better than short stories) and he entered his most prolific period: the 60s. Starting with We Can Build You (DAW 1972, written 1962) and Martian Time Slip (Ballantine 1964, written 1962) and continuing up to Our Friends From Frolix 8 (Ace 1970, written 1969), Philip K. Dick wrote twenty novels. That's twenty novels in seven years, an average of about three a year.\n\nIn 1970 he slowed down a bit, writing more drafts and taking more time over his next novel, Flow My Tears The Policeman Said (Doubleday 1974). This novel won for him the John W. Campbell Memorial Award for best novel of the year in 1975. Next came Deus Irae (Doubleday 1976, written 1964-75), a collaboration with Roger Zelazny that was a long time in completion. A Scanner Darkly (Doubleday 1977, written 1972-72) which also took several years to write and revise was the last of his novels to be written before we enter the \"VALIS Period.\"\n\nPKD's last four novels, Radio Free Albemuth (Arbor House 1985, written 1976), VALIS (Ballantine 1981, written 1978), The Divine Invasion (Timescape 1981, written 1980) and The Transmigration Of Timothy Archer (Timescape 1982, written 1981) comprise what is known as \"The VALIS Trilogy\" even though there are four books. What sets these novels apart is that they were written after 1974 when PKD had his 'Pink Beam' experience.\n\nMuch speculation has surrounded the events and explanations of PKD's 2/3-74 experiences. Dick himself spent much of the rest of his life wondering and writing about it in his unpublished, mostly holographic, notes which he called his Exegesis. But essentially what happened was that, while suffering from an impacted wisdom tooth and while taking massive doses of vitamin-C, Phil called a local pharmacist for some medicine. When the delivery girl arrived at his door he was stunned by a beam of pink light which seemed to emanate from a necklace the girl wore. This was one of those 'fish sign' necklaces that are associated with Christianity. He soon found himself in a dual reality, as if ancient Rome was overlaid on Orange County 1974. He felt himself to be an early Christian and beyond time. This story is told in VALIS and some of his speculation (it runs to a million words in the Exegesis) can be found in In Pursuit Of Valis ed. L. Sutin. We hope that soon a complete publication of the Exegesis will appear.\n\n<https://1999pkdweb.philipdick.com/pkdlife.htm>",
+  "https://2013philipkdick.philipdick.com/works_novels_transmigration.html": "|### Transmigration of Timothy Archer | |about pkd | |body of work | |films | |media | |content | |links |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n\n| |\n| --- |\n\n|transmigration timothy archer |\n| --- |\n\n| |\n| --- |\n\n|pkd graphic |\n| --- |\n\n| |\n| --- |\n\n|Deus Irae | |**The Transmigration of Timothy Archer** By Philip K. Dick _Originally published in 1982 Trade paperback published by Vintage Currently available _ |\n| --- | --- | --- |\n| |**Plot Summary:** The Transmigration of Timothy Archer, the final novel in the trilogy that also includes VALIS and The Divine Invasion, is an anguished, learned, and very moving investigation of the paradoxes of belief. It is the story of Timothy Archer, an urbane Episcopal bishop haunted by the suicides of his son and mistress -- and driven by them into a bizarre quest for the identity of Christ. |\n\n| |\n| --- |\n\n| |\n| --- |\n\n| |\n| --- |\n\n**Reviews**  \n|Reviews of The Transmigration of Timothy Archer will be coming soon... |\n| --- |\n  \n  \n**The Transmigration of Timothy Archer Cover Art Gallery**  \n  \n|[The Transmigration of Timothy Archer](https://2013philipkdick.philipdick.com/covers/transmig.jpg) [The Transmigration of Timothy Archer 2](https://2013philipkdick.philipdick.com/covers/archer-psm.jpg) [The Transmigration of Timothy Archer 3](https://2013philipkdick.philipdick.com/covers/trans1.JPG) [The Transmigration of Timothy Archer 4](https://2013philipkdick.philipdick.com/covers/tb-archer.jpg) [The Transmigration of Timothy Archer 5 (Japanese)](https://2013philipkdick.philipdick.com/covers/trans-jap.jpg) [The Transmigration of Timothy Archer 6 (Finnish)](https://2013philipkdick.philipdick.com/covers/transmigration-finnish.jpg) [The Transmigration of Timothy Archer 7 (German)](https://2013philipkdick.philipdick.com/covers/timarcher-german.jpg) [The Transmigration of Timothy Archer 8 (Italian)](https://2013philipkdick.philipdick.com/covers/transmigration-ita.jpg) [The Transmigration of Timothy Archer 9](https://2013philipkdick.philipdick.com/covers/transmigration9.jpg) [The Transmigration of Timothy Archer 10 (Portugese)](https://2013philipkdick.philipdick.com/covers/timothyarcher-pt.jpg) |\n| --- |\n\n| |\n| --- |\n\n| |\n| --- |\n\n| |\n| --- |\n\n|[Return to list of all PKD novels](https://2013philipkdick.philipdick.com/works_novels.html) | [See list of all PKD short stories](https://2013philipkdick.philipdick.com/works_novels.html) |\n| --- |\n\n| |\n| --- |\n\n|pkd graphic |\n| --- |\n\n| |\n| --- |\n\n[Home](https://2013philipkdick.philipdick.com/index.html) | [About the Author](https://2013philipkdick.philipdick.com/aa_intro.html) | [Novels](https://2013philipkdick.philipdick.com/works_novels.html) | [Stories](https://2013philipkdick.philipdick.com/works_stories.html) | [Essays and Other Works](https://2013philipkdick.philipdick.com/works_other.html) | [Films](https://2013philipkdick.philipdick.com/films_intro.html)  \n[In the Media](https://2013philipkdick.philipdick.com/media_intro.html) | [Exclusive Content](https://2013philipkdick.philipdick.com/new_intro.html) | [Contacts](https://2013philipkdick.philipdick.com/links_contact.html) | [Fan Site](http://www.philipkdickfans.com/index.html) | [Site Map](https://2013philipkdick.philipdick.com/links_sitemap.html)\n\n| |\n| --- |\n\n| |\n| --- |\n\n| |\n| --- |",
+  "https://books.google.com/books/about/The_Transmigration_of_Timothy_Archer.html?id=jLDqDwAAQBAJ": "[](https://www.google.com/intl/en/about/products?tab=ph \"Google apps\")\n\n[](https://books.google.com/?hl=en&tab=pp \"Books\")\n\nHidden fields\n\n[Screen reader users: click this link for accessible mode. Accessible mode has the same essential features but works better with your reader.](https://books.google.com/books/about/The_Transmigration_of_Timothy_Archer.html?id=jLDqDwAAQBAJ&hl=en&output=html_text \"Screen reader users: click this link for accessible mode. Accessible mode has the same essential features but works better with your reader.\")\n\n## [Books](https://books.google.com/books)\n\n[](https://books.google.com/books?id=jLDqDwAAQBAJ&printsec=frontcover&source=gbs_atb)\n\nTry the new Your Library\n\nClassic My Library will soon be turned off. Visit the new Your Library experience to import your bookshelves.\n\n[Go to Your Library](https://www.google.com/books/library?hl=en) Dismiss\n\n[Try the new Your Library](https://www.google.com/books/library?hl=en)\n\n# The Transmigration of Timothy Archer\n\n[Front Cover](https://books.google.com/books?id=jLDqDwAAQBAJ&printsec=frontcover&source=gbs_ge_summary_r&cad=0)\n\n[Philip K. Dick](https://www.google.com/search?tbo=p&tbm=bks&q=inauthor:%22Philip+K.+Dick%22)\n\nHoughton Mifflin Harcourt , Oct 18, 2011 \\- [Fiction](https://www.google.com/search?tbo=p&tbm=bks&q=subject:%22Fiction%22&source=gbs_ge_summary_r&cad=0) \\- 259 pages\n\n**From the acclaimed author of _VALIS_ , the world of an Episcopal bishop is shaken up by death and the discovery of ancient scrolls in Israel.**\n\nThe final book in Philip K. Dick's VALIS trilogy, _The Transmigration of Timothy Archer_ brings the author's search for the identity and nature of God to a close. The novel follows Bishop Timothy Archer as he travels to Israel, ostensibly to examine ancient scrolls bearing the words of Christ. But, more importantly, this leads him to examine the decisions he made during his life and how they may have contributed to the suicide of his mistress and son.\n\nThis introspective book is one of Dick's most philosophical and literary, delving into the mysteries of religion and of faith itself. As one of Dick's final works, it also provides unique insight into the mind of a genius, whose work was still in the process of maturing at the time of his death.\n\n**\"An eerie and splendid book.\"\u2014 _Washington Post_**\n\n| | | |\n| --- | --- | --- |\n\n[Preview this book \u00bb](https://books.google.com/books?id=jLDqDwAAQBAJ&printsec=frontcover)\n\n### Selected pages\n\n[Table of Contents](https://books.google.com/books?id=jLDqDwAAQBAJ&pg=PT2&source=gbs_selected_pages&cad=1)  \n[Table of Contents](https://books.google.com/books?id=jLDqDwAAQBAJ&pg=PT2&source=gbs_selected_pages&cad=1)\n\n[References](https://books.google.com/books?id=jLDqDwAAQBAJ&pg=PT247&source=gbs_selected_pages&cad=1)  \n[References](https://books.google.com/books?id=jLDqDwAAQBAJ&pg=PT247&source=gbs_selected_pages&cad=1)\n\n### Contents\n\n|Epigraph | |\n| --- | --- |\n| | |\n|4 | |\n| | |\n|5 | |\n| | |\n|6 | |\n| | |\n|7 | |\n| | |\n|8 | |\n| | |\n|9 | |\n| | |\n|10 | |\n| | |\n\n|12 | |\n| --- | --- |\n| | |\n|13 | |\n| | |\n|14 | |\n| | |\n|15 | |\n| | |\n|16 | |\n| | |\n|[Bibliography](https://books.google.com/books?id=jLDqDwAAQBAJ&pg=PT247&source=gbs_toc_r&cad=2) | |\n| | |\n|Sample from PHILIP K DICKS ELECTRIC DREAMS Buy the Book Read More from Philip K Dick About the Author Connect with | |\n| | |\n|[Copyright](https://books.google.com/books?id=jLDqDwAAQBAJ&printsec=copyright) | |\n| | |\n\n|11 | |\n| --- | --- |\n| | |\n\n### Other editions - [View all](https://books.google.com/books?q=editions:ISBN0547601336&id=jLDqDwAAQBAJ)\n\n|[](https://books.google.com/books?id=TGysomQNe38C&source=gbs_book_other_versions_r&cad=3) |[The Transmigration of Timothy Archer](https://books.google.com/books?id=TGysomQNe38C&printsec=frontcover&source=gbs_book_other_versions_r&cad=3)  \n[Philip K. Dick](https://www.google.com/search?tbo=p&tbm=bks&q=inauthor:%22Philip+K.+Dick%22)  \nLimited preview \\- 2011 | |\n| --- | --- | --- |\n\n|[](https://books.google.com/books?id=KabumVg2gl4C&source=gbs_book_other_versions_r&cad=3) |[The Transmigration of Timothy Archer](https://books.google.com/books?id=KabumVg2gl4C&source=gbs_book_other_versions_r&cad=3)  \n[Philip K. Dick](https://www.google.com/search?tbo=p&tbm=bks&q=inauthor:%22Philip+K.+Dick%22)  \nNo preview available \\- 2011 | |\n| --- | --- | --- |\n\n|[](https://books.google.com/books?id=gv5jSQAACAAJ&source=gbs_book_other_versions_r&cad=3) |[The Transmigration of Timothy Archer](https://books.google.com/books?id=gv5jSQAACAAJ&source=gbs_book_other_versions_r&cad=3)  \n[Philip K. Dick](https://www.google.com/search?tbo=p&tbm=bks&q=inauthor:%22Philip+K.+Dick%22)  \nNo preview available \\- 2011 | |\n| --- | --- | --- |\n\n### Common terms and phrases\n\n[Angel](https://books.google.com/books?id=jLDqDwAAQBAJ&q=Angel&source=gbs_word_cloud_r&cad=4) [anokhi](https://books.google.com/books?id=jLDqDwAAQBAJ&q=anokhi&source=gbs_word_cloud_r&cad=4) [anumana](https://books.google.com/books?id=jLDqDwAAQBAJ&q=anumana&source=gbs_word_cloud_r&cad=4) [anyhow](https://books.google.com/books?id=jLDqDwAAQBAJ&q=anyhow&source=gbs_word_cloud_r&cad=4) [asked](https://books.google.com/books?id=jLDqDwAAQBAJ&q=asked&source=gbs_word_cloud_r&cad=4) [barbiturates](https://books.google.com/books?id=jLDqDwAAQBAJ&q=barbiturates&source=gbs_word_cloud_r&cad=4) [Barefoot](https://books.google.com/books?id=jLDqDwAAQBAJ&q=Barefoot&source=gbs_word_cloud_r&cad=4) [Beatles](https://books.google.com/books?id=jLDqDwAAQBAJ&q=Beatles&source=gbs_word_cloud_r&cad=4) [believe](https://books.google.com/books?id=jLDqDwAAQBAJ&q=believe&source=gbs_word_cloud_r&cad=4) [Berkeley](https://books.google.com/books?id=jLDqDwAAQBAJ&q=Berkeley&source=gbs_word_cloud_r&cad=4) [Bill Lundborg](https://books.google.com/books?id=jLDqDwAAQBAJ&q=Bill+Lundborg&source=gbs_word_cloud_r&cad=4) [Bishop Archer](https://books.google.com/books?id=jLDqDwAAQBAJ&q=Bishop+Archer&source=gbs_word_cloud_r&cad=4) [Bishop Timothy Archer](https://books.google.com/books?id=jLDqDwAAQBAJ&q=Bishop+Timothy+Archer&source=gbs_word_cloud_r&cad=4) [bodhisattva](https://books.google.com/books?id=jLDqDwAAQBAJ&q=bodhisattva&source=gbs_word_cloud_r&cad=4) [Carl Benz](https://books.google.com/books?id=jLDqDwAAQBAJ&q=Carl+Benz&source=gbs_word_cloud_r&cad=4) [Christ](https://books.google.com/books?id=jLDqDwAAQBAJ&q=Christ&source=gbs_word_cloud_r&cad=4) [Christianity](https://books.google.com/books?id=jLDqDwAAQBAJ&q=Christianity&source=gbs_word_cloud_r&cad=4) [Church](https://books.google.com/books?id=jLDqDwAAQBAJ&q=Church&source=gbs_word_cloud_r&cad=4) [cigarette](https://books.google.com/books?id=jLDqDwAAQBAJ&q=cigarette&source=gbs_word_cloud_r&cad=4) [coming](https://books.google.com/books?id=jLDqDwAAQBAJ&q=coming&source=gbs_word_cloud_r&cad=4) [crazy](https://books.google.com/books?id=jLDqDwAAQBAJ&q=crazy&source=gbs_word_cloud_r&cad=4) [Dead Sea Desert](https://books.google.com/books?id=jLDqDwAAQBAJ&q=Dead+Sea+Desert&source=gbs_word_cloud_r&cad=4) [door](https://books.google.com/books?id=jLDqDwAAQBAJ&q=door&source=gbs_word_cloud_r&cad=4) [drive](https://books.google.com/books?id=jLDqDwAAQBAJ&q=drive&source=gbs_word_cloud_r&cad=4) [Edgar Barefoot](https://books.google.com/books?id=jLDqDwAAQBAJ&q=Edgar+Barefoot&source=gbs_word_cloud_r&cad=4) [Episcopal](https://books.google.com/books?id=jLDqDwAAQBAJ&q=Episcopal&source=gbs_word_cloud_r&cad=4) [everything](https://books.google.com/books?id=jLDqDwAAQBAJ&q=everything&source=gbs_word_cloud_r&cad=4) [exists](https://books.google.com/books?id=jLDqDwAAQBAJ&q=exists&source=gbs_word_cloud_r&cad=4) [fact](https://books.google.com/books?id=jLDqDwAAQBAJ&q=fact&source=gbs_word_cloud_r&cad=4) [fate](https://books.google.com/books?id=jLDqDwAAQBAJ&q=fate&source=gbs_word_cloud_r&cad=4) [father](https://books.google.com/books?id=jLDqDwAAQBAJ&q=father&source=gbs_word_cloud_r&cad=4) [feel](https://books.google.com/books?id=jLDqDwAAQBAJ&q=feel&source=gbs_word_cloud_r&cad=4) [Fred Hill](https://books.google.com/books?id=jLDqDwAAQBAJ&q=Fred+Hill&source=gbs_word_cloud_r&cad=4) [friends](https://books.google.com/books?id=jLDqDwAAQBAJ&q=friends&source=gbs_word_cloud_r&cad=4) [fuck](https://books.google.com/books?id=jLDqDwAAQBAJ&q=fuck&source=gbs_word_cloud_r&cad=4) [goddamn](https://books.google.com/books?id=jLDqDwAAQBAJ&q=goddamn&source=gbs_word_cloud_r&cad=4) [going](https://books.google.com/books?id=jLDqDwAAQBAJ&q=going&source=gbs_word_cloud_r&cad=4) [Grace Cathedral](https://books.google.com/books?id=jLDqDwAAQBAJ&q=Grace+Cathedral&source=gbs_word_cloud_r&cad=4) [guess](https://books.google.com/books?id=jLDqDwAAQBAJ&q=guess&source=gbs_word_cloud_r&cad=4) [hear](https://books.google.com/books?id=jLDqDwAAQBAJ&q=hear&source=gbs_word_cloud_r&cad=4) [heard](https://books.google.com/books?id=jLDqDwAAQBAJ&q=heard&source=gbs_word_cloud_r&cad=4) [hospital](https://books.google.com/books?id=jLDqDwAAQBAJ&q=hospital&source=gbs_word_cloud_r&cad=4) [Howard the Duck](https://books.google.com/books?id=jLDqDwAAQBAJ&q=Howard+the+Duck&source=gbs_word_cloud_r&cad=4) [husband](https://books.google.com/books?id=jLDqDwAAQBAJ&q=husband&source=gbs_word_cloud_r&cad=4) [hysteron proteron](https://books.google.com/books?id=jLDqDwAAQBAJ&q=hysteron+proteron&source=gbs_word_cloud_r&cad=4) [idea](https://books.google.com/books?id=jLDqDwAAQBAJ&q=idea&source=gbs_word_cloud_r&cad=4) [Israel](https://books.google.com/books?id=jLDqDwAAQBAJ&q=Israel&source=gbs_word_cloud_r&cad=4) [Jeff](https://books.google.com/books?id=jLDqDwAAQBAJ&q=Jeff&source=gbs_word_cloud_r&cad=4) [Jeff's](https://books.google.com/books?id=jLDqDwAAQBAJ&q=Jeff%27s&source=gbs_word_cloud_r&cad=4) [Jesus](https://books.google.com/books?id=jLDqDwAAQBAJ&q=Jesus&source=gbs_word_cloud_r&cad=4) [John Allegro](https://books.google.com/books?id=jLDqDwAAQBAJ&q=John+Allegro&source=gbs_word_cloud_r&cad=4) [John Lennon](https://books.google.com/books?id=jLDqDwAAQBAJ&q=John+Lennon&source=gbs_word_cloud_r&cad=4) [killed](https://books.google.com/books?id=jLDqDwAAQBAJ&q=killed&source=gbs_word_cloud_r&cad=4) [Kirsten](https://books.google.com/books?id=jLDqDwAAQBAJ&q=Kirsten&source=gbs_word_cloud_r&cad=4) [knew](https://books.google.com/books?id=jLDqDwAAQBAJ&q=knew&source=gbs_word_cloud_r&cad=4) [KPFA](https://books.google.com/books?id=jLDqDwAAQBAJ&q=KPFA&source=gbs_word_cloud_r&cad=4) [listen](https://books.google.com/books?id=jLDqDwAAQBAJ&q=listen&source=gbs_word_cloud_r&cad=4) [living room](https://books.google.com/books?id=jLDqDwAAQBAJ&q=living+room&source=gbs_word_cloud_r&cad=4) [looked](https://books.google.com/books?id=jLDqDwAAQBAJ&q=looked&source=gbs_word_cloud_r&cad=4) [madness](https://books.google.com/books?id=jLDqDwAAQBAJ&q=madness&source=gbs_word_cloud_r&cad=4) [mean](https://books.google.com/books?id=jLDqDwAAQBAJ&q=mean&source=gbs_word_cloud_r&cad=4) [Miller](https://books.google.com/books?id=jLDqDwAAQBAJ&q=Miller&source=gbs_word_cloud_r&cad=4) [mind](https://books.google.com/books?id=jLDqDwAAQBAJ&q=mind&source=gbs_word_cloud_r&cad=4) [mushroom](https://books.google.com/books?id=jLDqDwAAQBAJ&q=mushroom&source=gbs_word_cloud_r&cad=4) [never](https://books.google.com/books?id=jLDqDwAAQBAJ&q=never&source=gbs_word_cloud_r&cad=4) [night](https://books.google.com/books?id=jLDqDwAAQBAJ&q=night&source=gbs_word_cloud_r&cad=4) [nodded](https://books.google.com/books?id=jLDqDwAAQBAJ&q=nodded&source=gbs_word_cloud_r&cad=4) [Okay](https://books.google.com/books?id=jLDqDwAAQBAJ&q=Okay&source=gbs_word_cloud_r&cad=4) [person](https://books.google.com/books?id=jLDqDwAAQBAJ&q=person&source=gbs_word_cloud_r&cad=4) [probably](https://books.google.com/books?id=jLDqDwAAQBAJ&q=probably&source=gbs_word_cloud_r&cad=4) [Qumran](https://books.google.com/books?id=jLDqDwAAQBAJ&q=Qumran&source=gbs_word_cloud_r&cad=4) [Rachel Garret](https://books.google.com/books?id=jLDqDwAAQBAJ&q=Rachel+Garret&source=gbs_word_cloud_r&cad=4) [realized](https://books.google.com/books?id=jLDqDwAAQBAJ&q=realized&source=gbs_word_cloud_r&cad=4) [reason](https://books.goog"
+ },
+ "item": {
+  "id": "frames_281",
+  "question": "I am the narrator character in the final novel written by the recipient of the 1963 Hugo Award for Best Novel. Who am I?",
+  "gold": "Angel Archer.",
+  "reasoning_types": "Tabular reasoning | Multiple constraints",
+  "kind": "factual"
+ }
+}

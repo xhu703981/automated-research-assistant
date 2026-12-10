@@ -218,3 +218,70 @@ def test_score_ordering_can_be_disabled(tmp_path):
     assert [n["seq"] for n in off["notes"]] == sorted(n["seq"] for n in off["notes"])    # discovery order
     assert off["config"]["order_by_score"] is False
     assert Config().order_by_score is False   # default: discovery order
+
+
+def test_citations_renumbered_contiguously():
+    srcs = {1: ("https://a.example/x", "A"), 3: ("https://c.example/z", "C"), 5: ("https://e.example/w", "E"),
+            7: ("https://g.example/v", "G")}
+    body = "First [5]. Second [3, 5]. Range [3-5] and bad [99]. Third [1]."
+    rep, st = validate_and_repair(body, srcs)
+    text, _, refs = rep.partition("\n## Sources\n")
+    assert "First [1]." in text and "Second [2, 1]." in text and "Third [3]." in text
+    assert "[99]" not in rep
+    listed = re.findall(r"^\[(\d+)\] .* - (https?://\S+)$", refs, re.M)
+    assert listed == [("1", "https://e.example/w"), ("2", "https://c.example/z"), ("3", "https://a.example/x")]
+    assert check_report(rep, [u for u, _ in srcs.values()]) == []
+    assert st["cited"] == [1, 2, 3]
+
+
+def test_search_chain_falls_back_on_quota_error(tmp_path):
+    from ara.providers import FallbackSearchProvider, ProviderUnavailable
+
+    class Quota:
+        name = "parallel"
+        calls = 0
+        def search(self, q, n=20):
+            Quota.calls += 1
+            raise ProviderUnavailable("HTTP 432: plan usage limit", 432)
+
+    class Ok:
+        name = "duckduckgo"
+        def search(self, q, n=20):
+            return [R("https://wiki.example/freedonia"), R("https://atlas.example/fredville")]
+
+    chain = FallbackSearchProvider([Quota(), None, Ok()])
+    clients = Clients(llm=MockLLM(), provider=chain, extractor=MockExtractor(PAGES), embedder=HashEmbedder())
+    res = run_goal(TOPIC, Config(filter="judge_only"), clients, "factual", tmp_path / "t.jsonl")
+    assert res["report"] and chain.disabled == {"parallel"}
+    assert Quota.calls == 1                       # disabled after the first quota error, not retried
+    trace = [json.loads(l) for l in open(tmp_path / "t.jsonl")]
+    fb = [e for e in trace if e["event"] == "search_fallback"]
+    assert fb and fb[0]["provider"] == "parallel" and fb[0]["next"] == "duckduckgo"
+
+
+def test_low_quality_relevant_page_dropped(tmp_path):
+    """A relevant page whose Jev source-quality score is 0 (video/SEO/spam) is dropped as low_quality."""
+    pages = dict(PAGES, **{"https://youtube.example/watch": "Freedonia Fredville founded by Rufus Firefly video. " * 20})
+    corpus = {"capital": [R("https://wiki.example/freedonia"), R("https://youtube.example/watch")],
+              "founder": [R("https://history.example/firefly"), R("https://en.wikipedia.example/fredville")]}
+    pages["https://en.wikipedia.example/fredville"] = PAGES["https://atlas.example/fredville"]
+
+    class L(MockLLM):
+        def jev(self, state, questions, metrics=None):
+            out = super().jev(state, questions, metrics)
+            for k in list(questions):
+                if k.startswith("qual_"):
+                    url = state["sources"][k.replace("qual_", "doc_")]
+                    out[k] = {"type": "score", "score": 0.1 if "youtube" in url else 1.9}
+            return out
+
+    res = run_goal(TOPIC, Config(filter="cosine+judge"), make_clients(corpus, llm=L(), pages=pages), "factual",
+                   tmp_path / "t.jsonl")
+    note_urls = {n["url"] for n in res["notes"]}
+    assert "https://youtube.example/watch" not in note_urls
+    assert any("wikipedia" in u for u in note_urls)
+    trace = [json.loads(l) for l in open(tmp_path / "t.jsonl")]
+    lq = [e for e in trace if e["event"] == "discarded" and e.get("reason") == "low_quality"]
+    assert lq and all("youtube" in e["url"] and e["jev_relevance"] >= 1.0 for e in lq)
+    kept = [e for e in trace if e["event"] == "page_kept"]
+    assert kept and all("source_quality" in e for e in kept)

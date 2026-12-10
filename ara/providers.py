@@ -75,6 +75,17 @@ class ContentExtractor(Protocol):
     def extract(self, urls: list[str], fallback_text: dict | None = None) -> dict[str, Page]: ...
 
 
+_QUOTA_STATUS = (401, 402, 403, 429, 432)
+
+
+class ProviderUnavailable(RuntimeError):
+    """Quota exhausted / auth rejected (HTTP 401, 402, 403, 429, 432): the provider is skipped
+    for the rest of the process and the next provider in the chain is used."""
+    def __init__(self, msg, status=None):
+        super().__init__(msg)
+        self.status = status
+
+
 def _retry_post(url, tries=3, timeout=TIMEOUT, **kw):
     err = None
     for i in range(tries):
@@ -83,12 +94,52 @@ def _retry_post(url, tries=3, timeout=TIMEOUT, **kw):
             if r.status_code == 200:
                 return r.json()
             err = f"HTTP {r.status_code}: {r.text[:200]}"
-            if r.status_code in (400, 401, 403):
+            if r.status_code in _QUOTA_STATUS:
+                raise ProviderUnavailable(err, r.status_code)
+            if r.status_code == 400:
                 break
         except requests.RequestException as e:
             err = f"{type(e).__name__}"
         time.sleep(1.5 * 2 ** i)
     raise RuntimeError(err)
+
+
+class FallbackSearchProvider:
+    """Search chain, default order Parallel -> Tavily -> DuckDuckGo (only providers with a key).
+
+    A provider that answers with a quota/auth error (ProviderUnavailable) is disabled for the rest
+    of the process; any error or an empty result list falls through to the next provider for this
+    query. Every fallback is logged as a `search_fallback` trace event (and counted in metrics).
+    """
+    def __init__(self, providers, metrics=None):
+        self.providers = [p for p in providers if p is not None]
+        self.disabled = set()
+        self.metrics = metrics
+        self.name = "chain(" + ">".join(p.name for p in self.providers) + ")"
+
+    def search(self, query, max_results=20):
+        last_err = None
+        for i, p in enumerate(self.providers):
+            if p.name in self.disabled:
+                continue
+            try:
+                rs = p.search(query, max_results)
+                if rs:
+                    return rs
+                why = "empty results"
+            except ProviderUnavailable as e:
+                self.disabled.add(p.name)
+                why = f"unavailable ({e.status}): {str(e)[:120]}"
+            except Exception as e:
+                why = f"{type(e).__name__}: {str(e)[:120]}"
+            last_err = why
+            nxt = next((q.name for q in self.providers[i + 1:] if q.name not in self.disabled), None)
+            if self.metrics:
+                self.metrics.event("search_fallback", provider=p.name, reason=why, next=nxt)
+                self.metrics.inc(f"search_fallback:{p.name}")
+        if last_err and all(p.name in self.disabled for p in self.providers):
+            return []
+        return []
 
 
 # ---------------------------------------------------------------- providers
@@ -177,6 +228,7 @@ class _BatchAPIExtractor:
     """A managed extraction API. Batches (default 5 URLs) run concurrently."""
     batch = 5
     name = "api"
+    unavailable = False
 
     def __init__(self, max_chars=12000, concurrency=6, timeout=15):
         self.max_chars, self.concurrency, self.timeout = max_chars, concurrency, timeout
@@ -188,6 +240,9 @@ class _BatchAPIExtractor:
         try:
             got = self._call(urls)
             err = None
+        except ProviderUnavailable as e:
+            got, err = {}, f"{self.name}_unavailable_{e.status}"
+            self.unavailable = True          # quota/auth: skipped for the rest of the process
         except Exception as e:
             got, err = {}, f"{self.name}_error_" + re.sub(r"[^a-z0-9]+", "_", str(e)[:24].lower()).strip("_")
         out = {}
@@ -223,7 +278,7 @@ class ChainedExtractor:
 
     Every batch of URLs goes through the steps in order, and only the URLs still missing after a
     step go to the next one:
-        Tavily Extract  ->  Parallel Extract (hedged: only if Tavily has not answered within
+        Parallel Extract  ->  Tavily Extract (hedged: only if Parallel has not answered within
         `hedge_s`)  ->  local HTTP chain (httpx + trafilatura/readability/bs4/pypdf, r.jina.ai)
         ->  the search snippet (flagged method="excerpt").
     Batches are independent, so a slow batch never blocks the others, and `extract_iter` yields
@@ -284,7 +339,8 @@ class ChainedExtractor:
     # ---- chain for one batch
     def _chain(self, urls, fallback_text):
         pages = {u: Page(url=u) for u in urls}
-        primary, secondary = (self.tavily, self.parallel) if self.tavily else (self.parallel, None)
+        apis = [a for a in (self.parallel, self.tavily) if a is not None and not a.unavailable]
+        primary, secondary = (apis[0] if apis else None), (apis[1] if len(apis) > 1 else None)
         if primary and secondary:
             # hedged request: start the primary; if it has not answered within hedge_s, ALSO start
             # the secondary and use whichever finishes first with usable text (per URL)
@@ -389,12 +445,17 @@ class MockExtractor:
 
 
 def auto_provider(name=None) -> SearchProvider:
+    """Default: chain Parallel -> Tavily -> DuckDuckGo (Parallel first: Tavily's plan ran out of
+    credits, and a quota error falls through automatically). SEARCH_PROVIDER=<name> pins one."""
     name = name or os.environ.get("SEARCH_PROVIDER")
-    if name == "tavily" or (name is None and os.environ.get("TAVILY_API_KEY")):
-        return TavilyProvider()
-    if name == "parallel" or (name is None and os.environ.get("PARALLEL_API_KEY")):
-        return ParallelProvider()
-    return DuckDuckGoProvider()
+    single = {"tavily": TavilyProvider, "parallel": ParallelProvider, "duckduckgo": DuckDuckGoProvider}
+    if name in single:
+        return single[name]()
+    chain = [ParallelProvider() if os.environ.get("PARALLEL_API_KEY") else None,
+             TavilyProvider() if os.environ.get("TAVILY_API_KEY") else None,
+             DuckDuckGoProvider()]
+    chain = [p for p in chain if p is not None]
+    return chain[0] if len(chain) == 1 else FallbackSearchProvider(chain)
 
 
 def auto_extractor(name=None, max_chars=12000) -> ContentExtractor:
@@ -405,4 +466,4 @@ def auto_extractor(name=None, max_chars=12000) -> ContentExtractor:
         return ParallelExtractor(max_chars)
     if name == "http":
         return HttpExtractor(max_chars)
-    return ChainedExtractor(max_chars)   # default: Tavily -> hedged Parallel -> HTTP chain -> snippet
+    return ChainedExtractor(max_chars)   # default: Parallel -> hedged Tavily -> HTTP chain -> snippet

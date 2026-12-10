@@ -41,6 +41,15 @@ REL_Q = {"type": "score",
                       "Partially relevant: related background, but no direct answer.",
                       "Highly relevant: directly contains information answering the sub-question."]}
 
+QUAL_Q = {"type": "score",
+          "instructions": "How trustworthy and substantive is the SOURCE of `{doc}` (source URL: `{url}`)? "
+                          "Judge the source/site, not whether it answers the sub-question.",
+          "criteria": ["Low quality: video page (e.g. YouTube), SEO/content-farm page, market-report sales page, "
+                       "spam, or a forum/social post with no substance.",
+                       "Ordinary: an ordinary article or blog with substantive content.",
+                       "Authoritative: primary, authoritative or reference source, e.g. Wikipedia, official or "
+                       "government sites, academic papers, reputable news organisations."]}
+
 
 @dataclass
 class Note:
@@ -51,6 +60,7 @@ class Note:
     root: str
     relevance: float | None = None   # Jev relevance score (0..2) of the page this note came from
     seq: int = 0                     # discovery order (round, sub-question, page); stable tiebreak
+    source_quality: float | None = None   # Jev source-quality score (0..2) of the page, same call as relevance
 
 
 @dataclass
@@ -83,20 +93,27 @@ class SubQResult:
 
 
 def _judge_passages(llm, topic, subq, items, cfg, metrics):
-    """items: list[(page_key, passage)] -> list[float] Jev expected relevance (0..2), batched."""
+    """items: list[(page_key, passage, url)] -> list[(relevance, source_quality)] Jev scores (0..2),
+    batched. Relevance and source quality are asked in the SAME Jev call (two questions per passage)."""
     batches = [items[i:i + cfg.judge_batch] for i in range(0, len(items), cfg.judge_batch)]
 
     def run(batch):
         state = {"topic": topic, "sub_question": subq,
-                 "documents": {f"doc_{i}": p for i, (_, p) in enumerate(batch)}}
-        qs = {f"doc_{i}": dict(REL_Q, instructions=REL_Q["instructions"].format(doc=f"documents.doc_{i}"))
-              for i in range(len(batch))}
+                 "documents": {f"doc_{i}": p for i, (_, p, _) in enumerate(batch)}}
+        state["sources"] = {f"doc_{i}": u for i, (_, _, u) in enumerate(batch)}
+        qs = {}
+        for i in range(len(batch)):
+            qs[f"doc_{i}"] = dict(REL_Q, instructions=REL_Q["instructions"].format(doc=f"documents.doc_{i}"))
+            qs[f"qual_{i}"] = dict(QUAL_Q, instructions=QUAL_Q["instructions"].format(
+                doc=f"documents.doc_{i}", url=f"sources.doc_{i}"))
         try:
             ans = llm.jev(state, qs, metrics)
-            return [float((ans.get(f"doc_{i}") or {}).get("score", 0) or 0) for i in range(len(batch))]
+            return [(float((ans.get(f"doc_{i}") or {}).get("score", 0) or 0),
+                     float((ans.get(f"qual_{i}") or {}).get("score", 2) if (ans.get(f"qual_{i}") or {}).get("score") is not None else 2))
+                    for i in range(len(batch))]
         except Exception as e:
             metrics and metrics.event("judge_error", error=str(e)[:200])
-            return [0.0] * len(batch)
+            return [(0.0, 2.0)] * len(batch)   # fail-open on quality: never drop because the judge failed
     with ThreadPoolExecutor(min(cfg.concurrency, max(1, len(batches)))) as ex:
         out = [s for r in ex.map(run, batches) for s in r]
     metrics and metrics.inc("judge_calls", len(batches))
@@ -166,7 +183,7 @@ def research_subquestion(sq, topic, cfg, clients, cache: RunCache, metrics) -> S
     need = [r for r in need if id(r) not in over]
 
     by_url = {r.url: r for r in results}
-    items = []                 # (norm_url, passage)
+    items = []                 # (norm_url, passage, url)
     judge_futs = []
     judge_pool = ThreadPoolExecutor(cfg.concurrency)
     qvec = None
@@ -191,9 +208,9 @@ def research_subquestion(sq, topic, cfg, clients, cache: RunCache, metrics) -> S
                     with metrics.stage("embed_chunks"):
                         qvec = emb.embed([sq.text], kind="query")[0]
                 top = np.argsort(-cosine(qvec, M))[: cfg.passages_per_page]
-                out += [(k, chunks[i]) for i in sorted(top.tolist())]
+                out += [(k, chunks[i], cache.pages[k][0]) for i in sorted(top.tolist())]
             else:
-                out += [(k, c) for c in chunk_text(text, cfg.chunk_chars)]
+                out += [(k, c, cache.pages[k][0]) for c in chunk_text(text, cfg.chunk_chars)]
         return out
 
     def submit_judge(batch_items):
@@ -238,20 +255,27 @@ def research_subquestion(sq, topic, cfg, clients, cache: RunCache, metrics) -> S
                 submit_judge(passages_for(got_keys))
 
     # ---- Stage C: Jev batch relevance
-    page_best = {}
+    page_best, page_qual, page_quality = {}, {}, {}
     if items:
         with metrics.stage("judge_relevance"):   # only the time still waiting after fetch finished
             scores = [x for f in judge_futs for x in f.result()]
     judge_pool.shutdown(wait=False)
     if items:
-        for (k, p), s in zip(items, scores):
+        for (k, p, _), (s, q) in zip(items, scores):
             page_best.setdefault(k, []).append((s, p))
+            page_qual.setdefault(k, []).append(q)
     relevant = []
     for k, lst in page_best.items():
         lst.sort(key=lambda x: -x[0])
         best = lst[0][0]
+        qual = max(page_qual.get(k) or [2.0])    # best passage's source-quality judgement for the page
+        page_quality[k] = qual
         cache.assessed.add((sq.root, k))
-        if best >= cfg.relevance_threshold:
+        if qual <= cfg.quality_drop_max:
+            res.discarded.append({"url": cache.pages[k][0], "stage": "C_quality", "reason": "low_quality",
+                                  "jev_relevance": round(best, 3), "source_quality": round(qual, 3)})
+            metrics.inc("pages_dropped_low_quality")
+        elif best >= cfg.relevance_threshold:
             relevant.append((best, k, [p for s, p in lst[:3] if s >= cfg.relevance_threshold * 0.5]))
         else:
             res.discarded.append({"url": cache.pages[k][0], "stage": "C_judge",
@@ -272,11 +296,13 @@ def research_subquestion(sq, topic, cfg, clients, cache: RunCache, metrics) -> S
                 outs = list(pool.map(ex, relevant))
         for (best, k, _), (url, title, a) in zip(relevant, outs):
             if a.is_relevant:
-                res.notes += [Note(f, url, title, sq.id, sq.root, relevance=round(best, 3))
+                qual = page_quality.get(k, 2.0)
+                res.notes += [Note(f, url, title, sq.id, sq.root, relevance=round(best, 3),
+                                   source_quality=round(qual, 3))
                               for f in a.key_facts]
                 metrics.inc("pages_kept")
                 metrics.event("page_kept", subq=sq.id, url=url, jev_relevance=round(best, 3),
-                              notes=len(a.key_facts))
+                              source_quality=round(qual, 3), notes=len(a.key_facts))
             else:
                 res.discarded.append({"url": url, "stage": "extract", "reason": a.reason})
     res.stats.update({"passages_judged": len(items), "pages_relevant": len(relevant),

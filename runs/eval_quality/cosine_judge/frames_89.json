@@ -1,0 +1,506 @@
+{
+ "objective": "What was the birthday of the man who was mayor of New York City the year Snoopy debuted in the Macy's Thanksgiving Day Parade?",
+ "kind": "factual",
+ "config": {
+  "filter": "cosine+judge",
+  "max_rounds": 3,
+  "max_fetches": 100,
+  "min_notes_per_subq": 2,
+  "stall_threshold": 2,
+  "min_subq": 3,
+  "max_subq": 5,
+  "search_results": 20,
+  "cosine_top_k": 6,
+  "passages_per_page": 3,
+  "chunk_chars": 1000,
+  "page_max_chars": 12000,
+  "judge_batch": 16,
+  "relevance_threshold": 1.0,
+  "max_passages_to_extractor": 8,
+  "answered_threshold": 0.7,
+  "covered_threshold": 0.5,
+  "quality_drop_max": 0.5,
+  "order_by_score": false,
+  "concurrency": 8,
+  "exclude_url_substrings": [
+   "huggingface.co",
+   "frames-benchmark",
+   "google/frames",
+   "kaggle.com"
+  ]
+ },
+ "provider": "parallel",
+ "extractor": "chained",
+ "embedder": "local:BAAI/bge-small-en-v1.5",
+ "status": "complete",
+ "rounds": 2,
+ "answer": "The man who was mayor of New York City the year Snoopy debuted in the Macy's Thanksgiving Day Parade was born on November 24, 1921.",
+ "report": "# Snoopy's Debut and NYC Mayor's Birthday\n\n**Answer:** The man who was mayor of New York City the year Snoopy debuted in the Macy's Thanksgiving Day Parade was born on November 24, 1921.\n\n## Summary\nSnoopy made his debut in the Macy's Thanksgiving Day Parade in 1968 [1, 2, 3, 4, 5]. John Vliet Lindsay served as the Mayor of New York City from January 1966 to December 1973 [6, 7]. Therefore, John Vliet Lindsay was the mayor of New York City in 1968 [8]. John Vliet Lindsay was born on November 24, 1921 [6, 7, 9].\n\n## Key findings\n*   Snoopy's debut in the Macy's Thanksgiving Day Parade occurred in 1968 [1, 2, 3, 4, 5].\n*   John Vliet Lindsay was the Mayor of New York City in 1968 [8].\n*   John Vliet Lindsay's mayoral term spanned from January 1966 to December 1973 [6, 7].\n*   John Vliet Lindsay was born on November 24, 1921 [6, 7, 9].\n\n## Gaps and caveats\nThe provided evidence notes do not specify the exact date of Snoopy's debut within the 1968 parade, only the year. However, this does not impact the determination of the mayor's birthday.\n\n## Sources\n[1] Macy's Thanksgiving Day Parade: Through the Years | Cond\u00e9 Nast Traveler - https://www.cntraveler.com/gallery/macys-thanksgiving-day-parade-through-the-years\n[2] History of the Macy\u2019s Thanksgiving Day Parade | FOX 5 New York - https://www.fox5ny.com/news/macys-thanksgiving-day-parade-history\n[3] \n                \n                    \n                    \n\t\t\tMacy's Thanksgiving Day Parade\n                    \n                \n                - Scholars | Britannica Kids | Encyclopedia\n             - https://kids.britannica.com/scholars/article/Macys-Thanksgiving-Day-Parade/644096\n[4] The Macy's Thanksgiving Day Parade is turning 100. Photos show how the tradition has evolved since 1924. - https://www.businessinsider.com/macys-thanksgiving-day-parade-photos-2017-11\n[5] Snoopy Gets a Face-Lift in Macy's Thanksgiving Parade - ABC News - https://abcnews.com/blogs/entertainment/2013/11/snoopy-gets-a-face-lift-in-macys-thanksgiving-parade\n[6] John Lindsay - Wikipedia - https://en.wikipedia.org/wiki/John_V._Lindsay\n[7] People - John V. Lindsay\n | WNYC | New York Public Radio, Podcasts, Live Streaming Radio, News - https://www.wnyc.org/people/john-v-lindsay\n[8] JOHN LINDSAY'S TEN PLAGUES - https://time.com/archive/6633670/john-lindsays-ten-plagues/\n[9] Paid Notice: Deaths  LINDSAY, JOHN V. - The New York Times - https://www.nytimes.com/2000/12/22/classified/paid-notice-deaths-lindsay-john-v.html\n",
+ "sources": {
+  "1": {
+   "url": "https://www.cntraveler.com/gallery/macys-thanksgiving-day-parade-through-the-years",
+   "title": "Macy's Thanksgiving Day Parade: Through the Years | Cond\u00e9 Nast Traveler"
+  },
+  "2": {
+   "url": "https://www.fox5ny.com/news/macys-thanksgiving-day-parade-history",
+   "title": "History of the Macy\u2019s Thanksgiving Day Parade | FOX 5 New York"
+  },
+  "3": {
+   "url": "https://kids.britannica.com/scholars/article/Macys-Thanksgiving-Day-Parade/644096",
+   "title": "\n                \n                    \n                    \n\t\t\tMacy's Thanksgiving Day Parade\n                    \n                \n                - Scholars | Britannica Kids | Encyclopedia\n            "
+  },
+  "4": {
+   "url": "https://www.businessinsider.com/macys-thanksgiving-day-parade-photos-2017-11",
+   "title": "The Macy's Thanksgiving Day Parade is turning 100. Photos show how the tradition has evolved since 1924."
+  },
+  "5": {
+   "url": "https://abcnews.com/blogs/entertainment/2013/11/snoopy-gets-a-face-lift-in-macys-thanksgiving-parade",
+   "title": "Snoopy Gets a Face-Lift in Macy's Thanksgiving Parade - ABC News"
+  },
+  "6": {
+   "url": "https://en.wikipedia.org/wiki/John_V._Lindsay",
+   "title": "John Lindsay - Wikipedia"
+  },
+  "7": {
+   "url": "https://www.wnyc.org/people/john-v-lindsay",
+   "title": "People - John V. Lindsay\n | WNYC | New York Public Radio, Podcasts, Live Streaming Radio, News"
+  },
+  "8": {
+   "url": "https://www.nytimes.com/2010/05/14/arts/design/14lindsay.html",
+   "title": "John Lindsay\u2019s Tumultuous Years as New York Mayor - The New York Times"
+  },
+  "9": {
+   "url": "https://www.pbs.org/wgbh/americanexperience/features/rise-and-fall-john-lindsay/",
+   "title": "The Rise and Fall of John Lindsay | American Experience | Official Site | PBS "
+  },
+  "10": {
+   "url": "https://time.com/archive/6633670/john-lindsays-ten-plagues/",
+   "title": "JOHN LINDSAY'S TEN PLAGUES"
+  },
+  "11": {
+   "url": "https://www.nytimes.com/2000/12/22/classified/paid-notice-deaths-lindsay-john-v.html",
+   "title": "Paid Notice: Deaths  LINDSAY, JOHN V. - The New York Times"
+  }
+ },
+ "notes": [
+  {
+   "fact": "Snoopy made his debut in the Macy's Thanksgiving Day Parade in 1968.",
+   "url": "https://www.cntraveler.com/gallery/macys-thanksgiving-day-parade-through-the-years",
+   "title": "Macy's Thanksgiving Day Parade: Through the Years | Cond\u00e9 Nast Traveler",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 0,
+   "source_quality": 1.16
+  },
+  {
+   "fact": "In 1968, the beloved Peanuts character Snoopy made his first appearance as a giant balloon.",
+   "url": "https://www.fox5ny.com/news/macys-thanksgiving-day-parade-history",
+   "title": "History of the Macy\u2019s Thanksgiving Day Parade | FOX 5 New York",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 1,
+   "source_quality": 1.51
+  },
+  {
+   "fact": "In 1968 the Peanuts character Snoopy debuted at the parade.",
+   "url": "https://kids.britannica.com/scholars/article/Macys-Thanksgiving-Day-Parade/644096",
+   "title": "\n                \n                    \n                    \n\t\t\tMacy's Thanksgiving Day Parade\n                    \n                \n                - Scholars | Britannica Kids | Encyclopedia\n            ",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 2,
+   "source_quality": 1.85
+  },
+  {
+   "fact": "1968: Snoopy, the beloved beagle from the \"Peanuts\" comics, made his balloon debut.",
+   "url": "https://www.businessinsider.com/macys-thanksgiving-day-parade-photos-2017-11",
+   "title": "The Macy's Thanksgiving Day Parade is turning 100. Photos show how the tradition has evolved since 1924.",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 3,
+   "source_quality": 0.93
+  },
+  {
+   "fact": "He first debuted in 1968 as Snoopy the Aviator.",
+   "url": "https://abcnews.com/blogs/entertainment/2013/11/snoopy-gets-a-face-lift-in-macys-thanksgiving-parade",
+   "title": "Snoopy Gets a Face-Lift in Macy's Thanksgiving Parade - ABC News",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 4,
+   "source_quality": 1.61
+  },
+  {
+   "fact": "John Vliet Lindsay was born on November 24, 1921.",
+   "url": "https://en.wikipedia.org/wiki/John_V._Lindsay",
+   "title": "John Lindsay - Wikipedia",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 1.94,
+   "seq": 5,
+   "source_quality": 2.0
+  },
+  {
+   "fact": "Lindsay served as mayor of New York from January 1966 to December 1973.",
+   "url": "https://en.wikipedia.org/wiki/John_V._Lindsay",
+   "title": "John Lindsay - Wikipedia",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 1.94,
+   "seq": 6,
+   "source_quality": 2.0
+  },
+  {
+   "fact": "In 1966 he was elected mayor of New York City.",
+   "url": "https://www.wnyc.org/people/john-v-lindsay",
+   "title": "People - John V. Lindsay\n | WNYC | New York Public Radio, Podcasts, Live Streaming Radio, News",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 1.56,
+   "seq": 7,
+   "source_quality": 1.74
+  },
+  {
+   "fact": "His time as New York City Mayor ended in 1973.",
+   "url": "https://www.wnyc.org/people/john-v-lindsay",
+   "title": "People - John V. Lindsay\n | WNYC | New York Public Radio, Podcasts, Live Streaming Radio, News",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 1.56,
+   "seq": 8,
+   "source_quality": 1.74
+  },
+  {
+   "fact": "John V. Lindsay was newly elected mayor of New York City in 1965.",
+   "url": "https://www.nytimes.com/2010/05/14/arts/design/14lindsay.html",
+   "title": "John Lindsay\u2019s Tumultuous Years as New York Mayor - The New York Times",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 1.47,
+   "seq": 9,
+   "source_quality": 1.93
+  },
+  {
+   "fact": "John V. Lindsay was elected mayor in 1965.",
+   "url": "https://www.pbs.org/wgbh/americanexperience/features/rise-and-fall-john-lindsay/",
+   "title": "The Rise and Fall of John Lindsay | American Experience | Official Site | PBS ",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 1.42,
+   "seq": 10,
+   "source_quality": 1.6
+  },
+  {
+   "fact": "He was mayor during the 1968 sanitation strike.",
+   "url": "https://www.pbs.org/wgbh/americanexperience/features/rise-and-fall-john-lindsay/",
+   "title": "The Rise and Fall of John Lindsay | American Experience | Official Site | PBS ",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 1.42,
+   "seq": 11,
+   "source_quality": 1.6
+  },
+  {
+   "fact": "In 1968, he was a member of President Lyndon B. Johnson\u2019s Kerner Commission.",
+   "url": "https://www.pbs.org/wgbh/americanexperience/features/rise-and-fall-john-lindsay/",
+   "title": "The Rise and Fall of John Lindsay | American Experience | Official Site | PBS ",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 1.42,
+   "seq": 12,
+   "source_quality": 1.6
+  },
+  {
+   "fact": "John Vliet Lindsay was 46 years old.",
+   "url": "https://time.com/archive/6633670/john-lindsays-ten-plagues/",
+   "title": "JOHN LINDSAY'S TEN PLAGUES",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 1.4,
+   "seq": 13,
+   "source_quality": 1.84
+  },
+  {
+   "fact": "John Lindsay was the 103rd Mayor of New York.",
+   "url": "https://time.com/archive/6633670/john-lindsays-ten-plagues/",
+   "title": "JOHN LINDSAY'S TEN PLAGUES",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 1.4,
+   "seq": 14,
+   "source_quality": 1.84
+  },
+  {
+   "fact": "John Lindsay was mayor of New York in 1968.",
+   "url": "https://time.com/archive/6633670/john-lindsays-ten-plagues/",
+   "title": "JOHN LINDSAY'S TEN PLAGUES",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 1.4,
+   "seq": 15,
+   "source_quality": 1.84
+  },
+  {
+   "fact": "John Vliet Lindsay was born November 24, 1921, in New York City.",
+   "url": "https://www.wnyc.org/people/john-v-lindsay",
+   "title": "People - John V. Lindsay\n | WNYC | New York Public Radio, Podcasts, Live Streaming Radio, News",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 2.0,
+   "seq": 16,
+   "source_quality": 1.85
+  },
+  {
+   "fact": "Mr. Lindsay was born in New York City on November 24, 1921.",
+   "url": "https://www.nytimes.com/2000/12/22/classified/paid-notice-deaths-lindsay-john-v.html",
+   "title": "Paid Notice: Deaths  LINDSAY, JOHN V. - The New York Times",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 2.0,
+   "seq": 17,
+   "source_quality": 1.99
+  }
+ ],
+ "drafts": [
+  {
+   "round": 1,
+   "answer": "The provided evidence notes do not contain information about the birthday of the man who was mayor of New York City the year Snoopy debuted in the Macy's Thanksgiving Day Parade.",
+   "p_answered": 0.02,
+   "coverage": {
+    "sq1": 0.99,
+    "sq2": 0.02,
+    "sq3": 0.02
+   },
+   "gaps": [
+    [
+     "sq2",
+     "Who was the mayor of New York City in that year?  [only 0 supporting page(s), need 2; verifier coverage 0.02]"
+    ],
+    [
+     "sq3",
+     "What is the birthday of that mayor?  [only 0 supporting page(s), need 2; verifier coverage 0.02]"
+    ]
+   ],
+   "gate_failed": [
+    "sq2",
+    "sq3"
+   ],
+   "verdict": "not_achieved",
+   "notes": 5,
+   "fetches_used": 4,
+   "round_wall_s": 20.58
+  },
+  {
+   "round": 2,
+   "answer": "The man who was mayor of New York City the year Snoopy debuted in the Macy's Thanksgiving Day Parade was born on November 24, 1921.",
+   "p_answered": 0.97,
+   "coverage": {
+    "sq1": 0.99,
+    "sq2": 0.97,
+    "sq3": 0.99
+   },
+   "gaps": [],
+   "gate_failed": [],
+   "verdict": "achieved",
+   "notes": 18,
+   "fetches_used": 10,
+   "round_wall_s": 26.07
+  }
+ ],
+ "goal": {
+  "objective": "What was the birthday of the man who was mayor of New York City the year Snoopy debuted in the Macy's Thanksgiving Day Parade?",
+  "status": "complete",
+  "phase": "executing",
+  "rounds": 2,
+  "stall_count": 1,
+  "sub_questions": [
+   {
+    "id": "sq1",
+    "root": "sq1",
+    "text": "In what year did Snoopy debut in the Macy's Thanksgiving Day Parade?",
+    "round": 0
+   },
+   {
+    "id": "sq2",
+    "root": "sq2",
+    "text": "Who was the mayor of New York City in that year?",
+    "round": 0
+   },
+   {
+    "id": "sq3",
+    "root": "sq3",
+    "text": "What is the birthday of that mayor?",
+    "round": 0
+   },
+   {
+    "id": "sq2.r1",
+    "root": "sq2",
+    "text": "John Lindsay mayor of New York City 1968",
+    "round": 1
+   },
+   {
+    "id": "sq3.r1",
+    "root": "sq3",
+    "text": "John Lindsay date of birth birthday",
+    "round": 1
+   }
+  ],
+  "history": [
+   {
+    "event": "goal_created",
+    "round": 0,
+    "objective": "What was the birthday of the man who was mayor of New York City the year Snoopy debuted in the Macy's Thanksgiving Day Parade?"
+   },
+   {
+    "event": "planned",
+    "round": 0,
+    "sub_questions": [
+     "In what year did Snoopy debut in the Macy's Thanksgiving Day Parade?",
+     "Who was the mayor of New York City in that year?",
+     "What is the birthday of that mayor?"
+    ]
+   },
+   {
+    "event": "round_started",
+    "round": 1,
+    "open": [
+     "sq1",
+     "sq2",
+     "sq3"
+    ]
+   },
+   {
+    "event": "verdict",
+    "round": 1,
+    "verdict": "not_achieved",
+    "p_answered": 0.02,
+    "gaps": [
+     "sq2",
+     "sq3"
+    ]
+   },
+   {
+    "event": "rewritten",
+    "round": 1,
+    "sub_questions": [
+     "John Lindsay mayor of New York City 1968",
+     "John Lindsay date of birth birthday"
+    ]
+   },
+   {
+    "event": "round_started",
+    "round": 2,
+    "open": [
+     "sq2.r1",
+     "sq3.r1"
+    ]
+   },
+   {
+    "event": "verdict",
+    "round": 2,
+    "verdict": "achieved",
+    "p_answered": 0.97,
+    "gaps": []
+   }
+  ]
+ },
+ "metrics": {
+  "total_wall_s": 50.09,
+  "stage_busy_s": {
+   "plan": 1.69,
+   "search": 4.62,
+   "embed_snippets": 8.93,
+   "embed_chunks": 44.57,
+   "fetch": 73.31,
+   "judge_relevance": 0.68,
+   "extract": 8.46,
+   "synthesize": 5.05,
+   "verify": 0.21,
+   "rewrite": 1.75
+  },
+  "stage_calls": {
+   "plan": 1,
+   "search": 5,
+   "embed_snippets": 5,
+   "embed_chunks": 35,
+   "fetch": 5,
+   "judge_relevance": 5,
+   "extract": 4,
+   "synthesize": 2,
+   "verify": 2,
+   "rewrite": 1
+  },
+  "models": {
+   "deepseek/deepseek-v3.2": {
+    "calls": 17,
+    "prompt_tokens": 11981,
+    "completion_tokens": 1068,
+    "cost_usd": 0.00365916,
+    "latency_s": 29.871087312698364
+   },
+   "jev:typesafe/jev-1.14-20261014": {
+    "calls": 13,
+    "prompt_tokens": 52766,
+    "completion_tokens": 2804,
+    "cost_usd": 0.002216172,
+    "latency_s": 1.4840800762176514
+   },
+   "google/gemini-2.5-flash-lite": {
+    "calls": 2,
+    "prompt_tokens": 1009,
+    "completion_tokens": 651,
+    "cost_usd": 0.0003613,
+    "latency_s": 5.045382738113403
+   }
+  },
+  "tokens_total": 70279,
+  "cost_usd": 0.006237,
+  "counters": {
+   "searches": 5,
+   "duplicate_urls_skipped": 1,
+   "snippets_embedded": 99,
+   "fetch_method:parallel_extract": 15,
+   "disk_cache_hits": 19,
+   "fetch_method:direct_html:trafilatura": 7,
+   "fetch_method:tavily_extract": 5,
+   "chunks_embedded": 286,
+   "judge_calls": 11,
+   "passages_judged": 86,
+   "pages_fetch_attempted": 10,
+   "pages_fetched_ok": 8,
+   "pages_kept": 12,
+   "illegal_citations_removed": 0,
+   "illegal_urls_removed": 0,
+   "rewrites": 1,
+   "page_cache_hits": 1,
+   "fetch_method:excerpt": 2,
+   "pages_snippet_fallback": 2,
+   "fetch_fail_reason:parallel_extract_empty": 3,
+   "fetch_fail_reason:http_403": 2,
+   "fetch_fail_reason:jina_timeout": 2
+  }
+ },
+ "page_text": {
+  "https://www.cntraveler.com/gallery/macys-thanksgiving-day-parade-through-the-years": "Part of the cultural landscape since 1924, the Macy\u2019s Thanksgiving Day Parade has become as synonymous with the holiday as turkey and stuffing. Click through to see how the parade and iconic balloons have evolved over the years, along with some fun facts that will make your viewing experience that much more fun.\nThis piece was originally published in 2018; it has been updated with new information.\n- Courtesy Macy's Parade\n1924\n- 1924: The \u201cMacy\u2019s Christmas Parade\u201d (it wouldn't become the \"Thanksgiving Day Parade\" until 1927) makes its debut, complete with marching animals borrowed from the Central Park Zoo.\n- Getty\n1933\n- 1933: Over the next few years, the parade began to slowly morph into the spectacular we know today: Santa Claus appearing on a float, helium balloons replacing circus animals (the first character balloon? Felix the Cat in 1927, and more.\n- Courtesy Macy's Parade\n1934\n- 1934: The parade's first Mickey Mouse balloon, designed with the help of Walt Disney, takes to the streets of Manhattan. Three more Mickeys would appear throughout the coming years: 1977, 2000, and 2009\u2014each version an evolution of the previous.\n- Getty\n1941\n- 1941: Santa Claus (in some form or another) has been a part of the parade from the very beginning, though his appearances have not always been the most graceful: In 1941, the giant Santa balloon lost helium, his legs buckled, and he popped a squat right in the middle of the street.\n- Getty\n1957\n- 1957: Popeye makes his debut during rainy weather\u2014bad news for parade viewers, and even worse news for character balloons. During the parade, the top of Popeye's hat filled with rainwater, causing him to swerve into the crowd and dump cold water all over the spectators.\n- Getty\n1958\n- 1958: Due to a national helium shortage in 1958, the balloons were filled with regular air and hung from construction cranes.\n- Courtesy Macy's Parade\n1966\n- 1966: Superman first appeared in the parade in 1936, therein launching a lifetime of \"It's a bird! It's a plane!\" jokes. The superhero appeared again in 1966 and 1980.\n- Courtesy Macy's Parade\n1968\n- 1968: Snoopy has appeared eight times throughout the parade's history\u2014more than any other character\u2014making his debut here in 1968.\n- Getty\n1970\n- 1970: Ever since 1968, the parade's massive floats have been designed by Macy's artists in New Jersey. Although the structures can reach up to 40 feet tall and 28 feet wide, each float must fold into itself to a size of 8.5 feet wide, in order to travel to Manhattan through the Lincoln Tunnel.\n- Getty\n1980\n- 1980: The massive character balloons are also built in New Jersey, where designers have been experimenting with materials over time. Cotton fabric was originally used, then neoprene (similar to a tire's inner tube). Each portion of any given balloon is designed as a separate chamber\u2014in other words, if Underdog pierces his nose, the rest of his body will remain filled with helium.\n- Getty\n1995\n- 1995: Bart Simpson is shown here cruising along Central Park in 1995, although the skateboarding balloon has not always had the smoothest ride. During an abnormally windy Thanksgiving Day in 1993, Bart ran into a tree and had his T-shirt completely ripped open.\n- Courtesy Macy's Parade\n2002\n- 2002: Kermit the Frog debuted in 1977, appearing again in 2002.\n- Getty\n2016\n- 2016: Charlie Brown marched the parade for several years in the early 2000s, always in a running stance chasing after his elusive football. The Peanuts character made his comeback in 2016, this time with a smile and a kite.\n- Getty\n2017\n- 2017: A team of volunteers wrangle the red Mighty Morphin Power Ranger along the parade route.\nMeg prefers being on the go to sitting still. She has produced photography in 39 states and Canada. Her work can be seen in WWE, Women's Health, Men's Health, Newsweek, This Old House, Scientific American, The Knot, and Get Crocked, among other publications. When she's not working, you'll find ... Read More\nFreelance Producer & Photo Editor\nCaitlin Morton has been writing about travel for a decade, with bylines in Vogue, Travel + Leisure, AFAR, TripSavvy, Real Simple, and more. She enjoys baked goods, Ireland, orange nail polish, and horror movies. One time she held the door open for Ian McKellen, which is as close to fame ... Read More",
+  "https://www.fox5ny.com/news/macys-thanksgiving-day-parade-history": "# A look at the Macy\u2019s Thanksgiving Day Parade through the years\n\n**By** [Adeja Shivonne](https://fox5ny.com/person/s/adeja-shivonne)\n\n[FOX 5 NY](https://www.fox5ny.com/)\n\n[Holidays](https://www.fox5ny.com/tag/holidays)\n\n**Updated** November 25, 2024 12:49 PM EST **Published** November 23, 2024 12:51 PM EST\n\n**Updated** November 25, 2024 12:49 PM EST \u25be\n\n \n\nMacy's reveals new Thanksgiving parade floats\n\nMacy's reveals new Thanksgiving parade floats\n\n#### [Macy's reveals new Thanksgiving parade floats](https://www.fox5ny.com/video/1550241)\n\nAhead of Turkey Day, Macy's unveiled the newest floats joining the fleet in this year's 98th Thanksgiving Day Parade.\n\n#### The Brief\n\n* + 1924: The first Macy\u2019s Thanksgiving Day Parade featured store employees marching with costumes, bands, and live animals, welcoming Santa to over 250,000 spectators.\n    + 1980: Superman made a grand debut with a giant 104-foot balloon, setting a new standard for the iconic character balloons that followed.\n    + 2001: In the wake of the September 11 attacks, the parade continued as a tribute to resilience, with first responders carrying American flags in honor of the fallen.\n\n**NEW YORK** \\- Thursday marks [the 98th celebration of the Macy\u2019s Thanksgiving Day Parade](https://www.fox5ny.com/news/nyc-macys-thanksgiving-day-parade-2024-street-closures-route-watch) \u2014an iconic event with a rich and storied history.\n\nFrom its humble beginnings in 1924 to becoming a global spectacle, the parade has evolved with unforgettable moments, from massive balloons to dazzling floats and celebrity performances.\n\nHere's a look:\n\n### 1924: The First Parade\n\nThe very first Macy\u2019s Thanksgiving Day Parade took place in 1924, when store employees marched to Macy\u2019s Herald Square, dressed in costumes. It was not really covered by the media.\n\nThe parade featured bands and even live animals borrowed from the Central Park Zoo.\n\nBy the end of the parade, Santa Claus was welcomed into Herald Square in front of over 250,000 people.\n\nThe success of this first parade led Macy's to declare it an annual event.\n\n### 1925: Santa Claus Takes His Place\n\nSanta Claus rides a parade float pulled by a team of horses down Broadway Street during the annual Macy's Thanksgiving Day Parade in New York City.\n\nIn the following year, Santa Claus made his traditional appearance, marking the beginning of what would become a central symbol of the parade, according to [Mental Floss](http://mentalfloss.com/article/71548/16-fun-facts-about-macys-thanksgiving-day-parade) .\n\n### 1927: The First Floats\n\nThe first parade floats made their debut, transforming the event into a more colorful and spectacular affair. Floats have since become a hallmark of the parade, featuring creative designs and larger-than-life characters.\n\n### 1934: The First Mickey Mouse Balloon\n\nUNITED STATES - NOVEMBER 14: This giant Mickey Mouse balloon, shown tied to dirigible at Glendale, Calf., will be feature of Macy's Thanksgiving Day parade, escorting Santa Claus into New York. Twenty-five men will be required to handle it. (Photo\n\nExpand\n\nIn 1934, a giant Mickey Mouse balloon made its debut, tied to a dirigible. This balloon marked the beginning of the now-famous tradition of giant character balloons, which continue to awe spectators every year.\n\n### 1942-1944: The Parade Suspended\n\nDuring World War II, the parade was suspended from 1942 to 1944 due to the war effort, as rubber and helium were diverted to military use. The parade would return after the war, bigger and better than ever.\n\n### 1957: The Rockettes Join\n\nUNITED STATES - NOVEMBER 27: Radio City Rockettes fill stockings perfectly on Macy's Thanksgiving Day parade float which was calculated to catch the men's eye. (Photo by Hal Mathewson/NY Daily News Archive via Getty Images)\n\nThe Radio City Rockettes made their first appearance in the parade in 1957, adding their signature dance routines to the event. Since then, they have been a regular feature, performing as the final act before the parade's commercial break.\n\n### 1958: Celebrity Performances\n\nIn 1958, the parade saw its first celebrity performance, with the Benny Goodman sextet taking to the stage. This marked the beginning of a tradition of star-studded performances, which would continue in the decades to follow.\n\n### 1968: Snoopy Takes Flight\n\nMacy's Thanksgiving Day Parade -- Pictured: Snoopy balloon passes over crowd during 1970 Macy's Thanksgiving Day Parade (Photo by NBCU Photo Bank/NBCUniversal via Getty Images via Getty Images)\n\nIn 1968, the beloved Peanuts character Snoopy made his first appearance as a giant balloon. Since then, Snoopy has been a mainstay of the parade, often featured in various designs and sizes.\n\n### 1970:\n\nMACY'S THANKSGIVING DAY PARADE -- Pictured: Co-host Joe Garagiola -- (Photo by: NBCU Photo Bank/NBCUniversal via Getty Images via Getty Images)\n\n### 1980 Superman makes his debut:\n\nSuperman, in the form of a float, looks down upon Times Square during the annual Thanksgiving Day Parade.\n\nSuperman made a big impression at the 1980 parade with a massive new balloon measuring 104 feet long and 35 feet wide. Although the Man of Steel had appeared in earlier parades, this larger-than-life version was a fresh addition.\n\n### 1997: Cat in the Hat Balloon Accident\n\nNew York, N.Y.: The Cat in the Hat balloon struggles to stay put in high winds during the Macy's Thanksgiving Day Parade in Manhattan on November 27, 1997. His hat is deflated after a crash with a lamp post on 72nd Street that injured several people\n\nExpand\n\nIn 1997, during the parade, strong winds pushed the Cat in the Hat balloon into a lamppost. The falling debris hit a parade-goer, causing a skull fracture and leaving her in a coma for 24 days.\n\n### 2001: A Tribute of Resilience\n\nMACY'S THANKSGIVING DAY PARADE -- Pictured: New York police officers carry an American flag during the 2001 Macy's Thanksgiving Day Parade -- Photo by: Eric Liebowitz/NBCU Photo Bank\n\nFollowing the September 11 attacks, the Thanksgiving parade continued as [a symbol of resilience](https://www.911memorial.org/connect/blog/remembering-macys-thanksgiving-parade-after-911) , though it carried a somber tone as recovery workers searched Ground Zero for victims. In a tribute to the fallen, first responders marched with two American flags that formed the shape of the Twin Towers, marking 15 years since that tragic day.\n\n### 2018: The Coldest Parade\n\nMANHATTAN, NY - NOVEMBER 28: Balloon handlers fight the strong wind gusts and struggle to keep Walt Disney Animation Studios Olaf from Disney's Frozen Balloon and his nose from touching the ground as he makes his way down Central Park West during the\n\nExpand\n\nIn 2018, the parade experienced one of its coldest editions, with freezing temperatures and gusty winds making it a memorable event for both participants and viewers.\n\n### 2019: Sesame Street Leads the Way\n\nMACY'S THANKSGIVING DAY PARADE -- Pictured: The Muppets perform on the Sesame Street float at the 93rd Macy's Thanksgiving Day Parade in New York City on Thursday November 28, 2019 -- (Photo by: Peter Kramer/NBC/NBCU Photo Bank via Getty Images)\n\nIn 2019, in celebration of the 50th anniversary of _Sesame Street_ , the beloved cast of the show led the parade, delighting fans of all ages.\n\n### 2020: The COVID-19 Pandemic\n\nMACY'S THANKSGIVING DAY PARADE -- 2020 -- Pictured: Clowns -- (Photo by: Peter Kramer/NBC/NBCU Photo Bank via Getty Images)\n\nIn 2020, the event was downsized and closed to the public, with a broadcast-only format filmed in the Herald Square area due to the COVID-19 pandemic.\n\nThe Macy\u2019s Thanksgiving Day Parade has come a long way from its modest beginnings in 1924, and this year\u2019s 98th parade promises to continue the tradition of joy and celebration.\n\n#### **The Source**\n\n* This report incorporates research and information from Country Living, Getty Images, Mental Floss, and the 9/11 Memorial.\n\n[Holidays](https://www.fox5ny.com/tag/holidays) [New York City](https://www.fox5ny.com/tag/us/ny/nyc)\n\n## Top Stories\n\n[EXCLUSIVE: Friend of slain Brooklyn chef Jacky Liang speaks out for 1st time video](https://www.fox5ny.com/video/fmc-4jn2s4rys1596fmk)\n\n### [EXCLUSIVE: Friend of slain Brooklyn chef Jacky Liang speaks out for 1st time](https://www.fox5ny.com/video/fmc-4jn2s4rys1596fmk)\n\n['We lost one of us': NYC chefs, restaurants rally for Jacky Liang's family after beating death video](https://www.fox5ny.com/video/fmc-6z6t8fb4okcz1o7c)\n\n### ['We lost one of us': NYC chefs, restaurants rally for Jacky Liang's family after beating death](https://www.fox5ny.com/video/fmc-6z6t8fb4okcz1o7c)\n\n[Two Brooklyn subway beating death suspects in court as more NYC transit attacks spark outrage video](https://www.fox5ny.com/video/fmc-iedafxtky1djuepp)\n\n### [Two Brooklyn subway beating death suspects in court as more NYC transit attacks spark outrage](https://www.fox5ny.com/video/fmc-iedafxtky1djuepp)\n\n[Judge rejects Luigi Mangione's double jeopardy claim, allows state murder trial to proceed video](https://www.fox5ny.com/video/fmc-21o4k9y6p1n4trib)\n\n### [Judge rejects Luigi Mangione's double jeopardy claim, allows state murder trial to proceed](https://www.fox5ny.com/video/fmc-21o4k9y6p1n4trib)\n\n[NYPD commissioner on Jacky Liang death, NYC subway safety & repeat offenders | FULL INTERVIEW video](https://www.fox5ny.com/video/fmc-d1jb0v3o18g72msu)\n\n### [NYPD commissioner on Jacky Liang death, NYC subway safety & repeat offenders | FULL INTERVIEW](https://www.fox5ny.com/video/fmc-d1jb0v3o18g72msu)",
+  "https://kids.britannica.com/scholars/article/Macys-Thanksgiving-Day-Parade/644096": "<img src=\"https://pubads.g.doubleclick.net/activity;dc_iu=/15510053/DFPAudienceP...\n\nscholars\n\n* [Kids](https://kids.britannica.com/kids)\n* [Students](https://kids.britannica.com/students)\n* [Scholars](https://kids.britannica.com/scholars)\n* [Fundamentals NEW](https://fundamentals.kids.britannica.com/)\n\nSearch\nSubscribe to Britannica Kids\nSubscribe today to support your child's learning and curiosity with Britannica Kids!\n* Unlimited access to over 100,000 articles, media galleries and videos\n* Three age-appropriate reading levels for most articles\n* Exclusive access to the NEW Fundamentals learning platform designed for children in pre-k through grade 2\n\n* [Biographies](https://kids.britannica.com/scholars/browse/biography)\n* [Dictionary](https://kids.britannica.com/scholars/browse/dictionary)\n* [Compare Countries](https://kids.britannica.com/scholars/compare)\n* [World Atlas](https://kids.britannica.com/scholars/browse/atlas)\n* [Podcast](https://kids.britannica.com/show-what-you-know-podcast)\n\n\u00d7\n\n# Macy's Thanksgiving Day Parade\n\nView article for :\n\n* Kids\n* Students\n* [Scholars](https://kids.britannica.com/scholars/article/Macys-Thanksgiving-Day-Parade/644096)\n\n\u00d7\n\n### Article Contributors\n\nCharles Preston\n\nFred Frommer\n\nContents\n\n* Introduction\n* Inauguration and progression\n* Balloons: ups and downs\n* Performers and hosts\n\n###### **Related resources for this article**\n\n* [Articles](https://kids.britannica.com/high/article/Macys-Thanksgiving-Day-Parade/644096/related=main&page=1)\n* Primary Sources & E-Books\n* [Websites](https://kids.britannica.com/high/article/Macys-Thanksgiving-Day-Parade/644096/related=websites&page=1)\n\nView search results for:\n\n_Search_\n\n## Introduction\n\n[Tom Turkey takes Manhattan \u00a9 James Devaney/Getty Images](https://kids.britannica.com/scholars/article/Macys-Thanksgiving-Day-Parade/644096/media?assemblyId=319356 \"Tom Turkey takes Manhattan \") \u00a9 James Devaney/Getty Images\n\nMacy\u2019s Thanksgiving Day Parade,\nbeloved [Thanksgiving Day](https://kids.britannica.com/scholars/article/Thanksgiving-Day/71936) tradition enjoyed by generations of Americans that draws an estimated 3.5 million attendees in person in [Manhattan](https://kids.britannica.com/scholars/article/Manhattan/50534) , New York, and tens of millions more viewers for television. The annual parade, which is sponsored by American department store chain [Macy\u2019s](https://kids.britannica.com/scholars/article/Macys/49869) , features floats, giant balloons, marching bands, and [popular music](https://kids.britannica.com/scholars/article/popular-music/473093) and dance performers. For many Americans, watching this parade on Thanksgiving morning is a hardwired annual custom, ranking alongside [turkey](https://kids.britannica.com/scholars/article/turkey/73844) and gravy, [yams](https://kids.britannica.com/scholars/article/sweet-potato/70627) , stuffing, and watching [NFL](https://kids.britannica.com/scholars/article/National-Football-League/54975) [football](https://kids.britannica.com/scholars/article/American-football/108490) games.\n\n## Inauguration and progression\n\n[Party in the Big Apple \u00a9 Joseph Sohm/Dreamstime.com](https://kids.britannica.com/scholars/article/Macys-Thanksgiving-Day-Parade/644096/media?assemblyId=319357 \"Party in the Big Apple\") \u00a9 Joseph Sohm/Dreamstime.com\n\nThe first Macy\u2019s Thanksgiving Day Parade, held November 27, 1924, was called \u201cMacy\u2019s Christmas Parade\u201d and aimed at ginning up demand for [Christmas](https://kids.britannica.com/scholars/article/Christmas/82431) shopping. Macy\u2019s held the parade to celebrate the opening of what it called the \u201cWorld\u2019s Largest Store\u201d\u2014more than 1,000,000 square feet (93,000 square meters) of retail space that occupied a full city block in Midtown Manhattan. That first parade drew a significant crowd with some sources suggesting 10,000 spectators attended and others putting the figure at 250,000. It featured live animals from the [Central Park](https://kids.britannica.com/scholars/article/Central-Park/22084) Zoo, along with floats of childhood favorites, such as Little Miss Muffet and [Little Red Riding Hood](https://kids.britannica.com/scholars/article/Little-Red-Riding-Hood/640719) . [Santa Claus](https://kids.britannica.com/scholars/article/Santa-Claus/65569) made an appearance in front of Macy\u2019s store, at the endpoint of the parade.\n\nMacy\u2019s was not the first department store to stage a Thanksgiving Day parade\u2014Gimbel Brothers department store held the first of its kind in [Philadelphia](https://kids.britannica.com/scholars/article/Philadelphia/108538) in 1920\u2014nor was it the last since many major cities and companies across the United States have also hosted annual parades to celebrate Thanksgiving. But Macy\u2019s Thanksgiving Day Parade has become the epitome of Thanksgiving parades, an iconic and inextricable part of the American Thanksgiving tradition. Except for the period of 1942\u201344, during [World War II](https://kids.britannica.com/scholars/article/World-War-II/110199) , the parade has run annually since the first procession. The name was changed from Macy\u2019s Christmas Parade to Macy\u2019s Thanksgiving Day Parade in 1927.\n\nDespite the parade\u2019s nominal transition from a Christmas parade into a Thanksgiving parade, it has maintained a close connection with Christmas. Santa Claus has remained a featured character and has generally marked the conclusion of the parade since its inception. The jolly, red-clad [North Pole](https://kids.britannica.com/scholars/article/North-Pole/56216) dweller has appeared in both live character and balloon form. The parade is featured in the 1947 Christmas classic film [_Miracle on 34th Street_](https://kids.britannica.com/scholars/article/Miracle-on-34th-Street/477405) , which is often telecast following the parade.\n\nThe early years of the parade were broadcast on [radio](https://kids.britannica.com/scholars/article//345387) . [CBS](https://kids.britannica.com/scholars/article/CBS-Broadcasting-Inc/21946) began broadcasting the parade on television nationally in 1947. [NBC](https://kids.britannica.com/scholars/article/NBCUniversal/475799) took over that role in 1953, bringing the parade to millions of homes every year since. In 2020, during the [COVID-19](https://kids.britannica.com/scholars/article/COVID-19/634392) pandemic, revelers were not permitted to attend along the parade route, but the parade was staged in somewhat limited form and filmed for a television audience eager for a sense of normalcy.\n\n## Balloons: ups and downs\n\n[Space beagle \u00a9 Darla Khazei/Shutterstock.com This image also in: * [Scholars Snoopy](https://kids.britannica.com/scholars/article/Snoopy/443920)](https://kids.britannica.com/scholars/article/Macys-Thanksgiving-Day-Parade/644096/media?assemblyId=319358 \"Space beagle\") \u00a9 Darla Khazei/Shutterstock.com [Soaring spud \u00a9 Sam20140218/Dreamstime.com](https://kids.britannica.com/scholars/article/Macys-Thanksgiving-Day-Parade/644096/media?assemblyId=319359 \"Soaring spud\") \u00a9 Sam20140218/Dreamstime.com\n\nOver the past century, the Macy\u2019s Thanksgiving Day Parade has featured a wide variety of giant balloon animals and cartoon characters. Puppeteer Anthony (Tony) Sarg designed these central features of the parade as floating [marionettes](https://kids.britannica.com/scholars/article/marionette/50973) . They were initially made out of rubber, with the assistance of the [Goodyear Tire & Rubber Company](https://kids.britannica.com/scholars/article/Goodyear-Tire-amp-Rubber-Company/37389) . The balloons were at first filled with air and held up with sticks, but later helium allowed them to float and ropes were added to control them. The 1927 parade featured its first balloons, including popular cartoon character Felix the Cat. Many more characters from cartoons and popular culture followed, including [Mickey Mouse](https://kids.britannica.com/scholars/article/Mickey-Mouse/52490) , [Big Bird](https://kids.britannica.com/scholars/article/Big-Bird/443760) , [Smokey Bear](https://kids.britannica.com/scholars/article/Smokey-Bear/643648) , various [Muppets](https://kids.britannica.com/scholars/article/The-Muppet-Show/634324) , [Spider-Man](https://kids.britannica.com/scholars/article/Spider-Man/443923) , and [Garfield](https://kids.britannica.com/scholars/article/Garfield/443818) . In 1968 the [Peanuts](https://kids.britannica.com/scholars/article/Peanuts/58870) character [Snoopy](https://kids.britannica.com/scholars/article/Snoopy/443920) debuted at the parade, and the bemusing beagle in balloon form has appeared in a variety of different guises through the years\u2014including an aviator, an [astronaut](https://kids.britannica.com/scholars/article/astronaut/9998) , and an [ice skater](https://kids.britannica.com/scholars/article/ice-skating/41968) . Snoopy has appeared in more Macy\u2019s Thanksgiving Day parades than any other character.\n\nUnfortunately, some balloons have had their share of mishaps. The inaugural Felix the Cat balloon in 1927 crashed into a telephone wire and caught fire. In the early years of the parade, the balloons were released after the parade and rewards were given out to those who returned them. In 1931 a hippopotamus and a tiger ended up in bodies of water, and in 1932 a Tom Cat balloon became entangled in an airplane wing over the borough of [Queens](https://kids.britannica.com/scholars/article/Queens/62216) , New York. That put an end to the practice of letting the balloons fly free.\n\nWeather and parade obstacles have also impacted the balloons. In 1956 a Mighty Mouse balloon was not mighty enough to fight through 45-mph (72-km/hr) winds and crumpled near Columbus Circle. In 1957 rain filled [Popeye](https://kids.britannica.com/scholars/article/Popeye/98913) \u2019s hat and drenched onlookers, and a similar soaking happened thanks to a tip of [Donald Duck](https://kids.britannica.com/scholars/article/Donald-Duck/96160) \u2019s hat in 1962. The most serious balloon accident took place in 1997, when a [Cat in the Hat](https://kids.britannica.com/scholars/article/The-Cat-in-the-Hat/641704) balloon hit a light pole, severely injuring a woman. After that incident, and another with an M&M balloon in 2005, Macy\u2019s and New York City introduced precautions for balloons and light poles along the route, as well as weather-related policies for high winds, to ensure the safety of attendees and balloons alike.\n\n## Performers and hosts\n\nThe parade has also been a platform for musical performers and other entertainers. The [Rockettes](https://kids.britannica.com/scholars/article/the-Rockettes/125052) dance team from the Radio City Music Hall in [Rockefeller Center](https://kids.britannica.com/scholars/article/Rockefeller-Center/63989) made their debut in 1957 and have become regular performers. Since 1974 the children\u2019s show [_Sesame Street_](https://kids.britannica.com/scholars/article/Sesame-Street/438949) has included a float with beloved characters and performers. Various top college and high school marching bands are featured in the parade. Star music performers over the years have included the likes of [Rihanna](https://kids.britannica.com/scholars/article//570945) , [Chris Brown](https://kids.britannica.com/scholars/article/Chris-Brown/574641) , [Miley Cyrus](https://kids.britannica.com/scholars/article/Miley-Cyrus/474485) , [Kanye West](https://kids.britannica.com/scholars/article/Kanye-West/438823) , [Carly Rae Jepsen](https://kids.britannica.com/scholars/article/Carly-Rae-Jepsen/625949) , [Ariana Grande](https://kids.britannica.com/scholars/article/Ariana-Grande/633666) , [Kiss](https://kids.britannica.com/scholars/article/Kiss/639237) , [Gwen Stefani](https://kids.britannica.com/scholars/article/Gwen-Stefani/438819) , [Cher](https://kids.britannica.com/scholars/article/Cher/400334) , and [Mariah Carey](https://kids.britannica.com/scholars/article/Mariah-Carey/437981) .\n\nThe televised version of the Macy\u2019s Thanksgiving Day Parade features hosts who narrate the events for viewers at home. Notable and long-tenured hos",
+  "https://www.businessinsider.com/macys-thanksgiving-day-parade-photos-2017-11": "On Thursday, November 28, Macy's will kick off its 98th Thanksgiving Day Parade.\nBut what's extra special about this year's parade is that it's also the 100-year anniversary of the first Macy's parade \u2014 then called the Macy's Christmas Parade \u2014 which was held on November 27, 1924. (The company skipped the event from 1942-1944 because of World War II.)\nSince then, the parade has grown into a spectacle of giant helium balloons, extravagent floats, marching bands, Broadway performances, celebrity appearances, and more.\n\"Every single year, we really try to deliver the best in entertainment,\" Kathleen Wright, director of production operations for Macy's studios, told the \"Today\" show on Monday.\nSo, as more than 5,000 volunteers, 32 balloons, and 22 floats prepare to grace the streets of New York City, here's a look back at Macy's first parade and how the tradition has evolved over the last 100 years.\n1924: Macy's held its first parade on November 27, 1924; it was called the Macy's Christmas Parade.\nThe first parade featured live animals from the Central Park Zoo.\n1927: Live animals were replaced with the now classic helium balloons.\nHappy Dragon (pictured above) and Felix the Cat were two balloons on display that year.\n1930s: Walt Disney helped design the first Mickey Mouse balloon.\nThe balloon handlers were also dressed as Mickey Mouse.\n1940s: The parade was canceled from 1942 to 1944 due to rubber and helium shortages during World War II, but it was back on for the rest of the '40s.\nAn Uncle Sam balloon graced the streets of New York City in the 1940s.\n1950s: The Radio City Rockettes have been perfectly aligned since their first performance at the parade in 1957.\nThe Rockettes were founded in 1925.\n1960s: Miss Teenage America 1961 Diane Lynn Cox rode a float in the parade.\nShe was accompanied by her \"Prince Charming,\" actor Troy Donahue.\n1968: Snoopy, the beloved beagle from the \"Peanuts\" comics, made his balloon debut.\nThe balloon was named \"Flying Ace Snoopy.\"\nAccording to Macy's, Snoopy is the \"longest-running character balloon\" in the parade's history.\n1970s: Kermit the Frog made his debut in 1977.\nThe balloon handlers were also dressed as Kermit, with green outfits and yellow collars.\n1980: The Sesame Street float followed a marching band.\nSesame Street began airing in 1969.\n1982: Woody Woodpecker flew high above Macy's.\nThe Woody Woodpecker show aired between 1940 and 1972.\n1984: Raggedy Ann waved to onlookers.\nRaggedy Ann was a character created by author and artist Johnny Gruelle in 1915.\n1985: The Betty Boop balloon was 67 feet tall.\nThe ballon also held over 15,000 cubic feet of helium.\n1986: Olive Oyl and Swee'Pea were preceded by a group of clowns.\nOlive Oyl and Swee'Pea were characters from \"Popeye.\"\n1988: The Pink Panther was on the case.\nThe first Pink Panther film was created in 1963.\n1989: A Ronald McDonald-shaped balloon carried balloons of its own.\nAn estimated 1.8 million people attended the chilly parade.\n1990: Clifford the Big Red Dog lived up to his name.\nThe first \"Clifford\" story was published in 1963 by Norman Bridwell.\n1991: Spider-Man made his first appearance at the parade.\nIt was fitting for a Spider-Man balloon to fly over New York City, just as the character does in the comics and movies.\n1992: Bart Simpson cruised through town on his skateboard.\n\"The Simpsons\" remains the longest-running scripted sitcom in television history.\n1993: Members of America Sings!, a performing arts nonprofit organization for young amateur singers, belted out American classics.\nThe singers wore red sweaters with white scarves as they waved American flags.\n1994: The Cat in the Hat premiered as a new balloon in Times Square.\nA billboard for the Tony Award-winning musical \"Kiss of the Spider Woman\" can be seen in the background.\n1995: Beethoven was big. Like, really big.\nThere are eight \"Beethoven\" movies in total.\n1996: Betty Boop reappeared.\nShe was sitting on a crescent moon again.\n1997: Winds gusting up to 43 miles per hour caused many of the 17 balloons in the parade to rip and deflate.\nOne of the balloons blew into a lamppost, knocking it into the crowd and injuring two people, The New York Times reported in 1997.\n1998: \"Rugrats\" were all the rage.\n\"Rugrats\" characters Chuckie and Tommy rode their dog Spike in the 1998 parade.\n1999: Before \"Googling\" became a verb, internet search engine Ask Jeeves was the way to go.\nThe Ask Jeeves float was accompanied by Miss America winner Heather French.\n2000: A marching band led the way for Arthur.\nThe animated children's series \"Arthur\" aired from 1996 to 2022.\n2001: The trauma of the 9/11 terrorist attacks on the World Trade Center was still raw.\nMembers of the New York City fire department carried an American flag.\n2002: Justin Guarini, the runner-up on season one of \"American Idol,\" crooned a Christmas song.\nGuarini placed second to Kelly Clarkson on the show's first season.\nThe \"100 Christmases\" sign behind him was a nod to the age of Macy's iconic storefront in Herald Square, which opened in 1902.\n2003: Simple Plan rocked out on the M&M float.\nThe band released the singles \"Addicted\" and \"Perfect\" in 2003.\n2004: A news ticker shared stories about \"Desperate Housewives\" and the war in Iraq.\nPerformers followed the parade route on stilts and unicycles.\n2005: Charlie Brown was part of the fun.\nThe \"Peanuts\" character chased after his football.\n2006: It rained on this parade. Poor Big Bird.\nThe Big Bird balloon sank to the ground due to inclement weather.\n2007: Shrek floated above the city in all of his glory.\nThe third \"Shrek\" movie, \"Shrek the Third,\" came out in 2007.\n2008: Miley Cyrus was at the height of her Disney stardom.\nCyrus appeared on a float for the 2008 animated Disney movie \"Bolt,\" in which she was the voice of Penny.\n2009: Keke Palmer blew a kiss to adoring fans.\nPalmer sang her song \"Top of the World\" on a Build-A-Bear float. At the time, she was the star of Nickelodeon's \"True Jackson, VP.\"\n2010: Miranda Cosgrove rode with the Minions from \"Despicable Me.\"\nCosgrove voices Margo in the \"Despicable Me\" franchise.\n2011: Members of the NYPD marched through Times Square.\nSpider-Man followed closely in the background.\n2012: US Olympic gymnasts Kyla Ross, Aly Raisman, Jordyn Wieber, McKayla Maroney, and Gabby Douglas of the \"Fierce Five\" sported their gold medals from the London Olympics.\nThe Fierce Five led Team USA to gold in the team all-around for the first time in more than a decade.\n2013: Despite the cold and concerns about the wind, the parade continued as planned.\nThe National Weather Service reported that the high in Central Park that day was 35 degrees. Despite cold temperatures, the New York Daily News reported that 3.5 million people attended the event.\n2014: Spider-Man flew past Macy's.\nIn \"The Amazing Spider-Man 2,\" which was released in 2014, the titular character was played by Andrew Garfield.\n2015: A record number of police officers patrolled the parade in the wake of terrorist attacks in Paris.\nFor the first time, the parade featured 200 officers from the NYPD Counterterrorism Bureau's Critical Response Command, The New York Times reported.\n2016: Macy's celebrated its 90th Thanksgiving Day Parade.\nMarching band drums marked Macy's 90th parade.\n2017: The red Power Ranger balloon flew down the streets of New York.\nThe balloon handlers wore matching red outfits.\n2018: SpongeBob SquarePants flew down the street sporting a Santa hat.\nPerhaps SpongeBob was paying tribute to the original \"Christmas Parade.\"\n2019: Disney's Olaf from \"Frozen\" made his third consecutive parade appearance after debuting in 2017.\n\"Frozen 2\" came out in 2019.\n2020: Santa Claus and his elves wore face masks to the parade in an effort to prevent the spread of COVID-19.\nDespite there being no live crowds, the parade still featured performances from the Goo Goo Dolls, Sofia Carson, CNCO, Pentatonix, and more.\n2021: Broadway's cast of \"Wicked\" performed \"One Short Day.\"\nBroadway performances have been a parade staple for decades.\n2022: NBC has been the parade's official broadcast partner since 1952.\nIn 2022, NBC's Savannah Guthrie, Hoda Kotb, and Al Roker were part of the show.\n2023: Pok\u00e9mon character Pikachu has appeared in every parade since 2001.\nAccording to Macy's, each blade on Pikachu and Eevee's Pok\u00e9 Ball sleigh is about the same length as a semi-trailer truck.\n2024: This year's parade will include six new balloons and seven new floats.\nWhile there will be more than 10 combined new balloons and floats, Macy's still leaves room for the classics like Tom Turkey, which is \"the longest running title float in the Parade,\" according to the brand.",
+  "https://abcnews.com/blogs/entertainment/2013/11/snoopy-gets-a-face-lift-in-macys-thanksgiving-parade": "# Snoopy Gets a Face-Lift in Macy's Thanksgiving Parade\n\nSince the Macy's Thanksgiving Day Parade began in 1924, it quickly became a Thanksgiving tradition, much like turkey and football. This year, in it's 87th year, Snoopy has had a balloon makeover.\n\nHe first debuted in 1968 as Snoopy the Aviator and has since appeared in 36 parades, more than any other character. This year, in his 37th parade, Snoopy's look is all new. Eight designers worked for three months to perfect his new look, which is a classic nose-diving Snoopy, complete with his pal Woodstock.\n\nBefore we get into the nitty gritty of the new design, let's look back at his past looks.\n\nIn 1968 we met Snoopy the Aviator.\n\n![](http://a.abcnews.com/images/abcnewsnow/ht_macys_Flying_Ace_Snoopy_kb_131112_16x9_608.jpg)\n\nFrom 1969-1977 he was an astronaut, a tribute to Apollo 11\n\n![](http://s.abcnews.com/images/abcnewsnow/ht_snoopy_astronaut_float_ll_131112_2x3_384.jpg)\n\nIn 1987, we saw him as an ice skater\n\n![](http://a.abcnews.com/images/abcnewsnow/ht_skater_snoopy_88_nt_131112_wmain.jpg)\n\nFrom 1990-1994, Woodstock joined Snoopy.\n\n![](http://a.abcnews.com/images/abcnewsnow/ht_macys_Snoopy_Woodstock_kb_131112_16x9_608.jpg)\n\nIn 2000, we got Millennium Snoopy\n\n![](http://a.abcnews.com/images/abcnewsnow/ht_millenium_snoopy_99_2001_nt_131112_wmain.jpg)\n\nIn 2006-2011, Snoopy was the Flying Ace\n\n![](http://a.abcnews.com/images/abcnewsnow/ht_flying_ace_snoopy_2006_2011_nt_131112_wmain.jpg)\n\nIn 2012 the float was absent, so this year we finally get the return of our favorite Peanuts character.\n\nThis year, Snoopy is joined by Woodstock once again. His new look is modern, fresh and quite high-tech. He's made out of polyurethane coated in nylon, which gives his features a more rounded look. And, instead of being one big float, he is composed of 12 chambers.\n\n![](http://abcnews.com/blogs/entertainment/files/2013/11/Snoopy-and-Woodstock-Macys-Parade-balloon-model-2013_SMALL.jpg)\n\nThe new Snoopy is 67 feet long, 27 feet wide and 38 feet tall. He requires 90 handles to help him along the 2.5 mile parade route and takes more than an hour to inflate. With such a large float, safety precautions have been taken. He will be attached to two vehicles, so even if the wind picks up and all handles lose their grasp. Snoopy isn't going anywhere.",
+  "https://en.wikipedia.org/wiki/John_V._Lindsay": " John Lindsay - Wikipedia                           \n[Jump to content](#bodyContent)\n\nMain menu \n\nMain menu\n\nmove to sidebar hide\n\nNavigation\n\n* [Main page](/wiki/Main_Page \"Visit the main page [z]\")\n* [Contents](/wiki/Wikipedia:Contents \"Guides to browsing Wikipedia\")\n* [Current events](/wiki/Portal:Current_events \"Articles related to current events\")\n* [Random article](/wiki/Special:Random \"Visit a randomly selected article [x]\")\n* [About Wikipedia](/wiki/Wikipedia:About \"Learn about Wikipedia and how it works\")\n* [Contact us](//en.wikipedia.org/wiki/Wikipedia:Contact_us \"How to contact Wikipedia\")\n\nContribute\n\n* [Help](/wiki/Help:Contents \"Guidance on how to use and edit Wikipedia\")\n* [Learn to edit](/wiki/Help:Introduction \"Learn how to edit Wikipedia\")\n* [Community portal](/wiki/Wikipedia:Community_portal \"The hub for editors\")\n* [Recent changes](/wiki/Special:RecentChanges \"A list of recent changes to Wikipedia [r]\")\n* [Upload file](/wiki/Wikipedia:File_upload_wizard \"Add images or other media for use on Wikipedia\")\n* [Special pages](/wiki/Special:SpecialPages \"A list of all special pages [q]\")\n\n  [![](/static/images/icons/enwiki-25.svg)  ![Wikipedia](/static/images/mobile/copyright/wikipedia-wordmark-en-25.svg) ![The Free Encyclopedia](/static/images/mobile/copyright/wikipedia-tagline-en-25.svg)](/wiki/Main_Page)\n\n[Search](/wiki/Special:Search \"Search Wikipedia [f]\") \n\nSearch\n\nAppearance\n\n* [Donate](https://donate.wikimedia.org/?wmf_source=donate&wmf_medium=sidebar&wmf_campaign=en.wikipedia.org&uselang=en)\n* [Create account](/w/index.php?title=Special:CreateAccount&returnto=John+Lindsay \"You are encouraged to create an account and log in; however, it is not mandatory\")\n* [Log in](/w/index.php?title=Special:UserLogin&returnto=John+Lindsay \"You're encouraged to log in; however, it's not mandatory. [o]\")\n\nPersonal tools \n\n* [Donate](https://donate.wikimedia.org/?wmf_source=donate&wmf_medium=sidebar&wmf_campaign=en.wikipedia.org&uselang=en)\n* [Create account](/w/index.php?title=Special:CreateAccount&returnto=John+Lindsay \"You are encouraged to create an account and log in; however, it is not mandatory\")\n* [Log in](/w/index.php?title=Special:UserLogin&returnto=John+Lindsay \"You're encouraged to log in; however, it's not mandatory. [o]\")\n\n## Contents\n\nmove to sidebar hide\n\n* [(Top)](#)\n* [1 Early life and career](#Early_life_and_career)\n* [2 U.S. Representative](#U.S._Representative)\n* [3 Mayor of New York City](#Mayor_of_New_York_City)   Toggle Mayor of New York City subsection \n  + [3.1 Labor issues](#Labor_issues)\n  + [3.2 Racial and civil unrest](#Racial_and_civil_unrest)\n  + [3.3 Blizzard of 1969](#Blizzard_of_1969)\n  + [3.4 Reelection](#Reelection)\n  + [3.5 Hard Hat Riot](#Hard_Hat_Riot)\n  + [3.6 Police corruption](#Police_corruption)\n* [4 Party switch and presidential campaign](#Party_switch_and_presidential_campaign)\n* [5 Later life and death](#Later_life_and_death)\n* [6 Legacy](#Legacy)\n* [7 See also](#See_also)\n* [8 References](#References)\n* [9 Further reading](#Further_reading)\n* [10 External links](#External_links)\n\nToggle the table of contents\n\n# John Lindsay\n\n18 languages \n\n* [\u0627\u0644\u0639\u0631\u0628\u064a\u0629](https://ar.wikipedia.org/wiki/%D8%AC%D9%88%D9%86_%D9%84%D9%8A%D9%86%D8%AF%D8%B3%D9%8A \"\u062c\u0648\u0646 \u0644\u064a\u0646\u062f\u0633\u064a \u2013 Arabic\")\n* [\u0645\u0635\u0631\u0649](https://arz.wikipedia.org/wiki/%D8%AC%D9%88%D9%86_%D9%84%D9%8A%D9%86%D8%AF%D8%B3%D9%89 \"\u062c\u0648\u0646 \u0644\u064a\u0646\u062f\u0633\u0649 \u2013 Egyptian Arabic\")\n* [\u062a\u06c6\u0631\u06a9\u062c\u0647](https://azb.wikipedia.org/wiki/%D8%AC%D8%A7%D9%86_%D9%84%DB%8C%D9%86%D8%AF%D8%B2%D8%A7%DB%8C \"\u062c\u0627\u0646 \u0644\u06cc\u0646\u062f\u0632\u0627\u06cc \u2013 South Azerbaijani\")\n* [Dansk](https://da.wikipedia.org/wiki/John_Lindsay \"John Lindsay \u2013 Danish\")\n* [Deutsch](https://de.wikipedia.org/wiki/John_Lindsay \"John Lindsay \u2013 German\")\n* [Espa\u00f1ol](https://es.wikipedia.org/wiki/John_Lindsay \"John Lindsay \u2013 Spanish\")\n* [Fran\u00e7ais](https://fr.wikipedia.org/wiki/John_Lindsay \"John Lindsay \u2013 French\")\n* [\u05e2\u05d1\u05e8\u05d9\u05ea](https://he.wikipedia.org/wiki/%D7%92%27%D7%95%D7%9F_%D7%9C%D7%99%D7%A0%D7%93%D7%96%D7%99 \"\u05d2'\u05d5\u05df \u05dc\u05d9\u05e0\u05d3\u05d6\u05d9 \u2013 Hebrew\")\n* [Italiano](https://it.wikipedia.org/wiki/John_Lindsay \"John Lindsay \u2013 Italian\")\n* [\u65e5\u672c\u8a9e](https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%B3%E3%83%BB%E3%83%AA%E3%83%B3%E3%82%BC%E3%82%A4 \"\u30b8\u30e7\u30f3\u30fb\u30ea\u30f3\u30bc\u30a4 \u2013 Japanese\")\n* [Latina](https://la.wikipedia.org/wiki/Ioannes_Lindsay \"Ioannes Lindsay \u2013 Latin\")\n* [Nederlands](https://nl.wikipedia.org/wiki/John_Lindsay \"John Lindsay \u2013 Dutch\")\n* [Portugu\u00eas](https://pt.wikipedia.org/wiki/John_Lindsay \"John Lindsay \u2013 Portuguese\")\n* [\u0420\u0443\u0441\u0441\u043a\u0438\u0439](https://ru.wikipedia.org/wiki/%D0%9B%D0%B8%D0%BD%D0%B4%D1%81%D0%B8,_%D0%94%D0%B6%D0%BE%D0%BD_(%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D0%BA%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA) \"\u041b\u0438\u043d\u0434\u0441\u0438, \u0414\u0436\u043e\u043d (\u0430\u043c\u0435\u0440\u0438\u043a\u0430\u043d\u0441\u043a\u0438\u0439 \u043f\u043e\u043b\u0438\u0442\u0438\u043a) \u2013 Russian\")\n* [Simple English](https://simple.wikipedia.org/wiki/John_Lindsay \"John Lindsay \u2013 Simple English\")\n* [Svenska](https://sv.wikipedia.org/wiki/John_Lindsay \"John Lindsay \u2013 Swedish\")\n* [T\u00fcrk\u00e7e](https://tr.wikipedia.org/wiki/John_Lindsay \"John Lindsay \u2013 Turkish\")\n* [\u05d9\u05d9\u05b4\u05d3\u05d9\u05e9](https://yi.wikipedia.org/wiki/%D7%93%D7%96%D7%A9%D7%90%D7%9F_%D7%9C%D7%99%D7%A0%D7%93%D7%96%D7%99%D7%99 \"\u05d3\u05d6\u05e9\u05d0\u05df \u05dc\u05d9\u05e0\u05d3\u05d6\u05d9\u05d9 \u2013 Yiddish\")\n\n[Edit links](https://www.wikidata.org/wiki/Special:EntityPage/Q666931#sitelinks-wikipedia \"Edit interlanguage links\")\n\n* [Article](/wiki/John_Lindsay \"View the content page [c]\")\n* [Talk](/wiki/Talk:John_Lindsay \"Discuss improvements to the content page [t]\")\n\nEnglish\n\n* [Read](/wiki/John_Lindsay)\n* [Edit](/w/index.php?title=John_Lindsay&action=edit \"Edit the source code of this page [e]\")\n* [View history](/w/index.php?title=John_Lindsay&action=history \"Past revisions of this page [h]\")\n* [Save](# \"Add this page to your saved items\")\n\n\n\nTools \n\nTools\n\nmove to sidebar hide\n\nActions\n\n* [Read](/wiki/John_Lindsay)\n* [Edit](/w/index.php?title=John_Lindsay&action=edit \"Edit the source code of this page [e]\")\n* [View history](/w/index.php?title=John_Lindsay&action=history \"Past revisions of this page [h]\")\n* [Save](# \"Add this page to your saved items\")\n\nGeneral\n\n* [What links here](/wiki/Special:WhatLinksHere/John_Lindsay \"List of all English Wikipedia pages containing links to this page [j]\")\n* [Related changes](/wiki/Special:RecentChangesLinked/John_Lindsay \"Recent changes in pages linked from this page [k]\")\n* [Upload file](//en.wikipedia.org/wiki/Wikipedia:File_Upload_Wizard \"Upload files [u]\")\n* [Permanent link](/w/index.php?title=John_Lindsay&oldid=1389879550 \"Permanent link to this revision of this page\")\n* [Page information](/w/index.php?title=John_Lindsay&action=info \"More information about this page\")\n* [Cite this page](/w/index.php?title=Special:CiteThisPage&page=John_Lindsay&id=1389879550&wpFormIdentifier=titleform \"Information on how to cite this page\")\n* [Get shortened URL](/w/index.php?title=Special:UrlShortener&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FJohn_Lindsay)\n* [Switch to legacy parser](/w/index.php?title=John_Lindsay&useparsoid=0)\n\nPrint/export\n\n* [Download as PDF](/w/index.php?title=Special:DownloadAsPdf&page=John_Lindsay&action=show-download-screen \"Download this page as a PDF file\")\n* [Printable version](javascript:print(); \"Printable version of this page [p]\")\n\nIn other projects\n\n* [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:John_Lindsay)\n* [Wikidata item](https://www.wikidata.org/wiki/Special:EntityPage/Q666931 \"Structured data on this page hosted by Wikidata [g]\")\n\nAppearance\n\nmove to sidebar hide\n\nFrom Wikipedia, the free encyclopedia\n\n(Redirected from [John V. Lindsay](/w/index.php?title=John_V._Lindsay&redirect=no \"John V. Lindsay\"))\n\nAmerican politician (1921\u20132000)\n\n \n\nThis article is about the American politician. For other people of this name, see [John Lindsay (disambiguation)](https://en.wikipedia.org/wiki/John_Lindsay_(disambiguation) \"John Lindsay (disambiguation)\").\n\n| John Lindsay |\n| --- |\n| Lindsay, c.\u20091969 |\n| 104th [Mayor of New York City](https://en.wikipedia.org/wiki/Mayor_of_New_York_City \"Mayor of New York City\") |\n| **In office** January 1, 1966\u00a0\u2013 December 31, 1973 |\n| Preceded by | [Robert F. Wagner Jr.](https://en.wikipedia.org/wiki/Robert_F._Wagner_Jr. \"Robert F. Wagner Jr.\") |\n| Succeeded by | [Abraham Beame](https://en.wikipedia.org/wiki/Abraham_Beame \"Abraham Beame\") |\n| Member of the [U.S. House of Representatives](https://en.wikipedia.org/wiki/United_States_House_of_Representatives \"United States House of Representatives\") from [New York](https://en.wikipedia.org/wiki/New_York_(state) \"New York (state)\")'s [17th](https://en.wikipedia.org/wiki/New_York's_17th_congressional_district \"New York's 17th congressional district\") district |\n| **In office** January 3, 1959\u00a0\u2013 December 31, 1965 |\n| Preceded by | [Frederic Coudert](https://en.wikipedia.org/wiki/Frederic_Ren\u00e9_Coudert_Jr. \"Frederic Ren\u00e9 Coudert Jr.\") |\n| Succeeded by | [Theodore R. Kupferman](https://en.wikipedia.org/wiki/Theodore_R._Kupferman \"Theodore R. Kupferman\") |\n|  |\n| Personal details |\n| Born | John Vliet Lindsay (1921-11-24)November 24, 1921  [New York City](https://en.wikipedia.org/wiki/New_York_City \"New York City\"), U.S. |\n| Died | December 19, 2000(2000-12-19) (aged\u00a079)  [Hilton Head Island, South Carolina](https://en.wikipedia.org/wiki/Hilton_Head_Island,_South_Carolina \"Hilton Head Island, South Carolina\"), U.S. |\n| [Party](https://en.wikipedia.org/wiki/Political_party \"Political party\") | [Republican](https://en.wikipedia.org/wiki/Republican_Party_(United_States) \"Republican Party (United States)\") (before 1971) [Democratic](https://en.wikipedia.org/wiki/Democratic_Party_(United_States) \"Democratic Party (United States)\") (1971\u20132000) |\n| Other political affiliations | [Liberal](https://en.wikipedia.org/wiki/Liberal_Party_of_New_York \"Liberal Party of New York\") |\n| Spouse | Mary Harrison   \u200b (m.\u00a01949)\u200b |\n| Education | [Yale University](https://en.wikipedia.org/wiki/Yale_University \"Yale University\") ([BA](https://en.wikipedia.org/wiki/Bachelor_of_Arts \"Bachelor of Arts\"), [LLB](https://en.wikipedia.org/wiki/Bachelor_of_Laws \"Bachelor of Laws\")) |\n| Military service |\n| Allegiance | United States |\n| Branch/service | [United States Navy](https://en.wikipedia.org/wiki/United_States_Navy \"United States Navy\") |\n| Years\u00a0of service | 1943\u20131946 |\n| Rank | [Lieutenant](https://en.wikipedia.org/wiki/Lieutenant_(navy) \"Lieutenant (navy)\") |\n| Battles/wars | * [World War II](https://en.wikipedia.org/wiki/World_War_II \"World War II\")   + [Allied invasion of Sicily](https://en.wikipedia.org/wiki/Allied_invasion_of_Sicily \"Allied invasion of Sicily\")   + [Pacific Theater](https://en.wikipedia.org/wiki/Asiatic-Pacific_Theater \"Asiatic-Pacific Theater\") |\n\n**John Vliet Lindsay** ([/vli\u02d0t/](https://en.wikipedia.org/wiki/Help:IPA/English \"Help:IPA/English\"); November 24, 1921 \u2013 December 19, 2000) was an American politician and lawyer. During his political career, Lindsay was a U.S. congressman, the [mayor of New York City](https://en.wikipedia.org/wiki/Mayor_of_New_York_City \"Mayor of New York City\"), and a candidate for [U.S. president](https://en.wikipedia.org/wiki/U.S._president \"U.S. president\"). He was also a regular guest host of *[Good Morning America](https://en.wikipedia.org/wiki/Good_Morning_America \"Good Morning America\")*. Lindsay served as a member of the [U.S. House of Representatives](https://en.wikipedia.org/wiki/U.S._House_of_Representatives \"U.S. House of Representatives\") from January 1959 to December 1965 and as mayor of New York from January 1966 to December 1973.\n\nIn 1971, during his second term as mayor, Lindsay [switched](https://en.wikipedia.org/wiki/Party_switching_in_the_United_States \"Party switching in the United States\") from the [Republican](https://en.wikipedia.org/wiki/Republican_Party_(United_States) \"Republican Party (United States)\") to the [Democratic Party](https://en.wikipedia.org/wiki/Democratic_Party_(United_States) \"Democratic Party (United States)\"). That same year, he launched a brief and unsuccessful bid for the [1972 Democratic presidential nomination](https://en.wikipedia.org",
+  "https://www.wnyc.org/people/john-v-lindsay": "John Vliet Lindsay was born November 24, 1921, in New York City. Lindsay received a bachelor of arts degree from Yale University in 1944 before joining the Navy at the tail end of World War II. Upon returning from service, Lindsay went back to Yale, receiving his Legum Baccalaureus in 1948. He began practicing law in New York City in 1949. He also married his wife Mary Ann Lindsay (n\u00e9e Harrison) that year, with whom he would raise 4 children.\nThough he had been a member of the Young Republicans and an ardent supporter of Dwight Eisenhower during Ike\u2019s campaign for the Presidency, Lindsay\u2019s career in politics began in earnest when he became executive assistant to the United States Attorney General in 1955. During his time in the Justice Department, Lindsay served as an intermediary with the White House and worked with the Eisenhower Administration in drafting legislation. In 1958 he was elected to the 86th Congress as representative of the 17th district of New York (Manhattan\u2019s Upper East Side) in the United States House of Representatives. He served as a Congressman as Republican through 1965, though his record frequently indicated a more liberal outlook on the role of government.\nIn 1966 he was elected mayor of New York City, and was immediately hit with a transit strike which crippled the city for 12 days. The struggle was just the beginning of Lindsay\u2019s labor woes as he struggled with increased demands for higher municipal wages throughout his time as mayor, an issue which never seemed to find a satisfying resolution. In 1967 he served as Vice Chairman for the National Commission on Civil Disorders (Kerner Commission) at the behest of President Lyndon Johnson, who no doubt noticed Lindsay's genuine concern for the needs of inner city citizens.\nIn 1969 he switched political parties, losing the Republican Party\u2019s support in the primary elections after a protracted mutual estrangement, leaving the GOP for the Liberal Party. In 1971 he switched again, this time joining the Democrats for a failed effort for the presidency. His time as New York City Mayor ended in 1973 after he declined to pursue another term.\nLindsay returned to private practice in 1973, and served as an occasional contributor to Good Morning America for the American Broadcast Company. He would also serve as chairman for the Lincoln Center for Performing Arts from 1984 to 1988.\nIn 1999 he moved to Hilton Head, SC with his wife Mary. He died in 2000.\nWorks Cited: John Lindsay Papers at Yale University and John Lindsay at Biography.com",
+  "https://www.pbs.org/wgbh/americanexperience/features/rise-and-fall-john-lindsay/": "The Rise and Fall of John Lindsay\nCharisma, crisis, and the battle to lead New York through its most turbulent years\nFew mayors embodied both the glamour and the grit of New York like John V. Lindsay. Elected in 1965, he arrived with charisma and promise, only to find himself governing through some of the city\u2019s most combustible years. Republican Lindsay styled himself as a reformer and modernizer, bringing youthful energy and a progressive vision to City Hall. And on the national stage, he gained prominence as a member of President Lyndon B. Johnson\u2019s Kerner Commission, which in 1968 delivered a landmark report on the causes of urban unrest, concluding that America was moving toward \u201ctwo societies, one black, one white\u2014separate and unequal.\u201d\nBut Lindsay\u2019s mayoralty was anything but smooth. \u201cOnly a short time ago, it had looked as if Lindsay could charm the whole city, which is about as charmproof as any in the world,\u201d noted TIME Magazine, adding \u201cnow the whole community seemed to have turned against him.\u201d Just days into his tenure, a bitter transit strike shut down the city, setting the tone for a series of bruising labor showdowns\u2014including the infamous 1968 sanitation strike that left mountains of garbage rotting on sidewalks.\nAnd in May 1970, the so-called \u201cHard Hat Riot\u201d erupted\u2014a violent clash when construction workers, angered by anti-war protesters following the U.S. invasion of Cambodia and the shootings at Kent State, attacked demonstrators near Wall Street and City Hall. Dozens of people were injured as helmeted workers wielded pipes and wrenches against largely unarmed students and office workers. Lindsay\u2019s decision to side publicly with the anti-war protesters\u2014ordering flags on city buildings lowered to half-staff in memory of the slain students\u2014alienated powerful unions and much of the city\u2019s white ethnic working class. The episode not only exposed the widening rift between blue-collar Democrats and liberal Republicans like Lindsay, but also marked a turning point in New York politics. These photographs trace Lindsay\u2019s complex legacy\u2014his charisma, his struggles, and his efforts to hold together a city in upheaval.\nNow Streaming\n- Hard Hat Riot Hard Hat Riot revisits New York in 1970, when student protestors against the Vietnam War violently clashed with construction workers, ushering in a new political and cultural divide that would redefine the American political landscape.\n- Hard Hat Riot (espa\u00f1ol) Hard Hat Riot repasa los eventos de Nueva York en 1970, cuando los estudiantes que protestaban contra la guerra de Vietnam se enfrentaron violentamente con los obreros, marcando el comienzo de una nueva divisi\u00f3n pol\u00edtica y cultural que redefinir\u00eda el panorama pol\u00edtico estadounidense.\n- Nazi Town, USA (espa\u00f1ol) Nazi Town, USA cuenta la desconocida historia del Bund, la Federaci\u00f3n Germano-Americana, un grupo pronazi de la d\u00e9cada de 1930 con divisiones en suburbios y ciudades por todo el pa\u00eds. Muchos creen que el Bund representaba una amenaza real de subversi\u00f3n fascista en Estados Unidos.\nRelated Features\n- \n      \n        \n          \n        \n        \n         Hard Hat Riot |  Article\n        These Are the Faces of the Hard Hat Riot Wall Street, New York. May 8th, 1970. A bloody conflict that foreshadows America\u2019s class and culture wars in the decades to come.\n- \n      \n        \n          \n        \n        \n         Hard Hat Riot |  Trailer\n        Hard Hat Riot: Trailer The violent 1970 clash between student protestors and construction workers in downtown NY.\n- \n      \n        \n          \n        \n        \n         Hard Hat Riot |  Chapter\n        Hard Hat Riot: Chapter 1 Watch a preview of Hard Hat Riot.",
+  "https://www.nytimes.com/2000/12/22/classified/paid-notice-deaths-lindsay-john-v.html": "\\*Does not include Crossword-only or Cooking-only subscribers.\n\nLINDSAY-John V. Former Mayor of New York City, died Tuesday, December 19th in Hilton Head, SC. Mr. Lindsay was born in New York City on November 24, 1921 and was the son of the late George Nelson and Eleanor Vliet Lindsay. He attended Buckley and St. Paul's schools and was a graduate of Yale University and Yale Law School.",
+  "https://www.nytimes.com/2010/05/14/arts/design/14lindsay.html": "What on earth happened? We enter the fine new exhibition at the Museum of the City of New York and see that handsome patrician, boyishly grinning on posters and magazine covers: John V. Lindsay, Park Avenue-born son of privilege, graduate of Yale and Yale Law School and, in 1965, newly elected mayor of New York City. He is just out of his early 40s and is so charismatic, striding through the city streets with such casual authority, that he might have been a gift of the Fates to replace another boyish, privileged political leader, a president assassinated just two years before.",
+  "https://time.com/archive/6633670/john-lindsays-ten-plagues/": "COVER STORY\nIN Central Park the leaves turned brown and gold in the tangy weather that makes lyricists write of \u201cautumn in New York.\u201d On Fifth Avenue an unending parade of shoppers canvassed the world\u2019s most elegant bazaar. The Broadway marquees touted yet another hectic season. From the Battery to The Bronx, the thud of dynamite and the roar of drills accompanied probably the greatest construction boom in the history of cities. No other metropolis in the world offered its inhabitants greater hope of material success or a wider variety of cultural rewards. Yet for all its dynamism and glamour, New York City, day by day, little by little, was sliding toward chaos. \u201cThe question now,\u201d said its handsome young Mayor, John Lindsay, \u201cis whether we can continue to survive as a city.\u201d\nMany New Yorkers shared that somber view. The city\u2019s plight, of course, was not one of physical survival\u2014though some cynics argued that New York\u2019s complex ills could only be cured if the metropolis were razed and rebuilt. Its breakdown this fall was one of spirit and nerve, a malaise that affected the tacit assumptions of trust and interdependence without which no organism so vast and disparate can possibly function. In what most responsible citizens concede to be one of the ugliest situations in memory, strikes and the threat of strikes pitted not only union against employer\u2014the city\u2014but, worse, black against white, Jew against Gentile, middle class against poor.\nIn front of City Hall, 2,000 picketing policemen yelled \u201cBlue power!\u201d and carried signs exhorting \u201cDump Lindsay\u201d and \u201cWe Want Daley.\u201d Hundreds more paraded in front of 20 of the city\u2019s 79 precinct stations. Until their union ended the practice at week\u2019s end, as many as 3,000 men, one-fifth of the force scheduled for duty, reported \u201csick\u201d each day with a fictitious strain of Asian flu. Cops on duty watched benignly as motorists left their cars in bus stops and no-parking zones. Minor complaints were simply ignored, and traffic became badly snarled. Possibly worst of all was the damage done to the conception of law and order, as \u201cNew York\u2019s Finest\u201d sneered at laws they were sworn to enforce.\nFiremen refused housekeeping duties, such as checking fire hydrants and inspecting buildings, and the head of the firemen\u2019s union warned that the slowdown \u201ccould escalate into a full-scale strike\u201d that would leave alarms unanswered and homes in danger.\nThe least dangerous breakdown in public services was the most serious. For the third time since September, the majority of the city\u2019s 58,000 teachers defied state law to go out on strike, and more than a million students were denied the vital right of education. Teachers marched outside their schools, and children watched as picketers traded insults and obscenities with nonstrikers and parents. With picket lines drawn in front of the schools where many people vote, there was fear that even the election might be disrupted.\nThere were attempts to provide at least a smattering of learning. The Daily News published hints on how parents could teach their children at home (\u201cHave your young Charles Dickens write a short story\u201d). The Metropolitan Museum and the Whitney offered art classes to any student who showed up at the door. With the consent of officialdom, parents and nonstriking teachers staged \u201clegal breakins\u201d at schools that had been sealed off by janitors, who changed or jammed the locks; as many as 97,000 pupils a day succeeded in entering classrooms. Some parents camped in the schools so that their children could not be locked out again. What began as a labor dispute grew from day to day into a more fundamental quarrel of the teachers\u2019 union, politics, race and culture, tearing at the five boroughs of what had always been regarded as the most liberal, tolerant and cosmopolitan city in America. \u201cIf it were just a labor dispute,\u201d said an aide to the Mayor, \u201cthat would be one thing. But there\u2019s far more at stake. New York could be the greatest tinderbox in the world.\u201d\nA Charmproof City\nOnly three months ago a prime candidate for the Republican vice-presidential nomination, John Vliet Lindsay, 46, the 103rd Mayor of New York and the holder of the second toughest political post in the U.S., was faced with the distinct prospect of political repudiation. The city\u2019s 2,000,000 Jews, once a cornerstone of his constituency, had turned cool and often hostile. Jeers greeted his name at synagogues; \u201chate mail\u201d came into his office. City Hall became a fortress against an angry city, and Lindsay spent more and more time at Gracie Mansion, the city\u2019s elegant mayoral residence overlooking the East River. Only a short time ago, it had looked as if Lindsay could charm the whole city, which is about as charmproof as any in the world; now the whole community seemed to have turned against him. Says one City Hall acquaintance: \u201cThe birds have started circling around, as they watch the animal falter.\u201d\nFar more than the career of John Lindsay\u2014or even the stability of the nation\u2019s largest city\u2014was at stake. The same forces of race and poverty, fear and instability that transfix New York now are present in scores of other U.S. cities, large and small. New York contains all the elements that are directing the course of the 1968 election cam paign. New Yorkers\u2019 concern with the quality of life, with impersonal or unresponsive organizations, with law and order\u2014all these are national issues. Historically, New York is a pattern setter. If it should prove ungovernable or explode in bitterness, no other city could feel secure in a time of increasing racial and ethnic polarization.\nThe rest of the nation can only hope that some patterns at least will not cross the Hudson. The sad truth is that for most of its millions, New York is an increasingly unfavorable habitat. Within the past two to three years, rents on noncontrolled apartments have risen as much as 100%\u2014with hikes of 40% and 50% common. Still, 800,000 units, a quarter of the city\u2019s dwellings, are listed as substandard. Replacing them would be a task equal to rebuilding two-thirds of blitz-shattered London, and several of the impoverished ghettos are as big as medium-sized cities. Traffic is scarcely better; every day 3,500,000 people crowd into nine square miles of Manhattan south of Central Park, the equivalent of transporting every man, woman and child in Connecticut into Bridgeport and out again each day. From the visible evidence, the sanitation strike might still be on, and blowing papers and scattered heaps of filth testify to perhaps the most unkempt city on the North American continent.\nLines at the Lunchcarts\nEven the construction boom has brought its toll in dirt, noise, and the destruction of treasured landmarks and favorite spots. The good small restaurants that were the city\u2019s pride are being torn down, to be replaced by 15-minute-service counters in skyscraper basements. In the Wall Street area, where building activity and crowding are most intense, lines form in front of hot-dog carts at lunchtime, and a sign in a Broad Street bookstore reads: \u201cPlease-no browsing from 12 to 2.\u201d Says Architect Percival Goodman: \u201cSize can mean healthy growth or cancer. In New York, it\u2019s become cancer.\u201d\nNew York has always had its detractors, and out-of-towners often find odd comfort and perverse joy in discussing its faults and inconveniences. But many people who once loved the city are now regretfully finding their passion growing cold. \u201cThere\u2019s a morale factor that\u2019s missing,\u201d says Marion Javits, wife of the New York Senator, \u201cthat magic and loveliness I used to adore. More than ever, the people are not lovely, or gentle, or likely to say \u2018excuse me.\u2019 It\u2019s as though New York no longer feels loved.\u201d While New Yorkers may feel a throb for their city, they do not tend to it or cherish it, as the citizens of some other cities do theirs.\nThere is little overt civic pride. Even Big Business is either too big, fragmented or uninterested to offer the kind of leadership it exerts in cities like Pittsburgh and Atlanta. Extraordinarily kind on occasion, New Yorkers in the mass can be the rudest, surliest, nastiest citizens of America and, with the possible exception of Paris, the world.\nPathological Bureaucracy\nAfter chronicling the wonders of New York for English audiences for 30 years, Journalist Alistair Cooke is embarrassed to say that he no longer likes being in and about the city. \u201cNow my apartment is a haven, a sanctuary against the city. New York is not manageable for the ordinary citizen living in it.\u201d He adds: \u201cIt\u2019s all right there in the last two volumes of Gibbon. All this opulence and comfort have led to sophistry. We\u2019re now hopelessly confused between privileges and rights. Nobody feels an obligation to the city any more. The only obligation is to one\u2019s family. The breakdown in society comes when people can\u2019t recognize any public obligations beyond their family.\u201d The electric excitement of New York\u2014which no other city in the country can match or even approach\u2014is still there. By comparison, almost everyplace else is Oshkosh.\nFor the city\u2019s minorities, it is not a question of dullness or excitement, but survival in the urban jungle. Properly dissatisfied with the inferior education that most of their children were receiving, the city\u2019s Negroes long ago began pressing for local control of schools in black neighborhoods. With encouragement from Lindsay, the Central School Board last year grudgingly met them part way, offering black communities limited autonomy in three experimental districts. If the districts succeeded, the prospect was that the entire school system\u2014a \u201cpathological bureaucracy\u201d in the words of New York University Professor David Rogers\u2014would in time be decentralized so that parents all over the city would have a greater say in their children\u2019s future.\nIt was a bold, exciting educational venture, and a sensible scheme to bring government to the people, particularly to the blacks who felt victimized by an impacted, intransigent white bureaucracy. In practice, however, it met a multitude of small problems and one gigantic roadblock: the United Federation of Teachers, the nation\u2019s largest union local (55,000 members). After years of struggling for power, the union felt endangered. Not only would decentralization break up the school system, many teachers reasoned, it would also break up the union, which would have to negotiate with 33 local school boards. To many teachers and indeed to many members of other unions, the Negroes\u2019 demand for community control\u2014and the city\u2019s limited compliance\u2014was nothing less than union busting.\nContending Aspirations\nComplicating the situation still more were the contending aspirations and fears of New York\u2019s ethnic groups, whose volatility has been underestimated in recent years. Just as the Irish had claimed the Police Department and the Italians the Sanitation Department, so the Jews now have the school system; two-thirds of the city\u2019s teachers are Jewish. If Negro teachers and Negro supervisors took over in decentralized districts, they would almost certainly displace many white teachers and upset a delicate ethnic balance.\nThough it must have realized the implications of the experiment, the Central Board, incredibly enough, never told the three experimental boards precisely what powers they had. Thus, the Ocean Hill-Brownsville district in Brooklyn felt that it was well within its rights in transferring 19 professionals last spring for supposed \u201csabotage.\u201d Union President Albert Shanker, 40, angrily called his teachers out of the area in protest, and the district hobbled along with a handful of nonstriking teachers and bewildered volunteer helpers for the rest of the academic year. The Negro community vowed that none of the 350 strikers would ever be readmitted. Equally enraged, the teachers felt that their jobs were being sacrificed on the altar of Black Power. It was one of those clas sic situations in which neither side was whol"
+ },
+ "item": {
+  "id": "frames_89",
+  "question": "What was the birthday of the man who was mayor of New York City the year Snoopy debuted in the Macy's Thanksgiving Day Parade?",
+  "gold": "November 24, 1921",
+  "reasoning_types": "Tabular reasoning | Multiple constraints | Temporal reasoning",
+  "kind": "factual"
+ }
+}

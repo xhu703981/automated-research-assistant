@@ -6,7 +6,9 @@ fetched and judged relevant. After generation this validator:
      in the allowed set (a marker left with no valid number is removed);
   2. removes any bare URL in the body that is not one of the fetched pages;
   3. drops any model-written references section and rebuilds "## Sources" from the cited numbers
-     only, so every listed URL is a fetched page.
+     only, so every listed URL is a fetched page;
+  4. renumbers citations contiguously [1..N] by first appearance in the report, listing only the
+     sources actually cited (note numbers the model saw are mapped to the new numbers).
 It returns the repaired report plus counts, so a run that needed repair is visible in metrics.
 """
 from __future__ import annotations
@@ -55,10 +57,24 @@ def validate_and_repair(body: str, sources: dict[int, tuple[str, str]]):
     body = URL.sub(fix_url, body)
     body = re.sub(r"[ \t]+([.,;:])", r"\1", body)
 
-    cited = sorted(stats["cited"])
-    refs = "\n".join(f"[{n}] {sources[n][1] or sources[n][0]} - {sources[n][0]}" for n in cited)
+    # renumber contiguously [1..N]: only cited sources are listed, numbered by first appearance
+    order = []
+    for g in CITE.findall(body):
+        for n in _expand(g):
+            if n in stats["cited"] and n not in order:
+                order.append(n)
+    remap = {old_n: i + 1 for i, old_n in enumerate(order)}
+
+    def renum(mm):
+        nums = list(dict.fromkeys(remap[n] for n in _expand(mm.group(1)) if n in remap))
+        return "[" + ", ".join(str(n) for n in nums) + "]" if nums else ""
+    body = CITE.sub(renum, body)
+
+    cited = list(range(1, len(order) + 1))
+    refs = "\n".join(f"[{remap[o]}] {sources[o][1] or sources[o][0]} - {sources[o][0]}" for o in order)
     report = body.rstrip() + "\n\n## Sources\n" + (refs or "(no citations)") + "\n"
     stats["cited"] = cited
+    stats["renumber_map"] = {str(k): v for k, v in remap.items()}   # note number -> final number
     return report, stats
 
 

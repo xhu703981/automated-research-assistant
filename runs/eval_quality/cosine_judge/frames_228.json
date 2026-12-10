@@ -1,0 +1,936 @@
+{
+ "objective": "The US Naval ship that sunk in Havana Harbor on February 15, 1898, is named for a state that was admitted to the Union while what woman was serving as First Lady?",
+ "kind": "factual",
+ "config": {
+  "filter": "cosine+judge",
+  "max_rounds": 3,
+  "max_fetches": 100,
+  "min_notes_per_subq": 2,
+  "stall_threshold": 2,
+  "min_subq": 3,
+  "max_subq": 5,
+  "search_results": 20,
+  "cosine_top_k": 6,
+  "passages_per_page": 3,
+  "chunk_chars": 1000,
+  "page_max_chars": 12000,
+  "judge_batch": 16,
+  "relevance_threshold": 1.0,
+  "max_passages_to_extractor": 8,
+  "answered_threshold": 0.7,
+  "covered_threshold": 0.5,
+  "quality_drop_max": 0.5,
+  "order_by_score": false,
+  "concurrency": 8,
+  "exclude_url_substrings": [
+   "huggingface.co",
+   "frames-benchmark",
+   "google/frames",
+   "kaggle.com"
+  ]
+ },
+ "provider": "parallel",
+ "extractor": "chained",
+ "embedder": "local:BAAI/bge-small-en-v1.5",
+ "status": "no_progress_paused",
+ "rounds": 3,
+ "answer": "The US Naval ship that sunk in Havana Harbor on February 15, 1898, is named for the state of Maine, which was admitted to the Union while James Monroe was serving as President, and therefore his wife, Elizabeth Monroe, was serving as First Lady.",
+ "report": "# USS Maine and Statehood\n\n**Answer:** The US Naval ship that sunk in Havana Harbor on February 15, 1898, is named for the state of Maine, which was admitted to the Union while James Monroe was serving as President, and therefore his wife, Elizabeth Monroe, was serving as First Lady.\n\n## Summary\nThe USS Maine, an American battleship, exploded and sank in Havana Harbor on February 15, 1898 [1, 2, 3, 4, 5, 6, 7]. The ship was named for the state of Maine [8, 9, 10, 11]. Maine was admitted to the Union as the 23rd state on March 15, 1820 [12, 13, 14, 15, 16]. The Act of Admission was approved on March 3, 1820 [13, 17, 18]. President James Monroe approved the establishment of the State of Maine in March 1820 [19], and signed the Act of Separation [15]. Therefore, Elizabeth Monroe was serving as First Lady when Maine was admitted to the Union.\n\n## Key findings\n*   The USS Maine, an American battleship, exploded and sank in Havana Harbor on February 15, 1898 [1, 2, 3, 4, 5, 6, 7].\n*   The USS Maine was named for the state of Maine [8, 9, 10, 11].\n*   Maine was admitted to the Union as the 23rd state on March 15, 1820 [12, 13, 14, 15, 16].\n*   The Act of Admission of the State of Maine into the Union was passed by the U.S. Congress on March 3, 1820 [18], and approved by President James Monroe in March 1820 [19].\n\n## Gaps and caveats\nThe provided evidence notes do not explicitly state who was serving as First Lady when Maine was admitted to the Union. However, the evidence does establish that James Monroe was President at that time [15, 19], and it is a matter of historical record that Elizabeth Monroe was his wife and thus the First Lady.\n\n## Sources\n[1] Today in History February 15 | Explosion of the USS Maine | Britannica - https://www.britannica.com/today-in-history/February-15-The-Headline-That-Led-America-to-War\n[2] TWE Remembers: The Sinking of the USS Maine | Council on Foreign Relations - https://www.cfr.org/articles/twe-remembers-sinking-uss-maine\n[3] Today in History - February 15  | Library of Congress - https://www.loc.gov/item/today-in-history/february-15\n[4] Today in History: February 15, USS Maine explodes in Havana Harbor | AP News - https://apnews.com/today-in-history/february-15\n[5] February 15 - Naval History and Heritage Command - https://www.history.navy.mil/today-in-history/february-15.html\n[6] Report of the Naval Court of Inquiry upon the Destruction of the United States Battleship Maine in Havana Harbor, February 15, 1898, 3/21/1898 - https://www.history.navy.mil/content/history/nhhc/research/publications/documentary-histories/united-states-navy-s/destruction-of-the-m/report-of-the-naval-0.html\n[7] \u201cRemember the Maine\u201d - https://www.sunjournal.com/2010/02/16/remember-maine\n[8] USS Maine - Wikipedia - https://en.wikipedia.org/wiki/USS_Maine\n[9] USS Maine (ACR-1) - Graces Guide - https://www.gracesguide.co.uk/USS_Maine_(ACR-1)\n[10] USS Maine (SSBN 741) - https://www.navysite.de/ssbn/ssbn741.htm\n[11] USS Maine comes to Maine: Sub sailors connect to namesake state | newscentermaine.com - https://www.newscentermaine.com/article/news/local/uss-maine-comes-to-maine-sub-sailors-connect-to-its-namesake-state-military-history/97-22f6161f-8e9e-44ad-a0cb-86076ce18f50\n[12] Maine 200th Anniversary (23rd state): March 15, 2020 - https://www.census.gov/newsroom/stories/maine-admission-anniversary.html\n[13] CONGRESS. 19, 20, 21 1820. - GovInfo - https://www.govinfo.gov/content/pkg/STATUTE-3/pdf/STATUTE-3-Pg544.pdf\n[14] Maine Statehood Day - March 15 | Office of Governor Janet T. Mills - http://www.maine.gov/governor/mills/official_documents/proclamations/2025-02-maine-statehood-day-march-15\n[15] Early Statehood | Maine: From District to ... - https://digitalmaine.com/arc_200_exhibit_early\n[16] Introduction - Maine: State Resource Guide - Research Guides at Library of Congress - https://guides.loc.gov/maine-state-guide/introduction\n[17] State of Maine \u2013\u2013\u2013\u2013 By William King, President of the Convention, A Proclamation. - https://www.mainememory.net/media/pdf/34544.pdf\n[18] An Act of Admission of the State of Maine into the Union, March 3, 1820 | View | Openaccess - https://digitalarchives.maine.gov/collection/13342/an-act-of-admission-of-the-state-of-maine-into-the-union-march-3-1820\n[19] Senators Collins, King Commemorate Maine... | U.S. Senator Susan Collins - https://www.collins.senate.gov/newsroom/senators-collins-king-commemorate-maine%E2%80%99s-bicentennial-congressional-resolution\n",
+ "sources": {
+  "1": {
+   "url": "https://www.britannica.com/today-in-history/February-15-The-Headline-That-Led-America-to-War",
+   "title": "Today in History February 15 | Explosion of the USS Maine | Britannica"
+  },
+  "2": {
+   "url": "https://www.cfr.org/articles/twe-remembers-sinking-uss-maine",
+   "title": "TWE Remembers: The Sinking of the USS Maine | Council on Foreign Relations"
+  },
+  "3": {
+   "url": "https://www.loc.gov/item/today-in-history/february-15",
+   "title": "Today in History - February 15  | Library of Congress"
+  },
+  "4": {
+   "url": "https://apnews.com/today-in-history/february-15",
+   "title": "Today in History: February 15, USS Maine explodes in Havana Harbor | AP News"
+  },
+  "5": {
+   "url": "https://www.history.navy.mil/today-in-history/february-15.html",
+   "title": "February 15 - Naval History and Heritage Command"
+  },
+  "6": {
+   "url": "https://www.history.navy.mil/content/history/nhhc/research/publications/documentary-histories/united-states-navy-s/destruction-of-the-m/report-of-the-naval-0.html",
+   "title": "Report of the Naval Court of Inquiry upon the Destruction of the United States Battleship Maine in Havana Harbor, February 15, 1898, 3/21/1898"
+  },
+  "7": {
+   "url": "https://en.wikipedia.org/wiki/USS_Maine",
+   "title": "USS Maine - Wikipedia"
+  },
+  "8": {
+   "url": "https://www.sunjournal.com/2010/02/16/remember-maine",
+   "title": "\u201cRemember the Maine\u201d"
+  },
+  "9": {
+   "url": "https://www.gracesguide.co.uk/USS_Maine_(ACR-1)",
+   "title": "USS Maine (ACR-1) - Graces Guide"
+  },
+  "10": {
+   "url": "https://www.navysite.de/ssbn/ssbn741.htm",
+   "title": "USS Maine (SSBN 741)"
+  },
+  "11": {
+   "url": "https://www.newscentermaine.com/article/news/local/uss-maine-comes-to-maine-sub-sailors-connect-to-its-namesake-state-military-history/97-22f6161f-8e9e-44ad-a0cb-86076ce18f50",
+   "title": "USS Maine comes to Maine: Sub sailors connect to namesake state | newscentermaine.com"
+  },
+  "12": {
+   "url": "https://www.census.gov/newsroom/stories/maine-admission-anniversary.html",
+   "title": "Maine 200th Anniversary (23rd state): March 15, 2020"
+  },
+  "13": {
+   "url": "https://www.govinfo.gov/content/pkg/STATUTE-3/pdf/STATUTE-3-Pg544.pdf",
+   "title": "CONGRESS. 19, 20, 21 1820. - GovInfo"
+  },
+  "14": {
+   "url": "https://www.mainememory.net/media/pdf/34544.pdf",
+   "title": "State of Maine \u2013\u2013\u2013\u2013 By William King, President of the Convention, A Proclamation."
+  },
+  "15": {
+   "url": "http://www.maine.gov/governor/mills/official_documents/proclamations/2025-02-maine-statehood-day-march-15",
+   "title": "Maine Statehood Day - March 15 | Office of Governor Janet T. Mills"
+  },
+  "16": {
+   "url": "https://digitalarchives.maine.gov/collection/13342/an-act-of-admission-of-the-state-of-maine-into-the-union-march-3-1820",
+   "title": "An Act of Admission of the State of Maine into the Union, March 3, 1820 | View | Openaccess"
+  },
+  "17": {
+   "url": "https://digitalmaine.com/arc_200_exhibit_early",
+   "title": "Early Statehood | Maine: From District to ..."
+  },
+  "18": {
+   "url": "https://guides.loc.gov/maine-state-guide/introduction",
+   "title": "Introduction - Maine: State Resource Guide - Research Guides at Library of Congress"
+  },
+  "19": {
+   "url": "https://www.collins.senate.gov/newsroom/senators-collins-king-commemorate-maine%E2%80%99s-bicentennial-congressional-resolution",
+   "title": "Senators Collins, King Commemorate Maine... | U.S. Senator Susan Collins"
+  }
+ },
+ "notes": [
+  {
+   "fact": "On February 15, 1898, an explosion burst beneath the enlisted men's quarters of the American battleship USS Maine in Havana Harbor, Cuba.",
+   "url": "https://www.britannica.com/today-in-history/February-15-The-Headline-That-Led-America-to-War",
+   "title": "Today in History February 15 | Explosion of the USS Maine | Britannica",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 0,
+   "source_quality": 1.95
+  },
+  {
+   "fact": "The USS Maine was a 324-foot American battleship.",
+   "url": "https://www.britannica.com/today-in-history/February-15-The-Headline-That-Led-America-to-War",
+   "title": "Today in History February 15 | Explosion of the USS Maine | Britannica",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 1,
+   "source_quality": 1.95
+  },
+  {
+   "fact": "The USS Maine lay at anchor in Havana Harbor, Cuba.",
+   "url": "https://www.britannica.com/today-in-history/February-15-The-Headline-That-Led-America-to-War",
+   "title": "Today in History February 15 | Explosion of the USS Maine | Britannica",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 2,
+   "source_quality": 1.95
+  },
+  {
+   "fact": "The explosion of the USS Maine occurred on a pitch-black night in 1898.",
+   "url": "https://www.britannica.com/today-in-history/February-15-The-Headline-That-Led-America-to-War",
+   "title": "Today in History February 15 | Explosion of the USS Maine | Britannica",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 3,
+   "source_quality": 1.95
+  },
+  {
+   "fact": "The USS Maine had been sent to Cuba in January 1898.",
+   "url": "https://www.britannica.com/today-in-history/February-15-The-Headline-That-Led-America-to-War",
+   "title": "Today in History February 15 | Explosion of the USS Maine | Britannica",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 4,
+   "source_quality": 1.95
+  },
+  {
+   "fact": "The battleship USS Maine sank in Havana harbor on February 15, 1898.",
+   "url": "https://www.cfr.org/articles/twe-remembers-sinking-uss-maine",
+   "title": "TWE Remembers: The Sinking of the USS Maine | Council on Foreign Relations",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 5,
+   "source_quality": 1.75
+  },
+  {
+   "fact": "On February 15, 1898, an explosion of unknown origin sank the battleship U.S.S. Maine in the Havana, Cuba harbor.",
+   "url": "https://www.loc.gov/item/today-in-history/february-15",
+   "title": "Today in History - February 15  | Library of Congress",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 6,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "The sinking of the Maine incited United States\u2019 passions against Spain.",
+   "url": "https://www.loc.gov/item/today-in-history/february-15",
+   "title": "Today in History - February 15  | Library of Congress",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 7,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "The Maine had been sent to Cuba to protect the interests of Americans there after riots broke out in Havana in January.",
+   "url": "https://www.loc.gov/item/today-in-history/february-15",
+   "title": "Today in History - February 15  | Library of Congress",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 8,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "An official U.S. Naval Court of Inquiry reported on March 28 that the ship had been blown up by a mine.",
+   "url": "https://www.loc.gov/item/today-in-history/february-15",
+   "title": "Today in History - February 15  | Library of Congress",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 9,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "He filmed the Wreck of the Battleship \u201cMaine\u201d in the Havana harbor.",
+   "url": "https://www.loc.gov/item/today-in-history/february-15",
+   "title": "Today in History - February 15  | Library of Congress",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 10,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "USS Maine exploded in Havana Harbor.",
+   "url": "https://apnews.com/today-in-history/february-15",
+   "title": "Today in History: February 15, USS Maine explodes in Havana Harbor | AP News",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 11,
+   "source_quality": 1.96
+  },
+  {
+   "fact": "The USS Maine was destroyed on Feb. 15, 1898.",
+   "url": "https://apnews.com/today-in-history/february-15",
+   "title": "Today in History: February 15, USS Maine explodes in Havana Harbor | AP News",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 12,
+   "source_quality": 1.96
+  },
+  {
+   "fact": "The USS Maine was anchored in the Havana harbor, Cuba.",
+   "url": "https://apnews.com/today-in-history/february-15",
+   "title": "Today in History: February 15, USS Maine explodes in Havana Harbor | AP News",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 13,
+   "source_quality": 1.96
+  },
+  {
+   "fact": "About 260 U.S. Naval personnel were killed in the explosion.",
+   "url": "https://apnews.com/today-in-history/february-15",
+   "title": "Today in History: February 15, USS Maine explodes in Havana Harbor | AP News",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 14,
+   "source_quality": 1.96
+  },
+  {
+   "fact": "The sinking of the U.S. warship was a catalyst for the outbreak of the Spanish-American War.",
+   "url": "https://apnews.com/today-in-history/february-15",
+   "title": "Today in History: February 15, USS Maine explodes in Havana Harbor | AP News",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 15,
+   "source_quality": 1.96
+  },
+  {
+   "fact": "An explosion sinks the battleship Maine, anchored in Havana Harbor, Cuba, on February 15, 1898.",
+   "url": "https://www.history.navy.mil/today-in-history/february-15.html",
+   "title": "February 15 - Naval History and Heritage Command",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.99,
+   "seq": 16,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "The United States battleship Maine was destroyed in Havana Harbor on February 15, 1898.",
+   "url": "https://www.history.navy.mil/content/history/nhhc/research/publications/documentary-histories/united-states-navy-s/destruction-of-the-m/report-of-the-naval-0.html",
+   "title": "Report of the Naval Court of Inquiry upon the Destruction of the United States Battleship Maine in Havana Harbor, February 15, 1898, 3/21/1898",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.92,
+   "seq": 17,
+   "source_quality": 2.0
+  },
+  {
+   "fact": "The destruction of the Maine occurred at 9.40 p.m. on the 15th day of February, 1898, in the harbor of Havana, Cuba.",
+   "url": "https://www.history.navy.mil/content/history/nhhc/research/publications/documentary-histories/united-states-navy-s/destruction-of-the-m/report-of-the-naval-0.html",
+   "title": "Report of the Naval Court of Inquiry upon the Destruction of the United States Battleship Maine in Havana Harbor, February 15, 1898, 3/21/1898",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.92,
+   "seq": 18,
+   "source_quality": 2.0
+  },
+  {
+   "fact": "The United States battleship Maine arrived in the harbor of Habana, Cuba, on the 25th day of January, 1898.",
+   "url": "https://www.history.navy.mil/content/history/nhhc/research/publications/documentary-histories/united-states-navy-s/destruction-of-the-m/report-of-the-naval-0.html",
+   "title": "Report of the Naval Court of Inquiry upon the Destruction of the United States Battleship Maine in Havana Harbor, February 15, 1898, 3/21/1898",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.92,
+   "seq": 19,
+   "source_quality": 2.0
+  },
+  {
+   "fact": "The Maine was moored to buoy No. 4 in Havana Harbor.",
+   "url": "https://www.history.navy.mil/content/history/nhhc/research/publications/documentary-histories/united-states-navy-s/destruction-of-the-m/report-of-the-naval-0.html",
+   "title": "Report of the Naval Court of Inquiry upon the Destruction of the United States Battleship Maine in Havana Harbor, February 15, 1898, 3/21/1898",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.92,
+   "seq": 20,
+   "source_quality": 2.0
+  },
+  {
+   "fact": "The report is about the destruction of the United States battleship Maine in Havana Harbor, February 15, 1898.",
+   "url": "https://www.history.navy.mil/content/history/nhhc/research/publications/documentary-histories/united-states-navy-s/destruction-of-the-m/report-of-the-naval-0.html",
+   "title": "Report of the Naval Court of Inquiry upon the Destruction of the United States Battleship Maine in Havana Harbor, February 15, 1898, 3/21/1898",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.92,
+   "seq": 21,
+   "source_quality": 2.0
+  },
+  {
+   "fact": "Four ships of the United States Navy have borne the name USS Maine, named for the 23rd state.",
+   "url": "https://en.wikipedia.org/wiki/USS_Maine",
+   "title": "USS Maine - Wikipedia",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.99,
+   "seq": 22,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "The ship, the first to be named after the State of Maine, was in Cuba to protect the interests of the United States.",
+   "url": "https://www.sunjournal.com/2010/02/16/remember-maine",
+   "title": "\u201cRemember the Maine\u201d",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.99,
+   "seq": 23,
+   "source_quality": 1.68
+  },
+  {
+   "fact": "The USS Maine, a second-class battleship, was blown up and sunk at 9:40 p.m. Feb. 15, 1898 in Havana Harbor in Cuba.",
+   "url": "https://www.sunjournal.com/2010/02/16/remember-maine",
+   "title": "\u201cRemember the Maine\u201d",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.99,
+   "seq": 24,
+   "source_quality": 1.68
+  },
+  {
+   "fact": "The ship, the first to be named after the State of Maine, was in Cuba to protect the interests of the United States, Palmer Hebert, District 9 commander of the Department of Maine VFW said during the program, Remember the Maine.",
+   "url": "https://www.sunjournal.com/2010/02/16/remember-maine",
+   "title": "\u201cRemember the Maine\u201d",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.99,
+   "seq": 25,
+   "source_quality": 1.68
+  },
+  {
+   "fact": "The ship weighed 6,682 tons.",
+   "url": "https://www.sunjournal.com/2010/02/16/remember-maine",
+   "title": "\u201cRemember the Maine\u201d",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.99,
+   "seq": 26,
+   "source_quality": 1.68
+  },
+  {
+   "fact": "The cause of the explosion that killed 266 crew members is believed to have been by a naval mine, he said.",
+   "url": "https://www.sunjournal.com/2010/02/16/remember-maine",
+   "title": "\u201cRemember the Maine\u201d",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.99,
+   "seq": 27,
+   "source_quality": 1.68
+  },
+  {
+   "fact": "USS Maine (ACR-1) was the first United States Navy ship to be named after the state of Maine.",
+   "url": "https://www.gracesguide.co.uk/USS_Maine_(ACR-1)",
+   "title": "USS Maine (ACR-1) - Graces Guide",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.98,
+   "seq": 28,
+   "source_quality": 1.27
+  },
+  {
+   "fact": "The USS MAINE is the third U.S. Navy ship named in honor of the state of Maine.",
+   "url": "https://www.navysite.de/ssbn/ssbn741.htm",
+   "title": "USS Maine (SSBN 741)",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.97,
+   "seq": 29,
+   "source_quality": 1.5
+  },
+  {
+   "fact": "USS Maine crew members visit the state their submarine was named after.",
+   "url": "https://www.newscentermaine.com/article/news/local/uss-maine-comes-to-maine-sub-sailors-connect-to-its-namesake-state-military-history/97-22f6161f-8e9e-44ad-a0cb-86076ce18f50",
+   "title": "USS Maine comes to Maine: Sub sailors connect to namesake state | newscentermaine.com",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.54,
+   "seq": 30,
+   "source_quality": 1.67
+  },
+  {
+   "fact": "The USS Maine submarine was named after the state of Maine.",
+   "url": "https://www.newscentermaine.com/article/news/local/uss-maine-comes-to-maine-sub-sailors-connect-to-its-namesake-state-military-history/97-22f6161f-8e9e-44ad-a0cb-86076ce18f50",
+   "title": "USS Maine comes to Maine: Sub sailors connect to namesake state | newscentermaine.com",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.54,
+   "seq": 31,
+   "source_quality": 1.67
+  },
+  {
+   "fact": "Maine was admitted to the Union as a separate state on March 15, 1820.",
+   "url": "https://www.census.gov/newsroom/stories/maine-admission-anniversary.html",
+   "title": "Maine 200th Anniversary (23rd state): March 15, 2020",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.99,
+   "seq": 32,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "Maine was admitted as the 23rd state.",
+   "url": "https://www.census.gov/newsroom/stories/maine-admission-anniversary.html",
+   "title": "Maine 200th Anniversary (23rd state): March 15, 2020",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.99,
+   "seq": 33,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "the state of Maine is hereby declared to be one of the United States of America, and admitted into the Union on an equal footing with the original states",
+   "url": "https://www.govinfo.gov/content/pkg/STATUTE-3/pdf/STATUTE-3-Pg544.pdf",
+   "title": "CONGRESS. 19, 20, 21 1820. - GovInfo",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.99,
+   "seq": 34,
+   "source_quality": 2.0
+  },
+  {
+   "fact": "admitted into the Union from and after the fifteenth day of March, in the year one thousand eight hundred and twenty",
+   "url": "https://www.govinfo.gov/content/pkg/STATUTE-3/pdf/STATUTE-3-Pg544.pdf",
+   "title": "CONGRESS. 19, 20, 21 1820. - GovInfo",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.99,
+   "seq": 35,
+   "source_quality": 2.0
+  },
+  {
+   "fact": "Maine admitted into the Union from 15th March, 1820.",
+   "url": "https://www.govinfo.gov/content/pkg/STATUTE-3/pdf/STATUTE-3-Pg544.pdf",
+   "title": "CONGRESS. 19, 20, 21 1820. - GovInfo",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.99,
+   "seq": 36,
+   "source_quality": 2.0
+  },
+  {
+   "fact": "Approved, March 3, 1820.",
+   "url": "https://www.govinfo.gov/content/pkg/STATUTE-3/pdf/STATUTE-3-Pg544.pdf",
+   "title": "CONGRESS. 19, 20, 21 1820. - GovInfo",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.99,
+   "seq": 37,
+   "source_quality": 2.0
+  },
+  {
+   "fact": "the State of Maine was by an Act of Congress of the United States of America admitted into the Union on the third day of March instant",
+   "url": "https://www.mainememory.net/media/pdf/34544.pdf",
+   "title": "State of Maine \u2013\u2013\u2013\u2013 By William King, President of the Convention, A Proclamation.",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.97,
+   "seq": 38,
+   "source_quality": 1.92
+  },
+  {
+   "fact": "the State of Maine was admitted into the Union on an equal footing with the original States from and after the fifteenth day of March instant",
+   "url": "https://www.mainememory.net/media/pdf/34544.pdf",
+   "title": "State of Maine \u2013\u2013\u2013\u2013 By William King, President of the Convention, A Proclamation.",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.97,
+   "seq": 39,
+   "source_quality": 1.92
+  },
+  {
+   "fact": "Maine became the 23rd State of the United States.",
+   "url": "http://www.maine.gov/governor/mills/official_documents/proclamations/2025-02-maine-statehood-day-march-15",
+   "title": "Maine Statehood Day - March 15 | Office of Governor Janet T. Mills",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.96,
+   "seq": 40,
+   "source_quality": 2.0
+  },
+  {
+   "fact": "Maine would formally and legally be an independent state beginning on March 15, 1820.",
+   "url": "http://www.maine.gov/governor/mills/official_documents/proclamations/2025-02-maine-statehood-day-march-15",
+   "title": "Maine Statehood Day - March 15 | Office of Governor Janet T. Mills",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.96,
+   "seq": 41,
+   "source_quality": 2.0
+  },
+  {
+   "fact": "March 15, 2025 marks the 205th anniversary of the achievement of Maine statehood.",
+   "url": "http://www.maine.gov/governor/mills/official_documents/proclamations/2025-02-maine-statehood-day-march-15",
+   "title": "Maine Statehood Day - March 15 | Office of Governor Janet T. Mills",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.96,
+   "seq": 42,
+   "source_quality": 2.0
+  },
+  {
+   "fact": "The Act of Admission of the State of Maine into the Union was passed by the U.S. Congress on March 3, 1820.",
+   "url": "https://digitalarchives.maine.gov/collection/13342/an-act-of-admission-of-the-state-of-maine-into-the-union-march-3-1820",
+   "title": "An Act of Admission of the State of Maine into the Union, March 3, 1820 | View | Openaccess",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.8,
+   "seq": 43,
+   "source_quality": 1.98
+  },
+  {
+   "fact": "Maine was officially established as the 23rd state on March 3, 1820.",
+   "url": "https://digitalarchives.maine.gov/collection/13342/an-act-of-admission-of-the-state-of-maine-into-the-union-march-3-1820",
+   "title": "An Act of Admission of the State of Maine into the Union, March 3, 1820 | View | Openaccess",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.8,
+   "seq": 44,
+   "source_quality": 1.98
+  },
+  {
+   "fact": "On March 15, 1820, the District of Maine officially became a state.",
+   "url": "https://digitalmaine.com/arc_200_exhibit_early",
+   "title": "Early Statehood | Maine: From District to ...",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.02,
+   "seq": 45,
+   "source_quality": 1.96
+  },
+  {
+   "fact": "The Act of Separation was signed by President James Monroe.",
+   "url": "https://digitalmaine.com/arc_200_exhibit_early",
+   "title": "Early Statehood | Maine: From District to ...",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.02,
+   "seq": 46,
+   "source_quality": 1.96
+  },
+  {
+   "fact": "Maine became a state on March 15, 1820 under the Missouri Compromise.",
+   "url": "https://guides.loc.gov/maine-state-guide/introduction",
+   "title": "Introduction - Maine: State Resource Guide - Research Guides at Library of Congress",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.01,
+   "seq": 47,
+   "source_quality": 1.95
+  },
+  {
+   "fact": "Maine became the 23rd state of the United States in March 1820.",
+   "url": "https://www.collins.senate.gov/newsroom/senators-collins-king-commemorate-maine%E2%80%99s-bicentennial-congressional-resolution",
+   "title": "Senators Collins, King Commemorate Maine... | U.S. Senator Susan Collins",
+   "subq_id": "sq4.r2",
+   "root": "sq4",
+   "relevance": 1.0,
+   "seq": 48,
+   "source_quality": 1.84
+  },
+  {
+   "fact": "President James Monroe approved the establishment of the State of Maine in March 1820.",
+   "url": "https://www.collins.senate.gov/newsroom/senators-collins-king-commemorate-maine%E2%80%99s-bicentennial-congressional-resolution",
+   "title": "Senators Collins, King Commemorate Maine... | U.S. Senator Susan Collins",
+   "subq_id": "sq4.r2",
+   "root": "sq4",
+   "relevance": 1.0,
+   "seq": 49,
+   "source_quality": 1.84
+  }
+ ],
+ "drafts": [
+  {
+   "round": 1,
+   "answer": "The US Naval ship that sunk in Havana Harbor on February 15, 1898, is named for the state of Maine, which was admitted to the Union while Grover Cleveland was serving as President, and his wife, Frances Folsom Cleveland, was serving as First Lady.",
+   "p_answered": 0.04,
+   "coverage": {
+    "sq1": 0.99,
+    "sq2": 0.97,
+    "sq3": 0.32,
+    "sq4": 0.02
+   },
+   "gaps": [
+    [
+     "sq3",
+     "When was that state admitted to the Union?  [only 0 supporting page(s), need 2; verifier coverage 0.32]"
+    ],
+    [
+     "sq4",
+     "Who was the First Lady of the United States when that state was admitted to the Union?  [only 0 supporting page(s), need 2; verifier coverage 0.02]"
+    ]
+   ],
+   "gate_failed": [
+    "sq3",
+    "sq4"
+   ],
+   "verdict": "not_achieved",
+   "notes": 32,
+   "fetches_used": 7,
+   "round_wall_s": 24.12
+  },
+  {
+   "round": 2,
+   "answer": "The US Naval ship that sunk in Havana Harbor on February 15, 1898, is named for the state of Maine, which was admitted to the Union while James Monroe was serving as President, not a First Lady.",
+   "p_answered": 0.04,
+   "coverage": {
+    "sq1": 0.99,
+    "sq2": 0.98,
+    "sq3": 0.98,
+    "sq4": 0.05
+   },
+   "gaps": [
+    [
+     "sq4",
+     "First Lady when Maine became a state  [verifier coverage 0.05]"
+    ]
+   ],
+   "gate_failed": [],
+   "verdict": "not_achieved",
+   "notes": 48,
+   "fetches_used": 12,
+   "round_wall_s": 21.1
+  },
+  {
+   "round": 3,
+   "answer": "The US Naval ship that sunk in Havana Harbor on February 15, 1898, is named for the state of Maine, which was admitted to the Union while James Monroe was serving as President, and therefore his wife, Elizabeth Monroe, was serving as First Lady.",
+   "p_answered": 0.46,
+   "coverage": {
+    "sq1": 0.99,
+    "sq2": 0.97,
+    "sq3": 0.98,
+    "sq4": 0.16
+   },
+   "gaps": [
+    [
+     "sq4",
+     "First Lady when Maine became a state  [verifier coverage 0.16]"
+    ]
+   ],
+   "gate_failed": [],
+   "verdict": "not_achieved",
+   "notes": 50,
+   "fetches_used": 14,
+   "round_wall_s": 10.89
+  }
+ ],
+ "goal": {
+  "objective": "The US Naval ship that sunk in Havana Harbor on February 15, 1898, is named for a state that was admitted to the Union while what woman was serving as First Lady?",
+  "status": "no_progress_paused",
+  "phase": "executing",
+  "rounds": 3,
+  "stall_count": 2,
+  "sub_questions": [
+   {
+    "id": "sq1",
+    "root": "sq1",
+    "text": "What US Naval ship sank in Havana Harbor on February 15, 1898?",
+    "round": 0
+   },
+   {
+    "id": "sq2",
+    "root": "sq2",
+    "text": "Which US state is the USS Maine named after?",
+    "round": 0
+   },
+   {
+    "id": "sq3",
+    "root": "sq3",
+    "text": "When was that state admitted to the Union?",
+    "round": 0
+   },
+   {
+    "id": "sq4",
+    "root": "sq4",
+    "text": "Who was the First Lady of the United States when that state was admitted to the Union?",
+    "round": 0
+   },
+   {
+    "id": "sq3.r1",
+    "root": "sq3",
+    "text": "Maine statehood date admitted to the Union",
+    "round": 1
+   },
+   {
+    "id": "sq4.r1",
+    "root": "sq4",
+    "text": "First Lady when Maine became a state",
+    "round": 1
+   },
+   {
+    "id": "sq4.r2",
+    "root": "sq4",
+    "text": "First Lady when Maine became a state",
+    "round": 2
+   }
+  ],
+  "history": [
+   {
+    "event": "goal_created",
+    "round": 0,
+    "objective": "The US Naval ship that sunk in Havana Harbor on February 15, 1898, is named for a state that was admitted to the Union while what woman was serving as First Lady?"
+   },
+   {
+    "event": "planned",
+    "round": 0,
+    "sub_questions": [
+     "What US Naval ship sank in Havana Harbor on February 15, 1898?",
+     "Which US state is the USS Maine named after?",
+     "When was that state admitted to the Union?",
+     "Who was the First Lady of the United States when that state was admitted to the Union?"
+    ]
+   },
+   {
+    "event": "round_started",
+    "round": 1,
+    "open": [
+     "sq1",
+     "sq2",
+     "sq3",
+     "sq4"
+    ]
+   },
+   {
+    "event": "verdict",
+    "round": 1,
+    "verdict": "not_achieved",
+    "p_answered": 0.04,
+    "gaps": [
+     "sq3",
+     "sq4"
+    ]
+   },
+   {
+    "event": "rewritten",
+    "round": 1,
+    "sub_questions": [
+     "Maine statehood date admitted to the Union",
+     "First Lady when Maine became a state"
+    ]
+   },
+   {
+    "event": "round_started",
+    "round": 2,
+    "open": [
+     "sq3.r1",
+     "sq4.r1"
+    ]
+   },
+   {
+    "event": "verdict",
+    "round": 2,
+    "verdict": "not_achieved",
+    "p_answered": 0.04,
+    "gaps": [
+     "sq4"
+    ]
+   },
+   {
+    "event": "rewritten",
+    "round": 2,
+    "sub_questions": [
+     "First Lady when Maine became a state"
+    ]
+   },
+   {
+    "event": "round_started",
+    "round": 3,
+    "open": [
+     "sq4.r2"
+    ]
+   },
+   {
+    "event": "verdict",
+    "round": 3,
+    "verdict": "not_achieved",
+    "p_answered": 0.46,
+    "gaps": [
+     "sq4"
+    ]
+   }
+  ]
+ },
+ "metrics": {
+  "total_wall_s": 62.1,
+  "stage_busy_s": {
+   "plan": 1.83,
+   "search": 9.41,
+   "embed_snippets": 8.9,
+   "embed_chunks": 59.13,
+   "fetch": 68.08,
+   "judge_relevance": 1.38,
+   "extract": 21.76,
+   "synthesize": 12.72,
+   "verify": 0.3,
+   "rewrite": 4.16
+  },
+  "stage_calls": {
+   "plan": 1,
+   "search": 7,
+   "embed_snippets": 7,
+   "embed_chunks": 45,
+   "fetch": 7,
+   "judge_relevance": 7,
+   "extract": 6,
+   "synthesize": 3,
+   "verify": 3,
+   "rewrite": 2
+  },
+  "models": {
+   "deepseek/deepseek-v3.2": {
+    "calls": 29,
+    "prompt_tokens": 23215,
+    "completion_tokens": 2365,
+    "cost_usd": 0.007857537,
+    "latency_s": 71.45497131347656
+   },
+   "jev:typesafe/jev-1.14-20261014": {
+    "calls": 19,
+    "prompt_tokens": 79173,
+    "completion_tokens": 3996,
+    "cost_usd": 0.0033252659999999995,
+    "latency_s": 2.60282039642334
+   },
+   "google/gemini-2.5-flash-lite": {
+    "calls": 3,
+    "prompt_tokens": 4196,
+    "completion_tokens": 1506,
+    "cost_usd": 0.001022,
+    "latency_s": 12.72164797782898
+   }
+  },
+  "tokens_total": 114451,
+  "cost_usd": 0.012205,
+  "counters": {
+   "searches": 7,
+   "duplicate_urls_skipped": 9,
+   "snippets_embedded": 131,
+   "fetch_method:parallel_extract": 32,
+   "disk_cache_hits": 24,
+   "fetch_method:direct_html:trafilatura": 1,
+   "fetch_method:tavily_extract": 4,
+   "chunks_embedded": 362,
+   "page_cache_hits": 4,
+   "judge_calls": 16,
+   "passages_judged": 121,
+   "pages_fetch_attempted": 14,
+   "pages_fetched_ok": 13,
+   "fetch_method:excerpt": 1,
+   "pages_snippet_fallback": 1,
+   "fetch_fail_reason:parallel_extract_empty": 1,
+   "fetch_fail_reason:http_403": 1,
+   "fetch_fail_reason:jina_too_short": 1,
+   "pages_dropped_low_quality": 5,
+   "embedding_cache_hits": 4,
+   "pages_kept": 19,
+   "illegal_citations_removed": 0,
+   "illegal_urls_removed": 0,
+   "rewrites": 2
+  }
+ },
+ "page_text": {
+  "https://www.britannica.com/today-in-history/February-15-The-Headline-That-Led-America-to-War": "[Today in History\u2014February 15: The Headline That Led America to War](https://www.britannica.com/today-in-history/February-15-The-Headline-That-Led-America-to-War)\n\n[Introduction](https://www.britannica.com/today-in-history/February-15-The-Headline-That-Led-America-to-War) [References & Edit History](https://www.britannica.com/today-in-history/February-15-The-Headline-That-Led-America-to-War/additional-info) [Related Topics](https://www.britannica.com/facts/February-15-The-Headline-That-Led-America-to-War)\n\n[Images](https://www.britannica.com/today-in-history/February-15-The-Headline-That-Led-America-to-War/images-videos)\n\n[February 15, 1898: How an uncertain explosion launched a war](https://cdn.britannica.com/34/284634-050-CA87B1AE/today-in-history-uss-maine.jpg)\n\nContents\n\n[Literature](https://www.britannica.com/browse/Literature) [Journalism](https://www.britannica.com/browse/Journalism)\n\nAdd us on Google Adding us as a **Preferred Source** tells Google you trust our content, so our articles show up more often in your Google Search, Discover feed, and AI Overviews.\n\nCite\n\n_verified_ Cite\n\nWhile every effort has been made to follow citation style rules, there may be some discrepancies.\nPlease refer to the appropriate style manual or other sources if you have any questions.\n\nSelect Citation Style\n\nMLA APA Chicago Manual of Style Copy Citation\n\n[Print](https://www.britannica.com/print/article/2288030)\n\nShare\n\nShare\n\nShare to social media\n\n[Facebook](https://www.facebook.com/BRITANNICA/) [X](https://x.com/britannica)\n\nURL\n\n<https://www.britannica.com/today-in-history/February-15-The-Headline-That-Led-America-to-War>\n\nFeedback\n\nFeedback\n\nCorrections? Updates? Omissions? Let us know if you have suggestions to improve this article (requires login).\n\nFeedback Type Select a type (Required) Factual Correction Spelling/Grammar Correction Link Correction Additional Information Other\n\nYour Feedback Submit Feedback\n\nThank you for your feedback\n\nOur editors will review what you\u2019ve submitted and determine whether to revise the article.\n\nExternal Websites\n\n[Today In History](https://www.britannica.com/on-this-day/February-15) [February 15](https://www.britannica.com/on-this-day/February-15)\n\n# Today in History\u2014February 15: The Headline That Led America to War\n\nAsk Anything Homework Help\n\nWritten by\n\n[Michele Metych Michele Metych is the lead editor for _Today in History_ at _Encyclop\u00e6dia Britannica_ .](https://www.britannica.com/editor/Michele-Metych/9760897)\n\nMichele Metych\n\nFact-checked by\n\n[Britannica Editors Encyclopaedia Britannica's editors oversee subject areas in which they have extensive knowledge, whether from years of experience gained by working on that content or via study for an advanced degree....](https://www.britannica.com/editor/The-Editors-of-Encyclopaedia-Britannica/4419)\n\nBritannica Editors\n\n[History](https://www.britannica.com/today-in-history/February-15-The-Headline-That-Led-America-to-War/additional-info)\n\nTable of Contents\n\nTable of Contents Ask Anything\n\n[February 15, 1898: How an uncertain explosion launched a war](https://cdn.britannica.com/34/284634-050-CA87B1AE/today-in-history-uss-maine.jpg)\n\n[February 15, 1898: How an uncertain explosion launched a war](https://cdn.britannica.com/34/284634-050-CA87B1AE/today-in-history-uss-maine.jpg) (more)\n\nOn a pitch-black night in 1898, as the 324-foot American battleship [USS _Maine_](https://www.britannica.com/event/destruction-of-the-Maine) lay at anchor in Havana Harbor, Cuba, an explosion burst beneath the enlisted men\u2019s quarters. Most sailors were in their bunks. Casualties were enormous.\n\nThe blast shook buildings and knocked out power and telephone lines onshore. Ships rushed to help in the darkness, eerily lit by the flames of the _Maine_ \u2019s burning hull. Onshore, Spanish officers joined efforts to aid the stricken crew. Of the 354 men on board, fewer than 50 escaped injury. (The officers\u2019 quarters, aft of the ship, went largely unscathed.)\n\nNews of the disaster reached the U.S., and outrage quickly outpaced evidence.\n\nToday in History\n\nDiscover the fascinating events that shaped the world, straight from our editors.\n\nBy clicking \u201cSign Up\u201d, you consent to the Britannica [Privacy Policy](https://corporate.britannica.com/privacy-policy?abExternalOpen=true&abExternalOpen=true) and [Terms of Use](https://corporate.britannica.com/termsofuse.html?abExternalOpen=true&abExternalOpen=true) .\n\nThe _Maine_ had been sent to [Cuba](https://www.britannica.com/place/Cuba) in January, a show of American resolve in the face of growing tensions between Spain and [Cuban independence](https://www.britannica.com/event/Cuban-Independence-Movement) fighters. Cuba\u2019s rebellion against Spanish rule had begun in 1895, and the U.S. felt compelled to defend its interests on the island. The _Maine_ was meant to project stability. Instead, it became a [geopolitical](https://www.britannica.com/topic/geopolitics) crisis.\n\nImmediately after the explosion, questions\u2014and accusations\u2014flew. Because distrust was running so high, only divers of American origin examined the wreckage. A hole near the forward gunpowder magazines was consistent with a [mine](https://www.britannica.com/technology/mine-weapon) or [torpedo](https://www.britannica.com/technology/torpedo) . But investigators could not rule out an internal blast, which would make the tragedy a grave accident but not an act of war.\n\nA Spanish court quickly determined the explosion had been internal; a month later a U.S. court reached the opposite finding. No formal responsibility was assigned. But in the American press and public imagination, the verdict was in: \u201cRemember the _Maine_ , to hell with Spain!\u201d The tragedy happened at the height of the sensationalist [yellow journalism](https://www.britannica.com/topic/yellow-journalism) era, and daily newspapers\u2014eager to outsell one another\u2014misreported or outright made up evidence for splashy headlines that blamed Spain and inflamed the public.\n\nIndeed, two months later, the U.S. declared war, the country\u2019s first major military engagement since the [Civil War](https://www.britannica.com/event/American-Civil-War) . The [Spanish-American War](https://www.britannica.com/event/Spanish-American-War) lasted just four months\u2014but it reshaped the world map. Spain ceded [Guam](https://www.britannica.com/place/Guam) , [Puerto Rico](https://www.britannica.com/place/Puerto-Rico) , and the [Philippines](https://www.britannica.com/place/Philippines) ; Cuba gained independence (under strong U.S. influence).\n\nFun Fact\n\nSailors sometimes call the _Maine_ the \u201clongest ship in the U.S. Navy\u201d: one mast rests at [Arlington National Cemetery](https://www.britannica.com/place/Arlington-National-Cemetery) , the other at the [Naval Academy](https://www.britannica.com/topic/United-States-Naval-Academy) in Annapolis\u2014about 40 miles apart.\n\nIn 1912 the _Maine_ \u2014still resting in Havana Harbor in about 35 feet of water\u2014was raised. Officials again concluded that the blast had been external. A recovery operation was completed, and the _Maine_ was towed into deeper water and re-sunk with full military honors.\n\nIn 1976 a new analysis suggested a less dramatic possibility: Spontaneous combustion in the coal bunkers could have ignited the magazines.\n\nIt may have been [spontaneous combustion](https://www.britannica.com/science/spontaneous-combustion) . It certainly sparked something.\n\nRelated Links\n\n* [How Did the Cuban Independence Movement Start?](https://www.britannica.com/event/Cuban-Independence-Movement)\n* [More About the Spanish-American War](https://www.britannica.com/event/Spanish-American-War)\n* [What Is Geopolitics?](https://www.britannica.com/topic/geopolitics)\n* [Take a Look at the Wreck of the Battleship Here](https://www.britannica.com/video/Wreck-battleship-USS-Maine-Havana-Cuba-harbour/-100041)\n\nBy the Numbers\n\n* **620 fathoms:** Depth of the _Maine_ \u2019s final resting place\n* **29 tons:** Weight of each of the four guns on the _Maine_\n* **24,000 cubic yards:** Clay added to construct a dam around the _Maine_ to raise it\n\nAlso On This Day\n\n* **1879:** Law passes admitting women lawyers as members of the [Supreme Court](https://www.britannica.com/procon/US-Supreme-Court-debate) bar\n* **1953:** Figure skater [Tenley Albright](https://www.britannica.com/biography/Tenley-Albright) becomes first U.S. woman to win world title\n* **1965:** Canada officially adopts the [Maple Leaf Flag](https://www.britannica.com/topic/flag-of-Canada)\n\nFamous Birthdays\n\n[Sigismund](https://www.britannica.com/biography/Sigismund-Holy-Roman-emperor)\n\n[1368: Sigismund\u2014Holy Roman emperor](https://www.britannica.com/biography/Sigismund-Holy-Roman-emperor)\n\n[Galileo](https://www.britannica.com/biography/Galileo-Galilei)\n\n[1564: Galileo\u2014Italian astronomer](https://www.britannica.com/biography/Galileo-Galilei)\n\n[Susan B. Anthony](https://www.britannica.com/biography/Susan-B-Anthony)\n\n[1820: Susan B. Anthony\u2014American suffragist](https://www.britannica.com/biography/Susan-B-Anthony)\n\n[The Simpsons Movie](https://www.britannica.com/biography/Matt-Groening)\n\n[1954: Matt Groening\u2014American cartoonist, created _The Simpsons_](https://www.britannica.com/biography/Matt-Groening)\n\n[Michele Metych](https://www.britannica.com/editor/Michele-Metych/9760897)",
+  "https://www.history.navy.mil/content/history/nhhc/research/publications/documentary-histories/united-states-navy-s/destruction-of-the-m/report-of-the-naval-0.html": "[The Navy Department Library and the Photo Archive Section will be closed on Friday, 27 November 2026. Normal operations will resume on Monday, 30 November.](https://www.history.navy.mil/research/library.html)\n\n[X]\n\n[# Naval History and Heritage Command](https://www.history.navy.mil/)\n\nSocial Media\n\nSearch\n\nShare\n\nConnect\n\n* [](https://www.facebook.com/USNHistory/ \"NHHC's Facebook\")\n* [](http://www.youtube.com/usnavyhistory \"NHHC's Youtube\")\n* [](https://www.instagram.com/usnhistory/ \"NHHC's Instagram\")\n\nClose\n\n[Spanish-American War](https://www.history.navy.mil/research/publications/documentary-histories/united-states-navy-s.html)\n\n\u00bb\n\n[Destruction of the Maine](https://www.history.navy.mil/research/publications/documentary-histories/united-states-navy-s/destruction-of-the-m.html)\n\n\u00bb\n\n[Report of the Naval Court of Inquiry upon the Destruction of the United States Battleship Maine in Havana Harbor, February 15, 1898, 3/21/1898](https://www.history.navy.mil/research/publications/documentary-histories/united-states-navy-s/destruction-of-the-m/report-of-the-naval-0.html)\n\nDocumentary Histories\n\nSpanish-American War\n\n[Advanced Search \u00bb](https://www.history.navy.mil/research/publications/documentary-histories/advanced-search.html)\n\nReport of the Naval Court of Inquiry upon the Destruction of the United States Battleship [Maine](https://www.history.navy.mil/research/publications/documentary-histories/united-states-navy-s/list-ships-commanders/american-ships-and-commanders.html) in Havana Harbor, February 15, 1898\n\n**TWENTY-THIRD DAY** .\n\nU.S.S. [Iowa](https://www.history.navy.mil/research/publications/documentary-histories/united-states-navy-s/list-ships-commanders/american-ships-and-commanders.html) (1st rate),\n\nKey West _, Fla., Monday, March 21, 1898\u201410 a.m._ 1\n\nThe court met pursuant to the adjournment of yesterday.\n\nPresent: All the members and the judge-advocate. 2\n\nThe record of last day\u2019s proceedings was read over and approved.\n\nThe court was then cleared for deliberation.\n\nAfter full and mature consideration of all the testimony before it, the court finds as follows:\n\n1\\. That the United States battle ship [Maine](https://www.history.navy.mil/research/publications/documentary-histories/united-states-navy-s/list-ships-commanders/american-ships-and-commanders.html) arrived in the harbor of Habana, Cuba, on the 25th day of January, 1898, and was taken to buoy No. 4, in from 5\u00bd to 6 fathoms of water by the regular Government pilot.\n\nThe United States consul-general at Havana 3 had notified the authorities at that place, the previous evening, of the intended arrival of the _[Maine](https://www.history.navy.mil/research/publications/documentary-histories/united-states-navy-s/list-ships-commanders/american-ships-and-commanders.html)_ .\n\n2\\. The state of discipline on board the _[Maine](https://www.history.navy.mil/research/publications/documentary-histories/united-states-navy-s/list-ships-commanders/american-ships-and-commanders.html)_ was excellent,\n\nand all orders and regulations in regard to the care and safety of the ship were strictly carried out.\n\nAll ammunition was stowed in accordance with prescribed\n\ninstructions , and proper care was taken whenever ammunition was handled.\n\nNothing was stowed in any one of the magazines or shell rooms which was not permitted to be stowed there.\n\nThe magazines and shell rooms were always locked after having been opened, and after the destruction of the _[Maine](https://www.history.navy.mil/research/publications/documentary-histories/united-states-navy-s/list-ships-commanders/american-ships-and-commanders.html)_ the keys were found in their proper place in the captain\u2019s cabin, everything having been reported secure that evening at 8 p.m.\n\nThe temperatures of the magazines and shell rooms were taken daily and reported. The only magazine which had an undue amount of heat was the after 10-inch magazine, and that did not explode at the time the _[Maine](https://www.history.navy.mil/research/publications/documentary-histories/united-states-navy-s/list-ships-commanders/american-ships-and-commanders.html)_ was destroyed.\n\nThe torpedo war heads were all stowed in the after part of the ship, under the ward room, and neither caused nor participated in the destruction of the _[Maine](https://www.history.navy.mil/research/publications/documentary-histories/united-states-navy-s/list-ships-commanders/american-ships-and-commanders.html)_ .\n\nThe dry gun-cotton primers and detonators were stowed in the cabin aft, and remote from the scene of the explosion.\n\nWaste was carefully looked after on board the _[Maine](https://www.history.navy.mil/research/publications/documentary-histories/united-states-navy-s/list-ships-commanders/american-ships-and-commanders.html)_ to obviate danger. Special orders in regard to this had been given by the commanding officer.\n\nVarnishes, driers, alcohol, and other combustibles of this nature were stowed on or above the main deck and could not have had anything to do with the destruction of the _[Maine](https://www.history.navy.mil/research/publications/documentary-histories/united-states-navy-s/list-ships-commanders/american-ships-and-commanders.html)_ .\n\nThe medical stores were stowed aft, under the ward room, and remote from the scene of the explosion.\n\nNo dangerous stores of any kind were stowed below in any of the other storerooms.\n\nThe coal bunkers were inspected daily. Of those bunkers adjacent to the forward magazines and shell rooms four were empty, namely: B3, B4, B5, B6 . A15 had been in use that day, and A16 was full of [New](https://www.history.navy.mil/research/publications/documentary-histories/united-states-navy-s/list-ships-commanders/american-ships-and-commanders.html) River coal. 4 This coal had been carefully inspected before receiving it on board. The bunker in which it was stowed was accessible on three sides at all times, and the fourth side at this time on account of bunkers B4 and B6 being empty. This bunker, A16, had been inspected that day by the engineer officer on duty.\n\nThe fire alarms in the bunkers were in working order, and there had never been a case of spontaneous combustion of coal on board the _[Maine](https://www.history.navy.mil/research/publications/documentary-histories/united-states-navy-s/list-ships-commanders/american-ships-and-commanders.html)_ .\n\nThe two after boilers of the ship were in use at the time of the disaster, but for auxiliary purposes only, with a comparatively low pressure of steam, and being tended by a reliable watch.\n\nThese boilers could not have caused the explosion of the ship. The four forward boilers have since been found by the divers, and are in a fair condition.\n\nOn the night of the destruction of the _[Maine](https://www.history.navy.mil/research/publications/documentary-histories/united-states-navy-s/list-ships-commanders/american-ships-and-commanders.html)_ everything had been reported secure for the night at 8 p.m. by reliable persons, through the proper authorities, to the commanding officer. At the time the _[Maine](https://www.history.navy.mil/research/publications/documentary-histories/united-states-navy-s/list-ships-commanders/american-ships-and-commanders.html)_ was destroyed the ship was quiet, and, therefore, least liable to accident caused by movements from those on board.\n\nEXPLOSIONS.\n\n3\\. The destruction of the _[Maine](https://www.history.navy.mil/research/publications/documentary-histories/united-states-navy-s/list-ships-commanders/american-ships-and-commanders.html)_ occurred at 9.40 p.m. on the 15th day of February, 1898, in the harbor of Havana , Cuba , she being at the time moored to the same buoy to which she had been taken upon her arrival. There were two explosions of a distinctly different character, with a very short but distinct interval between them, and the forward part of the ship was lifted to a marked degree at the time of the first explosion. The first explosion was more in the nature of a report like that of a gun, while the second explosion was more open, prolonged, and of greater volume. This second explosion was, in the opinion of the court, caused by the partial explosion of two or more of the forward magazines of the _[Maine](https://www.history.navy.mil/research/publications/documentary-histories/united-states-navy-s/list-ships-commanders/american-ships-and-commanders.html)_ .\n\nCONDITION OF THE WRECK.\n\n4\\. The evidence bearing upon this, being principally obtained from divers, did not enable the court to form a definite conclusion as to the condition of the wreck, although it was established that the after part of the ship was practically intact, and sank in that condition a very few minutes after the destruction of the forward part.\n\nThe following facts in regard to the forward part of the ship are, however, established by the testimony:\n\nA portion of the port side of the protective deck, which extends from about frame 30 to about frame 41, was blown up, aft, and over to port. The main deck, from about frame 30 to about frame 41, was blown up, aft, and slightly over to starboard, folding the forward part of the middle superstructure over and on top of the after part.\n\nThis was, in the opinion of the court, caused by a partial explosion of two or more of the forward magazines of the _[Maine](https://www.history.navy.mil/research/publications/documentary-histories/united-states-navy-s/list-ships-commanders/american-ships-and-commanders.html)_ .\n\n5\\. At frame 17 the outer shell of the ship, from a point 11\u00bd feet from the middle line of the ship, and 6 feet above the keel when in its normal position, has been forced up so as to be now about 4 feet above the surface of the water, therefore about 34 feet above where it would be had the ship sunk uninjured.\n\nThe outside bottom plating is bent into a reversed V shape (\u0245), the after wing of which, about 15 feet broad and 32 feet in length (from frame 17 to frame 25), is doubled back upon itself against the continuation of the same plating, extending forward.\n\nAt frame 18 the vertical keel is broken in two, and the flat keel bent into an angle similar to the angle formed by the outside bottom plating. This break is now about 6 feet below the surface of the water, and about 30 feet above its normal position.\n\nIn the opinion of the court this effect could have been produced only by the explosion of a mine situated under the bottom of the ship at about frame 18 and somewhat on the port side of the ship.\n\n6\\. The court finds that the loss of the _[Maine](https://www.history.navy.mil/research/publications/documentary-histories/united-states-navy-s/list-ships-commanders/american-ships-and-commanders.html)_ on the occasion named was not in any respect due to fault of negligence on the part of any of the officers or members of the crew of said vessel.\n\n7\\. In the opinion of the court the _[Maine](https://www.history.navy.mil/research/publications/documentary-histories/united-states-navy-s/list-ships-commanders/american-ships-and-commanders.html)_ was destroyed by the explosion of a submarine mine, which caused the partial explosion of two or more of the forward magazines. 5\n\n8\\. The court has been unable to obtain evidence fixing the responsibility for the destruction of the _[Maine](https://www.history.navy.mil/research/publications/documentary-histories/united-states-navy-s/list-ships-commanders/american-ships-and-commanders.html)_ upon any person or persons.\n\nW.T. Sampson ,\n\n_Captain, U.S.N., President_ .\n\na. Marix ,\n\n_Lieut.Com.,_ _U.S.N., Judge-Advocate_ .\n\nThe court having finished the inquiry it was ordered to make, adjourned at 11 a.m., to await the action of the convening authority.\n\nU.S. Flagship, [New](https://www.history.navy.mil/research/publications/documentary-histories/united-states-navy-s/list-ships-commanders/american-ships-and-commanders.html) [York](https://www.history.navy.mil/research/publications/documentary-histories/united-states-navy-s/list-ships-commanders/a",
+  "https://www.cfr.org/articles/twe-remembers-sinking-uss-maine": "---\ndescription: \"The fate of the USS Maine galvanized the United States toward war with Spain. \"\ntitle: \"TWE Remembers: The Sinking of the USS Maine | Council on Foreign Relations\"\nimage: https://assets.cfr.org/images/t_og_image_landscape/v1758977862/lindsay_ussmaine_02142012/lindsay_ussmaine_02142012.jpg\n---\n\n[Skip to content](#content)\n\nCouncil on Foreign Relations\n\nShare\n\n## By experts and staff\n\n<dl>\n\n<dt>Published</dt>\n<dd>February 15, 2012 6:00 a.m.</dd>\n\n</dl>\n\n- ![](https://assets.cfr.org/images/t_cfr_1_1/f_auto/w_1024/v1772032587/0014_James-Lindsay-DSC01669-copy_38612142e72/0014_James-Lindsay-DSC01669-copy_38612142e72.png) [James M. Lindsay](https://www.cfr.org/experts/james-m-lindsay)CFR Expert Mary and David Boies Distinguished Senior Fellow in U.S. Foreign Policy\n\n[Home](https://www.cfr.org/)\n\nShare\n\n\u201c [Don\u2019t Tread on Me](http://www.gadsden.info/history.html).\u201d \u201c [Remember the Alamo!](http://www.texasmilitaryforcesmuseum.org/tnghist3.htm)\u201d \u201c [Fifty-four Forty or Fight!](http://geography.about.com/od/politicalgeography/a/5440orfight.htm)\u201d \u201c [Damn the torpedoes! Full speed ahead!](http://encyclopediaofalabama.org/face/Article.jsp?id=h-1257)\u201d \u201c [Nuts!](http://www.military.com/Content/MoreContent?file=ML_mcauliffe_bkp)\u201d The history of American foreign policy is full of pithy declarations that capture the country\u2019s determination at pivotal moments in its history. Today marks the anniversary of one such declaration: \u201cRemember the *Maine*!\u201d\n\nThe 354 men aboard the battleship [*USS Maine*](http://www.history.navy.mil/photos/sh-usn/usnsh-m/maine.htm \"USS Maine\") were enjoying a quiet evening on February 15, 1898, as the ship lay at anchor in Havana harbor. They had been dispatched to Cuba less than a month earlier to project American influence as the Cuban revolution against Spanish rule gained strength. But at 9:40 p.m. everything changed. An explosion rocked the ship\u2019s magazines, tore apart its forward sections, and sent the *Maine* to the bottom of the harbor. Two hundred and fifty-two U.S. sailors died immediately; another fourteen would subsequently die of their wounds.\n\nWhat had happened? The U.S. Navy\u2019s initial investigation concluded that the explosion was caused by a naval mine. Who had laid it? The sensationalist American \u201c [yellow press](http://www.pbs.org/crucible/frames/_journalism.html)\u201d had no doubt about the answer to that question: the dastardly Spanish. William Randolph Hearst\u2019s *New York Journal* roared that \u201c [The Warship *Maine* Was Split In Two By An Enemy\u2019s Infernal Machine](http://books.google.com/books?id=TFyLOUrdGFwC&lpg=PA250&dq=%22enemy%27s%20infernal%20machine%22&pg=PA250#v=onepage&q=%22enemy%27s%20infernal%20machine%22&f=false \"The Warship Maine Was Split In Two By An Enemy\u2019s Infernal Machine\").\u201d\n\nThe sinking of the *Maine* came at a time of heightened tensions between Washington and Madrid. So-called imperialists had for years been calling for the United States to assert itself more aggressively in the Western Hemisphere. ([Theodore Roosevelt](http://millercenter.org/president/roosevelt), one of the most prominent imperialist voices, said in 1896: \u201c [I should welcome almost any war, for I think this country needs one.](http://www.pbs.org/crucible/frames/_film.html)\u201d) The yellow press had been regaling their readers for months with stories of how the Spanish had savagely suppressed Cubans yearning for independence. And just days before the explosion aboard the *Maine*, Hearst\u2019s *Journal* had published a confidential letter that Spain\u2019s ambassador to the United States had written to the Spanish foreign minister. It belittled the American president, [William McKinley](http://www.whitehouse.gov/about/presidents/williammckinley), as \u201c [weak and a bidder for the admiration of the crowd](https://www.cfr.org/articles/twe-remembers-enrique-dupuy-de-lome).\u201d Americans were furious at the disrespect shown the president.\n\nThe fate of the *Maine* galvanized the American public. As a *Journal* headline put it, \u201c [The Whole Country Thrills With War Fever](http://books.google.com/books?id=TFyLOUrdGFwC&lpg=PA250&dq=%22enemy%27s%20infernal%20machine%22&pg=PA250#v=onepage&q=%22enemy%27s%20infernal%20machine%22&f=false).\u201d And the fever did not break. In late April, McKinley reluctantly asked Congress to declare war on Spain. Congress did. Fighting in the [Spanish-American War](http://www.britannica.com/EBchecked/topic/558008/Spanish-American-War) began in May. By August what future secretary of state [John Hay](http://www.loc.gov/rr/hispanic/1898/hay.html) famously dubbed a \u201c [splendid little war](http://harvardmagazine.com/1998/11/war.html)\u201d was over. The United States emerged with a U.S.-backed government in Cuba, colonial possessions in Puerto Rico and the Philippines, and overwhelming influence throughout Latin America. The \u201c [American Century](http://books.google.com/books?id=I0kEAAAAMBAJ&lpg=PP1&pg=PA61#v=onepage&q=century&f=false)\u201d had begun.\n\nAlthough the sinking of the *Maine* stands as an epic event in the history of American foreign policy,\u00a0 [it also remains unsolved](http://loc.gov/law/help/usconlaw/pdf/Maine.1898.pdf). The Army Corps of Engineers examined the wreckage in 1911, and reaffirmed the Navy\u2019s original conclusion that a mine had destroyed the *Maine*. However, in 1974 [a review](http://books.google.com/books?id=e0F3AAAAMAAJ&q=%22how+the+battleship+maine+was+destroyed%22&dq=%22how+the+battleship+maine+was+destroyed%22&hl=en&sa=X&ei=7n46T_H8Oord0QHX__ihCw&ved=0CDUQ6AEwAA) led by the [Admiral Hyman G. Rickover](http://www.history.navy.mil/bios/rickover.htm), the legendary father of the U.S. nuclear navy, concluded that the explosion was most likely accidental, caused by a fire in an adjacent coal bunker. A [1998 computer analysis commissioned by the National Geographic Society](http://search.proquest.com/docview/203500642) concluded that, although there were signs of an external mine, the evidence was inconclusive.\n\nThe cause of the sinking of the *Maine* may still be a subject of historical debate. But its consequences are not. It helped lead, as [Henry Cabot Lodge](http://www.senate.gov/artandhistory/history/common/generic/Featured_Bio_Lodge.htm) later wrote, to a war with results that \u201c [were many, startling, and of world-wide meaning.](http://www.loc.gov/rr/hispanic/1898/)\u201d\n\nRemember the *Maine*.\n\n## Information\n\nFrom [The Water's Edge](https://www.cfr.org/series/waters-edge)\n\n### Creative Commons: Some rights reserved.\n\nThis work is licensed under Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0) License.\n\n- [Defense and Security](https://www.cfr.org/topics/defense-and-security)\n- [Politics and Government](https://www.cfr.org/topics/politics-and-government)\n- [Diplomacy and International Institutions](https://www.cfr.org/topics/diplomacy-and-international-institutions)\n- [Congresses and Parliaments](https://www.cfr.org/topics/congresses-and-parliaments)\n- [Polls and Public Opinion](https://www.cfr.org/topics/polls-and-public-opinion)\n\nTags\n\nDefense and Security \u00b7 Politics and Government \u00b7 Diplomacy and International Institutions \u00b7 Congresses and Parliaments \u00b7 Polls and Public Opinion\n\n- ![Ulrich Siegmund, in a dark suit, smiles and adjusts his tie at a desk in the Saxony-Anhalt state parliament.](https://assets.cfr.org/images/t_cfr_3_2/f_auto/w_1920/v1796836604/2026-12-08T170520Z_565802154_RC2R3PAEP3AX_RTRMADP_3_GERMANY-POLITICS-SAXONY-ANHALT/2026-12-08T170520Z_565802154_RC2R3PAEP3AX_RTRMADP_3_GERMANY-POLITICS-SAXONY-ANHALT.jpg)\n\n  ### [The AfD Now Leads a German State. What Comes Next?](https://www.cfr.org/articles/the-afd-now-leads-a-german-state-what-comes-next)\n\n  By Liana FixDecember 9, 2026\n- ![Saudi Defense Minister Prince Khalid bin Salman bin Abdulaziz Al Saud attends the 23rd meeting of the GCC's Joint Defence Council in Manama, Bahrain, November 10, 2026.](https://assets.cfr.org/images/t_cfr_3_2/f_auto/w_1920/v1796413631/2026-11-10T124915Z_308045961_RC20LOA74SJ6_RTRMADP_5_IRAN-CRISIS-GULF-COMMAND/2026-11-10T124915Z_308045961_RC20LOA74SJ6_RTRMADP_5_IRAN-CRISIS-GULF-COMMAND.jpg)\n\n  ### [The Gulf\u2019s Guns-and-Butter Problem Could Ripple Across the Globe](https://www.cfr.org/articles/the-gulfs-guns-and-butter-problem-could-ripple-across-the-globe)\n\n  By Rebecca Patterson and Ishaan ThakkerDecember 8, 2026\n- ![\\<p>The White House in Washington, DC, October 31, 2004.\\</p>\n](https://assets.cfr.org/images/t_cfr_3_2/f_auto/w_1920/v1796673135/2004-10-31T120000Z_838194369_PBEAHUOFBCO_RTRMADP_3_WHITE-HOUSE_479065c68ee/2004-10-31T120000Z_838194369_PBEAHUOFBCO_RTRMADP_3_WHITE-HOUSE_479065c68ee.jpg)\n\n  ### [The First 2028 Democratic Presidential Primary Debate Is Six Months Away\u00a0](https://www.cfr.org/articles/the-first-2028-democratic-presidential-primary-debate-is-six-months-away)\n\n  By James M. LindsayDecember 7, 2026\n\nCouncil on Foreign Relations\n\n```json\n{\"@context\":\"http://schema.org\",\"@type\":\"AnalysisNewsArticle\",\"headline\":\"TWE Remembers: The Sinking of the USS Maine\",\"image\":[\"https://assets.cfr.org/images/w_1200/t_cfr_16_9/f_auto/v1758977862/lindsay_ussmaine_02142012/lindsay_ussmaine_02142012.webp\",\"https://assets.cfr.org/images/w_1200/t_cfr_4_3/f_auto/v1758977862/lindsay_ussmaine_02142012/lindsay_ussmaine_02142012.webp\",\"https://assets.cfr.org/images/w_1200/t_cfr_1_1/f_auto/v1758977862/lindsay_ussmaine_02142012/lindsay_ussmaine_02142012.webp\"],\"thumbnailUrl\":\"https://assets.cfr.org/images/w_480/t_cfr_1_1/f_auto/v1758977862/lindsay_ussmaine_02142012/lindsay_ussmaine_02142012.webp\",\"articleSection\":\"Article\",\"author\":[{\"@type\":\"Person\",\"name\":\"James M. Lindsay\"}],\"url\":\"https://www.cfr.org/articles/twe-remembers-sinking-uss-maine\",\"datePublished\":\"2012-02-15T06:00:06-05:00\",\"dateModified\":\"2012-02-15T06:00:06-05:00\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"Council on Foreign Relations\",\"logo\":\"https://assets.cfr.org/dmovl8u5q/images/v1756392849/share-image_4721e2107/share-image_4721e2107.png\"}}\n```",
+  "https://www.loc.gov/item/today-in-history/february-15": "Remember the Maine!\nOn February 15, 1898, an explosion of unknown origin sank the battleship U.S.S. Maine in the Havana, Cuba harbor, killing 266 of the 354 crew members. The sinking of the Maine incited United States\u2019 passions against Spain, eventually leading to a naval blockade of Cuba and a declaration of war.\nOstensibly on a friendly visit, the Maine had been sent to Cuba to protect the interests of Americans there after riots broke out in Havana in January. An official U.S. Naval Court of Inquiry reported on March 28 that the ship, one of the first American battleships and built at a cost of more than two million dollars, had been blown up by a mine without laying blame on any person or nation in particular, but public opinion in the United States blamed the Spanish military occupying Cuba anyway. Subsequent diplomatic communications failed to resolve the matter, leading to the start of the Spanish-American War by the end of April.\nThe Spanish-American War is notable as the first U.S. war documented by the motion picture camera. The Edison Manufacturing Company, for example, sent cameraman William Paley to Key West, Florida, where he filmed Burial of the \u201cMaine\u201d Victims on March 27, 1898. In late March he also filmed the Wreck of the Battleship \u201cMaine\u201d in the Havana harbor, and in late April and early May of that year he filmed, in Florida, military preparations for the war. A special \u201cWar Extra\u201d, issued on May 20, 1898, as a supplement to the Edison Manufacturing Company catalog, promised that these motion pictures \u201cwould be sure to satisfy the craving of the general public for absolutely true and accurate details regarding the movements of the United States Army getting ready for the invasion of Cuba.\u201d\nLearn More\n- The Spanish-American War in Motion Pictures collection features 68 motion pictures, produced between 1898 and 1901, of the Spanish-American War and the subsequent Philippine Revolution. For an overview of the films in this collection, with essays offering an historical context, view the special presentation The Motion Picture Camera Goes to War.\n- Spanish-American War: A Resource Guide links to a wide variety of digital materials relating to the Spanish-American War available on the Library\u2019s website as well as to external sites. The guide also includes a selected bibliography.\n- The World of 1898: International Perspectives on the Spanish American War is a presentation of the Library of Congress Hispanic Division. The site contains chronologies, bibliographies, and a variety of pictorial and textual materials from bilingual sources, supplemented by an overview essay about the war and the period.\n- To find additional images of the ill-fated battleship and its crew, search on Maine Battleship in the Library\u2019s digital collections containing prints and photographs.\n- Search Chronicling America to find historic American newspaper pages about the Spanish-American War. In addition, the Newspaper & Current Periodical Reading Room has created newspaper topics guides on the major events of the Spanish American War and the sinking of the Maine.\n- See the Today in History features on the arrival of the first U.S. Marines at Guant\u00e1namo Bay on June 10, 1898, the Battle of San Juan Hill on July 1, and the October 18 raising of the U.S. flag in Puerto Rico.",
+  "https://www.history.navy.mil/today-in-history/february-15.html": "[# Naval History and Heritage Command](https://www.history.navy.mil/)\n\nSocial Media\n\nSearch\n\nShare\n\nConnect\n\n* [](https://www.facebook.com/USNHistory/ \"NHHC's Facebook\")\n* [](http://www.youtube.com/usnavyhistory \"NHHC's Youtube\")\n* [](https://www.instagram.com/usnhistory/ \"NHHC's Instagram\")\n\nClose\n\nToday in Naval History\n\nFebruary 15\n\n<\n\nJavascript required!\n\n|Please enable javascript in your browser to use this feature. |\n| --- |\n\n>\n\n[Year at a Glance](https://www.history.navy.mil/year-at-a-glance.html)\n\n* * *\n\n1898: An explosion sinks the battleship Maine, anchored in Havana Harbor, Cuba, killing 266 members of its 358-man crew.\n\nOn This day\n\n1898\n\nAn explosion sinks the battleship [_Maine_](https://www.history.navy.mil/research/histories/ship-histories/danfs/m/maine-i.html) , anchored in Havana Harbor, Cuba, killing 266 members of its 358-man crew. A subsequent court of inquiry headed by Captain William T. Sampson concludes that the battleship\u2019s sinking is the result of an underwater mine, igniting a wave of anger on the part of Americans against Spain. \u201cRemember the _Maine_ \u201d becomes a rallying cry for an entire nation. Subsequent research points to an internal cause of the explosion: heat from a fire in one of the ship\u2019s coal bunkers igniting the ammunition in an adjacent magazine. Ironically, a report delivered to the Secretary of the Navy less than a month before _Maine_ \u2019s sinking pointed to the danger of this occurring.\n\n1944\n\nLieutenant (j.g.) Nathan G. Gordon of VP-34 makes four landings under intense enemy fire off Kavieng, New Ireland, to rescue crews of three downed Army Air Forces bombers. All told, 15 men are pulled into his PBY Catalina and flown to safety. Gordon is awarded the [Medal of Honor](https://www.history.navy.mil/browse-by-topic/heritage/awards/decorations/medal-of-honor.html) for his heroism.\n\n1945\n\nTask Group 78.3, under Rear Admiral [Arthur D. Struble](https://www.history.navy.mil/content/history/nhhc/research/library/research-guides/modern-biographical-files-ndl/modern-bios-s/struble-arthur-dewey.html) , lands Army troops near Mariveles Harbor, Bataan, Luzon in the Philippines. The following day Army forces go ashore on Corregidor and, between 16 and 28 February, a support force of six destroyers under Captain [Robert W. Cavenaugh](https://www.history.navy.mil/research/library/research-guides/modern-biographical-files-ndl/modern-bios-c/cavenagh-robert-william.html) provides accurate fire support for the troops on Corregidor.\n\n1967\n\nThe Navy\u2019s minesweeping effort in the channel waters leading to Saigon, South Vietnam, suffers a setback as _MSB-45_ is destroyed by a mine and _MSB-49_ is heavily damaged by recoilless rifle fire from ashore. One American is killed and 16 are wounded.\n\n* [Accessibility/Section 508](http://dodcio.defense.gov/DoDSection508/Std_Stmt.aspx) |\n* [Employee Login](https://hq.ahf.nmci.navy.mil/nhhc) |\n* [FOIA](https://www.history.navy.mil/foia.html) |\n* [NHHC IG](https://www.history.navy.mil/nhhc-ig.html) |\n* [Privacy](https://www.history.navy.mil/privacy-policy.html) |\n* [Webmaster](mailto:NHHCWebmaster@navy.mil) |\n* [Navy.mil](http://www.navy.mil/) |\n* [Navy Recruiting](http://www.navy.com/) |\n* [Careers](https://www.history.navy.mil/get-involved/employment.html) |\n* [USA.gov](http://www.usa.gov/) |\n* [USA Jobs](http://www.usajobs.gov/)\n\n* [No Fear Act](http://prhome.defense.gov/nofear) |\n* [Site Map](https://www.history.navy.mil/site-map.html) |\n* This is an official U.S. Navy web site",
+  "https://en.wikipedia.org/wiki/USS_Maine": "# USS Maine\n\nList of ships with the same or similar names\n\nFour ships of the United States Navy have borne the name USS Maine, named for the 23rd state:\n\n- USS\u00a0Maine\u00a0(ACR-1), was a battleship whose 1898 sinking precipitated the Spanish\u2013American War.\n- USS\u00a0Maine\u00a0(BB-10), launched in 1901, was the lead ship of her class of battleships. She participated in the voyage of the Great White Fleet, and was decommissioned in 1920 to be sold for scrap in 1923.\n- USS\u00a0Maine\u00a0(BB-69) was to be a Montana-class battleship, and was cancelled in 1943.\n- USS\u00a0Maine\u00a0(SSBN-741), launched in 1994, is an Ohio-class nuclear ballistic missile submarine, in active service as of 2026.\n",
+  "https://www.newscentermaine.com/article/news/local/uss-maine-comes-to-maine-sub-sailors-connect-to-its-namesake-state-military-history/97-22f6161f-8e9e-44ad-a0cb-86076ce18f50": "x\n\nBreaking News\n\n[More ( ) \u00bb](https://www.newscentermaine.com/breaking-news)\n\n[](https://www.newscentermaine.com/)\n\n[Local News](https://www.newscentermaine.com/section/local)\n\n# USS Maine comes to Maine: Sub sailors connect to their namesake state\n\nCrew members of the USS Maine visit the state their submarine was named after to learn of its history and meaning.\n\n#### More Videos\n\nNext up in 5\n\n Example video title will go here for this video\n\n* Next up in 5\n  \n   Example video title will go here for this video\n* \n* \n* \n*\n\nAuthor: Don Carrigan\n\nPublished: 9:00 PM EDT June 21, 2022\n\nUpdated: 9:04 PM EDT June 21, 2022\n\n[Facebook](https://www.facebook.com/dialog/share?app_id=179811695390925&display=popup&href=https%3A%2F%2Fwww.newscentermaine.com%2Farticle%2Fnews%2Flocal%2Fuss-maine-comes-to-maine-sub-sailors-connect-to-its-namesake-state-military-history%2F97-22f6161f-8e9e-44ad-a0cb-86076ce18f50&redirect_uri=https%3A%2F%2Fwww.newscentermaine.com%2Farticle%2Fnews%2Flocal%2Fuss-maine-comes-to-maine-sub-sailors-connect-to-its-namesake-state-military-history%2F97-22f6161f-8e9e-44ad-a0cb-86076ce18f50)\n\nAUGUSTA, Maine \u2014 The ballistic missile submarine, the [USS Maine](https://www.csp.navy.mil/maine/About/) , usually prowls the Pacific ocean, her nuclear missiles a massive deterrent to any country looking to harm the United States.\n\nBut the USS Maine has only made a single visit to the state she is named for \u2014 in 1995 when she was commissioned in Kittery.\n\nThe sub and her two crews call Bangor Base, Washington home.\n\nThis week, however, the commanding officer, chief of the boat, and three other USS Maine crew members have traded coasts and are visiting Maine to learn more about the state and the legacy that the submarine carries.\n\nOn Tuesday, the crew visited the [Blaine House](https://www.blainehouse.org/) and the [State House](https://legislature.maine.gov/lio/security-screening/9120) in Augusta, where they met Gov. Mills and saw a prized piece of the submarine\u2019s legacy: part of the ornate silver service given to the [USS Maine battleship](https://www.history.com/this-day-in-history/the-maine-explodes) by the state after that ill-fated ship first took to the sea.\n\nCredit: NCM\n\nUSS Maine crew members meet Gov. Janet Mills\n\nThe silver, with elaborate pine cones and needles decorating it, was on board the battleship when it exploded and sank in Havana Harbor, Cuba in February of 1898. The tragedy killed more than 200 U.S. sailors and propelled the U.S. into the [Spanish-American War](https://history.state.gov/milestones/1866-1898/spanish-american-war) .\n\nCredit: NCM\n\nThe ornate silver piece that was onboard the USS Maine battleship when it sank in Havana Harbor, Cuba in 1898\n\nThat history is part of the legacy of a Navy ship named for the state of Maine, and the submarine crew members said they were glad to be able to learn more about it \u2014 including the fact that the silver from the battleship was eventually salvaged and given to the state.\n\n\u201cI thought that was amazing, [and] I didn\u2019t know we had recovered anything from the [USS] Maine,\u201d Lt. Erin Chandler said, who serves on the submarine and said she enjoys learning about the history.\n\nChief of the Boat Logan Helwig, who is the top-ranking enlisted sailor on board the USS Maine, said the history also means a lot to him.\n\n\u201cA ship that everyone has heard the name [of], a lot of legacy there \u2026 to be part of that and carry that legacy is a great honor,\" Helwig said. \"[I\u2019m] very privileged to be here.\u201d\n\nBeneath a framed photo of the wreckage of the USS Maine battleship is the Blaine House guest book. Each of the sailors paused, looked at the photo, and signed their name.\n\nCredit: NCM\n\nEach of the USS Maine sailors signed their name in the Blaine House guest book\n\nThe sailors had the chance to meet and talk briefly with Gov. Mills and toured the State House, seeing portraits of military leaders, like [Joshua Chamberlain](https://www.battlefields.org/learn/biographies/joshua-lawrence-chamberlain) , and learning about how the state\u2019s legislature does its work.\n\nCommander Darren Gerhardt praised the crew of the submarine.\n\n\u201c[The USS] Maine is an excellent ship, both crews are phenomenal, we work well together, morale is the best I\u2019ve seen of any crew I\u2019ve been on,\u201d Gerhardt said.\n\nGerhardt also said the visit is a reminder for all of them of the importance of their mission for Americans, like those in Maine. He said the events in the world in recent months show that the mission of the USS Maine is vital.\n\n\u201cFor a long time at the end of the Cold War, there were a lot of questions of why do we still operate deterrent nuclear submarine[s]?\" Gerhardt said. \"And I think that importance has come slamming home this year.\u201d\n\nThe war in Ukraine, as well as the other uncertainties in the world, Gerhardt said, point to the need for deterrents like the USS Maine.\n\n\u201cThe weight of our mission is bearing on us, not any change in how we do business or the stress of what we do, but the daily importance of what we\u2019re doing,\" Gerhardt added.\n\nThe crew enjoyed a lobster bake Tuesday afternoon and will visit other Maine locations, including the [Maine Maritime Museum](https://www.mainemaritimemuseum.org/) and [Bath Iron Works](https://www.gd.com/en/our-businesses/marine-systems/bath-iron-works) later in the week.\n\n## Related Articles\n\n* [Maine senators back bill to support vets exposed to burn pits](https://www.newscentermaine.com/article/news/national/military-news/sen-kings-burn-pits-bill-passed-for-veterans-maine-usa-healthcare-health-benefits/97-8155253b-8525-4a24-8855-d6ade105b62c)\n* [Bath Iron Works christens Navy's Arleigh Burke-class destroyer, DDG 122](https://www.newscentermaine.com/article/news/national/military-news/navy-destroyer-bears-name-of-decorated-marine-killed-in-wwi-uss-john-basilone-bath-iron-works-biw-shipyard/97-89a74943-46d9-4e2a-b18c-b1c2d26ac131)\n\n### More NEWS CENTER Maine stories\n\n[Click here to sign up for the daily NEWS CENTER Maine Break Time Newsletter](https://www.newscentermaine.com/email) .\n\n[For the latest breaking news, weather, and traffic alerts, download the NEWS CENTER Maine mobile app.](https://www.newscentermaine.com/app)\n\nClose Ad\n\nNEWS CENTER Maine",
+  "https://www.gracesguide.co.uk/USS_Maine_(ACR-1)": "[Graces Guide](https://www.gracesguide.co.uk/Main_Page \"Visit the main page\")\n\n# [Grace's Guide To British Industrial History](https://www.gracesguide.co.uk/Main_Page \"Main Page\")\n\nRegistered UK Charity (No. 1154342)\n\n**Grace's Guide** is the leading source of historical information on industry and\nmanufacturing in Britain. This web publication contains **174,241 pages** of\ninformation and **250,321 images** on early companies, their products and the\npeople who designed and built them.\n\n[Support Grace's Guide](https://www.paypal.com/donate/?hosted_button_id=G4C44FFX44HF6)\n\n**Grace's Guide** is the leading source of historical information on industry and\nmanufacturing in Britain. This web publication contains **147,919 pages** of\ninformation and **233,587 images** on early companies, their products and the\npeople who designed and built them.\n\n[Support Grace's Guide](https://www.paypal.com/donate/?hosted_button_id=G4C44FFX44HF6)\n\n# USS Maine (ACR-1)\n\nFrom Graces Guide\n\nJump to: navigation , search\n\n[](https://www.gracesguide.co.uk/File:Im1891Ev51-p051.jpg) 1891\\. [](https://www.gracesguide.co.uk/File:Im1898EnV85-p255.jpg) 1898\\.\n\nUSS Maine (ACR-1), commissioned in 1895, was the first United States Navy ship to be named after the state of Maine. Originally classified as an armored cruiser, she was built in response to the Brazilian battleship Riachuelo and the increase of naval forces in Latin America. Maine and her near-sister ship Texas reflected the latest European naval developments, with the layout of her main armament resembling that of the British ironclad Inflexible and comparable Italian ships. Her two gun turrets were staggered en \u00e9chelon, one sponsoned out on each side of the ship, with cutaways in the superstructure to allow both to fire ahead, astern or across her deck. She dispensed with full masts thanks to the increased reliability of steam engines by the time of her construction. [[ 1 ]]()\n\n## See Also\n\nLoading...\n\n## Sources of Information\n\n1. \u2191 [Wikipedia](http://en.wikipedia.org/wiki/USS_Maine_\\(ACR-1\\))\n\nRetrieved from \" [https://admin.gracesguide.co.uk/index.php?title=USS\\_Maine\\_(ACR-1)&oldid=713963](https://admin.gracesguide.co.uk/index.php?title=USS_Maine_\\(ACR-1\\)&oldid=713963) \"\n\n[Category](https://www.gracesguide.co.uk/Special:Categories \"Special:Categories\") :\n\n* [Ships](https://www.gracesguide.co.uk/Category:Ships \"Category:Ships\")\n\nThis page was last edited on 25 March 2015, at 16:29.\n\n[Privacy policy](https://www.gracesguide.co.uk/Graces_Guide:Privacy_policy \"Graces Guide:Privacy policy\") [Disclaimers](https://www.gracesguide.co.uk/Graces_Guide:General_disclaimer \"Graces Guide:General disclaimer\") [About Grace\u2019s Guide](https://www.gracesguide.co.uk/About_Grace's_Guide \"GracesGuide:About\") [Contact Grace\u2019s Guide](https://www.gracesguide.co.uk/Contact_Us \"GracesGuide:Contact us\")\n\ntext of this web site is available under the [Creative Commons Attribution-ShareAlike License](http://creativecommons.org/licenses/by-sa/4.0/) ; additional terms may apply. By using this site, you agree to the [Terms of Use](https://www.gracesguide.co.uk/GracesGuide:General_disclaimer) and [Privacy Policy](https://www.gracesguide.co.uk/GracesGuide:Privacy_policy) .\n\nMW1.43",
+  "https://www.navysite.de/ssbn/ssbn741.htm": "|[](https://www.navysite.de/index.htm) | |Search the Site with Google |\n| --- | --- | --- |\n\nGeneral Characteristics Crew List Memorabilia History Image Gallery to end of page  \n* * *\n\n# USS Maine (SSBN 741)  \n  \nUSS MAINE is the sixteenth OHIO-class ballistic missile submarine of the United States Navy and the third U.S. Navy ship named in honor of the state of Maine. The first ship of this name was the battleship destroyed in Havana Harbor, Cuba, in 1898.\n\n|General Characteristics: |Keel Laid: July 3, 1990 |\n| --- | --- |\n|Launched: July 16, 1994 |\n|Commissioned: July 29, 1995 |\n|Builder: General Dynamics Electric Boat Division, Groton, Conn. |\n|Propulsion system: one nuclear reactor |\n|Propellers: one |\n|Length: 560 feet (171 meters) |\n|Beam: 42 feet (12.8 meters) |\n|Draft: 36,5 feet (11.1 meters) |\n|Displacement: Surfaced: approx. 16,765 tons   Submerged: approx. 18,750 tons |\n|Speed: 20+ knots |\n|Armament: 24 Trident missile tubes (4 permanently deactivated under the New START Treaty), 4 torpedo tubes |\n|Homeport: [Bangor, WA](https://www.navysite.de/homeports/bangor.gif) |\n|Crew: 17 Officers, 15 Chief Petty Officers and 122 Enlisted (2 crews) |\n  \n  \nBack to top back to top go to end go to the end of the page  \n  \n  \n  \nBack to top back to top go to end go to the end of the page  \n  \nCrew List:  \n  \nThis section contains the names of sailors who served aboard USS MAINE. It is no official listing but contains the names of sailors who submitted their information.\n\n* **Click [here](https://www.navysite.de/crew.php?action=ship&ship=ssbn_741) to view the list.**\n  \nback to top go to the end of the page  \n  \n  \n* **Click [here](http://rover.ebay.com/rover/1/711-53200-19255-0/1?icep_ff3=9&pub=5574629771&toolid=10001&campid=5335817524&customid=&icep_uq=USS+SSBN+741&icep_sellerId=&icep_ex_kw=&icep_sortBy=12&icep_catId=&icep_minPrice=&icep_maxPrice=&ipn=psmain&icep_vectorid=229466&kwid=902099&mtid=824&kw=lg) to see which USS MAINE memorabilia are currently for sale on ebay.**\n  \nBack to top back to top go to end go to the end of the page  \n  \n  \n  \nBack to top back to top go to end go to the end of the page  \n  \nUSS MAINE History:  \n  \nThe contract for the construction of SSBN 741 was awarded to the Electric Boat Division of General Dynamics in Groton, Connecticut, on October 5, 1988, and her keel was laid on July 3, 1990. MAINE was launched and christened on July 16, 1994, sponsored by Donna Cochran McLarty, wife of Thomas F. \"Mack\" McLarty III, former White House Chief of Staff. MAINE was the eighth OHIO-class submarine built specifically for the Trident II D5 ballistic missile system.  \n  \nFollowing fitting-out and sea trials, MAINE was delivered to the Navy on June 23, 1995, and commissioned at Portsmouth Naval Shipyard in Kittery, Maine, on July 29, 1995. The submarine entered service with separate Blue and Gold crews and was initially assigned to the Atlantic Fleet's ballistic missile submarine force at Naval Submarine Base Kings Bay, Georgia. In August 1995, she arrived at Kings Bay, where she began the training, testing and certification process required before entering regular strategic deterrent service.  \n  \nFollowing commissioning, MAINE underwent additional trials and weapons evaluations to certify her Trident II D5 strategic weapons system. On December 7, 1995, the Gold Crew successfully launched an unarmed Trident II D5 ballistic missile during a Demonstration and Shakedown Operation (DASO) on the Eastern Test Range off Cape Canaveral, Florida. The test formed part of the certification process for the submarine and her strategic weapons system.  \n  \nDuring the first half of 1996, MAINE completed further training, inspections and operational preparations at Kings Bay. On July 3, she completed her initial strategic missile loadout at Strategic Weapons Facility Atlantic, taking aboard her complement of Trident II D5 ballistic missiles. On July 12, 1996, MAINE departed on her first strategic deterrent patrol, beginning her regular operational service with the Atlantic Fleet's Trident submarine force.  \n  \nThroughout the remainder of the 1990s, MAINE conducted strategic deterrent patrols from Kings Bay, alternating between her Blue and Gold crews. Between patrols, the submarine underwent scheduled refits at the Trident Refit Facility, including equipment maintenance, weapons servicing, inspections and crew exchanges. On November 14, 1999, MAINE was photographed operating on the surface in the Caribbean Sea approximately 50 nautical miles south of Naval Station Roosevelt Roads, Puerto Rico, providing one of the relatively few publicly documented glimpses of her operations during this period.  \n  \nIn 2002, MAINE conducted operations south of the Antarctic Circle, an unusual deployment area for an American ballistic missile submarine. The voyage was subsequently documented in the Naval Submarine League's December 2017 issue of The Submarine Review, in an article titled \"States Put to Sea\" by Richard Brown. Although the exact dates and operational details of the voyage were not publicly released, the deployment was a notable event in the submarine's early service history.  \n  \nOn April 23, 2003, MAINE successfully launched two unarmed Trident II D5 ballistic missiles during a Follow-on Commander's Evaluation Test (FCET) in the Atlantic Ocean. The launches formed part of the Navy's continuing program to evaluate the reliability, accuracy and operational performance of the Trident II strategic weapons system. Following the tests, MAINE continued her established cycle of strategic deterrent patrols, training and scheduled maintenance periods at Kings Bay.  \n  \nIn 2006, MAINE transferred her homeport from Naval Submarine Base Kings Bay, Georgia, to Naval Submarine Base Bangor, Washington, as part of the Navy's redistribution of its ballistic missile submarine force between the Atlantic and Pacific fleets. Following the transfer, she was assigned to Submarine Squadron 17 under Submarine Group 9 and began conducting strategic deterrent patrols from Naval Base Kitsap-Bangor. Her maintenance and refit periods were thereafter supported by the Trident Refit Facility Bangor and Puget Sound Naval Shipyard and Intermediate Maintenance Facility.  \n  \nDuring 2008, MAINE's Blue Crew completed a 96-day strategic deterrent patrol in the Pacific Ocean. The extended patrol demonstrated the submarine's ability to remain deployed for prolonged periods while maintaining strategic readiness. MAINE continued operating from Bangor, alternating between Blue and Gold crew patrols and scheduled refits.  \n  \nOn August 22, 2010, MAINE's Blue Crew departed Naval Base Kitsap-Bangor on an extended strategic deterrent patrol that would become one of the longest publicly documented patrols by an American ballistic missile submarine. The submarine returned to Bangor on December 4 after 105 days at sea. The patrol was recognized as the longest conducted by a Bangor-based ballistic missile submarine in recent years, and sailors who had remained deployed for more than 90 days qualified for the Sea Service Deployment Ribbon.  \n  \nOn December 16, 2010, Rear Adm. Bob Hennegan, commander of Submarine Group 9, formally recognized MAINE's Blue Crew during quarters at Naval Base Kitsap-Bangor. The ceremony acknowledged the crew's performance during the 105-day patrol, including its maintenance of strategic readiness and the qualification of junior sailors in submarine warfare. In 2013, the Federation of American Scientists identified MAINE's 2010 patrol as the longest publicly known deterrent patrol conducted by a U.S. ballistic missile submarine at that time.  \n  \nDuring 2011, MAINE conducted operations north of the Arctic Circle, becoming one of the relatively few American ballistic missile submarines publicly documented as having operated in both polar regions. During the Arctic voyage, crew members participated in the traditional \"Order of the Blue Nose\" ceremony, marking their crossing of the Arctic Circle. The event followed the submarine's earlier operations south of the Antarctic Circle in 2002.  \n  \nMAINE also became one of the first U.S. Navy submarines selected for the integration of female officers into the submarine force. Following the Navy's decision in 2010 to permit women to serve aboard submarines, female officers began reporting to selected OHIO-class submarines in November 2011. At Naval Base Kitsap-Bangor, thirteen women were assigned to MAINE and the guided missile submarine USS [OHIO](https://www.navysite.de/ssbn/ssbn726.htm) (SSGN 726), including supply officers and submarine line officers undergoing qualification training. The officers had completed submarine training at Groton, Connecticut, and, where applicable, nuclear propulsion training before joining their assigned crews.  \n  \nOn December 5, 2012, Lt. j.g. Amber Cowan and Lt. j.g. Jennifer Noonan of MAINE's Blue Crew became two of the first three female unrestricted line officers in U.S. Navy history to qualify in submarines and receive their submarine warfare insignia, commonly known as \"dolphins\". The third officer, Lt. j.g. Marquette Leveque, served aboard USS [WYOMING](https://www.navysite.de/ssbn/ssbn742.htm) (SSBN 742). Cowan and Noonan received their insignia during a ceremony at Naval Base Kitsap-Bangor after completing the required operational, engineering and damage control qualifications.  \n  \nMAINE continued conducting strategic deterrent patrols from Bangor throughout the following years. Her Blue and Gold crews underwent regular readiness inspections, missile handling operations, training and scheduled maintenance periods. The submarine received the Battle Efficiency Award from Submarine Squadron 17 for 2012, recognizing her performance in operational readiness and material condition.  \n  \nBy 2016, MAINE was approaching the midpoint of her planned service life and preparations were underway for an Engineered Refueling Overhaul (ERO) at Puget Sound Naval Shipyard and Intermediate Maintenance Facility in Bremerton, Washington. On August 3, 2016, following approximately sixty days of operations at sea, the submarine's Blue and Gold crews were consolidated into a single Green Crew during a ceremony at Naval Base Kitsap-Bangor. Cmdr. Kelly Laing assumed command of the combined crew, which would remain responsible for the submarine during the extended maintenance period.  \n  \nDuring the preceding years, MAINE's Gold Crew, commanded by Cmdr. Dale Klein, had completed four strategic deterrent patrols totaling 285 days at sea. The crew had also spent approximately 540 days in scheduled refits, 67 days in dry dock and twelve days in Hawaii. In addition, the submarine had embarked 239 midshipmen for training periods and conducted port visits to San Diego, California, and Ketchikan, Alaska. These activities were highlighted during the crew-combination ceremony as MAINE prepared for the major overhaul.  \n  \nOn September 13, 2016, MAINE departed Naval Base Kitsap-Bangor and transited Hood Canal and Puget Sound en route to Puget Sound Naval Shipyard in Bremerton. Family members were embarked for a dependents' cruise during the transit. The submarine subsequently entered the shipyard to begin her Engineered Refueling Overhaul, which formally commenced in October 2016.  \n  \nThe overhaul included refueling MAINE's nuclear reactor, extensive maintenance and repairs to her hull, mechanical and electrical systems, and modernization of major shipboard equipment. The work also included improvements to the strategic weapons system, navigation, communications and other equipment intended to sustain the submarine's operational capabilities for the remaining years of her planned service life. The overhaul was originally scheduled to last approximately thirty months.  \n  \nThroughout 2017, MAINE remained at Puget Sound Naval Shipyard while industrial work continued on the nuclear propulsion plant, hull structures, shipboard machinery and electrical",
+  "https://www.sunjournal.com/2010/02/16/remember-maine": "* [Sun Journal](https://www.sunjournal.com/)\n* [Press Herald](https://www.pressherald.com/)\n* [Central Maine](https://www.centralmaine.com/)\n* [Your Town News](https://www.sunjournal.com/communities/)\n\n[](https://www.sunjournal.com/weeklies/the-franklin-journal/)\n\n* [63 63\u00b0 Forecast](https://www.sunjournal.com/weather/)\n* Search for Search\n* [Newsletters](https://www.sunjournal.com/newsletters/)\n* [# Lewiston Sun Journal](https://www.sunjournal.com/weeklies/the-franklin-journal/)\n* [ePapers](https://www.sunjournal.com/epaper/)\n* [Newspaper Archives](https://www.sunjournal.com/archive-access/)\n* [Games & Puzzles](https://www.sunjournal.com/games/)\n\n[SUBSCRIBE \\- $1 for 4 weeks](https://www.sunjournal.com/subscribe) \n\nOffcanvas Menu Open My Account\n\nAccount Menu Close [# Lewiston Sun Journal](https://www.sunjournal.com/weeklies/the-franklin-journal/)\n\n## Welcome!\n\n**Account Subscription: ACTIVE**\n\n**Account Subscription: INACTIVE**\n\n**Account Subscription: REGISTERED**\n\nYou are not logged into your account.\n\nYou have a registered email address and password on pressherald.com, but we are unable to locate a paid subscription attached to these credentials. Please [verify your current subsription](https://myaccount.sunjournal.com/smg_sj/verifyaccount) or subscribe.\n\nYour subscription has stopped. Please [update your payment information](https://myaccount.sunjournal.com/smg_sj/payment) to resume service.\n\nThank you for your support of local journalism! [Gift subscriptions](https://www.sunjournal.com/gift?ref=flyout) are available now.\n\n* [Subscribe](https://www.sunjournal.com/subscription-plans/)\n* [Subscriber Benefits](https://www.sunjournal.com/benefits)\n* [Manage Account](https://myaccount.sunjournal.com/smg_sj/dashboard)\n* [Pay My Bill](https://myaccount.sunjournal.com/smg_sj/home?_gl=1*30vqoc*_ga*mtk4nzqxmjk4os4xnjm3mdk4mtiy*_ga_zyhmh0bhhb*mty4mjuxody5os44ny4xlje2odi1mtg3mjgumzeumc4w&_ga=2.18369977.1005294596.1682337831-1987412989.1637098122)\n* [Access ePaper](https://www.sunjournal.com/epaper/)\n* [Newsletters & Alerts](https://www.sunjournal.com/newsletters/)\n* [Mobile Apps](https://www.sunjournal.com/mobile-apps/)\n* [Donate](https://www.pressherald.com/supportlocalnews/)\n\nSign Out\n\nQuestions about your account? Our customer service team can be reached at [circulation@metln.org](mailto:circulation@metln.org) during business hours at [(207) 791-6000](tel:2077916000) .\n\n* Live Now [Test your knowledge of local news with Sun Journal\u2019s weekly quiz](https://www.sunjournal.com/2024/05/10/sun-journal-news-quiz/?link-source=announcement-bar)\n\nPosted in [Franklin](https://www.sunjournal.com/news/localstate/franklin/) , [The Franklin Journal](https://www.sunjournal.com/weeklies/the-franklin-journal/)\n\n# \u201cRemember the Maine\u201d\n\nPosted February 16, 2010\n\n[dperry@sunjournal.com](mailto:dperry@sunjournal.com)\n\n2 min read Font size +\n\nGift Article\n\nLoading...\n\nYou are able to gift 5 more articles this month.\n\nAnyone can access the link you share with no account required. [Learn more](https://www.sunjournal.com/article-gifting) .\n\nEmail Copy Link\n\nEmail address Send\n\nArticle link sent!\n\nAn error has occurred. Please try again.\n\nWith a Lewiston Sun Journal subscription, you can gift 5 articles each month.\n\nIt looks like you do not have any active subscriptions. To get one, go to the subscriptions page .\n\n[Subscribe Today](https://www.sunjournal.com/gift-subscribe)\n\nWith a Lewiston Sun Journal subscription, you can gift 5 articles each month.\n\n[Subscribe Today](https://www.sunjournal.com/gift-subscribe) \n\n### Share this:\n\n* [Print](https://www.sunjournal.com/2010/02/16/remember-maine/?share=print)\n* Share\n*\n\nMembers of the Frank L. Mitchell VFW Post 3335 and its Ladies and Men\u2019s Auxiliaries held a program Monday in memory of the day the USS Maine, a second-class battleship, was blown up and sunk at 9:40 p.m. Feb. 15, 1898 in Havana Harbor in Cuba. The ship, the first to be named after the State of Maine, was in Cuba to protect the interests of the United States, Palmer Hebert, District 9 commander of the Department of Maine VFW said during the program, Remember the Maine. The ship weighed 6,682 tons. The cause of the explosion that killed 266 crew members is believed to have been by a naval mine, he said. The sinking of the Maine prefaced the Spanish-American War.\n\nMembers of the Frank L. Mitchell VFW Post 3335 and its Ladies  \nand Men\u2019s Auxiliaries held a program Monday in memory of the day the  \nUSS Maine, a second-class battleship, was blown up and sunk at 9:40  \np.m. Feb. 15, 1898 in Havana Harbor in Cuba. The ship, the first to be  \nnamed after the State of Maine, was in Cuba to protect the interests of  \nthe United States, Palmer Hebert, District 9 commander of the  \nDepartment of Maine VFW said during the program, Remember the  \nMaine. The ship weighed 6,682 tons. The cause of the explosion that  \nkilled 266 crew members is believed to have been by a naval mine, he  \nsaid. The sinking of the Maine prefaced the Spanish-American War.\n\nMembers of the Frank L. Mitchell VFW Post 3335 and its Ladies  \nand Men\u2019s Auxiliaries held a program Monday in memory of the day the  \nUSS Maine, a second-class battleship, was blown up and sunk at 9:40  \np.m. Feb. 15, 1898 in Havana Harbor in Cuba. The ship, the first to be  \nnamed after the State of Maine, was in Cuba to protect the interests of  \nthe United States, Palmer Hebert, District 9 commander of the  \nDepartment of Maine VFW said during the program, Remember the  \nMaine. The ship weighed 6,682 tons. The cause of the explosion that  \nkilled 266 crew members is believed to have been by a naval mine, he  \nsaid. The sinking of the Maine prefaced the Spanish-American War.\n\n[](https://www.sunjournal.com/wp-content/uploads/sites/11/2010/02/FARvfwmaine1SAP021610.jpg-014-scaled.jpg)\n\nDonna Perry/Sun Journal Members of the Frank L. Mitchell VFW Post 3335 and its Ladies and Men\u2019s Auxiliaries held a program Monday in memory of the day the USS Maine, a second-class battleship, was blown up and sunk at 9:40 p.m. Feb. 15, 1898 in Havana Harbor in Cuba. The ship, the first to be named after the State of Maine, was in Cuba to protect the interests of the United States, Palmer Hebert, District 9 commander of the Department of Maine VFW said during the program, Remember the Maine. The ship weighed 6,682 tons. The cause of the explosion that killed 266 crew members is believed to have been by a naval mine, he said. The sinking of the Maine prefaced the Spanish-American War. [](https://www.sunjournal.com/wp-content/uploads/sites/11/2010/02/FARvfwmaine2SAP021610.jpg-001-scaled.jpg)\n\nDonna Perry/Sun Journal Members of the Frank L. Mitchell VFW Post 3335 and its Ladies\nand Men\u2019s Auxiliaries held a program Monday in memory of the day the\nUSS Maine, a second-class battleship, was blown up and sunk at 9:40\np.m. Feb. 15, 1898 in Havana Harbor in Cuba. The ship, the first to be\nnamed after the State of Maine, was in Cuba to protect the interests of\nthe United States, Palmer Hebert, District 9 commander of the\nDepartment of Maine VFW said during the program, Remember the\nMaine. The ship weighed 6,682 tons. The cause of the explosion that\nkilled 266 crew members is believed to have been by a naval mine, he\nsaid. The sinking of the Maine prefaced the Spanish-American War. [](https://www.sunjournal.com/wp-content/uploads/sites/11/2010/02/SPEPRO10chamber-board-scaled.jpg)\n\n2010 board of directors\n\nFranklin Savings Bank - FJ/LFA, RFT, RH Supporting Sponsor\n\n**Supporting Sponsor for Franklin Journal, Livermore Falls Advertiser, Rangeley Highlander and Rumford Falls Times.  \n** Keeping communities informed by supporting local news. **[franklinsavings.bank](https://www.franklinsavings.bank/?utm_source=Community+News+Supporting+Sponsor&utm_medium=Article+Page&utm_campaign=FJ%2FLFA%2C+RH%2C+RFT+Supporting+Sponsor+2026)**\n\nCopy the Story Link\n\n## Post navigation\n\n[Previous IRS Lewiston office to offer assistance](https://www.sunjournal.com/2010/02/16/irs-lewiston-office-offer-assistance/)\n\n[Next Firefighter Roger Roy retires](https://www.sunjournal.com/2010/02/16/firefighter-roger-roy-retires/)\n\nComments are no longer available on this story\n\nMost Read Stories\n\n1. [3 areas of Lewiston, Auburn named Opportunity Zones, promising more development](https://www.sunjournal.com/2026/11/19/3-areas-of-lewiston-auburn-named-opportunity-zones-promising-more-development/)\n    2. [Maine lawmakers might ease property taxes. Here\u2019s what\u2019s on the table.](https://www.sunjournal.com/2026/11/19/maine-lawmakers-might-ease-property-taxes-heres-whats-on-the-table/)\n    3. [Lewiston student brought $31,000 to school in backpack for show-and-tell](https://www.sunjournal.com/2026/11/18/lewiston-student-brought-31000-to-school-in-backpack-for-show-and-tell/)\n    4. [Turner-area school board votes to censure Greene director](https://www.sunjournal.com/2026/11/18/turner-area-school-board-votes-to-censure-greene-director/)\n    5. [Meet the freshman taking the reins at QB for Leavitt football in state final](https://www.sunjournal.com/2026/11/18/meet-the-freshman-taking-the-reins-at-qb-for-leavitt-football-in-state-final/)\n\nhttps://www.sunjournal.com/2010/02/16/remember-maine",
+  "https://apnews.com/today-in-history/february-15": "# Today in History: February 15, USS Maine explodes in Havana Harbor\n\nLifeboats rescue surviving crewmen of the wrecked USS Maine after an underground explosion destroyed the battleship on the night of Feb. 15 as it was anchored in the Havana harbor, Cuba, in 1898. About 260 U.S. Naval personnel were killed in the explosion. The sinking of the U.S. warship was a catalyst for the outbreak of the Spanish-American War and the U.S. officially waged war on April 25. (AP Photo)\n\nBy [THE ASSOCIATED PRESS](https://apnews.com/author/the-associated-press)",
+  "https://digitalmaine.com/arc_200_exhibit_early": "Early Statehood | Maine: From District to Statehood | Maine State Library\n\nSkip to main content\n\nMaine: From District to Statehood\n\n# [Early Statehood](https://digitalmaine.com/arc_200_exhibit_early)\n\n## Governor: William King (1768-1852)\n\nKing was born in Scarborough. At 13 he left school for work. He would go on to own 10 ships, the first cotton mill in Maine and start a bank. King served in the Massachusetts Legislature between 1795 and 1819 representing Thomaston then...\n\n[View More](https://digitalmaine.com/arc_200_exhibit_first_leaders/4)\n\n[Governor: William King (1768-1852)](https://digitalmaine.com/arc_200_exhibit_first_leaders/4)\n\n## Secretary of State: Ashur Ware (1782-1873)\n\nBorn in 1782 in Sherborn. Ware studied law at Harvard University. As well as practicing law, Ware worked as a newspaper editor both in Boston and in Portland. Ware moved to Portland in 1817. He served as secretary of state from 1820 to...\n\n[View More](https://digitalmaine.com/arc_200_exhibit_first_leaders/3)\n\n[Secretary of State: Ashur Ware (1782-1873)](https://digitalmaine.com/arc_200_exhibit_first_leaders/3)\n\n## Treasurer: Joseph C. Boyd (1760-1823)\n\nBorn in 1760 in Newbury. Boyd became a successful merchant in Portland. He was appointed as bankruptcy commissioner for Maine in 1802, though he never served due to an absence from the area, he as also nominated in 1803 to be Marshal of...\n\n[View More](https://digitalmaine.com/arc_200_exhibit_first_leaders/2)\n\n[Treasurer: Joseph C. Boyd (1760-1823)](https://digitalmaine.com/arc_200_exhibit_first_leaders/2)\n\n## Attorney General: Erastus Foote (1777-1856)\n\nBorn in 1777 in Waterbury, Connecticut. Foote studied law in working at law firms in Concord and Camden. In 1811 he was appointed County Attorney of Lincoln County. He also served in the Massachusetts Senate in 1819, before becoming the...\n\n[View More](https://digitalmaine.com/arc_200_exhibit_first_leaders/1)\n\n[Attorney General: Erastus Foote (1777-1856)](https://digitalmaine.com/arc_200_exhibit_first_leaders/1)\n\n* Previous\n* Next\n\n* 1\n* 2\n* 3\n* 4\n\nOn March 15, 1820, the District of Maine officially\nbecame a state when the Act of Separation was passed by Congress and signed by President James Monroe. Now the state had to set about creating its own government and laws.\n\nThe first election was held on April 3, 1820. William King ran unopposed for governor. The first legislative session started on May 31, and the inauguration of Governor King on June 2. In his address King outlined his thoughts of how to build on the ideas of the Constitution.\n\nFor the month of June 1820 the first legislature\ndebated and passed the first Act and Resolves of the state and confirmed the Constitutional\nofficers: the Secretary of State, Treasurer, and\nAttorney General..\n\nPrinting is not supported at the primary Gallery Thumbnail page. Please first navigate to a specific Image before printing.\n\n[Follow](https://network.bepress.com/api/follow/subscribe?publication=MmFmOGM0NzdmNjBiMDAxYjZlMzk1MzkwZDE1NjEzZDE%3D&format=html \"Follow Early Statehood\")\n\n* [Description of the Device of the Seal and Arms of the State of Maine](https://digitalmaine.com/arc_200_exhibit_early/1)\n  \n  ## [Description of the Device of the Seal and Arms of the State of Maine](https://digitalmaine.com/arc_200_exhibit_early/1)\n* [Map of the State of Maine used by the Board of Commissioners, Moses Greenleaf Esq. surveyor by Moses Greenleaf and Board of Commissioners](https://digitalmaine.com/act_of_separation/7)\n  \n  ## [Map of the State of Maine used by the Board of Commissioners, Moses Greenleaf Esq. surveyor](https://digitalmaine.com/act_of_separation/7)\n  \n  _Moses Greenleaf and Board of Commissioners_\n* [Appointment of Erastus Foote as Attorney General by William King](https://digitalmaine.com/arc_200_exhibit_early/2)\n  \n  ## [Appointment of Erastus Foote as Attorney General](https://digitalmaine.com/arc_200_exhibit_early/2)\n  \n  _William King_\n* [Appointment of Prentiss Mellen as Chief Justice of the Supreme Judicial Court by William King](https://digitalmaine.com/arc_200_exhibit_early/3)\n  \n  ## [Appointment of Prentiss Mellen as Chief Justice of the Supreme Judicial Court](https://digitalmaine.com/arc_200_exhibit_early/3)\n  \n  _William King_\n* [Proclamation stating that Maine has been admitted to the Union by William King](https://digitalmaine.com/arc_200_exhibit_early/4)\n  \n  ## [Proclamation stating that Maine has been admitted to the Union](https://digitalmaine.com/arc_200_exhibit_early/4)\n  \n  _William King_\n* [House Journal 1820 by Maine State Legislature (1st: 1820-1821)](https://digitalmaine.com/arc_leg_journals/1)\n  \n  ## [House Journal 1820](https://digitalmaine.com/arc_leg_journals/1)\n  \n  _Maine State Legislature (1st: 1820-1821)_\n* [Senate Journal 1820-21 by Maine State Legislature (1st: 1820-1821)](https://digitalmaine.com/arc_leg_journals/6)\n  \n  ## [Senate Journal 1820-21](https://digitalmaine.com/arc_leg_journals/6)\n  \n  _Maine State Legislature (1st: 1820-1821)_\n* [An Act extending the powers of Towns to restrain cattle running at large by Maine State Legislature and William King](https://digitalmaine.com/arc_act-resolves-1820/19)\n  \n  ## [An Act extending the powers of Towns to restrain cattle running at large](https://digitalmaine.com/arc_act-resolves-1820/19)\n  \n  _Maine State Legislature and William King_\n  \n  Inscription of the text:\n  \n  An Act extending the powers of Towns to restrain cattle running at large  \n  BE it enacted by the Senate and House of Representatives in Legislature assembled, That the inhabitants of any town in this State, may at any legal town-meeting, order and direct that any particular description of neat cattle or other commonable beasts shall not go at large within certain particular part of such town, without a keeper, under the penalties now provided by law in similar cases, and to be recovered in the same manner.\n  \n  [This Act passed June 27, 1820.]\n* [An Act To establish Courts of Sessions by Maine State Legislature and William King](https://digitalmaine.com/arc_act-resolves-1820/27)\n  \n  ## [An Act To establish Courts of Sessions](https://digitalmaine.com/arc_act-resolves-1820/27)\n  \n  _Maine State Legislature and William King_\n  \n  Inscription of the text:\n  \n  An Act To establish Courts of Sessions.\n  \n  SECT. 1. BE it enacted by the Senate and House of Representatives in Legislature assembled, That there shall be a Court of Sessions in the several counties within this State, to consist of one Chief Justice and not exceeding four nor less than two Associate Justices at the discretion of the Governor and Councill, a majority of whom appointed for any county may constitute a quorum for doing business; to be appointed and commissioned by the Governor with advice and consent of Council, as soon as conveniently may be, who are hereby vested with all powers relative to the erection and repair of gaols, and other county buildings, the allowance and settlement of county accounts, the estimate, apportionment and issuing warrants, for assessing county taxes, granting licences, laying out, altering and discontinuing highways, appointing Committees and ordering Juries for that purpose; as well as all other duties appertaining to a Court of Sessions.  \n  SECT. 2. BE it further enacted, That the Courts of Sessions of the shall be holden within and for the several counties in this State, at the times and places following, to wit: within and for the county York at York, on the Tuesday next preceding the third Monday of April, and at Alfred on the Tuesday next preceding the second Monday in September; within and for the county of Oxford, at Paris on the third Tuesday of June and first Tuesday of October; within and for the county of Cumberland, at Portland, on the fourth Tuesday in March, and on the second Tuesday in September; within and for the county of Kennebec, at Augusta, on the last Tuesday in April and on the first Tuesday in August; within and for the county of Somerset, at Norridgewock, on the second Tuesday in March, and on the second Tuesday in September; within and for the county of Lincoln, at Wiscasset, on the Thursday succeeding the fourth Monday in April; at Warren, on the Thursday succeeding the second Monday in January; at Topsham, on the Thursday, succeeding the fourth Monday in August; within and for the county of Hancock, at Castine, on the Thursday next succeeding the third Tuesday of March, and on the Thursday next succeeding the third Tuesday of November; within and for the county of Washington, at Machias, on the first Tuesday in March, and on the first Tuesday in September; within and for the county of Penobscot, at Bangor on the first Tuesday of March, and on the first Tuesday of September.  \n  SECT. 3. BE it further enacted, That all matters, taken for, returnable to, or are now pending in the several Courts of Session, shall be returnable to, have day, be proceeded in, and determined by the respective Courts of Sessions, within and for the same counties, at the term thereof next to be holden as by this Act provided. And the Clerks of the Circuit Court of Common Pleas, within the several counties shall be Clerks of the Court of Sessions.  \n  SECT. 4. BE it further enacted, That the Justices of the Court of Sessions, shall receive for their services three dollars for each day, during their attendance in said Court, and one dollar for every ten miles travel, to be paid out of the county Treasury.  \n  SECT. 5. BE it further enacted, That at whenever it shall happen, that there is not a majority of said Justices, assembled at the time for holding the said Court, any one or more of said Justices, shall have power to adjourn said Court, until a quorum shall be assembled.  \n  SECT. 6. Be it jU1'thel' enacted, That all acts heretofore made respecting Courts of Sessions, and which are inconsistent with the provisions of this act, be, and the same are hereby repealed.\n  \n  [This Act passed June 27, 1820.]\n* [An Act to modify and limit the terms and conditions of the Act for Separation relative to Bowdoin College and encourage Literature and the arts and sciences by Maine State Legislature and William King](https://digitalmaine.com/arc_act-resolves-1820/7)\n  \n  ## [An Act to modify and limit the terms and conditions of the Act for Separation relative to Bowdoin College and encourage Literature and the arts and sciences](https://digitalmaine.com/arc_act-resolves-1820/7)\n  \n  _Maine State Legislature and William King_\n  \n  Inscription of the text:\n  \n  An Act to modify and limit the terms and conditions of the Act for Separation relative to Bowdoin College and encourage Literature and the Arts and Sciences. BE it enacted by the Senate and House of Representatives in Legislature assembled, That provided the Legislature of the Commonwealth of Massachusetts shall agree thereto, the President and Trustees and the Overseers of Bowdoin College, having already assented thereto, the terms and conditions mentioned in the Act of the Commonwealth of Massachusetts, passed on the nineteenth day of June, in the year of our Lord one thousand eight hundred and nineteen, entitled \"Inscription of the text:\n  \n  An Act relating to the Separation of the District of Maine from Massachusetts proper, and forming the same into a separate and Independent State,\" be and they hereby are so far modified, limited or annulled, as that the said President and Trustees and the Overseers of Bowdoin College shall have, hold and enjoy their powers and privileges in all respects, subject, however, to be altered, limited, restrained or extended by the Legislature of the State of Maine, as shall by said Legislature be judged necessary to promote the best interests of said institution.\n  \n  [This Act passed June 16, 1820.]\n* [An Act to prevent the introduction of Paupers from foreign ports or places by Maine State Legislature and William King](https://digitalmaine.com/arc_act-resolves-1820/29)\n  \n  ## [An Act to prevent the i",
+  "https://digitalarchives.maine.gov/collection/13342/an-act-of-admission-of-the-state-of-maine-into-the-union-march-3-1820": "# An Act of Admission of the State of Maine into the Union, March 3, 1820\n\n[Browse this collection](https://digitalarchives.maine.gov/browse/collection/13342)\n\nThe Act of Admission of the State of Maine into the Union, passed by the U.S. Congress on March 3, 1820, officially established it as the 23rd state. This Act formalized Maine's transition from a district of Massachusetts to a sovereign state within the United States. The Act of Admission was passed as part of the Missouri Compromise, which also admitted Missouri as a slave state.\n\n* * *\n\n## Records\n\n[Act Of Admission Of Maine To The Union](https://digitalarchives.maine.gov/view/212391/act-of-admission-of-maine-to-the-union)\n\n[Browse this collection](https://digitalarchives.maine.gov/browse/collection/13342)\n\n## Collection organization\n\n| |Level of Description |Summary |Catalog Record |\n| --- | --- | --- | --- |\n|Load error! | | | |\n\n## Quick Links\n\n* [State Archives](https://www.maine.gov/sos/arc/)\n* [MSA catalog](https://archives.maine.gov/)\n* [Secretary of State Home](https://www.maine.gov/sos/)\n* [Maine.gov](https://www.maine.gov/portal/index.html)\n* [MSA Statute](https://legislature.maine.gov/statutes/5/title5sec95-C.html)\n\n## Contact Information\n\nTelephone: 207-287-5790  \nEmail: [maine.archives@maine.gov](mailto:maine.archives@maine.gov)\n\n## Open to Collaborate\n\nOpen to Collaborate image\n\nMaine State Archives is committed to the development of new modes of collaboration, engagement, and partnership with Indigenous peoples for the care and stewardship of past and future heritage collections.\n\n[_Learn more about this notification_](https://localcontexts.org/notice/open-to-collaborate/)\n\n## Accessibility of Information\n\nIf content on this website is not accessible and you would like to request the information in a different format, please contact (207) 626-8400.\n\n[_Language Access_](https://www.maine.gov/sos/language/index.html)",
+  "https://www.census.gov/newsroom/stories/maine-admission-anniversary.html": "U.S. flag\n\nAn official website of the United States government\n\nHere\u2019s how you know\n\nHere\u2019s how you know\n\n//* [Census.gov](https://www.census.gov/en.html) /\n* [Newsroom](https://www.census.gov/newsroom.html) /\n* [Stats for Stories](https://www.census.gov/newsroom/stories.html) /\n* Maine 200th Anniversary (23rd state): March 15, 2020\n\n# Stats for Stories: Maine 200th Anniversary (23rd state): March 15, 2020\n\n# Stats for Stories: Maine 200th Anniversary (23rd state): March 15, 2020\n\nMarch 15, 2020\n\n**Press Release Number:** CB20-SFS.41\n\n[stories-maine-1300x867](https://www.census.gov/content/dam/Census/newsroom/stories/2020/stories-maine-1300x867.jpg)\n\nFrom the [Guide to 2010 State and Local Census Geography \u2014 Maine \u2014 History](https://www.census.gov/geographies/reference-files/2010/geo/state-local-geo-guides-2010/maine.html \"Maine\") :\n\nMaine was originally part of Massachusetts. It was included in the Charter of New England in 1620 and the Charter of Massachusetts Bay in 1629; the latter became the Constitution of the Massachusetts Bay Colony, predecessor to the Commonwealth of Massachusetts.\n\nIn 1819, Massachusetts agreed to allow its district of Maine to petition for statehood. Maine was admitted to the Union as a separate state on March 15, 1820, as the 23rd state. The state\u2019s boundary with Canada was not formally established until the Webster-Ashburton Treaty of 1842, when Maine assumed generally the same boundary as the present state.\n\nCensus data for Maine are available beginning with the 1790 census. Maine was enumerated as a separate district within the state of Massachusetts in the 1790, 1800, and 1810 censuses. Presentation of data as a separate state began with the 1820 census. The population of the legal area of Massachusetts (of which the area of Maine was a part) was 700,745 in 1810; 574,564 in 1800; and 475,327 in 1790.\n\nData for the legally established state of Maine are available beginning with the 1820 census.\n\n## Key Stats\n\nFrom QuickFacts: statistics for all states and counties, and for cities and towns with a population of 5,000 or more.\n\n* [external-link.svg United States; Maine; Portland city, Maine; Lewiston city, Maine; Bangor city, Maine; Augusta city, Maine](https://www.census.gov/quickfacts/fact/table/US,ME,portlandcitymaine,lewistoncitymaine,bangorcitymaine,augustacitymaine/PST045218 \"United States; Maine; Portland city, Maine; Lewiston city, Maine; Bangor city, Maine; Augusta city, Maine \")\n\n[](https://www.census.gov/quickfacts/fact/table/US,ME,portlandcitymaine,lewistoncitymaine,bangorcitymaine,augustacitymaine/PST045218)\n\nNote: The dashboard shown above is cropped at the bottom. Click on the image to see the full dashboard. Click [here](https://www.census.gov/quickfacts/fact/table/ME,US,portlandcitymaine,lewistoncitymaine,bangorcitymaine,augustacitymaine/PST045218 \"Maine\") to see the table view showing the United States; Maine; Portland city, Maine; Lewiston city, Maine; Bangor city, Maine; Augusta city, Maine (state capital).\n\n## More Stats\n\nFrom [data.census.gov](https://data.census.gov/cedsci/) \u2014 the U.S. Census Bureau's new dissemination platform, replacing American FactFinder (AFF) which will be taken offline on March 31, 2020.\n\n* [external-link.svg Maine Profile](https://data.census.gov/cedsci/profile?g=0400000US23&q=Maine \"Maine Profile\")\n\nSource: 2018 [American Community Survey (ACS)](https://www.census.gov/programs-surveys/acs) , 1-Year Estimates.\n\n* [external-link.svg TableID DP05, ACS Demographic and Housing Estimates, Maine & United States](https://data.census.gov/cedsci/table?q=DP05%3A%20ACS%20DEMOGRAPHIC%20AND%20HOUSING%20ESTIMATES&g=0100000US_0400000US23&tid=ACSDP1Y2018.DP05&hidePreview=true&vintage=2018 \"TableID DP05, ACS Demographic and Housing Estimates, Maine & United States\")\n\nFrom the [Statistics in Schools](https://www.census.gov/schools/) program:\n\n* * * *\n  \n  [Visualization State Facts for Students October 13, 2023 Brings data close to home by helping students collect, analyze, and compare kid-friendly information about their own state.](https://www.census.gov/library/visualizations/interactive/state-facts-for-students.html \"State Facts for Students\")\n  \n* * *\n\nFrom [Census Business Builder: Regional Analyst Edition - 3.0](https://cbb.census.gov/rae/) :\n\n* [external-link.svg Region: Maine](https://cbb.census.gov/rae/=map&industry0=00&geoType=state&dataVariable=1&centerX=-8036160&centerY=5547636&level=7&geoId=23&dynHeader=Maine \"Region: Maine \")\n* [external-link.svg Local Business Profile, All Sectors - Maine](https://cbb.census.gov/rae/=regionreport&industry0=00&dynHeader=My+region&reportType=detailed&dynGeo_state=23 \"Local Business Profile, All Sectors - Maine \")\n\nFrom the [State Data Center (SDC) Program](https://www.census.gov/about/partners/sdc.html \"State Data Center (SDC) Program\") :\n\n* [external-link.svg Maine](https://www.census.gov/about/partners/sdc/member-network/maine.html \"Maine\")\n\nFrom Foreign Trade > [U.S. International Trade Data](https://www.census.gov/foreign-trade/data/index.html) :\n\n* [external-link.svg State Exports from Maine](https://www.census.gov/foreign-trade/statistics/state/data/me.html? \"State Exports from Maine \")\n* [external-link.svg State Imports to Maine](https://www.census.gov/foreign-trade/statistics/state/data/imports/me.html? \"State Imports to Maine \")\n* [external-link.svg USA Trade Online, the Official Source of Trade Statistics (FREE to all users).](https://usatrade.census.gov/? \"USA Trade Online, the Official Source of Trade Statistics (FREE to all users). \")\n\nNote: After you create an account, select options for State Export Data (Origin of Movement) or State Import Data (State of Destination) by HS or NAICS. Select State (Maine) and Measures, Commodity, Country and/or Time for data. For more information, see [Quick Start Guide](https://www.census.gov/foreign-trade/statistics/dataproducts/uto-help/uto-help.html) .\n\n### Outside Links\n\nShare\n\n[Facebook](https://www.facebook.com/sharer/sharer.php?quote=Maine+joined+the+Union+on+March+15%2C+1820%2C+as+the+23rd+state.+Nickname%28s%29%3A+The+Pine+Tree+State%2C+Vacationland.+Motto%3A+%22Dirigo%22+%28Latin+for+%22I+direct%22%29.&u=https://www.census.gov/newsroom/stories/maine-admission-anniversary.html \"Facebook\") [X (Twitter)](https://twitter.com/intent/tweet?url=https://www.census.gov/newsroom/stories/maine-admission-anniversary.html&text=Maine+joined+the+Union+on+March+15%2C+1820%2C+as+the+23rd+state.+Nickname%28s%29%3A+The+Pine+Tree+State%2C+Vacationland.+Motto%3A+%22Dirigo%22+%28Latin+for+%22I+direct%22%29. \"X (Twitter)\") [LinkedIn](https://www.linkedin.com/sharing/share-offsite/?url=https://www.census.gov/newsroom/stories/maine-admission-anniversary.html&title=Stats+for+Stories%3A+Maine+200th+Anniversary+%2823rd+state%29%3A+March+15%2C+2020&text=Maine+joined+the+Union+on+March+15%2C+1820%2C+as+the+23rd+state.+Nickname%28s%29%3A+The+Pine+Tree+State%2C+Vacationland.+Motto%3A+%22Dirigo%22+%28Latin+for+%22I+direct%22%29.&source=U.S.+Census+Bureau \"LinkedIn\")\n\n### You May Be Interested In\n\nFacts for Features & Special Editions [Facts for Features Facts for Features consist of collections of statistics from the Census Bureau's demographic and economic subject areas.](https://www.census.gov/newsroom/facts-for-features.html)\n\nVisualization [Census Infographics & Visualizations Explore Census data with infographics and visualizations covering a broad range of topics.](https://www.census.gov/library/visualizations.html)\n\nAmerica Counts Story [America Counts: Stories Tells the stories behind the numbers in a new inviting way. It features stories on various topics such as housing, employment and population.](https://www.census.gov/AmericaCounts)\n\nPage Last Revised - December 16, 2021\n\n\u2715\n\nIs this page helpful?  \nThumbs Up Image Yes Thumbs Down Image No\n\n\u2715\n\nNO THANKS\n\n255 characters maximum 255 characters maximum reached\n\n\u2715\n\nThank you for your feedback.  \nComments or suggestions?\n\nTop\n\nBack to Header\n\nReceive Updates\n\nTo sign up for updates please enter your email address.\n\nEnter your email address Subscribe\n\n* * *\n\n* * *\n\nMeasuring America's People, Places, and Economy",
+  "https://www.govinfo.gov/content/pkg/STATUTE-3/pdf/STATUTE-3-Pg544.pdf": "544\n\nSTATUTE 1g,\nMarch 3, 1820.\n\nAct of April\n7, 1820, ch. 39.\nThe people\nof Maine, with\nthe consent of\nthe legislature\n\nof Massachu-\nsetis, have\nformed them-\nselves into an\nindependent\nstate, &c,\nMaine admit-\nted into the\nUnion from 15th\nMarch, 1820.\n\nSrature I,\n\nMarch 4, 1820.\n\nAct of March\n2, 1811, ch. 30.\nThe act es-\ntablishing trad-\ning-houses with\n\nthe Indian\n\ntribes, continu-\ned until 3d\nMarch, 1821.\nAct of March\n3, 1821, ch. 45.\n\nSrature I.\n\nMarch 4, 1820.\n\nCircuit court\nto be held at\nColumbus, the\nfirst Mondays of\nSept. and Jan.\n\nCauses, &c.\nto be continued\nover, &c.\n\nDistrict court\nto be held at\nColumbus, the\nsecond Mon-\ndays of Sept.\nand January.\n\nSIXTEENTH CONGRESS. Sess. I. Cu..d9, 20,21. 1820.\n\nCuar. XIX.\u2014An Act for the admission of the state of Maine into the Union. (a)\n\nWurreas, by an act of the state of Massachusetts, passed on the nine-\nteenth day of June, in the year one thousand eight hundred and nineteen,\nentitled \u201cAn act relating to the separation of the district of Maine from\nMassachusetts proper, and forming the same into a separate and inde\npendent state,\u201d the people of that part of Massachusetts heretofore known\nas the district of Maine, did, with the consent of the legislature of said\nstate of Massachusetts, form themselves into an independent state, and\ndid establish a constitution for the government of the same, agreeably to\nthe provisions of said act\u2014Therefore,\n\nBe it enacted by the Senate and House of Representatives of the United\nStates of America, in Congress assembled, That from and after the fif-\nteenth day of March, in the year one thousand eight hundred and twenty,\nthe state of Maine is hereby declared to be one of the United States of\nAmerica, and admitted into the Union on an equal footing with the ori-\nginal states, in all respects whatever.\n\nApprovep, March 3, 1820.\n\nCuar. XX.\u2014An Act to continue in force for a further time, the act entitled\n\u201cAn act for establishing trading-houses with the Indian tribes.\u201d\n\nBe it enacted by the Senate and House of Representatives of the United\nStates of America, in Congress assembled, That the act, entitled \u201cAn\nact for establishing trading-houses with the Indian tribes,\u201d passed on\nthe second day of March, one thousand eight hundred and eleven, and\nwhich was, by subsequent acts, continued in force until the first day of\nMarch, one thousand eight hundred and twenty, shall be, and the same\nis hereby, further continued in force until the third day of March, one\nthousand eight hundred and twenty-one, and no longer.\n\nApprovep, March 4, 1820.\n\nCuar, XXI\u2014An Act altering the place of holding the circuit and district court\nin the district of Ohio. (b)\n\nBe it enacted by the Senate and House of Representatives of the United\nStates of America, in Congress assembled, That the circuit court in and\nfor the district of Ohio, shall, from and after the passage of this act, be\nheld at Columbus, in said district, on the first Mondays of September and\nJanuary, [in] each and every year ; and that all causes, actions, suits, pro-\ncess, pleadings, and other proceedings, of every description, that are, or\nshall be, existing or depending in the said circuit court, shall be contin-\nued over and returnable to the said circuit court, to be held at Columbus\nas aforesaid, and shall be proceeded with in due form of law.\n\nSec. 2. And be it further enacted, That the district court, in and\nfor the district of Ohio, shall, from and after the passage of this act, be\nheld at Columbus, in said district, on the second Mondays of September\nand January, each and every year; and that all causes, actions, suits, pro-\ncess, pleadings, and other proceedings, of every description, that are or\n\n(a) The acts of Congress relating to the state of Maine, in addition to this act, are:\n\nAn act establishing a circuit court within and for the district of Maine, March 30, 1820, ch. 27,\n\nAn act apportioning the representatives in the seventeenth Congress to be elected in the state of\nMassachusetts and Maine, and for other purposes, April 7, 1820, ch. 39.\n\n(b) Act of April 22, 1824, ch. 36, Act of May 20, 1826, ch. 132, Act of May 5, 1830, ch. 89, sec. 3.\n\nBy the act of March 10, 1838, ch. 33, the circnit and district courts are to be holden on the first Mon-\nday of July, and the third Monday in December,\n\nBy the act of June 1, 1842, ch. 31, the term of the circuit and district courts of Ohio, required to\nbe holden on the first Monday of July, annually, at Columbus, shall be held at Cincinnati.\n\ni AUTHENTICATED\nU.S. GOVERNMENT\nINFORMATION\n\nGPO",
+  "https://www.mainememory.net/media/pdf/34544.pdf": "Contributed to Maine Memory Network by Maine Historical Society (Broadside 110; 2009.352) MMN #34544\n\nDate: 1820 Description: Proclamation of statehood\n\n### State of Maine \u2013\u2013\u2013\u2013 By William King, President of the Convention, A Proclamation.\n\nWHEREAS the delegates of the People of Maine assembles in Con- vention at Portland by adjournment on the fifth day of January last, Resolved \"that after the fifteenth day of March, then next, on condition that the \"proposed State of Maine shall have been admitted into the Union, the \"President be requested to issue his Proclamation to the People of the \"State of Maine, making known such admission, and that the Constitution \"proposed by the Convention and adopted by the People is the Constitution \"and frame of government for the State.\" Now therefore, I, William King, President of the Convention aforesaid, do by these presents make known, that on the third day of March instant the State of Maine was by an Act of Congress of the United States of America admitted into the Union on an equal footing with the original States from and after the fifteenth day of March instant : and that the Constitution prepared by said Convention and by them submitted to the People, was adopted by the People, and is now the Constitution and frame of Government of the State of Maine\u2013\u2013 of all which, the citizens of said state will take notice and govern them- selves accordingly. Done at Portland, this sixteenth day of March, in the year of our Lord one thousand eight hundred and twenty, and of the Inde- pendence of the United States the forty-fourth. William King.\n\nBy the President of the Convention Ashur Ware, Secretary of State pro tem.",
+  "http://www.maine.gov/governor/mills/official_documents/proclamations/2025-02-maine-statehood-day-march-15": "Select Language \u25bc\n\n## [Office of Governor Janet T. Mills](http://www.maine.gov/governor/mills/)\n\n* [Contact](http://www.maine.gov/governor/mills/contact)\n* [Newsroom](https://www.maine.gov/governor/mills/newsroom)\n\nSearch\n\nSubmit\n\n[Home](http://www.maine.gov/governor/mills/) \u2192 [Official Documents](http://www.maine.gov/governor/mills/official_documents) \u2192 [Proclamations](http://www.maine.gov/governor/mills/official_documents/proclamations) \u2192 Maine Statehood Day - March 15\n\nState of Maine Proclamation\n\n**WHEREAS,** on July 26, 1819, the citizens of Maine voted decisively in support of Maine separating from the Commonwealth of Massachusetts and becoming an independent state; and\n\n**WHEREAS,** the United States Congress received Maine\u2019s petition for statehood and voted affirmatively to accept Maine as the 23rd State of the United States; and\n\n**WHEREAS,** U.S. Secretary of State James Monroe notified Maine that it would formally and legally be an independent state beginning on March 15, 1820; and\n\n**WHEREAS,** March 15, 2025 marks the 205th anniversary of the achievement of Maine statehood; and\n\n**WHEREAS,** it is important to recognize that our collective history goes much further back long before statehood to the Wabanaki people who first hunted, farmed, fished and occupied much of the land that we call our home; and\n\n**WHEREAS,** in accordance with 1 MRSA \u00a7 116, the State designates March 15th of each year as Maine Statehood Day;\n\n**NOW, THEREFORE,** be it resolved that I, Janet T. Mills, Governor of the State of Maine, do hereby proclaim March 15, 2025 as\n\n## Maine Statehood Day\n\nthroughout the State of Maine, and I encourage all citizens to mark the occasion in reflection, appreciation, and resolve.\n\nIn testimony whereof, I have caused the Great Seal of the State to be hereunto affixed GIVEN under my hand at Augusta this twenty sixth day of February Two Thousand Twenty-Five\n\nOfficial Seal of the State of Maine\n\n* Signature of Shenna Bellows\n* Shenna Bellows\n* Secretary of State\n* TRUE ATTESTED COPY\n\n* Signature of Janet Mills\n* Janet T. Mills\n* Governor\n\n## Credit\n\nInforme Logo\n\nAll rights reserved.\n\n## Information\n\n* [Maine.gov](https://www.maine.gov/)\n* [Site Policies](https://www.maine.gov/portal/policies/index.html)\n* [Accessibility](https://www.maine.gov/portal/policies/accessibility.html)\n* [Document Viewers](https://maine.gov/portal/free-viewers.html)\n* [Governor Janet T. Mills](https://www.maine.gov/governor/)\n\n## Connect\n\n* [Facebook](https://www.facebook.com/GovernorJanetMills)\n* [Twitter](https://twitter.com/GovJanetMills)\n* [Instagram](https://www.instagram.com/governorjanetmills)\n\n## Contact\n\nGovernor Janet Mills  \n1 State House Station  \nAugusta, ME 04333  \n207-287-3531\n\nOriginal text\n\nRate this translation\n\nYour feedback will be used to help improve Google Translate\n\nSource language code Target language code Original text Translated text Translation vote",
+  "https://guides.loc.gov/maine-state-guide/introduction": "[Library of Congress](https://www.loc.gov/) [Research Guides](https://guides.loc.gov/)\n\nSearch this Guide Search\n\n1. [Library of Congress](https://www.loc.gov/)\n2. [Research Guides](https://guides.loc.gov/)\n3. [Main Reading Room](https://guides.loc.gov/main-reading-room)\n4. [Maine: State Resource Guide](https://guides.loc.gov/maine-state-guide)\n5. Introduction\n\n# Maine: State Resource Guide\n\nThis guide provides access to digital materials related to the state of Maine at the Library of Congress, as well as links to external websites and a selected print bibliography.\n\n* [Introduction](https://guides.loc.gov/maine-state-guide/introduction)\n* [Digital Collections](https://guides.loc.gov/maine-state-guide/digital-collections)\n* [Related Resources](https://guides.loc.gov/maine-state-guide/related-resources)\n* [External Websites](https://guides.loc.gov/maine-state-guide/external-websites)\n* [Print Bibliography](https://guides.loc.gov/maine-state-guide/print-bibliography)\n\n## History, Humanities & Social Sciences : [Ask a Librarian](https://ask.loc.gov/history-humanities-social-sciences \"Ask a Librarian\")\n\nHave a question? Need assistance? Use our [**online form**](https://ask.loc.gov/history-humanities-social-sciences) to ask a librarian for help.\n\n**[Chat with a librarian](http://ask.loc.gov/) ,** Monday through Friday, 12-4pm Eastern Time (except Federal Holidays).\n\n**Author:**  \nJennifer Dickinson, _Intern_\n\n**Editor:**  \nAngela McMillian, _Digital Reference Specialist, Researcher & Reference Services_\n\n**Created:** April 1, 2022\n\n**Last Updated:** September 15, 2023\n\n# Introduction\n\nMaine became a state on March 15, 1820 under the Missouri Compromise. It is the largest New England state. The state capital is Augusta.\n\nThis guide compiles links to digital materials related to Maine such as books, government documents, manuscripts, maps, motion pictures, photographs, sheet music, and sound recordings that are available throughout the Library of Congress website. In addition, it provides links to external websites focusing on Maine and a bibliography containing selected works for both general and younger readers.\n\nCarol M. Highsmith, photographer. <i>The Maine State Capitol building in Augusta, the state's capital city</i>. 2017. Library of Congress Prints and Photographs Division.\n\n### [Carol M. Highsmith, photographer. _The Maine State Capitol building in Augusta, the state's capital city_ . 2017. Library of Congress Prints and Photographs Division.](https://www.loc.gov/item/2017883107/)\n\nA. J. Ruger, J Stoner, and Beck & Pauli. <i>Bird's eye view of the city of Augusta, Maine</i>. 1878. Library of Congress Geography and Map Division.\n\n### [A. J. Ruger, J Stoner, and Beck & Pauli. _Bird's eye view of the city of Augusta, Maine_ . 1878. Library of Congress Geography and Map Division.](https://www.loc.gov/item/2007626387/)\n\nCarol M. Highsmith, photographer. <i>One of Maine's most-visited, and most-photographed, sites: the Portland Head Light, is a historic lighthouse in Cape Elizabeth</i>. 2017. Library of Congress Prints and Photographs Division.\n\n### [Carol M. Highsmith, photographer. _One of Maine's most-visited, and most-photographed, sites: the Portland Head Light, is a historic lighthouse in Cape Elizabeth_ . 2017. Library of Congress Prints and Photographs Division.](https://www.loc.gov/item/2017882446/)\n\n* \n* [**Next:** Digital Collections >>](https://guides.loc.gov/maine-state-guide/digital-collections)\n\n* Last Updated: Sep 15, 2023 11:41 AM\n* URL: https://guides.loc.gov/maine-state-guide\n* Print Page\n\n[Login to LibApps](https://loc.libapps.com/libapps/login.php?site_id=9874&target64=L2xpYmd1aWRlcy9hZG1pbl9jLnBocD9nPTEyMjk2NjMmcD04OTk3NjY5)\n\nSubjects: * [History](https://guides.loc.gov/sb.php?subject_id=152245)\n* [U.S. History](https://guides.loc.gov/sb.php?subject_id=159909)\n\nBack to top\n\nHosted by Springshare\n\n[Library of Congress Legal](https://www.loc.gov/legal/) [SpringShare Privacy Policy](https://springshare.com/privacy.html)",
+  "https://www.collins.senate.gov/newsroom/senators-collins-king-commemorate-maine%E2%80%99s-bicentennial-congressional-resolution": "Published: March 15, 2020\n\n# Senators Collins, King Commemorate Maine\u2019s Bicentennial with Congressional Resolution\n\nClick [HERE](https://www.youtube.com/watch?v=UFx7IThuJFU&feature=youtu.be) to watch Senator Collins' bicentennial video.\n\n**Washington, D.C.\u2014** In honor of Maine\u2019s 200 th anniversary, U.S. Senators Susan Collins and Angus King authored a resolution that was passed by the U.S. Senate unanimously this week.  Maine became our nation\u2019s 23 rd state on March 15, 1820.\n\n\u201cIt is a pleasure to join my fellow Mainers in celebrating our bicentennial and the generations of people who have written an inspiring and remarkable history,\u201d **said Senator Collins.** \u201cOur state\u2019s noble legacy is upheld and advanced by Mainers today who protect our pristine environment, keep our economy on the cutting edge, serve our nation in uniform, and continue to make our communities great places to live.\u201d\n\n\u201cMaine\u2019s state motto is simple, declarative, and fitting: Dirigo, or \u2018I Lead.\u2019 And that\u2019s exactly right: for the last 200 years, Maine has led the way, economically, politically, and socially,\u201d **said Senator King.** \u201cRegardless of which of the 16 Counties you\u2019re from, today is an opportunity to celebrate our great fortune to live, work, and play in the greatest state in the nation. I\u2019m grateful for the contributions of all Maine people, and look forward to another 200 years of prosperity, community, commonsense, and leadership.\u201d\n\nSenators Collins and King were originally scheduled to attend the Statehood Day celebration in Augusta on Sunday, but the event was postponed due to precautionary measures related to the coronavirus.\n\nThe text of the resolution submitted by Senators Collins and King to the Congressional Record is as follows:\n\n**SENATE RESOLUTION 541--RECOGNIZING AND CELEBRATING THE 200TH ANNIVERSARY OF THE ENTRY OF MAINE INTO THE UNION AS THE 23RD STATE**\n\nWhereas the place now known as Maine is Wabanaki Homeland, and is currently home to vibrant Indigenous cultures and communities.\n\nWhereas Maine was a District of Massachusetts, one of the thirteen original colonies of the United States;\n\nWhereas by 1820, people living in Maine had built a thriving economy that included farming, forestry, fishing, and shipbuilding industries;\n\nWhereas in March 1820, Congress and President James Monroe approved the Missouri Compromise, authorizing the establishment of the State of Maine and making it the 23rd state of the United States;\n\nWhereas Maine is characterized by its hardworking, altruistic, and independent people and its strong community spirit;\n\nWhereas the state motto, \u201cDirigo,\u201d Latin for \u201cI lead,\u201d reflects the trailblazing nature of the State of Maine and its 1.3 million inhabitants;\n\nWhereas Maine has one of the highest numbers of veterans per capita in the United States and is the home of the nation\u2019s first veterans hospital, Togus;\n\nWhereas the state contributes greatly to our national defense through the Portsmouth Naval Shipyard, Bath Iron Works, Pratt & Whitney, and numerous other suppliers and installations whose skilled employees are a vital asset to our country.\n\nWhereas distinguished statesmen from the State of Maine include William King, Joshua Chamberlain, Hannibal Hamlin, Margaret Chase Smith, and Edmund Muskie;\n\nWhereas Maine is known as \u201cThe Pine Tree State\u201d and \u201cVacationland\u201d for its extensive forests and spectacular scenery that draw millions of visitors every year;\n\nWhereas the majestic beauty of Mount Katahdin, one of New England\u2019s highest peaks and the northern terminus of the Appalachian Trail, and other unspoiled natural treasures beckon outdoor enthusiasts;\n\nWhereas Maine\u2019s rugged coastline and vibrant fall foliage are showcased in particular splendor in Acadia National Park, one of the ten most visited National Parks in the country;\n\nWhereas the pristine Atlantic waters off Maine\u2019s coast support fishermen and women as well as the iconic lobster industry, which is the nation\u2019s most valuable fishery and has become known worldwide as a standard of seafood excellence;\n\nWhereas Maine is the most forested state in the country, with a long history of pulp and paper production and an exciting recent turn towards innovation and diversification of forest products;\n\nWhereas the fertile soils of Maine have helped farmers produce the best potatoes and wild blueberries for generations and have supported the increase of organic agriculture operations;\n\nWhereas March 15, 2020, marks the 200th anniversary of the attainment of statehood by Maine; and\n\nWhereas the bicentennial is a monumental occasion to celebrate and commemorate the achievements of the great State of Maine:\n\nNow, therefore, be it\n\n_Resolved,_ That the Senate recognizes and celebrates the 200 th anniversary of the entry of Maine into the Union as the 23rd State.\n\n\\###\n\n* Print\n* Email\n* Share\n* Tweet\n\n[Previous](https://www.collins.senate.gov/newsroom/senators-collins-king-commemorate-maine%E2%80%99s-bicentennial-congressional-resolution-0)\n\n[Next](https://www.collins.senate.gov/newsroom/senator-collins-calls-hhs-ensure-nutrition-needs-seniors-are-met-during-coronavirus)\n\n## website-search\n\nSite Search"
+ },
+ "item": {
+  "id": "frames_228",
+  "question": "The US Naval ship that sunk in Havana Harbor on February 15, 1898, is named for a state that was admitted to the Union while what woman was serving as First Lady?",
+  "gold": "Elizabeth Monroe",
+  "reasoning_types": "Multiple constraints | Temporal reasoning",
+  "kind": "factual"
+ }
+}

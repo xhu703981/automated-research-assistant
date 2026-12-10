@@ -9,7 +9,7 @@ never declare itself done, and a separate judge model decides.
 
  * Generator: `deepseek/deepseek-v3.2` for plan / rewrite / extract, `google/gemini-2.5-flash-lite` for the final synthesis (after the latency work) via OpenRouter
 * Judge ("JEV", every judgement): `typesafe/jev` via OpenRouter `/api/alpha/decisions` (same client style as `defi-vuln-rag/llm.py::jev`)
-* Search: **Tavily** (primary `SearchProvider`), keyless DuckDuckGo, Parallel, and an offline Mock provider
+* Search: **Parallel** (default) in a fallback chain **Parallel → Tavily → DuckDuckGo** (quota/auth errors fall through automatically), plus an offline Mock provider
 * Embeddings for the cosine prefilter: **local `BAAI/bge-small-en-v1.5`** (fastembed, CPU)
 * Python 3.13, `.venv`, no framework: ~1.6k lines in `ara/`
 
@@ -367,6 +367,34 @@ The same 89 planner sub-queries from the Tavily after-run were sent to Parallel 
 
 **Search provider recommendation:** use **Parallel** as the primary search provider while Tavily is out of credits. It matches Tavily on end-to-end FRAMES accuracy (8/15 vs 8/15 with ordering off) and is close on recorded page recall (11/15 vs 12/15), with fast, complete result lists (20 results/query, 1.3 s). Keep keyless DuckDuckGo only as an emergency fallback: it returned nothing for 28/89 queries and had the lowest recall. When Tavily credits are available again, an interleaved Tavily-vs-Parallel run would settle whether either is better.
 
+## Final fixes: Parallel-first providers, source-quality filter, contiguous citations
+
+**1. Provider defaults and fallback chain.** `auto_provider()` now returns a `FallbackSearchProvider` chain **Parallel → Tavily → DuckDuckGo** (only providers whose key is set; `SEARCH_PROVIDER=<name>` still pins one). A provider that answers with a quota/auth error (HTTP 401, 402, 403, 429, 432; `ProviderUnavailable`, not retried) is disabled for the rest of the process; an error or empty result falls through to the next provider for that query. Each fallback is logged as a `search_fallback` trace event. `ChainedExtractor` is now **Parallel Extract first**, Tavily Extract as the hedge (started if Parallel has not answered in 6 s), then the local HTTP chain, then the snippet; an extractor that hits a quota/auth error is skipped for the rest of the process. This fixes the quickstart, which previously picked Tavily whenever `TAVILY_API_KEY` was set and failed with HTTP 432.
+
+**2. Source-quality score (same Jev call).** The stage-C Jev relevance call now asks a second `score` question per passage: *source quality 0-2* (2 = primary/authoritative/reference: Wikipedia, official sites, papers, reputable news; 1 = ordinary article/blog with substance; 0 = video pages, SEO/content farms, market-report sales pages, spam, forums with no substance). The source URL is passed in the Jev state. Rule: **quality ≤ `quality_drop_max` (default 0.5) → drop, logged as `low_quality`**, regardless of relevance; otherwise keep/drop by relevance as before. If the Jev call fails, quality defaults to 2 (fail-open). The page quality (max over its judged passages) is stored on notes (`Note.source_quality`) and in `page_kept` / `discarded` trace events. Quality does **not** affect ordering (ordering stays off by default). No extra LLM calls.
+
+**3. Contiguous citations.** After validation, citations in the final report are renumbered [1..N] by first appearance, and the Sources list contains only cited sources. The validator semantics are unchanged (illegal numbers and unfetched URLs are still removed first); the run JSON `sources` uses the same final numbering, so the faithfulness grader maps citations correctly.
+
+### Results: cosine+judge, Parallel search, ordering off, with the quality filter (`runs/eval_quality/`)
+
+| cosine+judge (Parallel, no ordering) | previous (`runs/eval_parallel_noorder`) | + quality filter (`runs/eval_quality`) |
+|---|---|---|
+| FRAMES accuracy | 8/15 | 8/15 |
+| FRAMES accuracy after round 1 | 5/15 | 4/15 |
+| FRAMES faithfulness | 0.89 | 0.72 |
+| FRAMES latency mean / p50 / p90 (s) | 63 / 58 / 97 | 52 / 50 / 71 |
+| FRAMES $ / question | 0.0106 | 0.0096 |
+| open rubric coverage | 0.90 | 0.87 |
+| open faithfulness | 0.97 | 0.62 |
+
+Per-item FRAMES correctness is identical in both runs (same 8 items right).
+
+**Low-quality drops:** 28 page instances (sub-question × page) were dropped as `low_quality`; 8 of them were pages kept in the previous run. Domains: facebook.com (3), tributemovies.com (2), and one each of happytours.eu, knowpia.com, khelnow.com, ringkong.com, sportskeeda.com, artificialanalysis.ai, info.mysticstamp.com, dailypassport.com, kw3.com, ace.ewapub.com, ask-oracle.com, birthdaybuddies.net, thedateis.com, soapcentral.com, rocketreach.co, medium.com, claimdepot.com, zoominfo.com, famousfix.com, wikimotors.org, townline.org, presidentsforkids.com, zippia.com. **Wikipedia: 21 kept, 0 dropped.**
+
+**Faithfulness drop:** accuracy is unchanged, but claim-level faithfulness fell (FRAMES 0.89 → 0.72, open 0.97 → 0.62), spread over most items (e.g. open_2 1.00 → 0.44, frames_281 0.89 → 0.17). Checks: every citation number in the new reports resolves to a source whose page text is stored, and the final numbering equals the note numbering the synthesizer saw, so this is not a renumbering artefact. The new open-topic reports contain more specific figures (e.g. "458 Wh/kg", "$87 per kWh") that appear in *other* retrieved sources than the ones cited, i.e. citation mis-attribution by the synthesizer. Whether the quality filter contributes (fewer, different sources) or this is run-to-run variance cannot be told from one run per cell at n = 15 / 6. Next step: a citation-check pass that re-attributes each claim to the note that supports it.
+
+**Example report:** `examples/sample_report.md` regenerated on the same solid-state-batteries topic with the new defaults (search chain Parallel → Tavily → DuckDuckGo, quality filter on, ordering off): status **`complete` after 1 round**, 37 s, $0.011 (previous example: `no_progress_paused` after 2 rounds, 114 s, $0.024). 18 sources, numbered [1..18] contiguously; citations pass `check_report`. One page dropped as low quality (greyb.com). No YouTube sources this time.
+
 ## Cost and latency breakdown
 
 Stage busy-seconds per run before the latency work (summed across concurrent threads; the wall clock is the last column). The after-numbers are in [Latency optimisation](#latency-optimisation).
@@ -412,8 +440,9 @@ Offline, no network, no keys (`MockSearchProvider`, `MockExtractor`, `MockLLM`, 
 ```bash
 python3 -m venv .venv && . .venv/bin/activate
 pip install requests httpx trafilatura readability-lxml beautifulsoup4 lxml_html_clean pypdf pydantic fastembed numpy ddgs pytest
-python -m pytest -q                     # 9 offline tests, no network
-export OPENROUTER_API_KEY=...           # generator + Jev; TAVILY_API_KEY for Tavily (else PARALLEL_API_KEY, else DuckDuckGo)
+python -m pytest -q                     # 12 offline tests, no network
+export OPENROUTER_API_KEY=...           # generator + Jev
+export PARALLEL_API_KEY=...             # default search: chain Parallel -> Tavily -> DuckDuckGo (falls through on quota/auth errors)
 python run.py "your research topic" --kind open --filter cosine+judge --out report.md
 python eval/build_dataset.py            # FRAMES sample + open topics -> eval/data
 python eval/run_eval.py --out runs/eval_after   # both configs x 21 items, interleaved (resumable)

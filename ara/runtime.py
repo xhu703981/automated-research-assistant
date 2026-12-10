@@ -27,6 +27,8 @@ from .verifier import verify
 
 def run_goal(objective, cfg: Config, clients, kind="open", trace_path=None) -> dict:
     m = Metrics(trace_path)
+    if hasattr(clients.provider, "metrics"):   # search-chain fallbacks go to the trace
+        clients.provider.metrics = m
     goal = GoalTracker(objective, cfg.max_rounds, cfg.stall_threshold)
     cache = RunCache(cfg.max_fetches)
     notes, drafts, tried = [], [], []

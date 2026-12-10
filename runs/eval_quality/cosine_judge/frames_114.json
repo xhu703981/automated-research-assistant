@@ -1,0 +1,963 @@
+{
+ "objective": "What painting was stolen from The Louvre exactly 56 years before the birth of activist and songwriter Serj Tankian?",
+ "kind": "factual",
+ "config": {
+  "filter": "cosine+judge",
+  "max_rounds": 3,
+  "max_fetches": 100,
+  "min_notes_per_subq": 2,
+  "stall_threshold": 2,
+  "min_subq": 3,
+  "max_subq": 5,
+  "search_results": 20,
+  "cosine_top_k": 6,
+  "passages_per_page": 3,
+  "chunk_chars": 1000,
+  "page_max_chars": 12000,
+  "judge_batch": 16,
+  "relevance_threshold": 1.0,
+  "max_passages_to_extractor": 8,
+  "answered_threshold": 0.7,
+  "covered_threshold": 0.5,
+  "quality_drop_max": 0.5,
+  "order_by_score": false,
+  "concurrency": 8,
+  "exclude_url_substrings": [
+   "huggingface.co",
+   "frames-benchmark",
+   "google/frames",
+   "kaggle.com"
+  ]
+ },
+ "provider": "parallel",
+ "extractor": "chained",
+ "embedder": "local:BAAI/bge-small-en-v1.5",
+ "status": "complete",
+ "rounds": 1,
+ "answer": "The painting stolen from The Louvre exactly 56 years before the birth of activist and songwriter Serj Tankian was the Mona Lisa.",
+ "report": "# Mona Lisa Theft and Serj Tankian's Birthdate\n\n**Answer:** The painting stolen from The Louvre exactly 56 years before the birth of activist and songwriter Serj Tankian was the Mona Lisa.\n\n## Summary\nSerj Tankian was born on August 21, 1967. Fifty-six years prior to this date would be August 21, 1911. On this date, the Mona Lisa was stolen from the Louvre by Vincenzo Peruggia.\n\n## Key findings\n*   Serj Tankian was born on August 21, 1967 [1, 2, 3, 4, 5, 6, 7].\n*   The Mona Lisa was stolen from the Louvre on August 21, 1911 [8, 9, 10, 11, 12, 13, 14].\n*   The theft of the Mona Lisa occurred exactly 56 years before Serj Tankian's birthdate (1967 - 1911 = 56) [1, 8].\n*   Vincenzo Peruggia stole the Mona Lisa from the Louvre [8, 11, 14].\n*   The painting stolen was a work by Leonardo da Vinci [8, 9].\n\n## Gaps and caveats\nThe evidence does not specify the exact time of day Serj Tankian was born, only the date. However, the theft of the Mona Lisa is described as occurring in the morning [8] or in broad daylight [13], and the question asks for the painting stolen exactly 56 years before his birth, which is precisely determined by the birthdate.\n\n## Sources\n[1] Serj Tankian: Birthday, Age & Birth Date Sources | WhoWasBorn - https://whowasborn.com/people/serj-tankian\n[2] Serj Tankian \u2014 Biography, Discography, Albums & Expert Reviews | AllMusic - https://www.allmusic.com/artist/tankian-mn0000743175\n[3] Serj Tankian - MusicBrainz - https://musicbrainz.org/artist/e471b63c-c3b5-4f62-a971-cd0b2273838f\n[4] Serj Tankian - IMDb - https://www.imdb.com/name/nm1413742\n[5] \u200eSerj Tankian - Movies, Music, and Podcasts - Apple Snapshot - https://snapshot.apple.com/us/person/6621244489\n[6] Serj Tankian \u2014 Biography, Discography, Albums & Expert Reviews | AllMusic - https://www.allmusic.com/artist/serj-tankian-mn0000743175\n[7] Serj Tankian - Wikipedia - https://en.wikipedia.org/wiki/Serj_Tankian\n[8] The most audacious thefts at the Louvre in the last century | National Geographic - https://www.nationalgeographic.com/history/article/louvre-museum-robbery-mona-lisa\n[9] Louvre robbed of 'Mona Lisa' painting - UPI Archives - https://www.upi.com/Archives/1911/08/21/Louvre-robbed-of-art-treasure/9561534780526\n[10] How the 1911 theft of the Mona Lisa made it the world\u2019s most famous painting - https://www.spokesman.com/stories/2019/oct/20/how-the-1911-theft-of-the-mona-lisa-made-it-the-wo\n[11] Today in History August 21 | 1911, Mona Lisa, Theft, & Louvre | Britannica - https://www.britannica.com/today-in-history/August-21-The-Mona-Lisa-Theft\n[12] The Theft That Made The 'Mona Lisa' A Masterpiece : NPR - https://www.npr.org/2011/07/30/138800110/the-theft-that-made-the-mona-lisa-a-masterpiece\n[13] Leonardo da Vinci\u2019s Mona Lisa: Stolen from the Louvre in 1911 by Vincenzo Peruggia - The Washington Post - https://www.washingtonpost.com/history/2019/10/20/how-theft-mona-lisa-made-it-worlds-most-famous-painting\n[14] 'The divine Mona Lisa appeared': Uncovering the thief behind the most famous art heist in European history - https://www.bbc.com/culture/article/20261204-the-story-behind-the-most-famous-art-heist-in-european-history-mona-lisa\n",
+ "sources": {
+  "1": {
+   "url": "https://whowasborn.com/people/serj-tankian",
+   "title": "Serj Tankian: Birthday, Age & Birth Date Sources | WhoWasBorn"
+  },
+  "2": {
+   "url": "https://www.allmusic.com/artist/tankian-mn0000743175",
+   "title": "Serj Tankian \u2014 Biography, Discography, Albums & Expert Reviews | AllMusic"
+  },
+  "3": {
+   "url": "https://musicbrainz.org/artist/e471b63c-c3b5-4f62-a971-cd0b2273838f",
+   "title": "Serj Tankian - MusicBrainz"
+  },
+  "4": {
+   "url": "https://www.imdb.com/name/nm1413742",
+   "title": "Serj Tankian - IMDb"
+  },
+  "5": {
+   "url": "https://snapshot.apple.com/us/person/6621244489",
+   "title": "\u200eSerj Tankian - Movies, Music, and Podcasts - Apple Snapshot"
+  },
+  "6": {
+   "url": "https://www.allmusic.com/artist/serj-tankian-mn0000743175",
+   "title": "Serj Tankian \u2014 Biography, Discography, Albums & Expert Reviews | AllMusic"
+  },
+  "7": {
+   "url": "https://en.wikipedia.org/wiki/Serj_Tankian",
+   "title": "Serj Tankian - Wikipedia"
+  },
+  "8": {
+   "url": "https://www.nationalgeographic.com/history/article/louvre-museum-robbery-mona-lisa",
+   "title": "The most audacious thefts at the Louvre in the last century | National Geographic"
+  },
+  "9": {
+   "url": "https://www.upi.com/Archives/1911/08/21/Louvre-robbed-of-art-treasure/9561534780526",
+   "title": "Louvre robbed of 'Mona Lisa' painting - UPI Archives"
+  },
+  "10": {
+   "url": "https://www.spokesman.com/stories/2019/oct/20/how-the-1911-theft-of-the-mona-lisa-made-it-the-wo",
+   "title": "How the 1911 theft of the Mona Lisa made it the world\u2019s most famous painting"
+  },
+  "11": {
+   "url": "https://www.britannica.com/today-in-history/August-21-The-Mona-Lisa-Theft",
+   "title": "Today in History August 21 | 1911, Mona Lisa, Theft, & Louvre | Britannica"
+  },
+  "12": {
+   "url": "https://www.npr.org/2011/07/30/138800110/the-theft-that-made-the-mona-lisa-a-masterpiece",
+   "title": "The Theft That Made The 'Mona Lisa' A Masterpiece : NPR"
+  },
+  "13": {
+   "url": "https://www.washingtonpost.com/history/2019/10/20/how-theft-mona-lisa-made-it-worlds-most-famous-painting",
+   "title": "Leonardo da Vinci\u2019s Mona Lisa: Stolen from the Louvre in 1911 by Vincenzo Peruggia - The Washington Post"
+  },
+  "14": {
+   "url": "https://www.bbc.com/culture/article/20261204-the-story-behind-the-most-famous-art-heist-in-european-history-mona-lisa",
+   "title": "'The divine Mona Lisa appeared': Uncovering the thief behind the most famous art heist in European history"
+  }
+ },
+ "notes": [
+  {
+   "fact": "Serj Tankian was born on August 21, 1967.",
+   "url": "https://whowasborn.com/people/serj-tankian",
+   "title": "Serj Tankian: Birthday, Age & Birth Date Sources | WhoWasBorn",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 0,
+   "source_quality": 0.51
+  },
+  {
+   "fact": "Serj Tankian was born in Beirut, Lebanon.",
+   "url": "https://whowasborn.com/people/serj-tankian",
+   "title": "Serj Tankian: Birthday, Age & Birth Date Sources | WhoWasBorn",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 1,
+   "source_quality": 0.51
+  },
+  {
+   "fact": "Serj Tankian was born on August 21, 1967.",
+   "url": "https://www.allmusic.com/artist/tankian-mn0000743175",
+   "title": "Serj Tankian \u2014 Biography, Discography, Albums & Expert Reviews | AllMusic",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 2,
+   "source_quality": 1.7
+  },
+  {
+   "fact": "Serj Tankian was born in Beirut, Lebanon.",
+   "url": "https://www.allmusic.com/artist/tankian-mn0000743175",
+   "title": "Serj Tankian \u2014 Biography, Discography, Albums & Expert Reviews | AllMusic",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 3,
+   "source_quality": 1.7
+  },
+  {
+   "fact": "Serj Tankian was born August 21, 1967.",
+   "url": "https://musicbrainz.org/artist/e471b63c-c3b5-4f62-a971-cd0b2273838f",
+   "title": "Serj Tankian - MusicBrainz",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 4,
+   "source_quality": 1.94
+  },
+  {
+   "fact": "Serj Tankian was born on 21 August 1967.",
+   "url": "https://www.imdb.com/name/nm1413742",
+   "title": "Serj Tankian - IMDb",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 5,
+   "source_quality": 1.56
+  },
+  {
+   "fact": "Born August 21, 1967",
+   "url": "https://www.imdb.com/name/nm1413742",
+   "title": "Serj Tankian - IMDb",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 6,
+   "source_quality": 1.56
+  },
+  {
+   "fact": "Serj Tankian was BORN August 21, 1967.",
+   "url": "https://snapshot.apple.com/us/person/6621244489",
+   "title": "\u200eSerj Tankian - Movies, Music, and Podcasts - Apple Snapshot",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 7,
+   "source_quality": 1.58
+  },
+  {
+   "fact": "Serj Tankian was born on August 21, 1967.",
+   "url": "https://www.allmusic.com/artist/serj-tankian-mn0000743175",
+   "title": "Serj Tankian \u2014 Biography, Discography, Albums & Expert Reviews | AllMusic",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.76,
+   "seq": 8,
+   "source_quality": 1.66
+  },
+  {
+   "fact": "Serj Tankian was born on August 21, 1967.",
+   "url": "https://en.wikipedia.org/wiki/Serj_Tankian",
+   "title": "Serj Tankian - Wikipedia",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.71,
+   "seq": 9,
+   "source_quality": 2.0
+  },
+  {
+   "fact": "Serj Tankian was born on August 21, 1967.",
+   "url": "https://whowasborn.com/people/serj-tankian",
+   "title": "Serj Tankian: Birthday, Age & Birth Date Sources | WhoWasBorn",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.66,
+   "seq": 10,
+   "source_quality": 0.52
+  },
+  {
+   "fact": "The shocking theft of the 'Mona Lisa' occurred on the morning of August 21, 1911.",
+   "url": "https://www.nationalgeographic.com/history/article/louvre-museum-robbery-mona-lisa",
+   "title": "The most audacious thefts at the Louvre in the last century | National Geographic",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 2.0,
+   "seq": 11,
+   "source_quality": 1.75
+  },
+  {
+   "fact": "Vincenzo Peruggia stole the painting from the Louvre.",
+   "url": "https://www.nationalgeographic.com/history/article/louvre-museum-robbery-mona-lisa",
+   "title": "The most audacious thefts at the Louvre in the last century | National Geographic",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 2.0,
+   "seq": 12,
+   "source_quality": 1.75
+  },
+  {
+   "fact": "The painting was a work by Leonardo da Vinci.",
+   "url": "https://www.nationalgeographic.com/history/article/louvre-museum-robbery-mona-lisa",
+   "title": "The most audacious thefts at the Louvre in the last century | National Geographic",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 2.0,
+   "seq": 13,
+   "source_quality": 1.75
+  },
+  {
+   "fact": "Peruggia walked out of the museum with the painting beneath his smock.",
+   "url": "https://www.nationalgeographic.com/history/article/louvre-museum-robbery-mona-lisa",
+   "title": "The most audacious thefts at the Louvre in the last century | National Geographic",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 2.0,
+   "seq": 14,
+   "source_quality": 1.75
+  },
+  {
+   "fact": "No one noticed the painting was missing until more than 24 hours after the theft.",
+   "url": "https://www.nationalgeographic.com/history/article/louvre-museum-robbery-mona-lisa",
+   "title": "The most audacious thefts at the Louvre in the last century | National Geographic",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 2.0,
+   "seq": 15,
+   "source_quality": 1.75
+  },
+  {
+   "fact": "One of the most sensational robberies in years took place at the Louvre today when the noted Mona Lisa of Leonardo di Vinci, was stolen from the wall.",
+   "url": "https://www.upi.com/Archives/1911/08/21/Louvre-robbed-of-art-treasure/9561534780526",
+   "title": "Louvre robbed of 'Mona Lisa' painting - UPI Archives",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 2.0,
+   "seq": 16,
+   "source_quality": 1.85
+  },
+  {
+   "fact": "The picture was seen in its place at noon and shortly afterward it was noted that its place was vacant.",
+   "url": "https://www.upi.com/Archives/1911/08/21/Louvre-robbed-of-art-treasure/9561534780526",
+   "title": "Louvre robbed of 'Mona Lisa' painting - UPI Archives",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 2.0,
+   "seq": 17,
+   "source_quality": 1.85
+  },
+  {
+   "fact": "Search revealed the glass and frame of the picture hidden on the stair way.",
+   "url": "https://www.upi.com/Archives/1911/08/21/Louvre-robbed-of-art-treasure/9561534780526",
+   "title": "Louvre robbed of 'Mona Lisa' painting - UPI Archives",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 2.0,
+   "seq": 18,
+   "source_quality": 1.85
+  },
+  {
+   "fact": "The robbery occurred on August 21, 1911.",
+   "url": "https://www.upi.com/Archives/1911/08/21/Louvre-robbed-of-art-treasure/9561534780526",
+   "title": "Louvre robbed of 'Mona Lisa' painting - UPI Archives",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 2.0,
+   "seq": 19,
+   "source_quality": 1.85
+  },
+  {
+   "fact": "On Aug. 21, 1911, a thief entered the Louvre.",
+   "url": "https://www.spokesman.com/stories/2019/oct/20/how-the-1911-theft-of-the-mona-lisa-made-it-the-wo",
+   "title": "How the 1911 theft of the Mona Lisa made it the world\u2019s most famous painting",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 2.0,
+   "seq": 20,
+   "source_quality": 1.09
+  },
+  {
+   "fact": "The thief lifted a small painting off the wall in the Salon Carre.",
+   "url": "https://www.spokesman.com/stories/2019/oct/20/how-the-1911-theft-of-the-mona-lisa-made-it-the-wo",
+   "title": "How the 1911 theft of the Mona Lisa made it the world\u2019s most famous painting",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 2.0,
+   "seq": 21,
+   "source_quality": 1.09
+  },
+  {
+   "fact": "Twenty-six hours would pass before anyone noticed that the Mona Lisa had gone missing.",
+   "url": "https://www.spokesman.com/stories/2019/oct/20/how-the-1911-theft-of-the-mona-lisa-made-it-the-wo",
+   "title": "How the 1911 theft of the Mona Lisa made it the world\u2019s most famous painting",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 2.0,
+   "seq": 22,
+   "source_quality": 1.09
+  },
+  {
+   "fact": "The heist was discovered when a museum patron arrived at the Salon Carre and found a blank wall space.",
+   "url": "https://www.spokesman.com/stories/2019/oct/20/how-the-1911-theft-of-the-mona-lisa-made-it-the-wo",
+   "title": "How the 1911 theft of the Mona Lisa made it the world\u2019s most famous painting",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 2.0,
+   "seq": 23,
+   "source_quality": 1.09
+  },
+  {
+   "fact": "In 1911, the Mona Lisa was stolen from the Louvre.",
+   "url": "https://www.spokesman.com/stories/2019/oct/20/how-the-1911-theft-of-the-mona-lisa-made-it-the-wo",
+   "title": "How the 1911 theft of the Mona Lisa made it the world\u2019s most famous painting",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 2.0,
+   "seq": 24,
+   "source_quality": 1.09
+  },
+  {
+   "fact": "Leonardo da Vinci's Mona Lisa had been stolen from the Louvre by Vincenzo Peruggia, an Italian housepainter and handyman, and two accomplices.",
+   "url": "https://www.britannica.com/today-in-history/August-21-The-Mona-Lisa-Theft",
+   "title": "Today in History August 21 | 1911, Mona Lisa, Theft, & Louvre | Britannica",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 1.99,
+   "seq": 25,
+   "source_quality": 1.97
+  },
+  {
+   "fact": "The theft occurred on August 21, 1911.",
+   "url": "https://www.britannica.com/today-in-history/August-21-The-Mona-Lisa-Theft",
+   "title": "Today in History August 21 | 1911, Mona Lisa, Theft, & Louvre | Britannica",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 1.99,
+   "seq": 26,
+   "source_quality": 1.97
+  },
+  {
+   "fact": "Peruggia had worked at the Louvre and had helped install the glass case that protected the painting.",
+   "url": "https://www.britannica.com/today-in-history/August-21-The-Mona-Lisa-Theft",
+   "title": "Today in History August 21 | 1911, Mona Lisa, Theft, & Louvre | Britannica",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 1.99,
+   "seq": 27,
+   "source_quality": 1.97
+  },
+  {
+   "fact": "The painting was not found for two years.",
+   "url": "https://www.britannica.com/today-in-history/August-21-The-Mona-Lisa-Theft",
+   "title": "Today in History August 21 | 1911, Mona Lisa, Theft, & Louvre | Britannica",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 1.99,
+   "seq": 28,
+   "source_quality": 1.97
+  },
+  {
+   "fact": "Both Pablo Picasso and J.P. Morgan were briefly suspected of the theft.",
+   "url": "https://www.britannica.com/today-in-history/August-21-The-Mona-Lisa-Theft",
+   "title": "Today in History August 21 | 1911, Mona Lisa, Theft, & Louvre | Britannica",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 1.99,
+   "seq": 29,
+   "source_quality": 1.97
+  },
+  {
+   "fact": "On Aug. 21, 1911, the then-little-known painting was stolen from the wall of the Louvre in Paris.",
+   "url": "https://www.npr.org/2011/07/30/138800110/the-theft-that-made-the-mona-lisa-a-masterpiece",
+   "title": "The Theft That Made The 'Mona Lisa' A Masterpiece : NPR",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 1.99,
+   "seq": 30,
+   "source_quality": 1.93
+  },
+  {
+   "fact": "They'd stolen the 'Mona Lisa.'",
+   "url": "https://www.npr.org/2011/07/30/138800110/the-theft-that-made-the-mona-lisa-a-masterpiece",
+   "title": "The Theft That Made The 'Mona Lisa' A Masterpiece : NPR",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 1.99,
+   "seq": 31,
+   "source_quality": 1.93
+  },
+  {
+   "fact": "The men, three Italian handymen, had just spent the night in an art-supply closet before stealing the painting.",
+   "url": "https://www.npr.org/2011/07/30/138800110/the-theft-that-made-the-mona-lisa-a-masterpiece",
+   "title": "The Theft That Made The 'Mona Lisa' A Masterpiece : NPR",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 1.99,
+   "seq": 32,
+   "source_quality": 1.93
+  },
+  {
+   "fact": "It was 28 hours until anyone even noticed the four bare hooks after the theft.",
+   "url": "https://www.npr.org/2011/07/30/138800110/the-theft-that-made-the-mona-lisa-a-masterpiece",
+   "title": "The Theft That Made The 'Mona Lisa' A Masterpiece : NPR",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 1.99,
+   "seq": 33,
+   "source_quality": 1.93
+  },
+  {
+   "fact": "A New York Times headline from August 24, 1911, reported the investigation into the disappearance of the 'Mona Lisa.'",
+   "url": "https://www.npr.org/2011/07/30/138800110/the-theft-that-made-the-mona-lisa-a-masterpiece",
+   "title": "The Theft That Made The 'Mona Lisa' A Masterpiece : NPR",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 1.99,
+   "seq": 34,
+   "source_quality": 1.93
+  },
+  {
+   "fact": "The heist happened in broad daylight.",
+   "url": "https://www.washingtonpost.com/history/2019/10/20/how-theft-mona-lisa-made-it-worlds-most-famous-painting",
+   "title": "Leonardo da Vinci\u2019s Mona Lisa: Stolen from the Louvre in 1911 by Vincenzo Peruggia - The Washington Post",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 1.38,
+   "seq": 35,
+   "source_quality": 1.94
+  },
+  {
+   "fact": "On Aug. 21, 1911, a thief dressed in a white worker\u2019s smock entered the Louvre.",
+   "url": "https://www.washingtonpost.com/history/2019/10/20/how-theft-mona-lisa-made-it-worlds-most-famous-painting",
+   "title": "Leonardo da Vinci\u2019s Mona Lisa: Stolen from the Louvre in 1911 by Vincenzo Peruggia - The Washington Post",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 1.38,
+   "seq": 36,
+   "source_quality": 1.94
+  },
+  {
+   "fact": "In the Salon Carr\u00e9, the Louvre\u2019s gallery of Renaissance treasures, he lifted a small wooden painting off the wall.",
+   "url": "https://www.washingtonpost.com/history/2019/10/20/how-theft-mona-lisa-made-it-worlds-most-famous-painting",
+   "title": "Leonardo da Vinci\u2019s Mona Lisa: Stolen from the Louvre in 1911 by Vincenzo Peruggia - The Washington Post",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 1.38,
+   "seq": 37,
+   "source_quality": 1.94
+  },
+  {
+   "fact": "Hiding the artwork under his smock, he then walked out into the streets of Paris with his loot.",
+   "url": "https://www.washingtonpost.com/history/2019/10/20/how-theft-mona-lisa-made-it-worlds-most-famous-painting",
+   "title": "Leonardo da Vinci\u2019s Mona Lisa: Stolen from the Louvre in 1911 by Vincenzo Peruggia - The Washington Post",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 1.38,
+   "seq": 38,
+   "source_quality": 1.94
+  },
+  {
+   "fact": "The shocking theft of the 'Mona Lisa' occurred on the morning of August 21, 1911.",
+   "url": "https://www.nationalgeographic.com/history/article/louvre-museum-robbery-mona-lisa",
+   "title": "The most audacious thefts at the Louvre in the last century | National Geographic",
+   "subq_id": "sq4",
+   "root": "sq4",
+   "relevance": 2.0,
+   "seq": 39,
+   "source_quality": 1.85
+  },
+  {
+   "fact": "Vincenzo Peruggia stole the Mona Lisa from the Louvre.",
+   "url": "https://www.nationalgeographic.com/history/article/louvre-museum-robbery-mona-lisa",
+   "title": "The most audacious thefts at the Louvre in the last century | National Geographic",
+   "subq_id": "sq4",
+   "root": "sq4",
+   "relevance": 2.0,
+   "seq": 40,
+   "source_quality": 1.85
+  },
+  {
+   "fact": "Peruggia walked out of the museum with the painting beneath his smock.",
+   "url": "https://www.nationalgeographic.com/history/article/louvre-museum-robbery-mona-lisa",
+   "title": "The most audacious thefts at the Louvre in the last century | National Geographic",
+   "subq_id": "sq4",
+   "root": "sq4",
+   "relevance": 2.0,
+   "seq": 41,
+   "source_quality": 1.85
+  },
+  {
+   "fact": "The Mona Lisa was only recovered in 1913.",
+   "url": "https://www.nationalgeographic.com/history/article/louvre-museum-robbery-mona-lisa",
+   "title": "The most audacious thefts at the Louvre in the last century | National Geographic",
+   "subq_id": "sq4",
+   "root": "sq4",
+   "relevance": 2.0,
+   "seq": 42,
+   "source_quality": 1.85
+  },
+  {
+   "fact": "One of the most infamous heists in the cultural institution's history was the 1911 theft of the Mona Lisa.",
+   "url": "https://www.nationalgeographic.com/history/article/louvre-museum-robbery-mona-lisa",
+   "title": "The most audacious thefts at the Louvre in the last century | National Geographic",
+   "subq_id": "sq4",
+   "root": "sq4",
+   "relevance": 2.0,
+   "seq": 43,
+   "source_quality": 1.85
+  },
+  {
+   "fact": "One of the most sensational robberies in years took place at the Louvre today when the noted Mona Lisa of Leonardo di Vinci, was stolen from the wall.",
+   "url": "https://www.upi.com/Archives/1911/08/21/Louvre-robbed-of-art-treasure/9561534780526",
+   "title": "Louvre robbed of 'Mona Lisa' painting - UPI Archives",
+   "subq_id": "sq4",
+   "root": "sq4",
+   "relevance": 2.0,
+   "seq": 44,
+   "source_quality": 1.89
+  },
+  {
+   "fact": "The picture was seen in its place at noon and shortly afterward it was noted that its place was vacant.",
+   "url": "https://www.upi.com/Archives/1911/08/21/Louvre-robbed-of-art-treasure/9561534780526",
+   "title": "Louvre robbed of 'Mona Lisa' painting - UPI Archives",
+   "subq_id": "sq4",
+   "root": "sq4",
+   "relevance": 2.0,
+   "seq": 45,
+   "source_quality": 1.89
+  },
+  {
+   "fact": "Search revealed the glass and frame of the picture hidden on the stair way.",
+   "url": "https://www.upi.com/Archives/1911/08/21/Louvre-robbed-of-art-treasure/9561534780526",
+   "title": "Louvre robbed of 'Mona Lisa' painting - UPI Archives",
+   "subq_id": "sq4",
+   "root": "sq4",
+   "relevance": 2.0,
+   "seq": 46,
+   "source_quality": 1.89
+  },
+  {
+   "fact": "The prefect of police closed the Louvre and a thorough search is in progress.",
+   "url": "https://www.upi.com/Archives/1911/08/21/Louvre-robbed-of-art-treasure/9561534780526",
+   "title": "Louvre robbed of 'Mona Lisa' painting - UPI Archives",
+   "subq_id": "sq4",
+   "root": "sq4",
+   "relevance": 2.0,
+   "seq": 47,
+   "source_quality": 1.89
+  },
+  {
+   "fact": "It was rumored some weeks ago that a band of expert American picture thieves were in Paris planning to operate in the Louvre.",
+   "url": "https://www.upi.com/Archives/1911/08/21/Louvre-robbed-of-art-treasure/9561534780526",
+   "title": "Louvre robbed of 'Mona Lisa' painting - UPI Archives",
+   "subq_id": "sq4",
+   "root": "sq4",
+   "relevance": 2.0,
+   "seq": 48,
+   "source_quality": 1.89
+  },
+  {
+   "fact": "In August 1911, the Mona Lisa was stolen from the Louvre in Paris.",
+   "url": "https://www.bbc.com/culture/article/20261204-the-story-behind-the-most-famous-art-heist-in-european-history-mona-lisa",
+   "title": "'The divine Mona Lisa appeared': Uncovering the thief behind the most famous art heist in European history",
+   "subq_id": "sq4",
+   "root": "sq4",
+   "relevance": 2.0,
+   "seq": 49,
+   "source_quality": 1.89
+  },
+  {
+   "fact": "The painting had been stolen from Paris's Louvre Museum in the early hours of Monday, 21 August 1911.",
+   "url": "https://www.bbc.com/culture/article/20261204-the-story-behind-the-most-famous-art-heist-in-european-history-mona-lisa",
+   "title": "'The divine Mona Lisa appeared': Uncovering the thief behind the most famous art heist in European history",
+   "subq_id": "sq4",
+   "root": "sq4",
+   "relevance": 2.0,
+   "seq": 50,
+   "source_quality": 1.89
+  },
+  {
+   "fact": "A thief creeps from inside a cupboard where he's been lying in wait all night for his moment to take down the Mona Lisa hanging on a wall.",
+   "url": "https://www.bbc.com/culture/article/20261204-the-story-behind-the-most-famous-art-heist-in-european-history-mona-lisa",
+   "title": "'The divine Mona Lisa appeared': Uncovering the thief behind the most famous art heist in European history",
+   "subq_id": "sq4",
+   "root": "sq4",
+   "relevance": 2.0,
+   "seq": 51,
+   "source_quality": 1.89
+  },
+  {
+   "fact": "He was accused of harbouring the statuettes and for being involved in the theft of the Mona Lisa.",
+   "url": "https://www.bbc.com/culture/article/20261204-the-story-behind-the-most-famous-art-heist-in-european-history-mona-lisa",
+   "title": "'The divine Mona Lisa appeared': Uncovering the thief behind the most famous art heist in European history",
+   "subq_id": "sq4",
+   "root": "sq4",
+   "relevance": 2.0,
+   "seq": 52,
+   "source_quality": 1.89
+  },
+  {
+   "fact": "The thief was an Italian-born painter and decorator called Vincenzo Peruggia.",
+   "url": "https://www.bbc.com/culture/article/20261204-the-story-behind-the-most-famous-art-heist-in-european-history-mona-lisa",
+   "title": "'The divine Mona Lisa appeared': Uncovering the thief behind the most famous art heist in European history",
+   "subq_id": "sq4",
+   "root": "sq4",
+   "relevance": 2.0,
+   "seq": 53,
+   "source_quality": 1.89
+  },
+  {
+   "fact": "Leonardo da Vinci\u2019s Mona Lisa had been stolen from the Louvre by Vincenzo Peruggia, an Italian housepainter and handyman, and two accomplices.",
+   "url": "https://www.britannica.com/today-in-history/August-21-The-Mona-Lisa-Theft",
+   "title": "Today in History August 21 | 1911, Mona Lisa, Theft, & Louvre | Britannica",
+   "subq_id": "sq4",
+   "root": "sq4",
+   "relevance": 1.99,
+   "seq": 54,
+   "source_quality": 1.98
+  },
+  {
+   "fact": "On this day in 1911, a woman with a mysterious smile went missing.",
+   "url": "https://www.britannica.com/today-in-history/August-21-The-Mona-Lisa-Theft",
+   "title": "Today in History August 21 | 1911, Mona Lisa, Theft, & Louvre | Britannica",
+   "subq_id": "sq4",
+   "root": "sq4",
+   "relevance": 1.99,
+   "seq": 55,
+   "source_quality": 1.98
+  },
+  {
+   "fact": "The Mona Lisa was stolen from the Louvre in 1911.",
+   "url": "https://www.britannica.com/today-in-history/August-21-The-Mona-Lisa-Theft",
+   "title": "Today in History August 21 | 1911, Mona Lisa, Theft, & Louvre | Britannica",
+   "subq_id": "sq4",
+   "root": "sq4",
+   "relevance": 1.99,
+   "seq": 56,
+   "source_quality": 1.98
+  },
+  {
+   "fact": "The thief had hoped to sell this somewhat unremarkable Renaissance painting.",
+   "url": "https://www.britannica.com/today-in-history/August-21-The-Mona-Lisa-Theft",
+   "title": "Today in History August 21 | 1911, Mona Lisa, Theft, & Louvre | Britannica",
+   "subq_id": "sq4",
+   "root": "sq4",
+   "relevance": 1.99,
+   "seq": 57,
+   "source_quality": 1.98
+  },
+  {
+   "fact": "In 1913 he attempted to sell the Mona Lisa to an art dealer in Florence.",
+   "url": "https://www.britannica.com/today-in-history/August-21-The-Mona-Lisa-Theft",
+   "title": "Today in History August 21 | 1911, Mona Lisa, Theft, & Louvre | Britannica",
+   "subq_id": "sq4",
+   "root": "sq4",
+   "relevance": 1.99,
+   "seq": 58,
+   "source_quality": 1.98
+  },
+  {
+   "fact": "On Aug. 21, 1911, a thief entered the Louvre and stole the Mona Lisa.",
+   "url": "https://www.spokesman.com/stories/2019/oct/20/how-the-1911-theft-of-the-mona-lisa-made-it-the-wo",
+   "title": "How the 1911 theft of the Mona Lisa made it the world\u2019s most famous painting",
+   "subq_id": "sq4",
+   "root": "sq4",
+   "relevance": 1.99,
+   "seq": 59,
+   "source_quality": 1.21
+  },
+  {
+   "fact": "Twenty-six hours would pass before anyone noticed that the Mona Lisa had gone missing.",
+   "url": "https://www.spokesman.com/stories/2019/oct/20/how-the-1911-theft-of-the-mona-lisa-made-it-the-wo",
+   "title": "How the 1911 theft of the Mona Lisa made it the world\u2019s most famous painting",
+   "subq_id": "sq4",
+   "root": "sq4",
+   "relevance": 1.99,
+   "seq": 60,
+   "source_quality": 1.21
+  },
+  {
+   "fact": "In 1911, the Mona Lisa was not yet instantly recognizable.",
+   "url": "https://www.spokesman.com/stories/2019/oct/20/how-the-1911-theft-of-the-mona-lisa-made-it-the-wo",
+   "title": "How the 1911 theft of the Mona Lisa made it the world\u2019s most famous painting",
+   "subq_id": "sq4",
+   "root": "sq4",
+   "relevance": 1.99,
+   "seq": 61,
+   "source_quality": 1.21
+  },
+  {
+   "fact": "The heist was discovered when a museum patron arrived at the Salon Carre and found a blank wall space.",
+   "url": "https://www.spokesman.com/stories/2019/oct/20/how-the-1911-theft-of-the-mona-lisa-made-it-the-wo",
+   "title": "How the 1911 theft of the Mona Lisa made it the world\u2019s most famous painting",
+   "subq_id": "sq4",
+   "root": "sq4",
+   "relevance": 1.99,
+   "seq": 62,
+   "source_quality": 1.21
+  },
+  {
+   "fact": "Police distributed 6,500 leaflets with the painting's image and offered a 40,000 francs reward.",
+   "url": "https://www.spokesman.com/stories/2019/oct/20/how-the-1911-theft-of-the-mona-lisa-made-it-the-wo",
+   "title": "How the 1911 theft of the Mona Lisa made it the world\u2019s most famous painting",
+   "subq_id": "sq4",
+   "root": "sq4",
+   "relevance": 1.99,
+   "seq": 63,
+   "source_quality": 1.21
+  },
+  {
+   "fact": "The heist happened in broad daylight.",
+   "url": "https://www.washingtonpost.com/history/2019/10/20/how-theft-mona-lisa-made-it-worlds-most-famous-painting",
+   "title": "Leonardo da Vinci\u2019s Mona Lisa: Stolen from the Louvre in 1911 by Vincenzo Peruggia - The Washington Post",
+   "subq_id": "sq4",
+   "root": "sq4",
+   "relevance": 1.92,
+   "seq": 64,
+   "source_quality": 1.91
+  },
+  {
+   "fact": "On Aug. 21, 1911, a thief entered the Louvre.",
+   "url": "https://www.washingtonpost.com/history/2019/10/20/how-theft-mona-lisa-made-it-worlds-most-famous-painting",
+   "title": "Leonardo da Vinci\u2019s Mona Lisa: Stolen from the Louvre in 1911 by Vincenzo Peruggia - The Washington Post",
+   "subq_id": "sq4",
+   "root": "sq4",
+   "relevance": 1.92,
+   "seq": 65,
+   "source_quality": 1.91
+  },
+  {
+   "fact": "He lifted a small wooden painting off the wall in the Salon Carr\u00e9.",
+   "url": "https://www.washingtonpost.com/history/2019/10/20/how-theft-mona-lisa-made-it-worlds-most-famous-painting",
+   "title": "Leonardo da Vinci\u2019s Mona Lisa: Stolen from the Louvre in 1911 by Vincenzo Peruggia - The Washington Post",
+   "subq_id": "sq4",
+   "root": "sq4",
+   "relevance": 1.92,
+   "seq": 66,
+   "source_quality": 1.91
+  },
+  {
+   "fact": "He walked out into the streets of Paris with his loot.",
+   "url": "https://www.washingtonpost.com/history/2019/10/20/how-theft-mona-lisa-made-it-worlds-most-famous-painting",
+   "title": "Leonardo da Vinci\u2019s Mona Lisa: Stolen from the Louvre in 1911 by Vincenzo Peruggia - The Washington Post",
+   "subq_id": "sq4",
+   "root": "sq4",
+   "relevance": 1.92,
+   "seq": 67,
+   "source_quality": 1.91
+  }
+ ],
+ "drafts": [
+  {
+   "round": 1,
+   "answer": "The painting stolen from The Louvre exactly 56 years before the birth of activist and songwriter Serj Tankian was the Mona Lisa.",
+   "p_answered": 0.95,
+   "coverage": {
+    "sq1": 0.99,
+    "sq2": 0.94,
+    "sq3": 0.98,
+    "sq4": 0.98
+   },
+   "gaps": [],
+   "gate_failed": [],
+   "verdict": "achieved",
+   "notes": 68,
+   "fetches_used": 6,
+   "round_wall_s": 32.54
+  }
+ ],
+ "goal": {
+  "objective": "What painting was stolen from The Louvre exactly 56 years before the birth of activist and songwriter Serj Tankian?",
+  "status": "complete",
+  "phase": "executing",
+  "rounds": 1,
+  "stall_count": 0,
+  "sub_questions": [
+   {
+    "id": "sq1",
+    "root": "sq1",
+    "text": "When was Serj Tankian born?",
+    "round": 0
+   },
+   {
+    "id": "sq2",
+    "root": "sq2",
+    "text": "What date was 56 years before Serj Tankian's birth?",
+    "round": 0
+   },
+   {
+    "id": "sq3",
+    "root": "sq3",
+    "text": "What famous painting was stolen from The Louvre in 1911?",
+    "round": 0
+   },
+   {
+    "id": "sq4",
+    "root": "sq4",
+    "text": "Was the Mona Lisa stolen from The Louvre in 1911?",
+    "round": 0
+   }
+  ],
+  "history": [
+   {
+    "event": "goal_created",
+    "round": 0,
+    "objective": "What painting was stolen from The Louvre exactly 56 years before the birth of activist and songwriter Serj Tankian?"
+   },
+   {
+    "event": "planned",
+    "round": 0,
+    "sub_questions": [
+     "When was Serj Tankian born?",
+     "What date was 56 years before Serj Tankian's birth?",
+     "What famous painting was stolen from The Louvre in 1911?",
+     "Was the Mona Lisa stolen from The Louvre in 1911?"
+    ]
+   },
+   {
+    "event": "round_started",
+    "round": 1,
+    "open": [
+     "sq1",
+     "sq2",
+     "sq3",
+     "sq4"
+    ]
+   },
+   {
+    "event": "verdict",
+    "round": 1,
+    "verdict": "achieved",
+    "p_answered": 0.95,
+    "gaps": []
+   }
+  ]
+ },
+ "metrics": {
+  "total_wall_s": 34.33,
+  "stage_busy_s": {
+   "plan": 1.79,
+   "search": 3.77,
+   "embed_snippets": 18.04,
+   "embed_chunks": 56.56,
+   "fetch": 65.37,
+   "judge_relevance": 0.51,
+   "extract": 10.78,
+   "synthesize": 3.0,
+   "verify": 0.12
+  },
+  "stage_calls": {
+   "plan": 1,
+   "search": 4,
+   "embed_snippets": 4,
+   "embed_chunks": 26,
+   "fetch": 4,
+   "judge_relevance": 4,
+   "extract": 4,
+   "synthesize": 1,
+   "verify": 1
+  },
+  "models": {
+   "deepseek/deepseek-v3.2": {
+    "calls": 21,
+    "prompt_tokens": 16673,
+    "completion_tokens": 2189,
+    "cost_usd": 0.005795899999999999,
+    "latency_s": 51.191120624542236
+   },
+   "jev:typesafe/jev-1.14-20261014": {
+    "calls": 10,
+    "prompt_tokens": 43357,
+    "completion_tokens": 2128,
+    "cost_usd": 0.001820994,
+    "latency_s": 1.2389051914215088
+   },
+   "google/gemini-2.5-flash-lite": {
+    "calls": 1,
+    "prompt_tokens": 1829,
+    "completion_tokens": 370,
+    "cost_usd": 0.0003309,
+    "latency_s": 2.9958345890045166
+   }
+  },
+  "tokens_total": 66546,
+  "cost_usd": 0.007948,
+  "counters": {
+   "searches": 4,
+   "duplicate_urls_skipped": 0,
+   "snippets_embedded": 80,
+   "fetch_method:direct_html:trafilatura": 2,
+   "disk_cache_hits": 12,
+   "fetch_method:parallel_extract": 11,
+   "fetch_method:tavily_extract": 3,
+   "page_cache_hits": 6,
+   "chunks_embedded": 204,
+   "embedding_cache_hits": 2,
+   "judge_calls": 9,
+   "passages_judged": 66,
+   "pages_fetch_attempted": 6,
+   "pages_fetched_ok": 4,
+   "fetch_method:excerpt": 2,
+   "pages_snippet_fallback": 2,
+   "fetch_fail_reason:parallel_extract_empty": 3,
+   "fetch_fail_reason:tavily_extract_unavailable_432": 2,
+   "fetch_fail_reason:deadline": 2,
+   "pages_dropped_low_quality": 4,
+   "pages_kept": 20,
+   "illegal_citations_removed": 0,
+   "illegal_urls_removed": 0
+  }
+ },
+ "page_text": {
+  "https://www.nationalgeographic.com/history/article/louvre-museum-robbery-mona-lisa": "The Louvre has a wild history of being robbed in broad daylight\nOne of the most infamous heists in the cultural institution\u2019s history was the 1911 theft of the Mona Lisa\u2014when Pablo Picasso numbered among the suspects.\nIt took just seven minutes for a group of audacious thieves to pull off what may have been one of the most daring crimes in modern art: the theft of Napoleonic-era jewels from the Louvre in Paris on the morning of October 19.\nThe heist, which took place while the museum was open to the public, involved a variety of jewels once owned by members of the French monarchy, including an emerald necklace and earrings that Napoleon gave his second wife Marie-Louise for their wedding. Now, questions are raging about how masked men could successfully evade security and nab priceless objets d\u2019art from one of the most important art institutions in the world.\nIt\u2019s far from the first time. The museum has a longstanding history of shocking break-ins and unsolved thefts\u2014despite being built precisely to protect the nation\u2019s cultural heritage in the wake of a bloody revolution.\nThough the Louvre palace dates back to the 13th century, the museum was founded during the French Revolution, a time of fervor for both egalitarian museums and political systems. In 1792, violent insurgents stormed Louis XVI and Marie Antoinette\u2019s royal residences and declared a republic. Suddenly, the monarchy\u2019s entire art collection belonged to the new state\u2014and were under threat from looters who wanted to seize or smash all traces of the French monarchy.\n(This is what happened the last time the French crown jewels were stolen.)\nThe museum at the Louvre would safeguard state property amid the chaos of the revolution, as well as showcase a newly democratic France\u2019s most prized treasures.\nBut its cultural keepsakes have long proven tempting to would-be art thieves, and over the years the museum racked up a long list of security problems, and thefts.\nHere's the story of some of the museum\u2019s most audacious crimes in the last century\u2014nearly all of which have taken place during broad daylight.\nThe 1911 Mona Lisa heist\nThe shocking theft of the \u201cMona Lisa\u201d\u2014then a lesser-known work by Leonardo da Vinci\u2014occurred on the morning of August 21, 1911. It was a weekday, and Vincenzo Peruggia, an Italian immigrant who had briefly worked at the museum building frames and cases, dressed in his old work uniform and walked into the Louvre unchallenged.\nAt the time, the painting was hung on a wall in the Salon Carr\u00e9, but it was the norm for paintings to be briefly removed for conservation or photography. So no one noticed the painting was missing until more than 24 hours after Peruggia walked out of the museum, the painting beneath his smock.\nThe crime was only discovered once a wealthy patron showed up at the Salon Carr\u00e9 to work on a painting of the gallery. All that remained of the Mona Lisa were the hooks that had affixed its special case\u2014one Peruggia almost certainly constructed himself\u2014to the wall.\nThe manhunt that followed was massive in scope\u2014and, as historian Aaron Freundschuh wrote in a 2006 article in the academic journal Urban History, \u201cfantastically fruitless.\u201d\nOne of the strangest turns in the investigation involved a young Pablo Picasso, who was briefly questioned on the art theft. Though Picasso did not steal the Mona Lisa, it was revealed he had ties to an earlier Louvre theft: He had purchased a pair of ancient Iberian statue heads that had been stolen from the museum a few years earlier, and he surrendered them to the police for fear of prosecution during the Mona Lisa case.\nThe Mona Lisa was only recovered in 1913, when Peruggia attempted to sell it to another museum. It turned out Peruggia had been hiding the painting in his Paris apartment. During his trial, Peruggia claimed he\u2019d stolen da Vinci\u2019s painting as a patriotic gesture toward his home country Italy, though the painting had actually been completed in France and purchased by the French monarch, Francis I, in 1518. Meanwhile, the theft boosted the painting in the public eye, turning Mona Lisa into a household name.\nThe Nazis try to sack the Louvre\nThe Nazi occupation of France in 1940 threatened some of the most significant cultural losses yet: A portion of the Louvre\u2019s collection looted by occupying Nazis.\nBut the Louvre\u2019s director had a plan: Before Paris fell to Nazi Germany, Jacques Jaujard saved much of its collection, transporting over 1,800 wooden cases of precious art into the countryside. Most of the museum\u2019s artworks made it safe and survived the war, and when the Nazis marched into Paris in 1940 they found a mostly empty museum.\nHowever, high-level Nazis did get their hands on several of the museum\u2019s masterworks, like Bartolom\u00e9 Estaban Murillo\u2019s \u201cThe Immaculate Conception of Los Venerables,\u201d which was given to fascist Spain in a 1941 exchange.\nAnd they looted many artworks from French citizens\u2014displaying those in the now-empty Louvre.\nA string of art thefts in broad daylight\nSecurity problems continued to plague the museum after it reopened in the wake of World War II. There was the 1966 theft of antique jewelry as it was being transported back to France after a loan to a Virginia museum. The jewels were recovered after being found in a grocery bag in New York.\nIn January 1976, burglars stole a Flemish painting from the museum, and in December of the same year, masked men burgled a jeweled sword once owned by French King Charles X, accessing the museum from a second-floor scaffold. The sword has yet to be recovered.\nThere was another string of thefts a little over a decade later. In 1990, thieves took a small Renoir painting from the Louvre\u2014cut from its frame in broad daylight and stolen along with 12 pieces of ancient Roman jewelry and a few other paintings. Five years later, two objects were stolen in a single week. And in 1998, a Camille Corot painting was cut from its frame and disappeared. It has yet to be recovered.\nSince then, the museum has attempted to boost security amid widespread criticism, even undergoing a recent security audit, according to Reuters.\nWill the priceless jewels ever be recovered? According to the Associated Press, just one of the objects has been found thus far\u2014a glittering and now broken tiara of emeralds and diamonds once gifted by Napoleon III to his wife, Eug\u00e9nie. But the fate of the other artworks, which includes jewels worn by multiple French queens and empresses, remains uncertain.\nEven if they\u2019re not recovered immediately, however, history shows there\u2019s hope they could someday make it back to the museum: In 2021, a suit of Italian Renaissance armor that had been stolen in 1983 was recovered from a private family collection in western France.\nIn the meantime, the Louvre's long history with audacious thieves\u2014and the debate about how to secure France\u2019s national treasures\u2014seem destined to continue.",
+  "https://www.upi.com/Archives/1911/08/21/Louvre-robbed-of-art-treasure/9561534780526": "[UPI Archives](https://www.upi.com/Archives/ \"UPI Archives\")\n\nAugust 21, 1911\n\n# Louvre robbed of art treasure\n\nBy United Press\n\n[Add as preferred source on Google](https://google.com/preferences/source?q=upi.com \"Add as preferred source on Google\") [Share with X](https://x.com/intent/post?url=https%3A%2F%2Fwww.upi.com%2FArchives%2F1911%2F08%2F21%2FLouvre-robbed-of-art-treasure%2F9561534780526%2F&text=Louvre+robbed+of+art+treasure&via=upi \"Share with X\")\n\nOne of the most sensational robberies in years took place at the Louvre today when the noted _Mona Lisa_ of Leonardo di Vinci, was stolen from the wall. The picture was seen in its place at noon and shortly afterward it was noted that its place was vacant. Little attention was paid to this for a while as the officials believed tbat it had been taken to be photographed. Search showed that no one In authority had ordered its removal and than a hurried canvass of the galleries showed that picture and frame were gone.\n\nAt 3 o'clock the prefect of police closed the Louvre and a thorough search is la progress.\n\nSearch revealed the glass and frame of the picture hidden on the stair way. When the doors were closed the museum was packed, many of them being American tourists. Everyone was compelled to file out through a double line of detectives who closely scrutinized each one.\n\nIt was rumored some weeks ago that a band of expert American picture thieves were in Paris planning to operate in the Louvre and orders were given that the attendants should be more watchful.\n\n[](https://www.upi.com/)\n\nBack to top\n\n[About UPI](https://about.upi.com/) [Contact](https://about.upi.com/contact/) [Corrections](https://about.upi.com/contact/corrections) [Advertisements](https://about.upi.com/contact/advertising/)\n\n[Terms of Use](https://about.upi.com/terms \"Terms of Use\") [Privacy Policy](https://about.upi.com/privacy-policy \"Privacy Policy\")\n\nPrivacy Manager",
+  "https://www.britannica.com/today-in-history/August-21-The-Mona-Lisa-Theft": "**Preferred Source**tells Google you trust our content, so our articles show up more often in your Google Search, Discover feed, and AI Overviews.\n\n*verified*Cite\n\n![Today In History](https://cdn.britannica.com/mendel-resources/3-211/images/shared/tih-logo.png?v=3.211.11)\n\n[August 21](https://www.britannica.com/on-this-day/August-21)\n\n# Today in History\u2014August 21: The *Mona Lisa* Theft\n\n![August 21, 1911: The painting that was nearly unknown until it was stolen](https://cdn.britannica.com/86/290486-050-F5BBE2DC/today-in-history-Mona-Lisa-Is-Stolen.jpg?w=1000)\n\nOn this day in 1911, a woman with a mysterious smile went missing. At the time, almost no one knew her name.\n\nIt was a Monday, and the [Louvre](https://www.britannica.com/topic/Louvre-Museum) was closed for the day. Three men emerged from a closet in the museum that morning. Dressed as janitors, they took a painting off the wall and removed it from its protective case. One man tucked it under his smock, and then they walked out. (Well, almost. According to some accounts, they first tried to exit via a locked door, but a plumber helpfully opened it for them.) The thieves boarded a 7:47 am train out of Paris.\n\nA full day went by before anyone noticed four bare hooks where the painting had once hung.\n\n[Privacy Policy](https://corporate.britannica.com/privacy-policy?abExternalOpen=true&abExternalOpen=true)and\n\n[Terms of Use](https://corporate.britannica.com/termsofuse.html?abExternalOpen=true&abExternalOpen=true).\n\n[Leonardo da Vinci](https://www.britannica.com/biography/Leonardo-da-Vinci)\u2019s [*Mona Lisa*](https://www.britannica.com/topic/Mona-Lisa-painting) had been stolen from the Louvre by Vincenzo Peruggia, an Italian housepainter and handyman, and two accomplices. Peruggia had worked at the Louvre. In fact, he had helped install the glass case that protected the painting.\n\nShe wasn\u2019t found for two years. In that time, though, her story made its way \u2019round the world.\n\nThe media sensation surrounding the theft helped take the painting from relative obscurity\u2014it was just one of nearly 250,000 works in the Louvre and nearly unknown beyond the French art elite\u2014to one of the world\u2019s most famous artworks.\n\nBoth Pablo Picasso and J.P. Morgan were briefly suspected of the theft.\n\nThe *Mona Lisa* was painted between 1503 and 1519, likely a portrait of the wife of one of Leonardo\u2019s wealthy patrons. The thief had hoped to sell this somewhat unremarkable [Renaissance](https://www.britannica.com/art/Renaissance-art) painting, but as the publicity from the theft exploded, he realized the art was now too hot to handle.\n\nHe waited, hoping the frenzy would die down, keeping the painting in a trunk. In 1913 he attempted to sell the *Mona Lisa* to an art dealer in [Florence](https://www.britannica.com/place/Florence) (of all places). The dealer recognized the painting and turned Peruggia in.\n\nHe would be out of prison in months, before the story of the \u201cmost colossal theft of modern times\u201d had even died down.\n\nBy the time the painting was returned to the Louvre\u2014complete with improved security\u2014the woman had become an international celebrity.\n\n- **200 pounds:** Weight of the *Mona Lisa* with its frame and glass\n- **~25,000:** Daily visitors to the *Mona Lisa* now\n- **7 months, 8 days:** Prison time Peruggia served\n\n<!--THE END-->\n\n- **1858:** The [Lincoln-Douglas debates](https://www.britannica.com/event/Lincoln-Douglas-debates) begin\n- **1959:** [Hawaii](https://www.britannica.com/place/Hawaii-state) becomes the 50th state\n- **2017:** The continental U.S. experiences a total solar [eclipse](https://www.britannica.com/science/eclipse)\n\n![Count Basie, 1968](https://cdn.britannica.com/06/6306-050-0A3E4161/Count-Basie-1968.jpg?w=100&h=75&c=crop) ![The Big Dipper](https://cdn.britannica.com/43/200243-050-E59A482F/Wilt-Chamberlain-Harlem-Globetrotters.jpg?w=100&h=75&c=crop) ![Paetongtarn Shinawatra](https://cdn.britannica.com/90/263990-050-37AFF4D2/Paetongtarn-Shinawatra-prime-minister-Thailand-oath-taking-ceremony-Bangkok-for-new-cabinet-September-2024.jpg?w=100&h=75&c=crop)",
+  "https://www.spokesman.com/stories/2019/oct/20/how-the-1911-theft-of-the-mona-lisa-made-it-the-wo": "1. [A&E](https://www.spokesman.com/ae/)\n2. [Art](https://www.spokesman.com/art/)\n\n# How the 1911 theft of the Mona Lisa made it the world\u2019s most famous painting\n\nOct. 20, 2019 Updated Mon., Oct. 21, 2019 at 7:45 p.m.\n\nJournalists gather near a Mona Lisa image by Leonardo da Vinci during a visit at the Louvre museum Sunday, Oct. 20, 2019 in Paris. (Rafael Yaghobzadeh / Associated Press) Journalists gather near a Mona Lisa image by Leonardo da Vinci during a visit at the Louvre museum Sunday, Oct. 20, 2019 in Paris. (Rafael Yaghobzadeh / Associated Press)\n\n* [](https://twitter.com/share?text=How%20the%201911%20theft%20of%20the%20Mona%20Lisa%20made%20it%20the%20world%E2%80%99s%20most%20famous%20painting&url=https://www.spokesman.com/stories/2019/oct/20/how-the-1911-theft-of-the-mona-lisa-made-it-the-wo/)\n* [](mailto:?subject=How%20the%201911%20theft%20of%20the%20Mona%20Lisa%20made%20it%20the%20world%E2%80%99s%20most%20famous%20painting%20-%20from%20the%20Spokesman-Review&body=https://www.spokesman.com/stories/2019/oct/20/how-the-1911-theft-of-the-mona-lisa-made-it-the-wo/)\n* [](https://www.reddit.com/submit?url=https://www.spokesman.com/stories/2019/oct/20/how-the-1911-theft-of-the-mona-lisa-made-it-the-wo/&title=How%20the%201911%20theft%20of%20the%20Mona%20Lisa%20made%20it%20the%20world%E2%80%99s%20most%20famous%20painting)\n* \n\n[Add Spokesman-Review on Google](https://google.com/preferences/source?q=spokesman.com)\n\nBy Terence Mcardle Washington Post\n\nThe heist happened in broad daylight.\n\nOn Aug. 21, 1911, a thief dressed in a white worker\u2019s smock entered the Louvre, closed because it was a Monday. In the Salon Carre, the Louvre\u2019s gallery of Renaissance treasures, he lifted a small painting off the wall and removed its glass shadow box. Hiding the canvas under his smock, he then walked out into the streets of Paris with his loot.\n\nTwenty-six hours would pass before anyone noticed that the Mona Lisa had gone missing.\n\nLeonardo da Vinci\u2019s painting of a 16th-century Florentine noblewoman with an enigmatic smile ranks as one of the world\u2019s most instantly recognized images. Singer Nat \u201cKing\u201d Cole celebrated it in a 1950 pop hit. Cartoonists have parodied it. Dadaist artist Marcel Duchamp scandalized the art world when he painted a mustache on a shoddy reproduction.\n\nThis month the Louvre is mounting a major da Vinci exhibition to mark the 500th anniversary of the artist\u2019s death. The museum is expecting huge crowds.\n\nDa Vinci painted his masterpiece in 1507, but it was only in the 19th century that critics begin to see the work as the pinnacle of Renaissance Florentine painting. In 1911, the Mona Lisa was not yet instantly recognizable. In fact, when the Washington Post first reported the theft and appraised the painting\u2019s value at $5 million, the paper mistakenly ran a picture of the Monna Vanna, a nude charcoal sketch that some believe da Vinci made in preparation to paint the Mona Lisa.\n\nThe theft changed how the world saw the Mona Lisa.\n\nThe heist was discovered when a wealthy museum patron and amateur painter arrived at the Salon Carre to study \u201cLa Jaconde,\u201d as the French call the Mona Lisa. Instead, he found a blank wall space.\n\nThe Louvre routinely removed artwork for photographing so a guard thought nothing of the missing work. But after several hours, he alerted the staff.\n\nThat evening police announced the theft. Georges Benedite, curator of the Louvre, told the press that only a practical joker would steal such a prized painting as it would be too difficult to fence. By contrast, the gendarmes believed the thief would demand a ransom within 48 hours. But two days passed and no one came forward.\n\nThe thief left behind very few clues. Security found a doorknob from the staircase outside the building. A plumber recalled helping a man who had taken off a doorknob while locked in the stairwell.\n\nA guard found the wooden frame and glass covering box on a staircase. The frame had one thumbprint. Paris police inspector Alphonse Bertillon, often credited with inventing the mug shot, believed in the new technique of fingerprinting. However, he had 750,000 prints on file \u2013 too many to check. Instead, he fingerprinted the 257 Louvre employees who had been working that day.\n\nPolice distributed 6,500 leaflets with the painting\u2019s image and offered a 40,000 francs reward. Neighbors informed on neighbors. Co-workers informed on co-workers. Every lead led nowhere \u2013 though the museum did recover some stolen loot.\n\nOn Sept. 7, police arrested the poet Guillaume Apollinaire on suspicion of involvement in the theft of the Mona Lisa and some Egyptian statuettes from the Louvre. The poet\u2019s secretary, Giry Pieret, who was also a small-time art thief, had gone to the Paris-Journal newspaper after a falling-out with Apollinaire, claiming to have information on the Mona Lisa.\n\nPolice interrogated a terrified Apollinaire and eventually released him but not before he gave up the name of a close friend, the painter Pablo Picasso. Picasso knew nothing about the da Vinci but did return some Iberian Bronze Age statues, stolen by Pieret in 1907. (The statuary served as models for his \u201cLes Demoiselles d\u2019Avignon,\u201d a work that helped usher in cubism.)\n\nThe Louvre kept an empty space open for the vanished painting. Crowds of curious onlookers came to gaze at the vacant wall \u2013 among them, absurdist writer Franz Kafka and his close friend Max Brod.\n\nConspiracy theories abounded. Some thought that a forgery ring took it and were selling forgeries to naive but wealthy art lovers. Or a robber baron, perhaps J.P. Morgan, had played fence and purchased the original outright. Others speculated that Adam Worth, the criminal who once purloined Thomas Gainsborough\u2019s \u201cGeorgiana, Duchess of Devonshire,\u201d had taken it. However, Worth had died in 1902 and was buried in a London pauper\u2019s grave.\n\nFor over two years, the painting remained missing. Then the thief stepped forward.\n\nVincenzo Peruggia, an Italian national, was a house painter, mason and aspiring portraitist. He had briefly worked for a company that cut glass for the Louvre. His French co-workers relentlessly bullied him about his nationality, calling him a \u201cmacaroni.\u201d The hotheaded workman had prior arrests for robbing a prostitute and for toting a gun during a brawl.\n\nBecause he was part of the glass crew that had worked at the Louvre, the police had interviewed Peruggia in his Paris apartment in 1911. They believed his alibi that he had been working at a different location the day of the theft. Unbeknownst to them, the Mona Lisa was in the apartment, stashed in a trunk.\n\nIn December 1913, Peruggia wrote to Alfredo Geri, an antiques dealer who had advertised for fine art in several Italian newspapers. Signing his letter \u201cLorenzo,\u201d he indicated that he had the Mona Lisa. Mistakenly believing the painting had been taken by Napoleon during his looting of Italian art, Peruggia expected a reward for returning the painting to what he regarded as its homeland. (The painting had resided in France since 1516 when da Vinci gave the work to his Gallic patron, King Francois I.)\n\nGeri contacted Giovanni Poggi, director of the Uffizi Gallery in Florence, and set up a meeting with Peruggia in Milan. Poggi authenticated the painting and persuaded Peruggia to leave it for \u201csafekeeping.\u201d Then they contacted the Italian police.\n\nChristopher Marinello of Art Recovery International, a company that provides art recovery services to museums and private collectors, said Peruggia\u2019s behavior \u2013 holding and hiding the painting for years \u2013 is common among art thieves.\n\n\u201cA typical art thief tries to get money. When they can\u2019t hide it, they store it until they can get money,\u201d said Marinello. \u201cAs soon as art is stolen, it decreases in value. This happened even in the 1800s when there was no internet. Today everyone knows about every single art theft, whether a turn-of-the-century Matisse painting or a 7-foot garden gnome.\u201d\n\nIn court, Peruggia appeared unhinged, or to use an Italian phrase, \u201cfuori come un balcone\u201d \u2013 outside like a balcony. Repeatedly, he shouted and interrupted the court. He argued with prosecutors. He argued with his lawyer. The judge would bang his gavel and tell him to calm down. Then Peruggia would start up again. First, he said he worked alone. Then he implicated two friends, neither of whom were involved.\n\nThroughout it all, he maintained the theft was an act of patriotism.\n\n\u201cI will make my fortune, and it will arrive in one shot,\u201d he had written in a letter to his father four months after the theft.\n\nPeruggia didn\u2019t make his fortune. But his professed patriotism stirred the Italian jury. On June 5, 1914, he was given a lenient sentence \u2013 just one year and 15 days. He only served seven months. After fighting for Italy in World War I, he returned to France, where he died in 1925.\n\nAnd after a brief tour of Italy, La Giocanda \u2013 as the Italians call it \u2013 was returned to France. By then, it was the most famous painting in the world.\n\nLocal journalism is essential.\n\nGive directly to The Spokesman-Review's Northwest Passages community forums series -- which helps to offset the costs of several reporter and editor positions at the newspaper -- by using the easy options below. Gifts processed in this system are tax deductible.\n\n## Meet Our Journalists\n\n* Jesse Tinsley\n  \n  ### Jesse Tinsley\n  \n  Meet Jesse Tinsley. As a certified drone pilot, this veteran Spokesman-Review photographer often can be seen capturing beautiful aerial photographs of our region. Sometimes though, the job requires getting down with the dogs.\n* Jim Meehan\n  \n  ### Jim Meehan\n  \n  Jim Meehan is no stranger to Zag Nation. As the lead writer covering the Gonzaga men\u2019s basketball team, he tells the stories behind the game and gets fans a bit closer to their favorite players.\n* Molly Quinn\n  \n  ### Molly Quinn\n  \n  There is no artist in Spokane like Molly Quinn. Her whimsical style is instantly recognizable to readers of The Spokesman-Review. She has painted gorgeous illustrations that instantly elevate the journalism accompanying it. She brings to life the stories that defy photography. She makes our pages better.\n* Rob Curley\n  \n  ### Rob Curley\n  \n  Spokesman-Review editor Rob Curley loves to talk with people and learn about their lives, whether it's a best-selling author or a stranger he meets downtown on his walk to lunch. It's that inquisitive nature combined with a playful sense of storytelling that helps make our newspaper different than most.\n\n* Jesse Tinsley\n* Jim Meehan\n* Molly Quinn\n* Rob Curley\n\n## Subscribe to the Serendipity newsletter\n\nGet the day\u2019s top entertainment headlines delivered to your inbox Thursday afternoons.\n\n* * *\n\n## Top Stories in Art\n\n[Spokane-raised painter Jeff Olson returns to Marmot Art Space with 'The Long Run'](https://www.spokesman.com/stories/2026/aug/02/spokane-raised-painter-jeff-olson-returns-to-marmo/)\n\n### [Spokane-raised painter Jeff Olson returns to Marmot Art Space with \u2018The Long Run\u2019](https://www.spokesman.com/stories/2026/aug/02/spokane-raised-painter-jeff-olson-returns-to-marmo/)\n\n* ### [Garland District invites community to paint next Art Alley mural](https://www.spokesman.com/stories/2026/jul/24/garland-district-invites-community-to-paint-next-a/)\n* ### ['Light/Land/Sky' invites three artists to share their experiences with nature at Terrain Gallery](https://www.spokesman.com/stories/2026/jul/20/lightlandsky-invites-three-artists-to-share-their-/)\n* ### [MAC's newest exhibit spotlights basket weaving of Columbia Plateau people](https://www.spokesman.com/stories/2026/jul/19/macs-newest-exhibit-spotlights-basket-weaving-of-c/)\n\n[Sponsored Content](https://www.spokesman.com/sponsored/) [Hayden Homes and Simplicity by Hayden Homes team members present a $4,000 donation to Second Harvest as part of the company\u2019s Give As You Go\u2122 Fund. The fund supports local nonprofits focused on food security, housing solutions, and youth and education throughout the Northwest",
+  "https://www.npr.org/2011/07/30/138800110/the-theft-that-made-the-mona-lisa-a-masterpiece": "Accessibility links\n\n* [Keyboard shortcuts for audio player](https://help.npr.org/contact/s/article?name=what-are-the-keyboard-shortcuts-for-using-the-npr-org-audio-player)\n\n\n\n\n**The Theft That Made The 'Mona Lisa' A Masterpiece** **A century ago, on a quiet morning in Paris, three men dressed as museum workers walked out of the Louvre with what was then a little-known Renaissance portrait.**\n\n### [Fine Art](https://www.npr.org/sections/fine-art/)\n\n# The Theft That Made The 'Mona Lisa' A Masterpiece\n\nHeard on [All Things Considered](https://www.npr.org/programs/all-things-considered/2011/07/30/138834468/)\n\nBy\n\nNPR Staff\n\n#### The Theft That Made The 'Mona Lisa' A Masterpiece\n\n[******Listen**   **\u00b7  5:09******](https://ondemand.npr.org/anon.npr-mp3/npr/atc/2011/07/20110730_atc_06.mp3?d=309&e=138800110&t=progseg&seg=6&p=2&sc=siteplayer&aw_0_1st.playerid=siteplayer)\n\n[**Transcript**](https://www.npr.org/transcripts/138800110) \n\n* [**Download**](https://ondemand.npr.org/anon.npr-mp3/npr/atc/2011/07/20110730_atc_06.mp3?d=309&e=138800110&t=progseg&seg=6&p=2&sc=siteplayer&aw_0_1st.playerid=siteplayer)\n* **`<iframe src=\"https://www.npr.org/player/embed/138800110/138856496\" width=\"100%\" height=\"290\" frameborder=\"0\" scrolling=\"no\" title=\"NPR embedded audio player\">`**\n* [**Transcript**](https://www.npr.org/transcripts/138800110)\n\n![](https://media.npr.org/assets/img/2011/07/29/ap110112031056_wide-c20124d2c28eaa82e6ad7f332cd30815ec24fb78.jpg?s=1100&c=50&f=jpeg) \n\n[Enlarge this image](https://media.npr.org/assets/img/2011/07/29/ap110112031056_wide-c20124d2c28eaa82e6ad7f332cd30815ec24fb78.jpg?s=2600&c=100&f=jpeg)\n\nThe right eye of Leonardo da Vinci's \"Mona Lisa.\" On Aug. 21, 1911, the then-little-known painting was stolen from the wall of the Louvre in Paris. And a legend was born.  **Associated Press**  ****hide caption****\n\n ****toggle caption****\n\n Associated Press\n\n![]()\n\nThe right eye of Leonardo da Vinci's \"Mona Lisa.\" On Aug. 21, 1911, the then-little-known painting was stolen from the wall of the Louvre in Paris. And a legend was born.\n\n Associated Press\n\nIf you were standing outside the Louvre in Paris on the morning of Aug. 21, 1911, you might have noticed three men hurrying out of the museum.\n\nThey would have been pretty conspicuous on a quiet Monday morning, writer and historian James Zug tells weekends on *All Things Considered* host Guy Raz. \"Sunday night was a big social night in Paris,\" he says, \"so a lot of people were hung over on Monday morning.\"\n\nThe men, three Italian handymen, were not hungover. But they might have been a little tired. They'd just spent the night in an art-supply closet.\n\nAnd on that morning, with the Louvre still closed, they slipped out of the closet and lifted 200 pounds of painting, frame and protective glass case off the wall. Stripped of its frame and case, the wooden canvas was covered with a blanket and hustled off to the Quai d'Orsay station, where the trio boarded a 7:47 a.m. express train out of the city.\n\nThey'd stolen the \"Mona Lisa.\"\n\n**Famous, Overnight**\n\nBefore its theft, the \"Mona Lisa\" was not widely known outside the art world. Leonardo da Vinci painted it in 1507, but it wasn't until the 1860s that critics began to hail it as a masterwork of Renaissance painting. And that judgment didn't filter outside a thin slice of French intelligentsia.\n\n\"The 'Mona Lisa' wasn't even the most famous painting in its gallery, let alone in the Louvre,\" Zug says.\n\nDorothy and Tom Hoobler wrote about the painting's heist in their book, *The Crimes of Paris*. It was 28 hours, they say, until anyone even noticed the four bare hooks.\n\nThe guy who noticed was a pushy still-life artist who set up his easel to paint that gallery in the Louvre.\n\n\"He felt he couldn't work as long as the 'Mona Lisa' wasn't there,\" Tom Hoobler says.\n\nBut the artist wasn't alarmed. At that time, there was a project under way to photograph the Louvre's many works. Each piece had to be taken to the roof, since cameras of the day did not work well inside.\n\n\"So finally he persuaded a guard to go see how long the photographers were going to have the painting,\" Tom Hoobler says. \"He went off and came back, and said, 'You know what, the photographers say they don't have it!' \"\n\nAll of a sudden, James Zug says, \"the 'Mona Lisa' becomes this incredibly famous painting \u2014 literally overnight.\"\n\n![](https://media.npr.org/assets/img/2011/07/28/article--cf63fa07b4dc3047ccd708b69cf01915c65743d1.jpg?s=1100&c=50&f=jpeg) \n\n[Enlarge this image](https://media.npr.org/assets/img/2011/07/28/article--cf63fa07b4dc3047ccd708b69cf01915c65743d1.jpg?s=2600&c=100&f=jpeg)\n\nA *New York Times* headline from August 24, 1911, reported the investigation into the disappearance of the \"Mona Lisa.\"  **The New York Times**  ****hide caption****\n\n ****toggle caption****\n\n The New York Times\n\n![]()\n\nA *New York Times* headline from August 24, 1911, reported the investigation into the disappearance of the \"Mona Lisa.\"\n\n The New York Times\n\n**Mark of Shame**\n\nAfter the Louvre announced the theft, newspapers all over the world ran headlines about the missing masterpiece.\n\n\"[60 Detectives Seek Stolen 'Mona Lisa,' French Public Indignant](http://query.nytimes.com/mem/archive-free/pdf?res=9B07E3DB1531E233A25757C2A96E9C946096D6CF),\" the New York Times declared. The heist had become something of a national scandal.\n\n\"In France, there was a great deal of concern that American millionaires were buying up the legacy of France \u2014 the best paintings,\" Dorothy Hoobler says. At one point, American tycoon and art lover J.P. Morgan was suspected of commissioning the theft. Pablo Picasso was also considered a suspect, and was questioned.\n\nAnd as tensions were escalating between France and Germany ahead of World War I, \"there were people who thought the Kaiser was behind it,\" Hoobler says.\n\nAfter a weeklong shutdown, the Louvre re-opened to mobs of people, Franz Kafka among them, all rushing to see the empty spot that had become a \"mark of shame\" for Parisians.\n\nMeanwhile, the thieves had made a clean getaway. They were three Italians: two brothers, Vincenzo and Michele Lancelotti, and the ringleader, Vincenzo Perugia. He was a handyman who had worked for the Louvre to install the very same protective glass cases he had ripped from the \"Mona Lisa.\"\n\nPerugia hoped to sell the painting. But the heist had received so much attention that the \"Mona Lisa\" became too hot to hock, Zug says.\n\n\"Within days, newspapers were offering rewards. [Perugia] could have brought it in, but I think the main reason he didn't do that is he was worried about being arrested \u2014 and that the story was so big that he probably didn't think he could get away with it.\"\n\nSo Perugia stashed it in the false bottom of a trunk in his Paris boardinghouse.\n\n![](https://media.npr.org/assets/img/2011/07/29/ap081208028829-624a398ca62e8a2e9ede46d924a56bf0a21fd38d.jpg?s=1100&c=50&f=jpeg) \n\n[Enlarge this image](https://media.npr.org/assets/img/2011/07/29/ap081208028829-624a398ca62e8a2e9ede46d924a56bf0a21fd38d.jpg?s=2600&c=100&f=jpeg)\n\nOf the more than 35,000 works of art in the Louvre, perhaps none is more popular than the Mona Lisa.  **KIKE CALVO/AP**  ****hide caption****\n\n ****toggle caption****\n\n KIKE CALVO/AP\n\n![]()\n\nOf the more than 35,000 works of art in the Louvre, perhaps none is more popular than the Mona Lisa.\n\n KIKE CALVO/AP\n\n**A Masterpiece Returned**\n\nTwenty-eight months after he snatched it from the Louvre, Perugia finally made a pass at selling the \"Mona Lisa\" to an art dealer in Florence.\n\nBut the dealer was suspicious. He had the head of an Italian art gallery come take a look at the painting.\n\nA stamp on the back confirmed its authenticity.\n\n\"They said, 'OK, leave it with us, and we'll see that you get a reward,'\" Tom Hoobler says. Perugia went back home. But half an hour later, to his surprise, the police were at his door.\n\n\"He said later that he was trying to return it to Italy \u2014 that he was a patriot and it was stolen by Napoleon \u2014 and he was trying to return it to the land of his birth,\" James Zug says.\n\nAnd so, with much fanfare, the painting was returned to the Louvre. Perugia pleaded guilty to stealing it, and was sentenced to just eight months in prison.\n\nBut a few days after his trial, Dorothy Hoobler says, World War I broke out. Suddenly, the drama of an art heist was off the front pages.\n\n\"This seemed like a very small story,\" she says.\n\n*James Zug recently [wrote](http://www.smithsonianmag.com/arts-culture/Stolen-How-the-Mona-Lisa-Became-the-Worlds-Most-Famous-Painting.html) about the Mona Lisa for the Smithsonian Magazine.*\n\n**NPR does not offer or accept money for coverage or interviews.**  \n Anyone who makes such an offer or request is not an NPR employee and does not represent NPR.",
+  "https://whowasborn.com/people/serj-tankian": "Search people Search\n\nA date. A name. A source.\n\n1. [Home](https://whowasborn.com/)\n2. [August 21](https://whowasborn.com/august-21/)\n3. [Serj Tankian](https://whowasborn.com/people/serj-tankian/)\n\nTHE DATE BEHIND THE NAME\n\n# Serj Tankian\n\nArmenian-American rock musician, singer, songwriter and record producer\n\nSerj Tankian was born on August 21, 1967 in Beirut, Lebanon, and is 59 years old.\n\n## Quick facts\n\nAge\n    59\nZodiac sign\n    [Leo](https://whowasborn.com/zodiac/leo/)\nBirthplace\n    Beirut, Lebanon\nCitizenship\n    United States\n\nBorn\n\nAugust 21, 1967\n\nSerj Tankian is 59 years old as of October 10, 2026 (UTC).\n\nSource:\n\n* [\u010cesko-Slovensk\u00e1 filmov\u00e1 datab\u00e1ze](https://www.wikidata.org/wiki/Q3561957)\n* [IMDb](https://www.wikidata.org/wiki/Q37312)\n\nSynchronized from Wikidata on October 5, 2026.\n\nBirthplace\n    Beirut, Lebanon\nProfessions\n    singer, record producer, writer, songwriter, guitarist, activist, rock musician, composer, musician\nCitizenship\n    United States\n\n## More about Serj Tankian\n\nZodiac sign\n    [Leo](https://whowasborn.com/zodiac/leo/)\nBirth name\n    \u054d\u0565\u0580\u056a \u0539\u0561\u0576\u0563\u0565\u0561\u0576, \u0633\u064a\u0631\u062c \u062a\u0627\u0646\u0643\u064a\u0627\u0646\n\n### Official links & social profiles\n\n* [UCaiQD1j4sHOtRJJXP4vZjlQ](https://www.youtube.com/channel/UCaiQD1j4sHOtRJJXP4vZjlQ)\n* [serjtankian](https://www.instagram.com/serjtankian)\n* [serjtankian](https://x.com/serjtankian)\n* [serjtankian.com](https://serjtankian.com/)\n\n## All birth date sources\n\nA source is P248 \u201cstated in\u201d or a non-Wikimedia reference URL. Import-only references do not qualify.\n\n* [\u010cesko-Slovensk\u00e1 filmov\u00e1 datab\u00e1ze](https://www.wikidata.org/wiki/Q3561957)\n* [IMDb](https://www.wikidata.org/wiki/Q37312)\n\nSynchronized from Wikidata on October 5, 2026. [View Wikidata record](https://www.wikidata.org/wiki/Q486063)\n\n## Questions people ask\n\n### How old is Serj Tankian?\n\nSerj Tankian is 59 years old as of October 10, 2026 (UTC).\n\n### When is Serj Tankian\u2019s birthday?\n\nSerj Tankian\u2019s recorded birthday is August 21.\n\n### Where was Serj Tankian born?\n\nSerj Tankian was born in Beirut, Lebanon.\n\n### What was Serj Tankian\u2019s name at birth?\n\nSerj Tankian\u2019s recorded birth name is \u054d\u0565\u0580\u056a \u0539\u0561\u0576\u0563\u0565\u0561\u0576; \u0633\u064a\u0631\u062c \u062a\u0627\u0646\u0643\u064a\u0627\u0646.\n\nSerj Tankian Image: Safi-iren \u00b7 CC BY-SA 4.0 [Commons file & credit](https://commons.wikimedia.org/wiki/File:Serj%20Tankian%20in%20Artsakh%20\\(cropped\\).jpg) \u00b7 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)\n\n## Also born on August 21\n\n* [Hayden Panettiere](https://whowasborn.com/people/hayden-panettiere/)\n* [Robert Lewandowski](https://whowasborn.com/people/robert-lewandowski/)\n* [William IV](https://whowasborn.com/people/william-iv-q130822/)\n* [Zion Suzuki](https://whowasborn.com/people/zion-suzuki/)\n* [Usain Bolt](https://whowasborn.com/people/usain-bolt/)\n* [Princess Margaret, Countess of Snowdon](https://whowasborn.com/people/princess-margaret-countess-of-snowdon/)\n\n[See all August 21 birthdays](https://whowasborn.com/august-21/)\n\n## Born in the same year\n\n* [Nicole Kidman](https://whowasborn.com/people/nicole-kidman/)\n* [Peter Thiel](https://whowasborn.com/people/peter-thiel/)\n* [Julia Roberts](https://whowasborn.com/people/julia-roberts/)\n* [Jason Statham](https://whowasborn.com/people/jason-statham/)\n* [Kurt Cobain](https://whowasborn.com/people/kurt-cobain/)\n* [Gavin Newsom](https://whowasborn.com/people/gavin-newsom/)\n\n[1967](https://whowasborn.com/born-in-1967/)\n\n## Also born in Beirut\n\n* [Keanu Reeves](https://whowasborn.com/people/keanu-reeves/)\n* [Mia Khalifa](https://whowasborn.com/people/mia-khalifa/)\n* [Amal Clooney](https://whowasborn.com/people/amal-clooney/)\n* [Steve Kerr](https://whowasborn.com/people/steve-kerr/)\n* [Mika](https://whowasborn.com/people/mika/)\n* [Fares Fares](https://whowasborn.com/people/fares-fares/)\n\nWikidata facts, with their sources in view.\n\n[About & method](https://whowasborn.com/about/) [Corrections & removals](https://whowasborn.com/corrections/) [Privacy](https://whowasborn.com/privacy/) [Developers](https://whowasborn.com/developers/) [Image credits](https://whowasborn.com/image-credits/)",
+  "https://en.wikipedia.org/wiki/Serj_Tankian": "# Serj Tankian\n\nSerj Tankian\n\n![Tankian in 2026](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Serj_Tankian_performing_2026.png/250px-Serj_Tankian_performing_2026.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)\n\nTankian in 2026\n\nBackground information\n\nBornAugust 21, 1967[Beirut](https://en.wikipedia.org/wiki/Beirut), Lebanon\n\nOrigin[Los Angeles, California](https://en.wikipedia.org/wiki/Los_Angeles), U.S.\n\nGenres\n\nOccupations\n\nInstruments\n\nYears active1992\u2013present\n\nLabels\n\nMember of\n\nFormerly of[Serart](https://en.wikipedia.org/wiki/Serart)\n\nSpouse\n\nAngela Madatyan\n\n\u200b\n\n(m.\u00a02012)\n\nWebsite[serjtankian](http://serjtankian.com)\n\n**Serj Tankian** ([/s\u025c\u02d0rd\u0292 \u02c8t\u0251\u02d0nki\u0259n/](https://en.wikipedia.org/wiki/Help:IPA/English) [*TAHN-kee-\u0259n*](https://en.wikipedia.org/wiki/Help:Pronunciation_respelling_key), [Western Armenian](https://en.wikipedia.org/wiki/Western_Armenian_language): \u054d\u0565\u0580\u056a \u0539\u0561\u0576\u0563\u0565\u0561\u0576 pronounced [\\[s\u025b\u027e\u0292 t\u02b0\u0251\u014bk\u02b0\u02c8j\u0251n\\]](https://en.wikipedia.org/wiki/Help:IPA/Armenian); born August 21, 1967) is an [Armenian-American](https://en.wikipedia.org/wiki/Armenian_Americans) musician. He is best known as the lead vocalist and primary lyricist of the [nu metal](https://en.wikipedia.org/wiki/Nu_metal) band [System of a Down](https://en.wikipedia.org/wiki/System_of_a_Down), which was formed in 1994.[\\[1\\]](#cite_note-1)\n\nTankian has released five albums with System of a Down ([*System of a Down*](https://en.wikipedia.org/wiki/System_of_a_Down_%28album%29), [*Toxicity*](https://en.wikipedia.org/wiki/Toxicity_%28album%29), [*Steal This Album!*](https://en.wikipedia.org/wiki/Steal_This_Album!), [*Mezmerize*](https://en.wikipedia.org/wiki/Mezmerize_%28album%29), [*Hypnotize*](https://en.wikipedia.org/wiki/Hypnotize_%28album%29)) and five solo albums ([*Elect the Dead*](https://en.wikipedia.org/wiki/Elect_the_Dead), [*Imperfect Harmonies*](https://en.wikipedia.org/wiki/Imperfect_Harmonies), [*Harakiri*](https://en.wikipedia.org/wiki/Harakiri_%28album%29), [*Orca*](https://en.wikipedia.org/wiki/Orca_Symphony_No._1), and [*Elasticity*](https://en.wikipedia.org/wiki/Elasticity_%28EP%29)), as well as collaborating with artists such as [Tech N9ne](https://en.wikipedia.org/wiki/Tech_N9ne), [Buckethead](https://en.wikipedia.org/wiki/Buckethead), [Mike Patton](https://en.wikipedia.org/wiki/Mike_Patton), [Corey Taylor](https://en.wikipedia.org/wiki/Corey_Taylor), [Ronnie Radke](https://en.wikipedia.org/wiki/Ronnie_Radke),[\\[2\\]](#cite_note-2)[Deftones](https://en.wikipedia.org/wiki/Deftones), [David Draiman](https://en.wikipedia.org/wiki/David_Draiman), [Arto Tun\u00e7boyac\u0131yan](https://en.wikipedia.org/wiki/Arto_Tun%C3%A7boyac%C4%B1yan), [Tony Iommi](https://en.wikipedia.org/wiki/Tony_Iommi), [Tom Morello](https://en.wikipedia.org/wiki/Tom_Morello), [Devin Townsend](https://en.wikipedia.org/wiki/Devin_Townsend), [Limp Bizkit](https://en.wikipedia.org/wiki/Limp_Bizkit), [Flea](https://en.wikipedia.org/wiki/Flea_%28musician%29), [Maynard James Keenan](https://en.wikipedia.org/wiki/Maynard_James_Keenan), and [Benny Benassi](https://en.wikipedia.org/wiki/Benny_Benassi). He also released [*Elect the Dead Symphony*](https://en.wikipedia.org/wiki/Elect_the_Dead_Symphony), a live orchestral version of *Elect the Dead* featuring the [Auckland Philharmonia Orchestra](https://en.wikipedia.org/wiki/Auckland_Philharmonia_Orchestra). He is the founder of the record label [Serjical Strike Records](https://en.wikipedia.org/wiki/Serjical_Strike_Records), and is currently represented by Velvet Hammer Music and Management Group.\n\nTankian is known and regarded as one of the best vocalists in heavy metal, with praise given to his unusual delivery and his wide [vocal range](https://en.wikipedia.org/wiki/Vocal_range). In 2006, he was ranked No. 26 on the [*Hit Parader*](https://en.wikipedia.org/wiki/Hit_Parader) list of \"Top 100 Heavy Metal Vocalists\".[\\[3\\]](#cite_note-3) A study conducted by VVN Music found that Tankian possesses a high and diverse vocal range of 4.2 [octaves](https://en.wikipedia.org/wiki/Octaves).[\\[4\\]](#cite_note-4)\n\nIn 2002, Tankian co-founded the non-profit political activism organization [Axis of Justice](https://en.wikipedia.org/wiki/Axis_of_Justice), alongside guitarist and fellow activist [Tom Morello](https://en.wikipedia.org/wiki/Tom_Morello). In 2011, he was awarded the Armenian Prime Minister's Medal for his contributions to the [recognition of the Armenian genocide](https://en.wikipedia.org/wiki/Armenian_genocide_recognition) and the advancement of music.[\\[5\\]](#cite_note-:0-5)\n\n## Early life\n\n[\n\n[edit](https://en.wikipedia.org/w/index.php?title=Serj_Tankian&action=edit&section=1)]\n\nSerj Tankian was born in [Beirut](https://en.wikipedia.org/wiki/Beirut), [Lebanon](https://en.wikipedia.org/wiki/Lebanon), on August 21, 1967, to Armenian parents Khachadour and Alice Tankian.[\\[6\\]](#cite_note-:6-6)[\\[7\\]](#cite_note-7)[\\[8\\]](#cite_note-allmusicbiography-8) He traces his ancestry to the cities of [Chork Marzban](https://en.wikipedia.org/wiki/D%C3%B6rtyol), [Mazaka](https://en.wikipedia.org/wiki/Kayseri), [Evdokia](https://en.wikipedia.org/wiki/Tokat), and [Urha](https://en.wikipedia.org/wiki/Urfa), all of which are in modern-day Turkey.[\\[9\\]](#cite_note-:2-9) His four grandparents were survivors of the [Armenian genocide](https://en.wikipedia.org/wiki/Armenian_genocide).[\\[9\\]](#cite_note-:2-9) Amid the [Lebanese Civil War](https://en.wikipedia.org/wiki/Lebanese_Civil_War), at the age of 7, he moved to the U.S. with his parents, and the family settled in Los Angeles.[\\[6\\]](#cite_note-:6-6)[\\[8\\]](#cite_note-allmusicbiography-8) In his youth, he attended the bilingual [Rose and Alex Pilibos Armenian School](https://en.wikipedia.org/wiki/Rose_and_Alex_Pilibos_Armenian_School),[\\[10\\]](#cite_note-System_of_a_Down:_Right_Here_In_Hollywood-10) which was also attended by his future System of a Down bandmates [Daron Malakian](https://en.wikipedia.org/wiki/Daron_Malakian) and [Shavo Odadjian](https://en.wikipedia.org/wiki/Shavo_Odadjian).[\\[11\\]](#cite_note-System_of_a_Down_Biography-11) Tankian was accepted into [California State University, Northridge](https://en.wikipedia.org/wiki/California_State_University,_Northridge), graduating with a marketing degree in 1989.[\\[12\\]](#cite_note-:4-12) During his sophomore year, he first began to play instruments, particularly the keyboard, and write songs.[\\[8\\]](#cite_note-allmusicbiography-8)[\\[12\\]](#cite_note-:4-12)\n\nIn an interview in 2021, Tankian stated;\n\n> \"I was very lost. I was playing music at home, but I didn't have a band, I didn't have any connection, and my vision hadn't interpreted that this was my future yet. I was like, probably 22, 23 when I was really, when I discovered it... I was driving home, I had a [Jeep Wrangler](https://en.wikipedia.org/wiki/Jeep_Wrangler), I remember it was raining, very dramatic, and I really, I always say I have to go to the far reaches of who I don't wanna be to admit to myself who I really am. And I was in my car, and I literally stopped, and I just go, \"I want to fuckin' do music. This is bullshit. I don't want to do all this shit.\" And that was the day that changed my life. From then on, anything I did was with the idea that I'm going on this path, and I gotta do whatever I gotta do to be on this path.\"[\\[13\\]](#cite_note-13)\n\nDuring his college years, Tankian began participating in political activism, attempting to draw attention to the recognition of the [Armenian genocide](https://en.wikipedia.org/wiki/Armenian_genocide) during his time as president of the university's Armenian Students Association.[\\[12\\]](#cite_note-:4-12) He has said that his activism started with the [Armenian Youth Federation](https://en.wikipedia.org/wiki/Armenian_Youth_Federation) (AYF) and the Shant Student Association of the [Armenian Revolutionary Federation](https://en.wikipedia.org/wiki/Armenian_Revolutionary_Federation) (ARF).[\\[14\\]](#cite_note-14)\n\n## Career\n\n[\n\n[edit](https://en.wikipedia.org/w/index.php?title=Serj_Tankian&action=edit&section=2)]\n\n![](https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Serj_Tankian_2006_%28cropped%29.jpg/250px-Serj_Tankian_2006_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)\n\n### System of a Down (1994\u2013present)\n\n[\n\n[edit](https://en.wikipedia.org/w/index.php?title=Serj_Tankian&action=edit&section=3)]\n\nThe beginnings of System of a Down lie in a band named Soil with Tankian on vocals and keyboards, Malakian on vocals and lead guitar, David Hakopyan on bass, and Domingo Laranio on drums. The band initially hired Odadjian as their manager before he transitioned to playing rhythm guitarist. Laranio and Hakopyan later left the band feeling that it was not going anywhere, leading to Soil splitting up.\n\nAfter the split, Tankian, Odadjian and Malakian formed System of a Down, named after a poem Malakian wrote called *Victims of a Down* (which was later featured on the back-side of the band-to-be's [self-titled debut](https://en.wikipedia.org/wiki/System_of_a_Down_%28album%29)). The band recruited drummer [Ontronik \"Andy\" Khachaturian](https://en.wikipedia.org/wiki/Ontronik), an old school friend of Malakian, and Odadjian who had played with Malakian in a band called Snowblind during their teens. In mid-1997, Khachaturian left the band because of a hand injury (he subsequently co-founded The Apex Theory, which included former Soil bassist Dave Hakopyan). Khachaturian was replaced by [John Dolmayan](https://en.wikipedia.org/wiki/John_Dolmayan). Dolmayan is also the drummer for the band Indicator and former drummer for [Scars on Broadway](https://en.wikipedia.org/wiki/Daron_Malakian_and_Scars_on_Broadway).\n\nThe band began touring the [Southern California](https://en.wikipedia.org/wiki/Southern_California) rock clubs, building a strong following.\n\nThe band achieved commercial success with the release of five studio albums, three of which debuted at number one on the [*Billboard* 200](https://en.wikipedia.org/wiki/Billboard_200). System of a Down has been nominated for four [Grammy Awards](https://en.wikipedia.org/wiki/Grammy_Awards), and their song \"[B.Y.O.B.](https://en.wikipedia.org/wiki/B.Y.O.B._%28song%29)\" won the [Best Hard Rock Performance](https://en.wikipedia.org/wiki/Grammy_Award_for_Best_Hard_Rock_Performance) of 2006. In May the same year, the band announced they were going on hiatus.[\\[15\\]](#cite_note-15)\n\nOn November 29, 2010, following several weeks of internet rumors, System of a Down officially announced that they would play shows in Europe during Festivals and in North America, mostly in the U.S.,[\\[16\\]](#cite_note-16) embarking on [a tour](https://en.wikipedia.org/wiki/System_of_a_Down_Reunion_Tour) for the following three years.\n\nThe band was in limbo of not releasing any new tracks until November 2020, when they released \"[Protect the Land](https://en.wikipedia.org/wiki/Protect_the_Land)\" and \"[Genocidal Humanoidz](https://en.wikipedia.org/wiki/Genocidal_Humanoidz)\", which were songs that were made to help the cause of the [Second Nagorno-Karabakh War](https://en.wikipedia.org/wiki/Casualties_of_the_Second_Nagorno-Karabakh_War). The song's profits went to the [Armenia Fund](https://en.wikipedia.org/wiki/Armenia_Fund).[\\[17\\]](#cite_note-17)\n\nIn the following years, System of a Down increasingly limited their live appearances.[\\[18\\]](#cite_note-:5-18) On May 14, 2023, the band hosted their only live performance of the year as co-headliners of the Sick New World festival in [Las Vegas](https://en.wikipedia.org/wiki/Las_Vegas).[\\[19\\]](#cite_note-19) In 2024, the band performed two gigs, making headline appearances at Sick New World on April 27,[\\[18\\]](#cite_note-:5-18)[\\[20\\]](#cite_note-20) and at a standalone concert (together with [Deftones](https://en.wikipedia.org/wiki/Deftones)) at the [Golden Gate Park](https://en.wikipedia.org/wiki/Golden_Gate_Park) in [San Francisco](https://en.wikipedia.org/",
+  "https://www.allmusic.com/artist/tankian-mn0000743175": "Serj Tankian\n\n# Serj Tankian (followed by 169 users)\n\nFollow Artist +\n\nArmenian-American musician, producer, political activist, and outspoken vocalist of System of a Down.\n\nRead Full Biography\n\nSTREAM OR BUY:\n\n[](https://www.amazon.com/s/?field-keywords=music:%20%22Serj%20Tankian%22&tag=allmusicdotcom-20 \"Buy on Amazon\") \n\nActive\n\n1990s - 2020s\n\nBorn\n\n[August 21, 1967](https://www.allmusic.com/birthdate/1967-08-21) in [Beirut, Lebanon](https://www.allmusic.com/birthplace/beirut-lebanon-mz0000033356)\n\nGenre\n\n[Pop/Rock](https://www.allmusic.com/genre/pop-rock-ma0000002613) , [Stage & Screen](https://www.allmusic.com/genre/stage-screen-ma0000004432)\n\nAlso Known As\n\nSerj Tankian\n\nMember Of\n\n[System of a Down](https://www.allmusic.com/artist/system-of-a-down-mn0000005501) , [Serart](https://www.allmusic.com/artist/serart-mn0000000798)\n\nListen on Amazon Listen on Spotify\n\nSet Your Streaming Service\n\nSuggest Streaming Links\n\nAllMusic\nAccount\n\n### Album Highlights\n\nFull Discography\n\n[](https://www.allmusic.com/album/imperfect-harmonies-mw0002024113 \"Imperfect Harmonies\")\n\n[](https://www.allmusic.com/album/elect-the-dead-mw0000490198 \"Elect the Dead\")\n\n[](https://www.allmusic.com/album/harakiri-mw0002364964 \"Harakiri\")\n\n[](https://www.allmusic.com/album/elect-the-dead-symphony-mw0001960377 \"Elect the Dead Symphony\")\n\n[See Full Discography](https://www.allmusic.com/artist/elect-the-dead-symphony-mw0001960377 \"See Full Discography\")\n\n## [Serj Tankian Biography](https://www.allmusic.com/artist/tankian-mn0000743175 \"Serj Tankian Biography\")\n\n### Serj Tankian Biography\nby [Gregory McIntosh](https://www.allmusic.com/author/gregory-mcintosh \"View more by Gregory McIntosh\")\n\n[](https://www.allmusic.com/album/toxicity-mw0000620587 \"Toxicity\") Best known as the founder and lead vocalist of metal outfit [System of a Down](https://www.allmusic.com/artist/system-of-a-down-mn0000005501) , Armenian-American musician and producer Serj Tankian has been a long-time staple on the rock scene with his unmistakable vocals, sense of humor, and intense political activism. Along with his Grammy-winning band, he issued three chart-topping hit albums -- [Toxicity](https://www.allmusic.com/album/toxicity-mw0000620587) , [Mezmerize](https://www.allmusic.com/album/mezmerize-mw0000209577) , and [Hypnotize](https://www.allmusic.com/album/hypnotize-mw0000348196) \\-- in the early 2000s before [SOAD](https://www.allmusic.com/artist/soad-mn0000005501) went on indefinite hiatus. He released his first solo effort, [Elect the Dead](https://www.allmusic.com/album/elect-the-dead-mw0000490198) , in 2007, following with additional full-lengths (2013's [Orca](https://www.allmusic.com/album/orca-mw0002561629) ), concert albums (2023's [Invocations](https://www.allmusic.com/album/invocations-mw0004102123) ), collaborations, and soundtracks for films such as 1915 (2016) Furious (2017), and Madoff: The Monster of Wall Street (2023).\n\nBorn on August 21, 1967, in Beirut, Lebanon, Tankian immigrated with his family to Los Angeles in 1975. He studied marketing at California State University and started his own software company before beginning his music career with the formation of [System of a Down](https://www.allmusic.com/artist/system-of-a-down-mn0000005501) in 1995. In 1998, the band signed on to [Rick Rubin](https://www.allmusic.com/artist/rick-rubin-mn0000356250) 's American imprint, and over the next seven years released five well-received albums, the second of which, [Toxicity](https://www.allmusic.com/album/toxicity-mw0000620587) , thrust them into the forefront of the metal community, garnered a Grammy nomination, and sold millions of copies. Tankian utilized his success to influence the political world that he often commented on lyrically by co-founding a nonprofit organization called Axis of Justice with [Rage Against the Machine](https://www.allmusic.com/artist/rage-against-the-machine-mn0000863790) and [Audioslave](https://www.allmusic.com/artist/audioslave-mn0000040743) guitarist [Tom Morello](https://www.allmusic.com/artist/tom-morello-mn0000617336) . He remained active with [System of a Down](https://www.allmusic.com/artist/system-of-a-down-mn0000005501) throughout the mid-2000s -- winning a Grammy for \"B.Y.O.B.\" in 2006 and scoring two more number one albums -- and also released a book of poetry titled Cool Gardens.\n\n[](https://www.allmusic.com/album/elect-the-dead-symphony-mw0001960377 \"Elect the Dead Symphony\") In May 2006, at their peak, [SOAD](https://www.allmusic.com/artist/soad-mn0000005501) announced an indefinite hiatus. Tankian made use of this sabbatical to record his first solo album, [Elect the Dead](https://www.allmusic.com/album/elect-the-dead-mw0000490198) , which was released in fall 2007. Peaking at number four on the Billboard 200, the set also spawned his first solo appearance on the Hot 100 with \"Empty Walls.\" Three years later, Tankian teamed up with the [Auckland Philharmonia Orchestra](https://www.allmusic.com/artist/auckland-philharmonia-orchestra-mn0001647033) to release [Elect the Dead Symphony](https://www.allmusic.com/album/elect-the-dead-symphony-mw0001960377) , featuring songs from his solo debut backed by a live orchestra. His second solo album, [Imperfect Harmonies](https://www.allmusic.com/album/imperfect-harmonies-mw0002024113) , continued in the orchestral footsteps of his symphonically reimagined debut. His third album, the more rock-oriented [Harakiri](https://www.allmusic.com/album/harakiri-mw0002364964) , arrived in 2012. After the release of [Orca Symphony No. 1](https://www.allmusic.com/album/orca-symphony-no-1-mw0002561629) in 2013, he pivoted to soundtrack work for the rest of the decade, providing backing for films such as 1915, Furious, and Spitak, as well as the video game Midnight Star.\n\n[](https://www.allmusic.com/album/fuktronic-mw0003853957 \"Fuktronic\") In 2020, Tankian teamed with fellow early-2000s rock misfit [Jimmy Urine](https://www.allmusic.com/artist/jimmy-urine-mn0000938262) ( [Mindless Self Indulgence](https://www.allmusic.com/artist/mindless-self-indulgence-mn0000495547) ) for the collaborative album [Fuktronic](https://www.allmusic.com/album/fuktronic-mw0003853957) . That same year, over a decade after their last release, [System of a Down](https://www.allmusic.com/artist/system-of-a-down-mn0000005501) reunited for the comeback single \"Protect the Land\" b/w \"Genocidal Humanoidz,\" which raised money for the Armenia Fund. While the reunion offered hope for fans, momentum stalled and Tankian issued an EP, [Elasticity](https://www.allmusic.com/album/elasticity-mw0003472203) , comprised of songs that he had written for [SOAD](https://www.allmusic.com/artist/soad-mn0000005501) . 2023 saw the release of [Invocations](https://www.allmusic.com/album/invocations-mw0004102123) , an ambitious 15-song operatic suite featuring unused film and television pieces paired with samples replicating the sound of human voices. That same year, Tankian provided the soundtrack for the documentary film Madoff: The Monster of Wall Street. [Foundations](https://www.allmusic.com/album/foundations-mw0004369843) , an EP of experimental and previously unreleased material, appeared in 2024, setting the stage for 2025's aptly named Covers, Collaborations & Collages, a collection built from archival recordings and collaborations featuring artists such as [Deadmau5](https://www.allmusic.com/artist/deadmau5-mn0000879144) , [Bic Runga](https://www.allmusic.com/artist/bic-runga-mn0000063740) , and [Lucas Vidal](https://www.allmusic.com/artist/lucas-vidal-mn0002337754) .\n\n## [Serj Tankian Discography](https://www.allmusic.com/artist/tankian-mn0000743175 \"Serj Tankian Discography\")\n\nMain Albums Singles & EPs All\n\nYear (Oldest to Newest) Year (Newest to Oldest) AllMusic Rating (Highest to Lowest) AllMusic Rating (Lowest to Highest) User Ratings (Highest to Lowest) User Ratings (Lowest to Highest) Album Title (A-Z) Album Title (Z-A)\n\n| |Year |Credit |AllMusic Rating |User Rating |\n| --- | --- | --- | --- | --- |\n|[](https://www.allmusic.com/album/elect-the-dead-mw0000490198 \"Elect the Dead\") |2007 |[Elect the Dead](https://www.allmusic.com/album/elect-the-dead-mw0000490198 \"Elect the Dead\") [Elect the Dead](https://www.allmusic.com/album/elect-the-dead-mw0000490198 \"Elect the Dead\") [](https://www.allmusic.com/album/elect-the-dead-mw0000490198 \"Album Review\") [Serjical Strike](https://www.allmusic.com/search/labels/Serjical+Strike \"Serjical Strike\") / [Warner Bros.](https://www.allmusic.com/search/labels/Warner+Bros. \"Warner Bros.\") | |( 0 ) |\n|[](https://www.allmusic.com/album/elect-the-dead-symphony-mw0001960377 \"Elect the Dead Symphony\") |2010 |[Elect the Dead Symphony](https://www.allmusic.com/album/elect-the-dead-symphony-mw0001960377 \"Elect the Dead Symphony\") [Elect the Dead Symphony](https://www.allmusic.com/album/elect-the-dead-symphony-mw0001960377 \"Elect the Dead Symphony\") [](https://www.allmusic.com/album/elect-the-dead-symphony-mw0001960377 \"Album Review\") [Reprise](https://www.allmusic.com/search/labels/Reprise \"Reprise\") / [Serjical Strike](https://www.allmusic.com/search/labels/Serjical+Strike \"Serjical Strike\") / [Warner Bros.](https://www.allmusic.com/search/labels/Warner+Bros. \"Warner Bros.\") | |( 0 ) |\n|[](https://www.allmusic.com/album/imperfect-harmonies-mw0002024113 \"Imperfect Harmonies\") |2010 |[Imperfect Harmonies](https://www.allmusic.com/album/imperfect-harmonies-mw0002024113 \"Imperfect Harmonies\") [Imperfect Harmonies](https://www.allmusic.com/album/imperfect-harmonies-mw0002024113 \"Imperfect Harmonies\") [](https://www.allmusic.com/album/imperfect-harmonies-mw0002024113 \"Album Review\") [Reprise](https://www.allmusic.com/search/labels/Reprise \"Reprise\") | |( 0 ) |\n|[](https://www.allmusic.com/album/burn-series-california-nightmare-mw0004018804 \"Burn Series: California Nightmare\") |2012 |[Burn Series: California Nightmare](https://www.allmusic.com/album/burn-series-california-nightmare-mw0004018804 \"Burn Series: California Nightmare\") [Burn Series: California Nightm\u2026](https://www.allmusic.com/album/burn-series-california-nightmare-mw0004018804 \"Burn Series: California Nightmare\") [UPPM](https://www.allmusic.com/search/labels/UPPM \"UPPM\") | |( 0 ) |\n|[](https://www.allmusic.com/album/harakiri-mw0002364964 \"Harakiri\") |2012 |[Harakiri](https://www.allmusic.com/album/harakiri-mw0002364964 \"Harakiri\") [Harakiri](https://www.allmusic.com/album/harakiri-mw0002364964 \"Harakiri\") [](https://www.allmusic.com/album/harakiri-mw0002364964 \"Album Review\") [Reprise](https://www.allmusic.com/search/labels/Reprise \"Reprise\") / [Serjical Strike](https://www.allmusic.com/search/labels/Serjical+Strike \"Serjical Strike\") / [Warner Bros.](https://www.allmusic.com/search/labels/Warner+Bros. \"Warner Bros.\") | |( 0 ) |\n|[](https://www.allmusic.com/album/fuktronic-mw0003853957 \"Fuktronic\") |2020 |[Fuktronic](https://www.allmusic.com/album/fuktronic-mw0003853957 \"Fuktronic\") [Fuktronic](https://www.allmusic.com/album/fuktronic-mw0003853957 \"Fuktronic\") [Music On Vinyl](https://www.allmusic.com/search/labels/Music+On+Vinyl \"Music On Vinyl\") | |( 0 ) |\n|[](https://www.allmusic.com/album/invocations-mw0004102123 \"Invocations\") |2023 |[Invocations](https://www.allmusic.com/album/invocations-mw0004102123 \"Invocations\") [Invocations](https://www.allmusic.com/album/invocations-mw0004102123 \"Invocations\") [Music On Vinyl](https://www.allmusic.com/search/labels/Music+On+Vinyl \"Music On Vinyl\") | |( 0 ) |\n|[](https://www.allmusic.com/album/orca-mw0002561629 \"Orca\") | |[Orca](https://www.allmusic.com/album/orca-mw0002561629 \"Orca\") [Orca](https://www.allmusic.com/album/orca-mw0002561629 \"Orca\") [Reprise](https://www.allmusic.com/search/labels/Reprise \"Reprise\") | |( 0 ) |\n\n[blue highlight denotes album pick](https://www.allmusic.com/faq/topic/albumtrackpicks \"About album picks\")\n\n## [Serj Tankian Songs](https://www.allmusic.com/artist/tankian-mn0000743175 \"Serj Tankian Songs\")\n\nHighlights All Songs\n\n[Em",
+  "https://musicbrainz.org/artist/e471b63c-c3b5-4f62-a971-cd0b2273838f": "Artist Event Recording Release Release group Series Work Area Instrument Label Place Annotation Tag CD stub Editor Documentation Search\n\n* Search \u25be\n  \n    + [Advanced search](https://musicbrainz.org/search)\n    + [Edit search](https://musicbrainz.org/search/edits)\n    + [Tag cloud](https://musicbrainz.org/tags)\n    + [Top CD stubs](https://musicbrainz.org/cdstub/browse)\n* English \u25be\n  \n    + [Deutsch](https://musicbrainz.org/set-language/de?returnto=%2Fartist%2Fe471b63c-c3b5-4f62-a971-cd0b2273838f)\n    + **[English](https://musicbrainz.org/set-language/en?returnto=%2Fartist%2Fe471b63c-c3b5-4f62-a971-cd0b2273838f)**\n    + [Fran\u00e7ais](https://musicbrainz.org/set-language/fr?returnto=%2Fartist%2Fe471b63c-c3b5-4f62-a971-cd0b2273838f)\n    + [Italiano](https://musicbrainz.org/set-language/it?returnto=%2Fartist%2Fe471b63c-c3b5-4f62-a971-cd0b2273838f)\n    + [Nederlands](https://musicbrainz.org/set-language/nl?returnto=%2Fartist%2Fe471b63c-c3b5-4f62-a971-cd0b2273838f)\n    + [(reset language)](https://musicbrainz.org/set-language/unset?returnto=%2Fartist%2Fe471b63c-c3b5-4f62-a971-cd0b2273838f)\n    + [Help translate](https://translations.metabrainz.org/projects/musicbrainz/)\n\nMusicBrainz servers are being updated, slowdowns may occur for a few minutes, thanks for your patience.  \n  \nThe Cover/Event Art Archive thumbnail generation is having issues due to [a large backlog in file derivation in the Internet Archive](https://archive.org/post/2447223/delays-in-running-tasks) .  \nOur understanding is that the thumbnails will eventually be generated and there is nothing different that editors need to do. Sorry for the annoyance!\n\n# [Serj Tankian](https://musicbrainz.org/artist/e471b63c-c3b5-4f62-a971-cd0b2273838f \"Tankian, Serj (Armenian-American rock musician and writer)\") ( Armenian-American rock musician and writer )\n\n~ Person\n\n## Wikipedia\n\n**Serj Tankian** ( _TAHN \\-kee-\u0259n_ , Western Armenian: \u054d\u0565\u0580\u056a \u0539\u0561\u0576\u0563\u0565\u0561\u0576 pronounced [s\u025b\u027e\u0292 t\u02b0\u0251\u014bk\u02b0\u02c8j\u0251n] ; born August 21, 1967) is an Armenian-American musician. He is best known as the lead vocalist and primary lyricist of the nu metal band System of a Down, which was formed in 1994.\n\nTankian has released five albums with System of a Down ( _System of a Down_ , _Toxicity_ , _Steal This Album!_ , _Mezmerize_ , _Hypnotize_ ) and five solo albums ( _Elect the Dead_ , _Imperfect Harmonies_ , _Harakiri_ , _Orca_ , and _Elasticity_ ), as well as collaborating with artists such as Tech N9ne, Buckethead, Mike Patton, Corey Taylor, Ronnie Radke, Deftones, David Draiman, Arto Tun\u00e7boyac\u0131yan, Tony Iommi, Tom Morello, Devin Townsend, Limp Bizkit, Flea, Maynard James Keenan, and Benny Benassi. He also released _Elect the Dead Symphony_ , a live orchestral version of _Elect the Dead_ featuring the Auckland Philharmonia Orchestra. He is the founder of the record label Serjical Strike Records, and is currently represented by Velvet Hammer Music and Management Group.\n\nTankian is known and regarded as one of the best vocalists in heavy metal, with praise given to his unusual delivery and his wide vocal range. In 2006, he was ranked No. 26 on the _Hit Parader_ list of \"Top 100 Heavy Metal Vocalists\". A study conducted by VVN Music found that Tankian possesses a high and diverse vocal range of 4.2 octaves.\n\nIn 2002, Tankian co-founded the non-profit political activism organization Axis of Justice, alongside guitarist and fellow activist Tom Morello. In 2011, he was awarded the Armenian Prime Minister's Medal for his contributions to the recognition of the Armenian genocide and the advancement of music.\n\nShow more...\n\n[Continue reading at Wikipedia...](https://en.wikipedia.org/wiki/Serj_Tankian) Wikipedia content provided under the terms of the [Creative Commons BY-SA license](https://creativecommons.org/licenses/by-sa/3.0/)\n\n## Discography\n\nFilter\n\n### Album\n\n|Year |Title |Artist |Rating |Releases |\n| --- | --- | --- | --- | --- |\n|2007 |[Elect the Dead](https://musicbrainz.org/release-group/34e0ffb4-41b1-3aaf-b0cb-8cf2eeb29eb9) |[Serj Tankian](https://musicbrainz.org/artist/e471b63c-c3b5-4f62-a971-cd0b2273838f \"Tankian, Serj (Armenian-American rock musician and writer)\") |5 |18 |\n|2010 |[Imperfect Harmonies](https://musicbrainz.org/release-group/279f57eb-ddfa-4068-beae-4dc7a9985060) |[Serj Tankian](https://musicbrainz.org/artist/e471b63c-c3b5-4f62-a971-cd0b2273838f \"Tankian, Serj (Armenian-American rock musician and writer)\") |5 |9 |\n|2012 |[Harakiri](https://musicbrainz.org/release-group/bd14beb2-afe2-4708-b028-0f0257e5a32c) |[Serj Tankian](https://musicbrainz.org/artist/e471b63c-c3b5-4f62-a971-cd0b2273838f \"Tankian, Serj (Armenian-American rock musician and writer)\") |4\\.5 |6 |\n|2012 |[Orca Symphony No. 1](https://musicbrainz.org/release-group/71a47583-6c25-492a-92bb-1edf8a5b7792) |[Serj Tankian](https://musicbrainz.org/artist/e471b63c-c3b5-4f62-a971-cd0b2273838f \"Tankian, Serj (Armenian-American rock musician and writer)\") |5 |3 |\n|2020 |[Fuktronic](https://musicbrainz.org/release-group/3c117280-ad39-4871-978c-8d83171107d6) |[Jimmy Urine](https://musicbrainz.org/artist/788c5841-4bab-4bbe-8f61-b81824a5d47a \"Urine, Jimmy\") & [Serj Tankian](https://musicbrainz.org/artist/e471b63c-c3b5-4f62-a971-cd0b2273838f \"Tankian, Serj (Armenian-American rock musician and writer)\") = [Fuktronic](https://musicbrainz.org/artist/49b7b7ce-bc72-4e51-9eef-aa1408804d25 \"Fuktronic\") |4 |1 |\n|2021 |[Cinematique Series: Illuminate](https://musicbrainz.org/release-group/c3629ec0-6278-4e29-a87b-ebf7c9c1e47f) |[Serj Tankian](https://musicbrainz.org/artist/e471b63c-c3b5-4f62-a971-cd0b2273838f \"Tankian, Serj (Armenian-American rock musician and writer)\") |4 |2 |\n|2021 |[Cinematique Series: Violent Violins](https://musicbrainz.org/release-group/3a4873b1-a2db-4751-ae5f-71217d7c98a7) |[Serj Tankian](https://musicbrainz.org/artist/e471b63c-c3b5-4f62-a971-cd0b2273838f \"Tankian, Serj (Armenian-American rock musician and writer)\") |4 |2 |\n|2025 |[Covers, Collaborations & Collages](https://musicbrainz.org/release-group/495cfaad-08e2-437c-b34b-3f7ceb26c713) |[Serj Tankian](https://musicbrainz.org/artist/e471b63c-c3b5-4f62-a971-cd0b2273838f \"Tankian, Serj (Armenian-American rock musician and writer)\") | |1 |\n\n### Album + Soundtrack\n\n|Year |Title |Artist |Rating |Releases |\n| --- | --- | --- | --- | --- |\n|2016 |[1915: Original Motion Picture Soundtrack](https://musicbrainz.org/release-group/9e5e18c3-7d48-4e02-ae42-67a1e5f6e1dd) |[Serj Tankian](https://musicbrainz.org/artist/e471b63c-c3b5-4f62-a971-cd0b2273838f \"Tankian, Serj (Armenian-American rock musician and writer)\") |5 |3 |\n|2016 |[The Last Inhabitant (Original Motion Picture Soundtrack)](https://musicbrainz.org/release-group/d80becc0-6914-4a87-bdec-ef0df55c0038) |[Serj Tankian](https://musicbrainz.org/artist/e471b63c-c3b5-4f62-a971-cd0b2273838f \"Tankian, Serj (Armenian-American rock musician and writer)\") | |2 |\n|2017 |[Intent to Destroy (Original Motion Picture Soundtrack)](https://musicbrainz.org/release-group/be677b8e-d6d1-4fef-9c47-1cd5b735b341) |[Serj Tankian](https://musicbrainz.org/artist/e471b63c-c3b5-4f62-a971-cd0b2273838f \"Tankian, Serj (Armenian-American rock musician and writer)\") | |1 |\n|2017 |[Furious: Original Motion Picture Soundtrack](https://musicbrainz.org/release-group/c9fc028f-2e22-45e2-9429-e7c03b903f52) |[Serj Tankian](https://musicbrainz.org/artist/e471b63c-c3b5-4f62-a971-cd0b2273838f \"Tankian, Serj (Armenian-American rock musician and writer)\") | |1 |\n|2018 |[Spitak (Original Motion Picture Soundtrack)](https://musicbrainz.org/release-group/639e9719-caf6-4b59-a802-6825f4df3d34) |[Serj Tankian](https://musicbrainz.org/artist/e471b63c-c3b5-4f62-a971-cd0b2273838f \"Tankian, Serj (Armenian-American rock musician and writer)\") | |1 |\n|2019 |[Midnight Star (Original Game Soundtrack)](https://musicbrainz.org/release-group/aa2cf153-4e97-40a4-acbe-d2ea4d50c5f9) |[Serj Tankian](https://musicbrainz.org/artist/e471b63c-c3b5-4f62-a971-cd0b2273838f \"Tankian, Serj (Armenian-American rock musician and writer)\") | |1 |\n|2021 |[Truth to Power (Original Motion Picture Soundtrack)](https://musicbrainz.org/release-group/7c444213-bc8c-4cc5-9d89-912fc31fe5ce) |[Serj Tankian](https://musicbrainz.org/artist/e471b63c-c3b5-4f62-a971-cd0b2273838f \"Tankian, Serj (Armenian-American rock musician and writer)\") | |1 |\n|2021 |[I Am Not Alone (Original Motion Picture Soundtrack)](https://musicbrainz.org/release-group/3a88b10a-5e82-4d14-952b-9736247b8912) |[Serj Tankian](https://musicbrainz.org/artist/e471b63c-c3b5-4f62-a971-cd0b2273838f \"Tankian, Serj (Armenian-American rock musician and writer)\") | |1 |\n|2022 |[MADOFF: The Monster of Wall Street](https://musicbrainz.org/release-group/386e898d-7418-4f78-9f1a-284fcdfcc618) |[Serj Tankian](https://musicbrainz.org/artist/e471b63c-c3b5-4f62-a971-cd0b2273838f \"Tankian, Serj (Armenian-American rock musician and writer)\") | |1 |\n\n### Album + Spokenword\n\n|Year |Title |Artist |Rating |Releases |\n| --- | --- | --- | --- | --- |\n|2021 |[Cool Gardens Poetry Suite](https://musicbrainz.org/release-group/a59385bd-5aa0-4148-973a-e5b0ecb6b66b) |[Serj Tankian](https://musicbrainz.org/artist/e471b63c-c3b5-4f62-a971-cd0b2273838f \"Tankian, Serj (Armenian-American rock musician and writer)\") |1 |1 |\n\n### Album + Live\n\n|Year |Title |Artist |Rating |Releases |\n| --- | --- | --- | --- | --- |\n|2010 |[Elect the Dead Symphony](https://musicbrainz.org/release-group/a8196d51-c385-4cb6-a03a-c7408aeef38d) |[Serj Tankian](https://musicbrainz.org/artist/e471b63c-c3b5-4f62-a971-cd0b2273838f \"Tankian, Serj (Armenian-American rock musician and writer)\") |2\\.65 |8 |\n|2021 |[Live in Edmonton](https://musicbrainz.org/release-group/b51a278b-6936-44dc-a0e5-0ce17c43c831) |[Serj Tankian](https://musicbrainz.org/artist/e471b63c-c3b5-4f62-a971-cd0b2273838f \"Tankian, Serj (Armenian-American rock musician and writer)\") & [The F.C.C.](https://musicbrainz.org/artist/30b9343e-b791-482d-8803-5a901ae3e6d4 \"Flying Cunts of Chaos \u2013 Flying Cunts of Chaos\") |3 |1 |\n|2022 |[Live at Leeds](https://musicbrainz.org/release-group/aa7b5753-89c8-40e0-8e33-cbed675e58ad) |[Serj Tankian](https://musicbrainz.org/artist/e471b63c-c3b5-4f62-a971-cd0b2273838f \"Tankian, Serj (Armenian-American rock musician and writer)\") & [The F.C.C.](https://musicbrainz.org/artist/30b9343e-b791-482d-8803-5a901ae3e6d4 \"Flying Cunts of Chaos \u2013 Flying Cunts of Chaos\") |3 |1 |\n|2023 |[Invocations](https://musicbrainz.org/release-group/f832eb50-f12c-4587-aa30-9bde7e02a891) |[Serj Tankian](https://musicbrainz.org/artist/e471b63c-c3b5-4f62-a971-cd0b2273838f \"Tankian, Serj (Armenian-American rock musician and writer)\") |3 |2 |\n\n### EP\n\n|Year |Title |Artist |Rating |Releases |\n| --- | --- | --- | --- | --- |\n|2021 |[Elasticity](https://musicbrainz.org/release-group/90b03de4-fc6d-4b3b-b9d6-e2b5f91df41c) |[Serj Tankian](https://musicbrainz.org/artist/e471b63c-c3b5-4f62-a971-cd0b2273838f \"Tankian, Serj (Armenian-American rock musician and writer)\") |5 |5 |\n|2022 |[Perplex Cities](https://musicbrainz.org/release-group/b840077d-7409-49d9-ba5e-d29bb61c44f6) |[Serj Tankian](https://musicbrainz.org/artist/e471b63c-c3b5-4f62-a971-cd0b2273838f \"Tankian, Serj (Armenian-American rock musician and writer)\") | |1 |\n|2024 |[Foundations](https://musicbrainz.org/release-group/84b1b9ee-77d2-424a-bd01-4e2307862a0b) |[Serj Tankian](https://musicbrainz.org/artist/e471b63c-c3b5-4f62-a971-cd0b2273838f \"Tankian, Serj (Armenian-American rock musician and writer)\") |3 |1 |\n\n### EP + Live + Remix\n\n|Year |Title |Artist |Rating |Releases |\n| --- | --- | --- | --- | --- |\n|2008 |[Lie Lie Live](https://musicbrainz.org/release-group/b00590a4-e2d1-324f-8cc6-37e37c4bde36) |[Serj Tankian](https://musicbrainz.org/artist/e471b63c-c3b5-4f62-a971-cd0b2273838f \"Tankian, Serj (Armenian-American rock musician and writer)\") |1 |1 |\n\n### EP + Remix\n\n|Year |Title |Artist |Rating |Releases |\n| --- | --- | --- | --- | --- |\n|2011 |[Imperfect Remixes](https://musicbrainz.org/release-group/8bd9c89c-9aa6-4521-8ef9-118824a44dff) |[Serj Tankian](https://musicbr",
+  "https://www.imdb.com/name/nm1413742": "[](https://www.imdb.com/?ref_=nm_nv_home)\n\nMenu\n\n[](https://www.imdb.com/?ref_=nm_nv_menu_home)\n\n* Language\n\n* Fully supported\n* English (United States)\n\n[Partially supported](https://help.imdb.com/article/issues/G6TCMBKAAR5G95EN?ref_=loc_nav_sel_hlp)\n\nSome content may be auto-translated\n\n* Fran\u00e7ais (Canada)\n* Fran\u00e7ais (France)\n* Deutsch (Deutschland)\n* \u0939\u093f\u0902\u0926\u0940 (\u092d\u093e\u0930\u0924)\n* Italiano (Italia)\n* Portugu\u00eas (Brasil)\n* Espa\u00f1ol (Espa\u00f1a)\n* Espa\u00f1ol (M\u00e9xico)\n\n[](https://www.imdb.com/?ref_=nm_nv_home)\n\nAll All\n\n8 suggestions available\n\n[](https://pro.imdb.com/login/ap?u=/login/lwa&imdbPageAction=signUp&rf=cons_nb_hm&ref_=cons_nb_hm)\n\n[Watchlist](https://www.imdb.com/list/watchlist/?ref_=nm_nv_urwls_all)\n\nNew customer? \n\nEN\n\n* Fully supported\n* \n* English (United States)\n* \n [Partially supported](https://help.imdb.com/article/issues/G6TCMBKAAR5G95EN?ref_=loc_nav_sel_hlp)\n\nSome content may be auto-translated\n\n* \n* Fran\u00e7ais (Canada)\n* Fran\u00e7ais (France)\n* Deutsch (Deutschland)\n* \u0939\u093f\u0902\u0926\u0940 (\u092d\u093e\u0930\u0924)\n* Italiano (Italia)\n* Portugu\u00eas (Brasil)\n* Espa\u00f1ol (Espa\u00f1a)\n* Espa\u00f1ol (M\u00e9xico)\n\n[Use app](https://slyb.app.link/vtz1COZnXAb?$canonical_url=https://www.imdb.com/?$canonical_url=https://www.imdb.com/name/nm1413742/)\n\n* [Biography](https://www.imdb.com/name/nm1413742/bio/?ref_=nm_ov_ql_1)\n* [Awards](https://www.imdb.com/name/nm1413742/awards/?ref_=nm_ov_ql_2)\n* [Trivia](https://www.imdb.com/name/nm1413742/trivia/?ref_=nm_ov_ql_3)\n\n[IMDbPro](https://pro.imdb.com/name/nm1413742/?rf=cons_nm_ov_hdr&ref_=cons_nm_ov_hdr)\n\nAll topics\n\n# Serj Tankian\n\n* Composer\n* Music Department\n* Actor\n\n[IMDbPro Starmeter](https://pro.imdb.com/name/nm1413742/?rf=cons_nm_meter&ref_=cons_nm_meter) [See rank](https://pro.imdb.com/name/nm1413742/?rf=cons_nm_meter&ref_=cons_nm_meter)\n\nSerj Tankian in Screamers (2006)\n\n[](https://www.imdb.com/name/nm1413742/mediaviewer/rm2310904064/?ref_=nm_ov_ph)\n\nSerj Tankian: Elect the Dead Symphony\n\n1\n\nPlay trailer 1:55\n\nSerj Tankian: Elect the Dead Symphony (2010)\n\n1\n\n[1 Video](https://www.imdb.com/name/nm1413742/videogallery/?ref_=nm_ov_vi_sm) [9 Photos](https://www.imdb.com/name/nm1413742/mediaviewer/rm2411567360/?ref_=nm_ov_m_sm)\n\n[](https://www.imdb.com/name/nm1413742/bio/?ref_=nm_ov_bio_sm)\n\nSerj Tankian was born on 21 August 1967 in Beirut, Lebanon. He is a composer and actor, known for [Hardcore Henry (2015)](https://www.imdb.com/title/tt3072482/?ref_=nm_ov_bio_lk) , [Body of Lies (2008)](https://www.imdb.com/title/tt0758774/?ref_=nm_ov_bio_lk) and [Godzilla: King of the Monsters (2019)](https://www.imdb.com/title/tt3741700/?ref_=nm_ov_bio_lk) . He has been married to Angela Madatyan since 10 June 2012. They have one child.\n\nBorn August 21, 1967\n\n* [More at IMDbPro](https://pro.imdb.com/name/nm1413742/?rf=cons_nm_more&ref_=cons_nm_more)\n  \n    + [Contact info](https://pro.imdb.com/name/nm1413742/?rf=cons_nm_contact&ref_=cons_nm_contact)\n    + [Agent info](https://pro.imdb.com/name/nm1413742/?rf=cons_nm_agent&ref_=cons_nm_agent)\n    + [Resume](https://pro.imdb.com/name/nm1413742/?rf=cons_nm_ov_res&ref_=cons_nm_ov_res)\n  \n  [](https://pro.imdb.com/name/nm1413742/?rf=cons_nm_more&ref_=cons_nm_more)\n\nBorn August 21, 1967\n\n[IMDbPro Starmeter](https://pro.imdb.com/name/nm1413742/?rf=cons_nm_meter&ref_=cons_nm_meter) [See rank](https://pro.imdb.com/name/nm1413742/?rf=cons_nm_meter&ref_=cons_nm_meter)\n\nAdd to favorite people\n\n- [View contact info at IMDbPro](https://pro.imdb.com/name/nm1413742/?rf=cons_nm_contact&ref_=cons_nm_contact)\n\n* [Awards](https://www.imdb.com/name/nm1413742/awards/?ref_=nm_awd)\n  \n+ 1 win total\n  \n  [](https://www.imdb.com/name/nm1413742/awards/?ref_=nm_awd)\n\n[## Photos 8](https://www.imdb.com/name/nm1413742/mediaviewer/rm2411567360/?ref_=nm_ph_sm)\n\n[View Poster](https://www.imdb.com/name/nm1413742/mediaviewer/rm2411567360/?ref_=nm_ph_1) [View Poster](https://www.imdb.com/name/nm1413742/mediaviewer/rm2294126848/?ref_=nm_ph_2)\n\n[View Poster](https://www.imdb.com/name/nm1413742/mediaviewer/rm2529007872/?ref_=nm_ph_1_1) [View Poster](https://www.imdb.com/name/nm1413742/mediaviewer/rm954414336/?ref_=nm_ph_1_2) [View Poster](https://www.imdb.com/name/nm1413742/mediaviewer/rm2345350144/?ref_=nm_ph_1_3) [\\+ 4 View Poster](https://www.imdb.com/name/nm1413742/mediaviewer/rm4080547584/?ref_=nm_ph_more)\n\n## Known for\n\nHardcore Henry (2015)\n\n[](https://www.imdb.com/title/tt3072482/?ref_=nm_knf_i_1)\n\n[Hardcore Henry](https://www.imdb.com/title/tt3072482/?ref_=nm_knf_t_1)\n\n6\\.7\n\n* Music Department\n\n* 2015\n\n[](https://www.imdb.com/title/tt3072482/?ref_=nm_knf_c_1)\n\nRussell Crowe and Leonardo DiCaprio in Body of Lies (2008)\n\n[](https://www.imdb.com/title/tt0758774/?ref_=nm_knf_i_2)\n\n[Body of Lies](https://www.imdb.com/title/tt0758774/?ref_=nm_knf_t_2)\n\n7\\.0\n\n* Soundtrack\n\n* 2008\n\n[](https://www.imdb.com/title/tt0758774/?ref_=nm_knf_c_2)\n\nGodzilla: King of the Monsters (2019)\n\n[](https://www.imdb.com/title/tt3741700/?ref_=nm_knf_i_3)\n\n[Godzilla: King of the Monsters](https://www.imdb.com/title/tt3741700/?ref_=nm_knf_t_3)\n\n6\\.0\n\n* Soundtrack\n\n* 2019\n\n[](https://www.imdb.com/title/tt3741700/?ref_=nm_knf_c_3)\n\nBook of Shadows: Blair Witch 2 (2000)\n\n[](https://www.imdb.com/title/tt0229260/?ref_=nm_knf_i_4)\n\n[Book of Shadows: Blair Witch 2](https://www.imdb.com/title/tt0229260/?ref_=nm_knf_t_4)\n\n4\\.1\n\n* Soundtrack\n\n* 2000\n\n[](https://www.imdb.com/title/tt0229260/?ref_=nm_knf_c_4)\n\n## Credits\n\nEdit\n\nComposer 55 Music Department 21 Actor 37 Soundtrack 49 Writer 8 Producer 5 Director 3 Editor 1 Sound Department 1 Camera and Electrical Department 1 Additional Crew 1 Thanks 3 Self 45 Archive Footage 2 [IMDbPro](https://pro.imdb.com/name/nm1413742/?ref_=cons_nm_filmo&rf=cons_nm_filmo)\n\nExpand below All credits\n\n#### Composer\n\n* * *\n\n* Upcoming\n* 2\n\n* * *\n\n* [The Dissident's Dream](https://www.imdb.com/title/tt3873844/?ref_=nm_flmg_job_1_accord_1_unrel_cdt_t_1)\n  \n    + Composer\n  \n  \n    + [Pre-production](https://pro.imdb.com/title/tt3873844?rf=cons_nm_filmo&ref_=cons_nm_filmo)\n* [National Lampoon's Hollywood Hustle](https://www.imdb.com/title/tt27567423/?ref_=nm_flmg_job_1_accord_1_unrel_cdt_t_2)\n  \n    + music by\n  \n  \n    + [Post-production](https://pro.imdb.com/title/tt27567423?rf=cons_nm_filmo&ref_=cons_nm_filmo)\n\n* * *\n\n* * *\n\n* Previous\n* 53\n\n* * *\n\n* Miami Nights (2025)\n  \n  [](https://www.imdb.com/title/tt8510172/?ref_=nm_flmg_job_1_accord_2_cdt_img_1)\n  \n  [Miami Nights](https://www.imdb.com/title/tt8510172/?ref_=nm_flmg_job_1_accord_2_cdt_t_1)\n  \n    + composer\n  \n    + 2025\n  \n  [](https://www.imdb.com/title/tt8510172/?ref_=nm_flmg_job_1_accord_2_cdt_c_1)\n* JonBen\u00e9t Ramsey in Cold Case: Who Killed JonBen\u00e9t Ramsey (2024)\n  \n  [](https://www.imdb.com/title/tt34169767/?ref_=nm_flmg_job_1_accord_2_cdt_img_2)\n  \n  [Cold Case: Who Killed JonBen\u00e9t Ramsey](https://www.imdb.com/title/tt34169767/?ref_=nm_flmg_job_1_accord_2_cdt_t_2)\n  \n  6\\.8 TV Series\n  \n    + music by\n  \n    + 2024\n  \n  \n    + 3 episodes\n  \n  [](https://www.imdb.com/title/tt34169767/?ref_=nm_flmg_job_1_accord_2_cdt_c_2)\n* [](https://www.imdb.com/title/tt34380092/?ref_=nm_flmg_job_1_accord_2_cdt_img_3)\n  \n  [Serj Tankian: Life's Revengeful Son](https://www.imdb.com/title/tt34380092/?ref_=nm_flmg_job_1_accord_2_cdt_t_3)\n  \n  Music Video\n  \n    + Composer\n  \n    + 2024\n  \n  [](https://www.imdb.com/title/tt34380092/?ref_=nm_flmg_job_1_accord_2_cdt_c_3)\n* Serj Tankian in Serj Tankian: Appropriations - Official Music Video (2024)\n  \n  [](https://www.imdb.com/title/tt33888763/?ref_=nm_flmg_job_1_accord_2_cdt_img_4)\n  \n  [Serj Tankian: Appropriations - Official Music Video](https://www.imdb.com/title/tt33888763/?ref_=nm_flmg_job_1_accord_2_cdt_t_4)\n  \n  Music Video\n  \n    + Composer\n  \n    + 2024\n  \n  [](https://www.imdb.com/title/tt33888763/?ref_=nm_flmg_job_1_accord_2_cdt_c_4)\n* [](https://www.imdb.com/title/tt33535605/?ref_=nm_flmg_job_1_accord_2_cdt_img_5)\n  \n  [Serj Tankian - Cartoon Buyer](https://www.imdb.com/title/tt33535605/?ref_=nm_flmg_job_1_accord_2_cdt_t_5)\n  \n  Music Video\n  \n    + Composer\n  \n    + 2024\n  \n  [](https://www.imdb.com/title/tt33535605/?ref_=nm_flmg_job_1_accord_2_cdt_c_5)\n* [](https://www.imdb.com/title/tt33203654/?ref_=nm_flmg_job_1_accord_2_cdt_img_6)\n  \n  [Serj Tankian: Justice Will Shine on](https://www.imdb.com/title/tt33203654/?ref_=nm_flmg_job_1_accord_2_cdt_t_6)\n  \n  Music Video\n  \n    + Composer\n  \n    + 2024\n  \n  [](https://www.imdb.com/title/tt33203654/?ref_=nm_flmg_job_1_accord_2_cdt_c_6)\n* Adolf Hitler in Hitler and the Nazis: Evil on Trial (2024)\n  \n  [](https://www.imdb.com/title/tt32331294/?ref_=nm_flmg_job_1_accord_2_cdt_img_7)\n  \n  [Hitler and the Nazis: Evil on Trial](https://www.imdb.com/title/tt32331294/?ref_=nm_flmg_job_1_accord_2_cdt_t_7)\n  \n  7\\.7 TV Mini Series\n  \n    + composer\n  \n    + 2024\n  \n  \n    + 6 episodes\n  \n  [](https://www.imdb.com/title/tt32331294/?ref_=nm_flmg_job_1_accord_2_cdt_c_7)\n* Serj Tankian in Serj Tankian: A.F. Day (2024)\n  \n  [](https://www.imdb.com/title/tt33144196/?ref_=nm_flmg_job_1_accord_2_cdt_img_8)\n  \n  [Serj Tankian: A.F. Day](https://www.imdb.com/title/tt33144196/?ref_=nm_flmg_job_1_accord_2_cdt_t_8)\n  \n  Music Video\n  \n    + Composer\n  \n    + 2024\n  \n  [](https://www.imdb.com/title/tt33144196/?ref_=nm_flmg_job_1_accord_2_cdt_c_8)\n* [](https://www.imdb.com/title/tt32633825/?ref_=nm_flmg_job_1_accord_2_cdt_img_9)\n  \n  [Warrior Saints](https://www.imdb.com/title/tt32633825/?ref_=nm_flmg_job_1_accord_2_cdt_t_9)\n  \n  TV Mini Series\n  \n    + music by\n  \n    + 2024\u20132025\n  \n  [](https://www.imdb.com/title/tt32633825/?ref_=nm_flmg_job_1_accord_2_cdt_c_9)\n* [](https://www.imdb.com/title/tt33144124/?ref_=nm_flmg_job_1_accord_2_cdt_img_10)\n  \n  [Serj Tankian - Invocations - Live at the Soraya](https://www.imdb.com/title/tt33144124/?ref_=nm_flmg_job_1_accord_2_cdt_t_10)\n  \n  Video\n  \n    + Composer\n  \n    + 2023\n  \n  [](https://www.imdb.com/title/tt33144124/?ref_=nm_flmg_job_1_accord_2_cdt_c_10)\n* Madoff: The Monster of Wall Street (2023)\n  \n  [](https://www.imdb.com/title/tt23732458/?ref_=nm_flmg_job_1_accord_2_cdt_img_11)\n  \n  [Madoff: The Monster of Wall Street](https://www.imdb.com/title/tt23732458/?ref_=nm_flmg_job_1_accord_2_cdt_t_11)\n  \n  7\\.3 TV Mini Series\n  \n    + music by\n  \n    + 2023\n  \n  \n    + 4 episodes\n  \n  [](https://www.imdb.com/title/tt23732458/?ref_=nm_flmg_job_1_accord_2_cdt_c_11)\n* Crime Scene: The Texas Killing Fields (2022)\n  \n  [](https://www.imdb.com/title/tt23553310/?ref_=nm_flmg_job_1_accord_2_cdt_img_12)\n  \n  [Crime Scene: The Texas Killing Fields](https://www.imdb.com/title/tt23553310/?ref_=nm_flmg_job_1_accord_2_cdt_t_12)\n  \n  6\\.6 TV Mini Series\n  \n    + music by\n    + Composer\n  \n    + 2022\n  \n  \n    + 3 episodes\n  \n  [](https://www.imdb.com/title/tt23553310/?ref_=nm_flmg_job_1_accord_2_cdt_c_12)\n* Zac Efron in Down to Earth with Zac Efron (2020)\n  \n  [](https://www.imdb.com/title/tt12585152/?ref_=nm_flmg_job_1_accord_2_cdt_img_13)\n  \n  [Down to Earth with Zac Efron](https://www.imdb.com/title/tt12585152/?ref_=nm_flmg_job_1_accord_2_cdt_t_13)\n  \n  8\\.0 TV Series\n  \n    + Composer\n  \n    + 2022\n  \n  \n    + 8 episodes\n  \n  [](https://www.imdb.com/title/tt12585152/?ref_=nm_flmg_job_1_accord_2_cdt_c_13)\n* [](https://www.imdb.com/title/tt33144108/?ref_=nm_flmg_job_1_accord_2_cdt_img_14)\n  \n  [Serj Tankian - Empty Walls - Starmus Festival 2022](https://www.imdb.com/title/tt33144108/?ref_=nm_flmg_job_1_accord_2_cdt_t_14)\n  \n  Music Video\n  \n    + Composer\n  \n    + 2022\n  \n  [](https://www.imdb.com/title/tt33144108/?ref_=nm_flmg_job_1_accord_2_cdt_c_14)\n* Crime Scene: The Times Square Killer (2021)\n  \n  [](https://www.imdb.com/title/tt16027926/?ref_=nm_flmg_job_1_accord_2_cdt_img_15)\n  \n  [Crime Scene: The Times Square Killer](https://www.imdb.com/title/tt16027926/?ref_=nm_flmg_job_1_accord_2_cdt_t_15)\n  \n  6\\.5 TV Mini Series\n  \n    + music by\n    + Composer\n  \n    + 2021\n  \n  \n    + 3 episodes\n  \n  [](https://www.imdb.com/title/tt16027926/?ref_=nm_flmg_job_1_accord_2_cdt_c_15)\n* See all\n\n* * *\n\n#### Music Department\n\n* * *\n\n* Previou",
+  "https://snapshot.apple.com/us/person/6621244489": "[](https://snapshot.apple.com/)\n\n# Serj Tankian\n\nArmenian-American rock musician, singer, songwriter and record producer\n\n[](https://music.apple.com/us/artist/serj-tankian/82647909) [](https://tv.apple.com/us/person/umc.cpc.64klcxjag4oihpq7jxeiz01n7) [](https://podcasts.apple.com/us/person/6735550624)\n\nSerj Tankian is an Armenian-American musician. He co-founded the metal outfit System Of A Down . He has released several full-length solo albums including Elect the Dead and Harakiri , the extended play Foundations , the film soundtrack to 1915 , and live orchestral albums. Tankian has also released the popular song The Rains of Castamere and appeared in the documentary film Truth to Power .\n\n# Serj Tankian\n\n## Armenian-American rock musician, singer, songwriter and record producer\n\nSerj Tankian is an Armenian-American musician. He co-founded the metal outfit System Of A Down . He has released several full-length solo albums including Elect the Dead and Harakiri , the extended play Foundations , the film soundtrack to 1915 , and live orchestral albums. Tankian has also released the popular song The Rains of Castamere and appeared in the documentary film Truth to Power .\n\nReport a Concern\n\n## Latest Release\n\nApple Music\n\n* [](https://music.apple.com/us/album/joseph-single/6797421553) [SEP 14, 2026 Joseph - Single](https://music.apple.com/us/album/joseph-single/6797421553)\n\n## Discover More\n\n## Serj Tankian on Apple Music\n\nApple Music\n\n### Albums\n\n* [[Elect the Dead (Deluxe)](https://music.apple.com/us/album/elect-the-dead-deluxe/1349314069) [Elect the Dead (Deluxe)](https://music.apple.com/us/album/elect-the-dead-deluxe/1349314069) 2007](https://music.apple.com/us/album/elect-the-dead-deluxe/1349314069)\n* [[Harakiri (Deluxe Version)](https://music.apple.com/us/album/harakiri-deluxe-version/1349297334) [Harakiri (Deluxe Version)](https://music.apple.com/us/album/harakiri-deluxe-version/1349297334) 2012](https://music.apple.com/us/album/harakiri-deluxe-version/1349297334)\n\n### Singles & EPs\n\n* [[When Death Arrives - Single](https://music.apple.com/us/album/when-death-arrives-single/1834970459) [When Death Arrives - Single](https://music.apple.com/us/album/when-death-arrives-single/1834970459) 2025](https://music.apple.com/us/album/when-death-arrives-single/1834970459)\n* [[Sonic Expulsions - Single](https://music.apple.com/us/album/sonic-expulsions-single/1834280462) [Sonic Expulsions - Single](https://music.apple.com/us/album/sonic-expulsions-single/1834280462) 2025](https://music.apple.com/us/album/sonic-expulsions-single/1834280462)\n\n[More on Apple Music \u2197](https://music.apple.com/us/artist/serj-tankian/82647909)\n\n## Serj Tankian on Apple TV\n\nApple TV\n\n### Movies\n\n* [](https://tv.apple.com/us/movie/truth-to-power/umc.cmc.i63n9oyz16alj37k920wg1li)\n  \n  [Truth to Power](https://tv.apple.com/us/movie/truth-to-power/umc.cmc.i63n9oyz16alj37k920wg1li) Documentary\u2004\u00b7\u20042021\n\n### Other Works\n\n* [](https://tv.apple.com/us/movie/amerikatsi/umc.cmc.2e9cypy97sian1qdupv5z88b0)\n  \n  [Amerikatsi](https://tv.apple.com/us/movie/amerikatsi/umc.cmc.2e9cypy97sian1qdupv5z88b0) Drama\u2004\u00b7\u20042023\n  \n  [](https://tv.apple.com/us/movie/amerikatsi/umc.cmc.2e9cypy97sian1qdupv5z88b0) [Amerikatsi Drama\u2004\u00b7\u20042023](https://tv.apple.com/us/movie/amerikatsi/umc.cmc.2e9cypy97sian1qdupv5z88b0)\n* [](https://tv.apple.com/us/movie/i-am-not-alone/umc.cmc.6y3acqjs40o3kp58hivqiiz20)\n  \n  [I Am Not Alone](https://tv.apple.com/us/movie/i-am-not-alone/umc.cmc.6y3acqjs40o3kp58hivqiiz20) Documentary\u2004\u00b7\u20042021\n  \n  [](https://tv.apple.com/us/movie/i-am-not-alone/umc.cmc.6y3acqjs40o3kp58hivqiiz20) [I Am Not Alone Documentary\u2004\u00b7\u20042021](https://tv.apple.com/us/movie/i-am-not-alone/umc.cmc.6y3acqjs40o3kp58hivqiiz20)\n\n[More on Apple TV \u2197](https://tv.apple.com/us/person/umc.cpc.64klcxjag4oihpq7jxeiz01n7)\n\n## Serj Tankian on Apple Podcasts\n\nApple Podcasts\n\n### Featured On\n\n* [](https://podcasts.apple.com/us/podcast/armenia/id1594196193?i=1000576908559) [AUG 22, 2022\u2004\u00b7\u200447 MIN Anthony Bourdain: Parts Unknown Armenia](https://podcasts.apple.com/us/podcast/armenia/id1594196193?i=1000576908559)\n* [](https://podcasts.apple.com/us/podcast/episode-1210-serj-tankian/id329875043?i=1000568887035) [MAR 18, 2021\u2004\u00b7\u20041H 15M WTF with Marc Maron Podcast Episode 1210 - Serj Tankian](https://podcasts.apple.com/us/podcast/episode-1210-serj-tankian/id329875043?i=1000568887035)\n* [](https://podcasts.apple.com/us/podcast/serj-tankian/id1671669052?i=1000655641785) [MAY 15, 2024\u2004\u00b7\u20041H 36M Tetragrammaton with Rick Rubin Serj Tankian](https://podcasts.apple.com/us/podcast/serj-tankian/id1671669052?i=1000655641785)\n* [](https://podcasts.apple.com/us/podcast/serj-tankian/id1311004083?i=1000661597281) [JUL 9, 2024 Broken Record with Rick Rubin, Malcolm Gladwell, Bruce Headlam and Justin Richmond Serj Tankian](https://podcasts.apple.com/us/podcast/serj-tankian/id1311004083?i=1000661597281)\n\n[More on Apple Podcasts \u2197](https://podcasts.apple.com/us/person/6735550624)\n\n## About\n\nFROM\n    Beirut, Lebanon\nBORN\n    August 21, 1967\nGENRE\n    Hard Rock\n\n* [Apple Music](https://music.apple.com/us/artist/serj-tankian/82647909)\n  \n  [#### Apple Music](https://music.apple.com/us/artist/serj-tankian/82647909)\n* [Apple TV](https://tv.apple.com/us/person/umc.cpc.64klcxjag4oihpq7jxeiz01n7)\n  \n  [#### Apple TV](https://tv.apple.com/us/person/umc.cpc.64klcxjag4oihpq7jxeiz01n7)\n* [Apple Podcasts](https://podcasts.apple.com/us/person/6735550624)\n  \n  [#### Apple Podcasts](https://podcasts.apple.com/us/person/6735550624)\n\n1. [Snapshot](https://snapshot.apple.com/)\n2. Serj Tankian\n\n* United States\n* [Apple Music](https://music.apple.com/)\n* [Apple TV](https://tv.apple.com/)\n* [Apple Podcasts](https://podcasts.apple.com/)\n\n* [Internet Service Terms](https://www.apple.com/legal/internet-services/terms/site.html)\n* [Privacy Policy](https://www.apple.com/legal/privacy)\n* [Legal](https://www.apple.com/legal)\n* [Site Map](https://apple.com/sitemap)",
+  "https://www.allmusic.com/artist/serj-tankian-mn0000743175": "Serj Tankian\n\n# Serj Tankian (followed by 169 users)\n\nFollow Artist +\n\nArmenian-American musician, producer, political activist, and outspoken vocalist of System of a Down.\n\nRead Full Biography\n\nSTREAM OR BUY:\n\n[](https://www.amazon.com/s/?field-keywords=music:%20%22Serj%20Tankian%22&tag=allmusicdotcom-20 \"Buy on Amazon\") \n\nActive\n\n1990s - 2020s\n\nBorn\n\n[August 21, 1967](https://www.allmusic.com/birthdate/1967-08-21) in [Beirut, Lebanon](https://www.allmusic.com/birthplace/beirut-lebanon-mz0000033356)\n\nGenre\n\n[Pop/Rock](https://www.allmusic.com/genre/pop-rock-ma0000002613) , [Stage & Screen](https://www.allmusic.com/genre/stage-screen-ma0000004432)\n\nAlso Known As\n\nSerj Tankian\n\nMember Of\n\n[System of a Down](https://www.allmusic.com/artist/system-of-a-down-mn0000005501) , [Serart](https://www.allmusic.com/artist/serart-mn0000000798)\n\nListen on Amazon Listen on Spotify\n\nSet Your Streaming Service\n\nSuggest Streaming Links\n\nAllMusic\nAccount\n\n### Album Highlights\n\nFull Discography\n\n[](https://www.allmusic.com/album/elect-the-dead-symphony-mw0001960377 \"Elect the Dead Symphony\")\n\n[](https://www.allmusic.com/album/harakiri-mw0002364964 \"Harakiri\")\n\n[](https://www.allmusic.com/album/elect-the-dead-mw0000490198 \"Elect the Dead\")\n\n[](https://www.allmusic.com/album/imperfect-harmonies-mw0002024113 \"Imperfect Harmonies\")\n\n[See Full Discography](https://www.allmusic.com/artist/imperfect-harmonies-mw0002024113 \"See Full Discography\")\n\n## [Serj Tankian Biography](https://www.allmusic.com/artist/serj-tankian-mn0000743175 \"Serj Tankian Biography\")\n\n### Serj Tankian Biography\nby [Gregory McIntosh](https://www.allmusic.com/author/gregory-mcintosh \"View more by Gregory McIntosh\")\n\n[](https://www.allmusic.com/album/toxicity-mw0000620587 \"Toxicity\") Best known as the founder and lead vocalist of metal outfit [System of a Down](https://www.allmusic.com/artist/system-of-a-down-mn0000005501) , Armenian-American musician and producer Serj Tankian has been a long-time staple on the rock scene with his unmistakable vocals, sense of humor, and intense political activism. Along with his Grammy-winning band, he issued three chart-topping hit albums -- [Toxicity](https://www.allmusic.com/album/toxicity-mw0000620587) , [Mezmerize](https://www.allmusic.com/album/mezmerize-mw0000209577) , and [Hypnotize](https://www.allmusic.com/album/hypnotize-mw0000348196) \\-- in the early 2000s before [SOAD](https://www.allmusic.com/artist/soad-mn0000005501) went on indefinite hiatus. He released his first solo effort, [Elect the Dead](https://www.allmusic.com/album/elect-the-dead-mw0000490198) , in 2007, following with additional full-lengths (2013's [Orca](https://www.allmusic.com/album/orca-mw0002561629) ), concert albums (2023's [Invocations](https://www.allmusic.com/album/invocations-mw0004102123) ), collaborations, and soundtracks for films such as 1915 (2016) Furious (2017), and Madoff: The Monster of Wall Street (2023).\n\nBorn on August 21, 1967, in Beirut, Lebanon, Tankian immigrated with his family to Los Angeles in 1975. He studied marketing at California State University and started his own software company before beginning his music career with the formation of [System of a Down](https://www.allmusic.com/artist/system-of-a-down-mn0000005501) in 1995. In 1998, the band signed on to [Rick Rubin](https://www.allmusic.com/artist/rick-rubin-mn0000356250) 's American imprint, and over the next seven years released five well-received albums, the second of which, [Toxicity](https://www.allmusic.com/album/toxicity-mw0000620587) , thrust them into the forefront of the metal community, garnered a Grammy nomination, and sold millions of copies. Tankian utilized his success to influence the political world that he often commented on lyrically by co-founding a nonprofit organization called Axis of Justice with [Rage Against the Machine](https://www.allmusic.com/artist/rage-against-the-machine-mn0000863790) and [Audioslave](https://www.allmusic.com/artist/audioslave-mn0000040743) guitarist [Tom Morello](https://www.allmusic.com/artist/tom-morello-mn0000617336) . He remained active with [System of a Down](https://www.allmusic.com/artist/system-of-a-down-mn0000005501) throughout the mid-2000s -- winning a Grammy for \"B.Y.O.B.\" in 2006 and scoring two more number one albums -- and also released a book of poetry titled Cool Gardens.\n\n[](https://www.allmusic.com/album/elect-the-dead-symphony-mw0001960377 \"Elect the Dead Symphony\") In May 2006, at their peak, [SOAD](https://www.allmusic.com/artist/soad-mn0000005501) announced an indefinite hiatus. Tankian made use of this sabbatical to record his first solo album, [Elect the Dead](https://www.allmusic.com/album/elect-the-dead-mw0000490198) , which was released in fall 2007. Peaking at number four on the Billboard 200, the set also spawned his first solo appearance on the Hot 100 with \"Empty Walls.\" Three years later, Tankian teamed up with the [Auckland Philharmonia Orchestra](https://www.allmusic.com/artist/auckland-philharmonia-orchestra-mn0001647033) to release [Elect the Dead Symphony](https://www.allmusic.com/album/elect-the-dead-symphony-mw0001960377) , featuring songs from his solo debut backed by a live orchestra. His second solo album, [Imperfect Harmonies](https://www.allmusic.com/album/imperfect-harmonies-mw0002024113) , continued in the orchestral footsteps of his symphonically reimagined debut. His third album, the more rock-oriented [Harakiri](https://www.allmusic.com/album/harakiri-mw0002364964) , arrived in 2012. After the release of [Orca Symphony No. 1](https://www.allmusic.com/album/orca-symphony-no-1-mw0002561629) in 2013, he pivoted to soundtrack work for the rest of the decade, providing backing for films such as 1915, Furious, and Spitak, as well as the video game Midnight Star.\n\n[](https://www.allmusic.com/album/fuktronic-mw0003853957 \"Fuktronic\") In 2020, Tankian teamed with fellow early-2000s rock misfit [Jimmy Urine](https://www.allmusic.com/artist/jimmy-urine-mn0000938262) ( [Mindless Self Indulgence](https://www.allmusic.com/artist/mindless-self-indulgence-mn0000495547) ) for the collaborative album [Fuktronic](https://www.allmusic.com/album/fuktronic-mw0003853957) . That same year, over a decade after their last release, [System of a Down](https://www.allmusic.com/artist/system-of-a-down-mn0000005501) reunited for the comeback single \"Protect the Land\" b/w \"Genocidal Humanoidz,\" which raised money for the Armenia Fund. While the reunion offered hope for fans, momentum stalled and Tankian issued an EP, [Elasticity](https://www.allmusic.com/album/elasticity-mw0003472203) , comprised of songs that he had written for [SOAD](https://www.allmusic.com/artist/soad-mn0000005501) . 2023 saw the release of [Invocations](https://www.allmusic.com/album/invocations-mw0004102123) , an ambitious 15-song operatic suite featuring unused film and television pieces paired with samples replicating the sound of human voices. That same year, Tankian provided the soundtrack for the documentary film Madoff: The Monster of Wall Street. [Foundations](https://www.allmusic.com/album/foundations-mw0004369843) , an EP of experimental and previously unreleased material, appeared in 2024, setting the stage for 2025's aptly named Covers, Collaborations & Collages, a collection built from archival recordings and collaborations featuring artists such as [Deadmau5](https://www.allmusic.com/artist/deadmau5-mn0000879144) , [Bic Runga](https://www.allmusic.com/artist/bic-runga-mn0000063740) , and [Lucas Vidal](https://www.allmusic.com/artist/lucas-vidal-mn0002337754) .\n\n## [Serj Tankian Discography](https://www.allmusic.com/artist/serj-tankian-mn0000743175 \"Serj Tankian Discography\")\n\nMain Albums Singles & EPs All\n\nYear (Oldest to Newest) Year (Newest to Oldest) AllMusic Rating (Highest to Lowest) AllMusic Rating (Lowest to Highest) User Ratings (Highest to Lowest) User Ratings (Lowest to Highest) Album Title (A-Z) Album Title (Z-A)\n\n| |Year |Credit |AllMusic Rating |User Rating |\n| --- | --- | --- | --- | --- |\n|[](https://www.allmusic.com/album/elect-the-dead-mw0000490198 \"Elect the Dead\") |2007 |[Elect the Dead](https://www.allmusic.com/album/elect-the-dead-mw0000490198 \"Elect the Dead\") [Elect the Dead](https://www.allmusic.com/album/elect-the-dead-mw0000490198 \"Elect the Dead\") [](https://www.allmusic.com/album/elect-the-dead-mw0000490198 \"Album Review\") [Serjical Strike](https://www.allmusic.com/search/labels/Serjical+Strike \"Serjical Strike\") / [Warner Bros.](https://www.allmusic.com/search/labels/Warner+Bros. \"Warner Bros.\") | |( 0 ) |\n|[](https://www.allmusic.com/album/elect-the-dead-symphony-mw0001960377 \"Elect the Dead Symphony\") |2010 |[Elect the Dead Symphony](https://www.allmusic.com/album/elect-the-dead-symphony-mw0001960377 \"Elect the Dead Symphony\") [Elect the Dead Symphony](https://www.allmusic.com/album/elect-the-dead-symphony-mw0001960377 \"Elect the Dead Symphony\") [](https://www.allmusic.com/album/elect-the-dead-symphony-mw0001960377 \"Album Review\") [Reprise](https://www.allmusic.com/search/labels/Reprise \"Reprise\") / [Serjical Strike](https://www.allmusic.com/search/labels/Serjical+Strike \"Serjical Strike\") / [Warner Bros.](https://www.allmusic.com/search/labels/Warner+Bros. \"Warner Bros.\") | |( 0 ) |\n|[](https://www.allmusic.com/album/imperfect-harmonies-mw0002024113 \"Imperfect Harmonies\") |2010 |[Imperfect Harmonies](https://www.allmusic.com/album/imperfect-harmonies-mw0002024113 \"Imperfect Harmonies\") [Imperfect Harmonies](https://www.allmusic.com/album/imperfect-harmonies-mw0002024113 \"Imperfect Harmonies\") [](https://www.allmusic.com/album/imperfect-harmonies-mw0002024113 \"Album Review\") [Reprise](https://www.allmusic.com/search/labels/Reprise \"Reprise\") | |( 0 ) |\n|[](https://www.allmusic.com/album/burn-series-california-nightmare-mw0004018804 \"Burn Series: California Nightmare\") |2012 |[Burn Series: California Nightmare](https://www.allmusic.com/album/burn-series-california-nightmare-mw0004018804 \"Burn Series: California Nightmare\") [Burn Series: California Nightm\u2026](https://www.allmusic.com/album/burn-series-california-nightmare-mw0004018804 \"Burn Series: California Nightmare\") [UPPM](https://www.allmusic.com/search/labels/UPPM \"UPPM\") | |( 0 ) |\n|[](https://www.allmusic.com/album/harakiri-mw0002364964 \"Harakiri\") |2012 |[Harakiri](https://www.allmusic.com/album/harakiri-mw0002364964 \"Harakiri\") [Harakiri](https://www.allmusic.com/album/harakiri-mw0002364964 \"Harakiri\") [](https://www.allmusic.com/album/harakiri-mw0002364964 \"Album Review\") [Reprise](https://www.allmusic.com/search/labels/Reprise \"Reprise\") / [Serjical Strike](https://www.allmusic.com/search/labels/Serjical+Strike \"Serjical Strike\") / [Warner Bros.](https://www.allmusic.com/search/labels/Warner+Bros. \"Warner Bros.\") | |( 0 ) |\n|[](https://www.allmusic.com/album/fuktronic-mw0003853957 \"Fuktronic\") |2020 |[Fuktronic](https://www.allmusic.com/album/fuktronic-mw0003853957 \"Fuktronic\") [Fuktronic](https://www.allmusic.com/album/fuktronic-mw0003853957 \"Fuktronic\") [Music On Vinyl](https://www.allmusic.com/search/labels/Music+On+Vinyl \"Music On Vinyl\") | |( 0 ) |\n|[](https://www.allmusic.com/album/invocations-mw0004102123 \"Invocations\") |2023 |[Invocations](https://www.allmusic.com/album/invocations-mw0004102123 \"Invocations\") [Invocations](https://www.allmusic.com/album/invocations-mw0004102123 \"Invocations\") [Music On Vinyl](https://www.allmusic.com/search/labels/Music+On+Vinyl \"Music On Vinyl\") | |( 0 ) |\n|[](https://www.allmusic.com/album/orca-mw0002561629 \"Orca\") | |[Orca](https://www.allmusic.com/album/orca-mw0002561629 \"Orca\") [Orca](https://www.allmusic.com/album/orca-mw0002561629 \"Orca\") [Reprise](https://www.allmusic.com/search/labels/Reprise \"Reprise\") | |( 0 ) |\n\n[blue highlight denotes album pick](https://www.allmusic.com/faq/topic/albumtrackpicks \"About album picks\")\n\n## [Serj Tankian Songs](https://www.allmusic.com/artist/serj-tankian-mn0000743175 \"Serj Tankian Songs\")\n\nHighlights All",
+  "https://www.washingtonpost.com/history/2019/10/20/how-theft-mona-lisa-made-it-worlds-most-famous-painting": "By [Terence McArdle](https://washingtonpost.com/people/terence-mcardle/)\n\nThe heist happened in broad daylight.\n\nOn Aug. 21, 1911, a thief dressed in a white worker\u2019s smock entered the Louvre, closed because it was a Monday. In the Salon Carr\u00e9, the Louvre\u2019s gallery of Renaissance treasures, he lifted a small wooden painting off the wall and removed its glass shadow box. Hiding the artwork under his smock, he then walked out into the streets of Paris with his loot.",
+  "https://www.bbc.com/culture/article/20261204-the-story-behind-the-most-famous-art-heist-in-european-history-mona-lisa": "'The divine Mona Lisa appeared': Uncovering the thief behind the most famous art heist in European history\nIn August 1911, the Mona Lisa was stolen from the Louvre in Paris and remained missing for two years. It was the \"biggest art crime that had ever taken place\" \u2013 and turned Leonardo da Vinci's portrait into the world's most famous masterpiece, as recorded in BBC archive documentaries.\nOn 11 December 1913, two art experts walked up the winding steps of the Hotel Tripoli-Italia in Florence, Italy, together with a third man known only as \"Leonardo\". After they entered the room, they were greeted with a startling sight, as BBC presenter Alan Yentob revealed in a 2003 documentary.\nLeonardo opened his suitcase. At first, all they could see were random objects including paint brushes and even a mandolin. But then they noticed the trunk had a false bottom, and Leonardo removed from it an object wrapped in red silk.\n\"To our astonished eyes,\" Florentine antiques dealer Alfredo Geri recalled, \"the divine Mona Lisa appeared\".\nIn the unlikely setting of a nondescript Florentine hotel room, Geri and his companion Giovanni Poggi, the head of the Uffizi Gallery, had been given Leonardo da Vinci's masterpiece by the person who had stolen it. It had been missing for 28 months. The two experts explained that the painting had to be transported to the Uffizi Gallery for tests and then notified the authorities. The thief was arrested shortly afterwards.\nIt was the end of more than two years of police investigation and global speculation that had even involved the arrest of Pablo Picasso \u2013 and fuelled publicity for a 16th-Century portrait that went on to become the most famous masterpiece in the world.\n'The biggest art crime that had ever taken place'\nThe painting had been stolen from Paris's Louvre Museum in the early hours of Monday, 21 August 1911. \"A thief creeps from inside a cupboard where he's been lying in wait all night for his moment to take down the Mona Lisa hanging on a wall, remove its frame, and walk out with it hiding under his clothes,\" reported the BBC's Nina Robinson in a 2011 Witness History.\n\"He slipped out through a back door into the courtyard and then made his escape along one of the quays of the River Seine,\" said Yentob.\nYet the Mona Lisa's theft was not immediately noticed.\n\"It took 24 hours before they discovered that the painting was gone,\" art historian Laura Cumming told Witness History. \"What seems to have happened is that lots of people walked past the spot on the wall where it hung, thinking, 'Oh, the Mona Lisa's not there.' But at the same time, thinking somebody else must have taken it to clean or to photograph, and that it was obviously somewhere else in the building.\"\n\"A thorough search started to be carried out around 11 that night, and they looked through the night, didn't find it. The police came the next morning.\"\nThe theft made headline news around the world. \"It was reported immediately in every single main newspaper in every part of Europe,\" said Cumming. \"It was the biggest art crime that had ever taken place.\"\nLondon's The Times newspaper claimed that \"Paris has been startled\", while The New York Times argued that the crime \"caused such a sensation that Parisians for the time being have forgotten the rumours of war\".\nOn 29 August, the steamship Kaiser Wilhelm II was thoroughly searched by customs officers and detectives as it arrived in New York, after rumours that the Mona Lisa had been smuggled on board at Cherbourg. The rumours were false.\nA massive police hunt began. According to Cumming, the French head of police \"sent out 6,500 copies of a photograph of this painting\" \u2013 effectively turning Da Vinci's most renowned work into a missing person poster. It was after the theft that the painting became a global icon.\nInternational fame\nDepicting an Italian woman in plain dress, with none of the social markers that characterised Renaissance portraiture such as jewellery or symbolic objects, the Mona Lisa is a nuanced portrait. \"Is she looking directly at us or through us? Is she even looking past us, over our shoulder at something we can't see?\" asked Yentob. \"Leonardo challenges us to interpret her thoughts\u2026 but he teases us. He draws a veil of ambiguity across her features. And then, of course, there's the riddle of that smile.\"\nAs Robinson reported in 2011, \"The Mona Lisa's smile and enigma take on a unique persona after its theft, as the crime adds to the mystery surrounding her.\"\nHer ambiguous expression became a blank canvas onto which the public projected their own meanings, sometimes comically. \"The Mona Lisa would appear in the press, where she looks even sadder because no one's found her, or she looks even happier because someone's found her,\" said Cumming. Newspapers ran caption competitions including entries showing the Mona Lisa teasing readers with her suggested location.\n\"So she started to become a kind of familiar figure and someone people became fond of in a way, because she seemed to have a personality of her own.\" Reports at the time revealed that members of the public queued up to see the blank space on the wall of the Louvre where the Mona Lisa had once hung, while some visitors even placed bouquets of flowers beneath the spot.\n\"Her iconic fame was suddenly transformed into the celebrity of film stars and singers,\" wrote Darian Leader, author of Stealing the Mona Lisa: What Art Stops Us from Seeing.\nPicasso embroiled\nAccording to Noah Charney, author of the 2024 book The Thefts of the Mona Lisa, Picasso became embroiled in the investigation when a letter was sent to the French magazine Paris-Journal a week after the Mona Lisa was taken. It was written by Honor\u00e9-Joseph G\u00e9ry Pieret, who was briefly secretary to the French poet and playwright Guillaume Apollinaire. He admitted to stealing statuettes from the Louvre between 1906 and 1907 \u2013 and then sold them to unnamed friends in Paris, one of whom was the painter Pablo Picasso.\n\"Pieret gave Picasso two little statuettes without revealing where he had acquired them,\" wrote Picasso's lover at the time, Fernande Olivier, in her memoir. \"He said only that they should not be displayed in too conspicuous a manner. Picasso was enchanted and he treasured these gifts and buried them at the back of a cupboard.\"\nOn 7 September 1911, Apollinaire was arrested. He was accused of harbouring the statuettes and for being involved in the theft of the Mona Lisa, with no evidence. Picasso was arrested, too. \"He did actually attempt to throw the sculptures into the Seine. But he thought better of it,\" said Cumming. Both men were questioned before being released.\nA 'patriotic' thief\nOn 15 December 1913, The Times reported that \"Leonardo's lost masterpiece is reported to have been found, fitly enough, in Florence, and the smile of La Gioconda (Mona Lisa)\u2026 has suffered but a momentary eclipse.\"\nThe thief, who had written a letter under the alias Leonardo to Alfredo Geri on 11 November 1913, was an Italian-born painter and decorator called Vincenzo Peruggia. \"He claimed to be a patriot who had stolen the Mona Lisa simply so she could be returned to her motherland,\" said Yentob.\nHis audacious act had seemingly not involved any grand plan \u2013 though he did previously work at the Louvre. According to BBC Magazine, \"The Italian immigrant worker had been at the Louvre in 1910 and had installed the glass door that was protecting the masterpiece. He had the white outfit Louvre workers wore and knew how the painting was fixed to its frame.\"\n\"These things all fell into place, so he saw a window of opportunity,\" said Charney.\nHe chose the Mona Lisa partly because the painting was so small \u2013 just 20.9in by 30.3in (53cm by 77cm), but also \"because someone told him it was the Louvre's most spectacular painting\", Jerome Coignard, the author of Une Femme Dispara\u00eet, told BBC Magazine.\nIn History\nIn History is a series which uses the BBC's unique audio and video archive to explore historical events that still resonate today. Sign up to the accompanying weekly newsletter.\nPeruggia was no master criminal, or art connoisseur. And he wasn't sure what to do with the Mona Lisa once he'd stolen it, keeping the painting hidden in his small apartment in Paris. \"It simply went to a rather grimy street, to an upper apartment, and it was put in a box underneath a kitchen stove,\" said Cumming. \"He's famous for having propped up on the mantlepiece of his apartment a little postcard version of her, which I think was his kind of private joke.\"\nWhen Peruggia approached Geri, two years later, he still hadn't found a way of making money from the masterpiece, despite demanding a payment of 500,000 lire (a former currency of Italy, worth around \u00a32m today).\n\"After he had stolen the Mona Lisa and suffered quite a lot for it, he couldn't easily sell it\u2026 he accomplished quite a skilful theft, but then he could not think what to do with this painting,\" Cumming told the BBC. So, more than two years after the theft, Peruggia approached Geri and said he would bring the painting to Florence.\nMore like this:\nAfter being tried in Florence in June 1914, he was sentenced to one year and 15 days in prison, later reduced to seven months, which he had already served. And with the start of World War One, Peruggia was viewed as a touching figure. \"People looked at him as a lovable quirky guy who fell in love with a work of art and did not damage it,\" says Charney.\nUpon release, Peruggia went back to France and set up a shop selling paint, Cumming said. \"He spent the remainder of his days, famous, I suppose, in this little village in the Haute Savoie, as the man who had stolen the Mona Lisa.\"\n--\nFor more stories and never-before-published radio scripts to your inbox, sign up to the In History newsletter, while The Essential List delivers a handpicked selection of features and insights twice a week."
+ },
+ "item": {
+  "id": "frames_114",
+  "question": "What painting was stolen from The Louvre exactly 56 years before the birth of activist and songwriter Serj Tankian?",
+  "gold": "The Mona Lisa",
+  "reasoning_types": "Numerical reasoning | Temporal reasoning",
+  "kind": "factual"
+ }
+}

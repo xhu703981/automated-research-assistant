@@ -1,0 +1,920 @@
+{
+ "objective": "During which year did the actor who played George Falconer in the film A Single Man receive his first Academy Award? Include the name of the film for which he won.",
+ "kind": "factual",
+ "config": {
+  "filter": "cosine+judge",
+  "max_rounds": 3,
+  "max_fetches": 100,
+  "min_notes_per_subq": 2,
+  "stall_threshold": 2,
+  "min_subq": 3,
+  "max_subq": 5,
+  "search_results": 20,
+  "cosine_top_k": 6,
+  "passages_per_page": 3,
+  "chunk_chars": 1000,
+  "page_max_chars": 12000,
+  "judge_batch": 16,
+  "relevance_threshold": 1.0,
+  "max_passages_to_extractor": 8,
+  "answered_threshold": 0.7,
+  "covered_threshold": 0.5,
+  "quality_drop_max": 0.5,
+  "order_by_score": false,
+  "concurrency": 8,
+  "exclude_url_substrings": [
+   "huggingface.co",
+   "frames-benchmark",
+   "google/frames",
+   "kaggle.com"
+  ]
+ },
+ "provider": "parallel",
+ "extractor": "chained",
+ "embedder": "local:BAAI/bge-small-en-v1.5",
+ "status": "complete",
+ "rounds": 2,
+ "answer": "Colin Firth, who played George Falconer in *A Single Man*, received his first Academy Award in 2011 for his performance in *The King's Speech*.",
+ "report": "# Colin Firth's First Academy Award\n\n**Answer:** Colin Firth, who played George Falconer in *A Single Man*, received his first Academy Award in 2011 for his performance in *The King's Speech*.\n\n## Summary\nColin Firth portrayed George Falconer in the film *A Single Man* [1, 2, 3, 4, 5]. He was nominated for an Academy Award for Best Actor for this role [5, 6]. However, he won his first Academy Award for Best Actor for his portrayal of King George VI in *The King's Speech* [7, 8, 9, 6, 10, 11, 12, 13, 14]. This award was presented at the 83rd Academy Awards, which were held on February 27, 2011 [7, 9, 11].\n\n## Key findings\n*   Colin Firth played the character George Falconer in the film *A Single Man* [1, 2, 3, 4, 5].\n*   Colin Firth was nominated for an Academy Award for his role in *A Single Man* [5, 6].\n*   Colin Firth won his first Academy Award for Best Actor for his role in *The King's Speech* [7, 8, 9, 6, 10, 11, 12, 13, 14].\n*   The 83rd Academy Awards ceremony, where Firth won his first Oscar, took place on February 27, 2011 [7, 9, 11].\n\n## Gaps and caveats\nThe evidence notes do not explicitly state the year Colin Firth received his first Academy Award, but they do state that the 83rd Academy Awards were held on February 27, 2011, and that he won his first Oscar at this event [7, 9, 11]. The evidence also does not specify the exact date of the publication of the articles, only that some were published on February 28, 2011 [9, 11, 13].\n\n## Sources\n[1] A Single Man \u2014 ColinFirth.com - https://firth.com/asm.html\n[2] A Single Man | Movies | The Guardian - https://www.theguardian.com/film/2010/feb/14/a-single-man-film-review\n[3] Colin Firth: A Leading Man In 'A Single Man' : NPR - https://www.npr.org/2010/07/09/128381892/colin-firth-a-leading-man-in-a-single-man\n[4] A Single Man - https://www.austinchronicle.com/screens/a-single-man-11921151\n[5] A Single Man: Colin Firth's expertly crafted, emotionally powerful drama comes to TVNZ+ | Stuff - https://www.stuff.co.nz/entertainment/stuff-to-watch/300881942/a-single-man-colin-firths-expertly-crafted-emotionally-powerful-drama-comes-to-tvnz\n[6] Colin Firth adds first Oscar to awards haul - https://www.today.com/news/colin-firth-adds-first-oscar-awards-haul-wbna41818850\n[7] Oscars: Colin Firth wins for lead actor - Los Angeles Times - https://www.latimes.com/archives/blogs/awards-tracker/story/2011-02-27/oscars-colin-firth-wins-for-lead-actor\n[8] https://en.wikipedia.org/wiki/Colin_Firth?action=render - https://en.wikipedia.org/wiki/Colin_Firth?action=render\n[9] 'The King's Speech' and Colin Firth win big at 2011 Oscars - NME - https://www.nme.com/news/the-king-s-speech-and-colin-firth-win-big-at-2011-877204\n[10] Colin Firth takes the best actor crown at the Oscars | Colin Firth | The Guardian - https://www.theguardian.com/film/2011/feb/28/colin-firth-best-actor-oscar\n[11] Oscars 2011: The King's Speech reigns - BBC News - https://www.bbc.co.uk/news/entertainment-arts-12594469\n[12] Oscars 2011: The King's Speech reigns triumphant | The King's Speech | The Guardian - https://www.theguardian.com/film/2011/feb/28/oscars-2011-the-kings-speech\n[13] Colin Firth wins best actor Oscar for The King's Speech - BBC News - https://www.bbc.co.uk/news/newsbeat-12593902\n[14] Royal win for \u2018The King\u2019s Speech\u2019 | Human Rights | Al Jazeera - https://www.aljazeera.com/features/2011/2/28/royal-win-for-the-kings-speech\n",
+ "sources": {
+  "1": {
+   "url": "https://firth.com/asm.html",
+   "title": "A Single Man \u2014 ColinFirth.com"
+  },
+  "2": {
+   "url": "https://www.theguardian.com/film/2010/feb/14/a-single-man-film-review",
+   "title": "A Single Man | Movies | The Guardian"
+  },
+  "3": {
+   "url": "https://www.npr.org/2010/07/09/128381892/colin-firth-a-leading-man-in-a-single-man",
+   "title": "Colin Firth: A Leading Man In 'A Single Man' : NPR"
+  },
+  "4": {
+   "url": "https://www.austinchronicle.com/screens/a-single-man-11921151",
+   "title": "A Single Man"
+  },
+  "5": {
+   "url": "https://www.stuff.co.nz/entertainment/stuff-to-watch/300881942/a-single-man-colin-firths-expertly-crafted-emotionally-powerful-drama-comes-to-tvnz",
+   "title": "A Single Man: Colin Firth's expertly crafted, emotionally powerful drama comes to TVNZ+ | Stuff"
+  },
+  "6": {
+   "url": "https://en.wikipedia.org/wiki/A_Single_Man_%28film%29",
+   "title": "A Single Man - Wikipedia"
+  },
+  "7": {
+   "url": "https://www.latimes.com/archives/blogs/awards-tracker/story/2011-02-27/oscars-colin-firth-wins-for-lead-actor",
+   "title": "Oscars: Colin Firth wins for lead actor - Los Angeles Times"
+  },
+  "8": {
+   "url": "https://en.wikipedia.org/wiki/Colin_Firth?action=render",
+   "title": "https://en.wikipedia.org/wiki/Colin_Firth?action=render"
+  },
+  "9": {
+   "url": "https://www.nme.com/news/the-king-s-speech-and-colin-firth-win-big-at-2011-877204",
+   "title": "'The King's Speech' and Colin Firth win big at 2011 Oscars - NME"
+  },
+  "10": {
+   "url": "https://www.today.com/news/colin-firth-adds-first-oscar-awards-haul-wbna41818850",
+   "title": "Colin Firth adds first Oscar to awards haul"
+  },
+  "11": {
+   "url": "https://www.theguardian.com/film/2011/feb/28/colin-firth-best-actor-oscar",
+   "title": "Colin Firth takes the best actor crown at the Oscars | Colin Firth | The Guardian"
+  },
+  "12": {
+   "url": "https://www.bbc.co.uk/news/entertainment-arts-12594469",
+   "title": "Oscars 2011: The King's Speech reigns - BBC News"
+  },
+  "13": {
+   "url": "https://www.theguardian.com/film/2011/feb/28/oscars-2011-the-kings-speech",
+   "title": "Oscars 2011: The King's Speech reigns triumphant | The King's Speech | The Guardian"
+  },
+  "14": {
+   "url": "https://www.bbc.co.uk/news/newsbeat-12593902",
+   "title": "Colin Firth wins best actor Oscar for The King's Speech - BBC News"
+  },
+  "15": {
+   "url": "https://www.aljazeera.com/features/2011/2/28/royal-win-for-the-kings-speech",
+   "title": "Royal win for \u2018The King\u2019s Speech\u2019 | Human Rights | Al Jazeera"
+  }
+ },
+ "notes": [
+  {
+   "fact": "Colin Firth as George Falconer.",
+   "url": "https://firth.com/asm.html",
+   "title": "A Single Man \u2014 ColinFirth.com",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 0,
+   "source_quality": 1.62
+  },
+  {
+   "fact": "Colin Firth played George Falconer in A Single Man.",
+   "url": "https://firth.com/asm.html",
+   "title": "A Single Man \u2014 ColinFirth.com",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 1,
+   "source_quality": 1.62
+  },
+  {
+   "fact": "George Falconer is played by Colin Firth.",
+   "url": "https://www.theguardian.com/film/2010/feb/14/a-single-man-film-review",
+   "title": "A Single Man | Movies | The Guardian",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 2,
+   "source_quality": 1.95
+  },
+  {
+   "fact": "Colin Firth plays George Falconer.",
+   "url": "https://www.npr.org/2010/07/09/128381892/colin-firth-a-leading-man-in-a-single-man",
+   "title": "Colin Firth: A Leading Man In 'A Single Man' : NPR",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.99,
+   "seq": 3,
+   "source_quality": 1.96
+  },
+  {
+   "fact": "Firth talks to Terry Gross about playing professor George Falconer.",
+   "url": "https://www.npr.org/2010/07/09/128381892/colin-firth-a-leading-man-in-a-single-man",
+   "title": "Colin Firth: A Leading Man In 'A Single Man' : NPR",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.99,
+   "seq": 4,
+   "source_quality": 1.96
+  },
+  {
+   "fact": "Colin Firth played a gay British professor in Tom Ford's A Single Man.",
+   "url": "https://www.npr.org/2010/07/09/128381892/colin-firth-a-leading-man-in-a-single-man",
+   "title": "Colin Firth: A Leading Man In 'A Single Man' : NPR",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.99,
+   "seq": 5,
+   "source_quality": 1.96
+  },
+  {
+   "fact": "George Falconer (Firth) is a middle-aged British ex-pat teaching at a university in sunny Southern California in 1962.",
+   "url": "https://www.austinchronicle.com/screens/a-single-man-11921151",
+   "title": "A Single Man",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.97,
+   "seq": 6,
+   "source_quality": 1.08
+  },
+  {
+   "fact": "George Falconer is played by Colin Firth.",
+   "url": "https://www.stuff.co.nz/entertainment/stuff-to-watch/300881942/a-single-man-colin-firths-expertly-crafted-emotionally-powerful-drama-comes-to-tvnz",
+   "title": "A Single Man: Colin Firth's expertly crafted, emotionally powerful drama comes to TVNZ+ | Stuff",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.96,
+   "seq": 7,
+   "source_quality": 1.08
+  },
+  {
+   "fact": "Colin Firth was nominated for the Academy Award for Best Actor for his portrayal of George Falconer.",
+   "url": "https://en.wikipedia.org/wiki/A_Single_Man_%28film%29",
+   "title": "A Single Man - Wikipedia",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 2.0,
+   "seq": 8,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "Colin Firth played George Falconer in A Single Man.",
+   "url": "https://www.npr.org/2010/07/09/128381892/colin-firth-a-leading-man-in-a-single-man",
+   "title": "Colin Firth: A Leading Man In 'A Single Man' : NPR",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.99,
+   "seq": 9,
+   "source_quality": 1.98
+  },
+  {
+   "fact": "Colin Firth as George Falconer.",
+   "url": "https://firth.com/asm.html",
+   "title": "A Single Man \u2014 ColinFirth.com",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.99,
+   "seq": 10,
+   "source_quality": 1.74
+  },
+  {
+   "fact": "Colin Firth played George Falconer.",
+   "url": "https://firth.com/asm.html",
+   "title": "A Single Man \u2014 ColinFirth.com",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.99,
+   "seq": 11,
+   "source_quality": 1.74
+  },
+  {
+   "fact": "George Falconer (Colin Firth) was never one to jump out of bed and greet the day, but lately waking up has actually hurt.",
+   "url": "https://www.stuff.co.nz/entertainment/stuff-to-watch/300881942/a-single-man-colin-firths-expertly-crafted-emotionally-powerful-drama-comes-to-tvnz",
+   "title": "A Single Man: Colin Firth's expertly crafted, emotionally powerful drama comes to TVNZ+ | Stuff",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.91,
+   "seq": 12,
+   "source_quality": 1.12
+  },
+  {
+   "fact": "Rightly nominated for an Oscar, Firth (Genova) is simply stunning as the bereft George.",
+   "url": "https://www.stuff.co.nz/entertainment/stuff-to-watch/300881942/a-single-man-colin-firths-expertly-crafted-emotionally-powerful-drama-comes-to-tvnz",
+   "title": "A Single Man: Colin Firth's expertly crafted, emotionally powerful drama comes to TVNZ+ | Stuff",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.91,
+   "seq": 13,
+   "source_quality": 1.12
+  },
+  {
+   "fact": "George Falconer is played by Firth.",
+   "url": "https://www.austinchronicle.com/screens/a-single-man-11921151",
+   "title": "A Single Man",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.76,
+   "seq": 14,
+   "source_quality": 1.12
+  },
+  {
+   "fact": "Colin Firth won the Oscar for lead actor for his performance in \u201cThe King\u2019s Speech\u201d at the 83rd Academy Awards.",
+   "url": "https://www.latimes.com/archives/blogs/awards-tracker/story/2011-02-27/oscars-colin-firth-wins-for-lead-actor",
+   "title": "Oscars: Colin Firth wins for lead actor - Los Angeles Times",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.99,
+   "seq": 15,
+   "source_quality": 1.46
+  },
+  {
+   "fact": "The 50-year-old British actor was the odds-on favorite to pick up his first Oscar.",
+   "url": "https://www.latimes.com/archives/blogs/awards-tracker/story/2011-02-27/oscars-colin-firth-wins-for-lead-actor",
+   "title": "Oscars: Colin Firth wins for lead actor - Los Angeles Times",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.99,
+   "seq": 16,
+   "source_quality": 1.46
+  },
+  {
+   "fact": "For his portrayal of King George VI in the historical drama The King's Speech (2010) he earned the Academy Award for Best Actor.",
+   "url": "https://en.wikipedia.org/wiki/Colin_Firth?action=render",
+   "title": "https://en.wikipedia.org/wiki/Colin_Firth?action=render",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.99,
+   "seq": 17,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "Colin Firth walked away with the Best Actor gong.",
+   "url": "https://www.nme.com/news/the-king-s-speech-and-colin-firth-win-big-at-2011-877204",
+   "title": "'The King's Speech' and Colin Firth win big at 2011 Oscars - NME",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.98,
+   "seq": 18,
+   "source_quality": 1.28
+  },
+  {
+   "fact": "Colin Firth won the Best Actor prize for The King's Speech.",
+   "url": "https://www.nme.com/news/the-king-s-speech-and-colin-firth-win-big-at-2011-877204",
+   "title": "'The King's Speech' and Colin Firth win big at 2011 Oscars - NME",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.98,
+   "seq": 19,
+   "source_quality": 1.28
+  },
+  {
+   "fact": "The King's Speech took home four Oscars from the 83rd Academy Awards.",
+   "url": "https://www.nme.com/news/the-king-s-speech-and-colin-firth-win-big-at-2011-877204",
+   "title": "'The King's Speech' and Colin Firth win big at 2011 Oscars - NME",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.98,
+   "seq": 20,
+   "source_quality": 1.28
+  },
+  {
+   "fact": "The 83rd Academy Awards were held on February 27, 2011.",
+   "url": "https://www.nme.com/news/the-king-s-speech-and-colin-firth-win-big-at-2011-877204",
+   "title": "'The King's Speech' and Colin Firth win big at 2011 Oscars - NME",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.98,
+   "seq": 21,
+   "source_quality": 1.28
+  },
+  {
+   "fact": "Colin Firth won the Best Actor award at the 2011 Oscars.",
+   "url": "https://www.nme.com/news/the-king-s-speech-and-colin-firth-win-big-at-2011-877204",
+   "title": "'The King's Speech' and Colin Firth win big at 2011 Oscars - NME",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.98,
+   "seq": 22,
+   "source_quality": 1.28
+  },
+  {
+   "fact": "Britain's Colin Firth won his first Oscar on Sunday for playing a stammering monarch in \"The King's Speech\".",
+   "url": "https://www.today.com/news/colin-firth-adds-first-oscar-awards-haul-wbna41818850",
+   "title": "Colin Firth adds first Oscar to awards haul",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.96,
+   "seq": 23,
+   "source_quality": 1.57
+  },
+  {
+   "fact": "The best actor victory was expected for the 50-year-old veteran of the screen and stage after his acclaimed portrayal of reluctant wartime King George VI.",
+   "url": "https://www.today.com/news/colin-firth-adds-first-oscar-awards-haul-wbna41818850",
+   "title": "Colin Firth adds first Oscar to awards haul",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.96,
+   "seq": 24,
+   "source_quality": 1.57
+  },
+  {
+   "fact": "Firth was Oscar-nominated last year for his role as a closeted gay professor in the drama \"A Single Man.\"",
+   "url": "https://www.today.com/news/colin-firth-adds-first-oscar-awards-haul-wbna41818850",
+   "title": "Colin Firth adds first Oscar to awards haul",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.96,
+   "seq": 25,
+   "source_quality": 1.57
+  },
+  {
+   "fact": "He also won Golden Globe, BAFTA and Screen Actors Guild trophies for the role.",
+   "url": "https://www.today.com/news/colin-firth-adds-first-oscar-awards-haul-wbna41818850",
+   "title": "Colin Firth adds first Oscar to awards haul",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.96,
+   "seq": 26,
+   "source_quality": 1.57
+  },
+  {
+   "fact": "He becomes the sixth best actor Oscar winner in 10 years to win for playing a real-life character.",
+   "url": "https://www.today.com/news/colin-firth-adds-first-oscar-awards-haul-wbna41818850",
+   "title": "Colin Firth adds first Oscar to awards haul",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.96,
+   "seq": 27,
+   "source_quality": 1.57
+  },
+  {
+   "fact": "Colin Firth has won the best actor Oscar for his role in The King's Speech.",
+   "url": "https://www.theguardian.com/film/2011/feb/28/colin-firth-best-actor-oscar",
+   "title": "Colin Firth takes the best actor crown at the Oscars | Colin Firth | The Guardian",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.96,
+   "seq": 28,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "Colin Firth won the best actor Oscar for The King's Speech.",
+   "url": "https://www.theguardian.com/film/2011/feb/28/colin-firth-best-actor-oscar",
+   "title": "Colin Firth takes the best actor crown at the Oscars | Colin Firth | The Guardian",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.96,
+   "seq": 29,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "Colin Firth named best actor.",
+   "url": "https://www.bbc.co.uk/news/entertainment-arts-12594469",
+   "title": "Oscars 2011: The King's Speech reigns - BBC News",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.95,
+   "seq": 30,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "British film The King's Speech has been crowned best picture at the 83rd Academy Awards, with star Colin Firth named best actor.",
+   "url": "https://www.bbc.co.uk/news/entertainment-arts-12594469",
+   "title": "Oscars 2011: The King's Speech reigns - BBC News",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.95,
+   "seq": 31,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "Firth, who had been firm favourite to win for his portrayal of King George VI battling a stammer, joked: \"I have a feeling my career's just peaked.\"",
+   "url": "https://www.bbc.co.uk/news/entertainment-arts-12594469",
+   "title": "Oscars 2011: The King's Speech reigns - BBC News",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.95,
+   "seq": 32,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "British film The King's Speech has been crowned best picture at the 83rd Academy Awards, with star Colin Firth named best actor.",
+   "url": "https://www.bbc.co.uk/news/entertainment-arts-12594469",
+   "title": "Oscars 2011: The King's Speech reigns - BBC News",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.99,
+   "seq": 33,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "Colin Firth named best actor.",
+   "url": "https://www.bbc.co.uk/news/entertainment-arts-12594469",
+   "title": "Oscars 2011: The King's Speech reigns - BBC News",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.99,
+   "seq": 34,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "Published 28 February 2011.",
+   "url": "https://www.bbc.co.uk/news/entertainment-arts-12594469",
+   "title": "Oscars 2011: The King's Speech reigns - BBC News",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.99,
+   "seq": 35,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "Firth, who had been firm favourite to win for his portrayal of King George VI battling a stammer, joked: \"I have a feeling my career's just peaked.\"",
+   "url": "https://www.bbc.co.uk/news/entertainment-arts-12594469",
+   "title": "Oscars 2011: The King's Speech reigns - BBC News",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.99,
+   "seq": 36,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "The King's Speech had led the nominations, competing in 12 categories.",
+   "url": "https://www.bbc.co.uk/news/entertainment-arts-12594469",
+   "title": "Oscars 2011: The King's Speech reigns - BBC News",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.99,
+   "seq": 37,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "Colin Firth walked away with the Best Actor gong.",
+   "url": "https://www.nme.com/news/the-king-s-speech-and-colin-firth-win-big-at-2011-877204",
+   "title": "'The King's Speech' and Colin Firth win big at 2011 Oscars - NME",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.99,
+   "seq": 38,
+   "source_quality": 1.23
+  },
+  {
+   "fact": "The King's Speech took home four Oscars from the 83rd Academy Awards last night (February 27).",
+   "url": "https://www.nme.com/news/the-king-s-speech-and-colin-firth-win-big-at-2011-877204",
+   "title": "'The King's Speech' and Colin Firth win big at 2011 Oscars - NME",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.99,
+   "seq": 39,
+   "source_quality": 1.23
+  },
+  {
+   "fact": "Colin Firth (The King's Speech) is listed as the winner for Best Actor.",
+   "url": "https://www.nme.com/news/the-king-s-speech-and-colin-firth-win-big-at-2011-877204",
+   "title": "'The King's Speech' and Colin Firth win big at 2011 Oscars - NME",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.99,
+   "seq": 40,
+   "source_quality": 1.23
+  },
+  {
+   "fact": "The article is titled 'The King's Speech' and Colin Firth win big at 2011 Oscars.",
+   "url": "https://www.nme.com/news/the-king-s-speech-and-colin-firth-win-big-at-2011-877204",
+   "title": "'The King's Speech' and Colin Firth win big at 2011 Oscars - NME",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.99,
+   "seq": 41,
+   "source_quality": 1.23
+  },
+  {
+   "fact": "The article date is 28th February 2011.",
+   "url": "https://www.nme.com/news/the-king-s-speech-and-colin-firth-win-big-at-2011-877204",
+   "title": "'The King's Speech' and Colin Firth win big at 2011 Oscars - NME",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.99,
+   "seq": 42,
+   "source_quality": 1.23
+  },
+  {
+   "fact": "British actor Colin Firth has won the best actor Oscar for his role in The King's Speech.",
+   "url": "https://www.theguardian.com/film/2011/feb/28/colin-firth-best-actor-oscar",
+   "title": "Colin Firth takes the best actor crown at the Oscars | Colin Firth | The Guardian",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.97,
+   "seq": 43,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "Colin Firth takes the best actor crown at the Oscars.",
+   "url": "https://www.theguardian.com/film/2011/feb/28/colin-firth-best-actor-oscar",
+   "title": "Colin Firth takes the best actor crown at the Oscars | Colin Firth | The Guardian",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.97,
+   "seq": 44,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "Firth was nominated last year for his turn in Tom Ford's A Single Man only to lose out to Jeff Bridges.",
+   "url": "https://www.theguardian.com/film/2011/feb/28/colin-firth-best-actor-oscar",
+   "title": "Colin Firth takes the best actor crown at the Oscars | Colin Firth | The Guardian",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.97,
+   "seq": 45,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "Tonight, however, the tables were turned.",
+   "url": "https://www.theguardian.com/film/2011/feb/28/colin-firth-best-actor-oscar",
+   "title": "Colin Firth takes the best actor crown at the Oscars | Colin Firth | The Guardian",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.97,
+   "seq": 46,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "Firth emerged victorious from a field that included Bridges (True Grit), Jesse Eisenberg (The Social Network), James Franco (127 Hours) and Javier Bardem (Biutiful).",
+   "url": "https://www.theguardian.com/film/2011/feb/28/colin-firth-best-actor-oscar",
+   "title": "Colin Firth takes the best actor crown at the Oscars | Colin Firth | The Guardian",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.97,
+   "seq": 47,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "Colin Firth wins best actor.",
+   "url": "https://www.theguardian.com/film/2011/feb/28/oscars-2011-the-kings-speech",
+   "title": "Oscars 2011: The King's Speech reigns triumphant | The King's Speech | The Guardian",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.92,
+   "seq": 48,
+   "source_quality": 1.98
+  },
+  {
+   "fact": "The King's Speech reigns triumphant.",
+   "url": "https://www.theguardian.com/film/2011/feb/28/oscars-2011-the-kings-speech",
+   "title": "Oscars 2011: The King's Speech reigns triumphant | The King's Speech | The Guardian",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.92,
+   "seq": 49,
+   "source_quality": 1.98
+  },
+  {
+   "fact": "Oscars 2011: The King's Speech reigns triumphant.",
+   "url": "https://www.theguardian.com/film/2011/feb/28/oscars-2011-the-kings-speech",
+   "title": "Oscars 2011: The King's Speech reigns triumphant | The King's Speech | The Guardian",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.92,
+   "seq": 50,
+   "source_quality": 1.98
+  },
+  {
+   "fact": "Colin Firth won the best actor Oscar for his portrayal of King George VI in the King's Speech.",
+   "url": "https://www.bbc.co.uk/news/newsbeat-12593902",
+   "title": "Colin Firth wins best actor Oscar for The King's Speech - BBC News",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.88,
+   "seq": 51,
+   "source_quality": 1.98
+  },
+  {
+   "fact": "The article was published 28 February 2011.",
+   "url": "https://www.bbc.co.uk/news/newsbeat-12593902",
+   "title": "Colin Firth wins best actor Oscar for The King's Speech - BBC News",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.88,
+   "seq": 52,
+   "source_quality": 1.98
+  },
+  {
+   "fact": "'The King's Speech' has been crowned the big winner with four Oscars, including best film and best actor for its star Colin Firth.",
+   "url": "https://www.aljazeera.com/features/2011/2/28/royal-win-for-the-kings-speech",
+   "title": "Royal win for \u2018The King\u2019s Speech\u2019 | Human Rights | Al Jazeera",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.72,
+   "seq": 53,
+   "source_quality": 1.94
+  },
+  {
+   "fact": "There were few surprises among winners at the 83rd Annual Academy Awards.",
+   "url": "https://www.aljazeera.com/features/2011/2/28/royal-win-for-the-kings-speech",
+   "title": "Royal win for \u2018The King\u2019s Speech\u2019 | Human Rights | Al Jazeera",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.72,
+   "seq": 54,
+   "source_quality": 1.94
+  },
+  {
+   "fact": "Firth won best actor for playing stammering British King George VI in 'King's Speech'.",
+   "url": "https://www.aljazeera.com/features/2011/2/28/royal-win-for-the-kings-speech",
+   "title": "Royal win for \u2018The King\u2019s Speech\u2019 | Human Rights | Al Jazeera",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.72,
+   "seq": 55,
+   "source_quality": 1.94
+  }
+ ],
+ "drafts": [
+  {
+   "round": 1,
+   "answer": "The actor who played George Falconer in the film *A Single Man* received his first Academy Award in 2011 for the film *The King's Speech*.",
+   "p_answered": 0.04,
+   "coverage": {
+    "sq1": 0.98,
+    "sq2": 0.98,
+    "sq3": 0.03,
+    "sq4": 0.03
+   },
+   "gaps": [
+    [
+     "sq3",
+     "Which film did [Actor Name] win his first Academy Award for?  [only 0 supporting page(s), need 2; verifier coverage 0.03]"
+    ],
+    [
+     "sq4",
+     "In what year did [Actor Name] win his first Academy Award for [Film Name]?  [only 0 supporting page(s), need 2; verifier coverage 0.03]"
+    ]
+   ],
+   "gate_failed": [
+    "sq3",
+    "sq4"
+   ],
+   "verdict": "not_achieved",
+   "notes": 15,
+   "fetches_used": 7,
+   "round_wall_s": 22.25
+  },
+  {
+   "round": 2,
+   "answer": "Colin Firth, who played George Falconer in *A Single Man*, received his first Academy Award in 2011 for his performance in *The King's Speech*.",
+   "p_answered": 0.98,
+   "coverage": {
+    "sq1": 0.99,
+    "sq2": 0.99,
+    "sq3": 0.97,
+    "sq4": 0.97
+   },
+   "gaps": [],
+   "gate_failed": [],
+   "verdict": "achieved",
+   "notes": 56,
+   "fetches_used": 9,
+   "round_wall_s": 38.92
+  }
+ ],
+ "goal": {
+  "objective": "During which year did the actor who played George Falconer in the film A Single Man receive his first Academy Award? Include the name of the film for which he won.",
+  "status": "complete",
+  "phase": "executing",
+  "rounds": 2,
+  "stall_count": 1,
+  "sub_questions": [
+   {
+    "id": "sq1",
+    "root": "sq1",
+    "text": "Who played the character George Falconer in the film A Single Man?",
+    "round": 0
+   },
+   {
+    "id": "sq2",
+    "root": "sq2",
+    "text": "What is the name of the actor who played George Falconer in A Single Man?",
+    "round": 0
+   },
+   {
+    "id": "sq3",
+    "root": "sq3",
+    "text": "Which film did [Actor Name] win his first Academy Award for?",
+    "round": 0
+   },
+   {
+    "id": "sq4",
+    "root": "sq4",
+    "text": "In what year did [Actor Name] win his first Academy Award for [Film Name]?",
+    "round": 0
+   },
+   {
+    "id": "sq3.r1",
+    "root": "sq3",
+    "text": "Colin Firth first Academy Award win film",
+    "round": 1
+   },
+   {
+    "id": "sq4.r1",
+    "root": "sq4",
+    "text": "What year did Colin Firth win Oscar for The King's Speech",
+    "round": 1
+   }
+  ],
+  "history": [
+   {
+    "event": "goal_created",
+    "round": 0,
+    "objective": "During which year did the actor who played George Falconer in the film A Single Man receive his first Academy Award? Include the name of the film for which he won."
+   },
+   {
+    "event": "planned",
+    "round": 0,
+    "sub_questions": [
+     "Who played the character George Falconer in the film A Single Man?",
+     "What is the name of the actor who played George Falconer in A Single Man?",
+     "Which film did [Actor Name] win his first Academy Award for?",
+     "In what year did [Actor Name] win his first Academy Award for [Film Name]?"
+    ]
+   },
+   {
+    "event": "round_started",
+    "round": 1,
+    "open": [
+     "sq1",
+     "sq2",
+     "sq3",
+     "sq4"
+    ]
+   },
+   {
+    "event": "verdict",
+    "round": 1,
+    "verdict": "not_achieved",
+    "p_answered": 0.04,
+    "gaps": [
+     "sq3",
+     "sq4"
+    ]
+   },
+   {
+    "event": "rewritten",
+    "round": 1,
+    "sub_questions": [
+     "Colin Firth first Academy Award win film",
+     "What year did Colin Firth win Oscar for The King's Speech"
+    ]
+   },
+   {
+    "event": "round_started",
+    "round": 2,
+    "open": [
+     "sq3.r1",
+     "sq4.r1"
+    ]
+   },
+   {
+    "event": "verdict",
+    "round": 2,
+    "verdict": "achieved",
+    "p_answered": 0.98,
+    "gaps": []
+   }
+  ]
+ },
+ "metrics": {
+  "total_wall_s": 64.72,
+  "stage_busy_s": {
+   "plan": 2.15,
+   "search": 7.41,
+   "embed_snippets": 14.33,
+   "embed_chunks": 48.3,
+   "fetch": 56.09,
+   "judge_relevance": 0.7,
+   "extract": 14.96,
+   "synthesize": 7.65,
+   "verify": 0.2,
+   "rewrite": 1.39
+  },
+  "stage_calls": {
+   "plan": 1,
+   "search": 6,
+   "embed_snippets": 6,
+   "embed_chunks": 36,
+   "fetch": 6,
+   "judge_relevance": 6,
+   "extract": 4,
+   "synthesize": 2,
+   "verify": 2,
+   "rewrite": 1
+  },
+  "models": {
+   "deepseek/deepseek-v3.2": {
+    "calls": 24,
+    "prompt_tokens": 18553,
+    "completion_tokens": 2236,
+    "cost_usd": 0.005924891999999999,
+    "latency_s": 56.5964937210083
+   },
+   "jev:typesafe/jev-1.14-20261014": {
+    "calls": 17,
+    "prompt_tokens": 61649,
+    "completion_tokens": 3240,
+    "cost_usd": 0.0025892579999999997,
+    "latency_s": 1.7976939678192139
+   },
+   "google/gemini-2.5-flash-lite": {
+    "calls": 2,
+    "prompt_tokens": 1997,
+    "completion_tokens": 724,
+    "cost_usd": 0.0004893,
+    "latency_s": 7.650619983673096
+   }
+  },
+  "tokens_total": 88399,
+  "cost_usd": 0.009003,
+  "counters": {
+   "searches": 6,
+   "duplicate_urls_skipped": 0,
+   "snippets_embedded": 120,
+   "fetch_method:tavily_extract": 5,
+   "disk_cache_hits": 19,
+   "fetch_method:parallel_extract": 16,
+   "page_cache_hits": 8,
+   "chunks_embedded": 282,
+   "judge_calls": 15,
+   "passages_judged": 99,
+   "embedding_cache_hits": 6,
+   "fetch_method:excerpt": 4,
+   "pages_fetch_attempted": 9,
+   "pages_snippet_fallback": 4,
+   "fetch_fail_reason:parallel_extract_empty": 5,
+   "fetch_fail_reason:http_403": 4,
+   "fetch_fail_reason:jina_http_451": 2,
+   "pages_fetched_ok": 5,
+   "pages_dropped_low_quality": 3,
+   "pages_kept": 22,
+   "fetch_fail_reason:jina_timeout": 2,
+   "illegal_citations_removed": 0,
+   "illegal_urls_removed": 0,
+   "rewrites": 1,
+   "fetch_method:direct_html:trafilatura": 2,
+   "fetch_method:jina": 1
+  }
+ },
+ "page_text": {
+  "https://www.npr.org/2010/07/09/128381892/colin-firth-a-leading-man-in-a-single-man": "Accessibility links\n\n* [Keyboard shortcuts for audio player](https://help.npr.org/contact/s/article?name=what-are-the-keyboard-shortcuts-for-using-the-npr-org-audio-player)\n\n\n\n\n**Colin Firth: A Leading Man In 'A Single Man'** **Colin Firth received a Best Actor nomination for his starring role in *A Single Man,* the Tom Ford adaptation of Christopher Isherwood's 1964 novel that was just released on DVD. Firth talks to Terry Gross about playing professor George Falconer, a gay professor navigating Southern California in 1962.**\n\n![FA](https://media.npr.org/assets/img/2022/09/23/fresh-air_tile_npr-network-01_sq-9b42f217746df08ce5a26c500024dd979ff94178.jpg?s=1100&c=85&f=webp)\n\nNPR\n\n### [Movie Interviews](https://www.npr.org/sections/movie-interviews/)\n\n* [NPR App](https://app.npr.org/aggregation/381444908)\n* [Apple Podcasts](https://podcasts.apple.com/podcast/214089682?mt=2&at=11l79Y&ct=nprdirectory)\n* [Spotify](https://open.spotify.com/show/0HF5T1BVjaUR6dMlAamdB5)\n* [YouTube](https://www.youtube.com/@thisisfreshair)\n* [Amazon Music](https://music.amazon.com/podcasts/9a4d45f9-4691-4f57-8f07-30b74e18c0ff)\n* [iHeart Radio](https://www.iheart.com/podcast/28457176)\n* [RSS link](https://feeds.npr.org/381444908/podcast.xml)\n\n### [Movie Interviews](https://www.npr.org/sections/movie-interviews/)\n\n# Colin Firth: A Leading Man In 'A Single Man'\n\nHeard on [Fresh Air](https://www.npr.org/programs/fresh-air/2010/07/09/128408890/)\n\n#### Colin Firth: A Leading Man In 'A Single Man'\n\n[******Listen**   **\u00b7  19:27******](https://ondemand.npr.org/anon.npr-mp3/npr/fa/2010/07/20100709_fa_02.mp3?d=1167&e=128381892&t=progseg&seg=2&p=13&sc=siteplayer&aw_0_1st.playerid=siteplayer)\n\n[**Transcript**](https://www.npr.org/transcripts/128381892) \n\n* [**Download**](https://ondemand.npr.org/anon.npr-mp3/npr/fa/2010/07/20100709_fa_02.mp3?d=1167&e=128381892&t=progseg&seg=2&p=13&sc=siteplayer&aw_0_1st.playerid=siteplayer)\n* **`<iframe src=\"https://www.npr.org/player/embed/128381892/128408908\" width=\"100%\" height=\"290\" frameborder=\"0\" scrolling=\"no\" title=\"NPR embedded audio player\">`**\n* [**Transcript**](https://www.npr.org/transcripts/128381892)\n\n![](https://media.npr.org/assets/artslife/movies/2010/02/colin_firth/firth-92c953a8ccfa2939718841c981070e80c48b5ad0.jpg?s=1100&c=50&f=jpeg) \n\n[Enlarge this image](https://media.npr.org/assets/artslife/movies/2010/02/colin_firth/firth-92c953a8ccfa2939718841c981070e80c48b5ad0.jpg?s=2600&c=100&f=jpeg)\n\nColin Firth received the Volpi Cup for Best Actor for his role in *A Single Man* at the 66th Venice International Film Festival.  **Frazer Harrison / Staff/Getty Images**  ****hide caption****\n\n Frazer Harrison / Staff/Getty Images\n\n![]()\n\nColin Firth received the Volpi Cup for Best Actor for his role in *A Single Man* at the 66th Venice International Film Festival.\n\n Frazer Harrison / Staff/Getty Images\n\n*This interview was originally broadcast on February 3, 2010. 'A Single Man' was released on DVD July 6, 2010.*\n\nColin Firth played Mr. Darcy in the BBC's *Pride and Prejudice* and Mr. Mark Darcy in *Bridget Jones's Diary,* but it was his role as a gay British professor in Tom Ford's *A Single Man* that generated an Oscar nomination for the stage, screen and television actor.\n\n*Fresh Air* film critic David Edelstein, called Firth's work in *A Single Man* the '[performance of the year.](http://www.npr.org/templates/story/story.php?storyId=121823646)' The movie is set in 1962 and is adapted from a novel by Christopher Isherwood, who is best known for writing *The Berlin Stories,* which was the basis for the musical and film *Cabaret.* *A Single Man* is the directorial debut of fashion designer [Tom Ford.](http://www.npr.org/templates/story/story.php?storyId=121405891)\n\nFirth plays George Falconer, a professor struggling to survive after the accidental death of his longtime partner, played by Matthew Goode. Set in 1962, around the time of the Cuban Missile Crisis, the movie follows George over a single day as he contemplates his bleak, monotonous future.\n\n\"He has to get through a particular day, and he has to put something in place which is a both a protective mask,\" Firth explains to *Fresh Air*'s Terry Gross. \"In other words, it's something that prevents the rest of the world from seeing how broken he is and how chaotic his true world is, and at the same time, this has to act as a protection against the world trying to come in on him from the outside world, penetrating his very, very vulnerable sensibility.\"\n\nFirth has also starred in *Love Actually,* *Girl With a Pearl Earring,* *Valmont,* *The English Patient,* *Shakespeare in Love,* and *Fever Pitch.*\n\n### Related NPR Stories\n\n### [Movies](https://www.npr.org/sections/movies/)\n\n### [Bob Mondello: The Year's Top 10 (And Friends)](https://www.npr.org/2009/12/31/121562853/bob-mondello-the-years-top-10-and-friends)\n\n### [Movies](https://www.npr.org/sections/movies/)\n\n### [Firth Takes On Grieving Professor In 'A Single Man'](https://www.npr.org/2009/12/24/121853149/firth-takes-on-grieving-professor-in-a-single-man)\n\n### [Movie Interviews](https://www.npr.org/sections/movie-interviews/)\n\n### [Tom Ford: From Fashion To Film With 'A Single Man'](https://www.npr.org/2009/12/14/121405891/tom-ford-from-fashion-to-film-with-a-single-man)\n\n### [Movie Reviews](https://www.npr.org/sections/movies/)\n\n### [In '60s L.A., A Somber, Stylish Encounter With Grief](https://www.npr.org/2009/12/10/121153422/in-60s-l-a-a-somber-stylish-encounter-with-grief)\n\n**NPR does not offer or accept money for coverage or interviews.**  \n Anyone who makes such an offer or request is not an NPR employee and does not represent NPR.",
+  "https://firth.com/asm.html": "[WholeTech](https://wholetech.com/) Picks |\n\nFilm \u2022 2009 \u2022 The Weinstein Company\n\n# A Single  \n_Man_\n\nDir. Tom Ford\n\nColin Firth as _George Falconer_\n\nThe Story\n\n## Synopsis\n\nLos Angeles, 1962. George Falconer, a British professor of English literature at a California university, has decided today will be the last day of his life. His partner of sixteen years, Jim (Matthew Goode), was killed in a car accident eight months ago. George has set his affairs in order with meticulous precision \u2014 settling his bills, writing his letters, selecting the right clothes to die in.\n\nThe film follows him through a single day: teaching his students, lunching with his oldest friend Charley (Julianne Moore), encountering a luminous young student (Nicholas Hoult) who seems to see through him entirely.\n\nTom Ford\u2019s directorial debut, based on Christopher Isherwood\u2019s 1964 novel, is a film of extraordinary visual beauty \u2014 each frame composed like a fashion photograph, the world\u2019s colours saturating and draining as George\u2019s will to live flickers. The performance is one of the finest of Colin Firth\u2019s career: interior, precise, devastating.\n\nThe Players\n\n## Cast\n\nColin Firth\n\nGeorge Falconer\n\nJulianne Moore\n\nCharley\n\nNicholas Hoult\n\nKenny\n\nMatthew Goode\n\nJim\n\nJon Kortajarena\n\nCarlos\n\nPaulette Lamori\n\nMrs. Strunk\n\nRyan Simpkins\n\nJennifer Strunk\n\nGinnifer Goodwin\n\nAlicia\n\nProduction\n\n## Notes\n\n* Tom Ford\u2019s feature directorial debut; he co-wrote the screenplay with David Scearce, adapting Christopher Isherwood\u2019s 1964 novel.\n* Ford shot the film in 22 days on a tight budget; it has the visual texture of a high-fashion editorial throughout.\n* The film\u2019s colour palette deliberately shifts \u2014 scenes are desaturated when George is resigned to death, saturating into richness when he finds a reason to live.\n* Colin won the BAFTA Award for Best Actor in a Leading Role (2010) and the Venice Film Festival Volpi Cup (2009). He received Oscar and Golden Globe nominations for Best Actor.\n* He lost the Oscar to Jeff Bridges ( _Crazy Heart_ ) \u2014 one of the narrowest Oscar races in the category\u2019s history; many felt Firth was the favourite.\n* The film was produced by Tom Ford with Robert Salerno; Colin also served as producer.\n\nBAFTA Best Actor Venice Volpi Cup Oscar Nominated Golden Globe Nominated\n\nCritical Reception\n\n## Reviews\n\nNew York Times\n\n\u201cColin Firth gives a performance of extraordinary precision and feeling. He carries the film entirely on his face \u2014 a man dismantling himself with extraordinary care.\u201d\n\nThe Guardian \u2014 \u2605\u2605\u2605\u2605\u2605\n\n\u201cTom Ford makes an astonishing debut. And Firth \u2014 restrained, controlled, devastatingly sad \u2014 gives what may be the performance of his career.\u201d\n\nVariety\n\n\u201cFirth makes George\u2019s interior life so vivid that the film functions simultaneously as a character study and a meditation on grief, beauty and the will to continue.\u201d\n\nOwn It\n\n## Buy or Stream\n\n[Blu-ray / DVD on Amazon](https://www.amazon.com/s?k=a+single+man+colin+firth+blu-ray&tag=colinfirthfan-20) [Novel (Isherwood)](https://www.amazon.com/s?k=a+single+man+christopher+isherwood&tag=colinfirthfan-20)\n\n## Quick answers\n\n**Who directed A Single Man?**  \nTom Ford. The 2009 film was his first feature as a director and is based on the novel by Christopher Isherwood.\n\n**Was Colin Firth nominated for an Oscar for A Single Man?**  \nYes. His role as George Falconer earned his first Academy Award nomination for Best Actor. He also won the Volpi Cup for Best Actor at the 2009 Venice Film Festival.\n\nA Single Man: everything in the archive\n\n**Main page** [Gallery 1](https://firth.com/asm_gal01.html) [Gallery 2](https://firth.com/asm_gal02.html) [Multimedia](https://firth.com/asm_mm.html) [Production notes](https://firth.com/asm_notes.html) [Reviews](https://firth.com/asm_rev.html)\n\n[All films](https://firth.com/films/) \u00b7 [Search the archive](https://firth.com/search/)\n\nColin _Firth_ .com\n\n[Girl with a Pearl Earring](https://firth.com/gwape.html) [Next: The King\u2019s Speech](https://firth.com/king.html) [Films](https://firth.com/films.html) [Home](https://firth.com/)\n\n### Part of the WholeTech Network\n\nFilm, TV & Literature\n\n[austen.com](https://austen.com/ \"Jane Austen fan site\") [tvreviewer.com](https://tvreviewer.com/ \"TV awards & reviews\")\n\nNetwork Hub\n\n[wholetech.com](https://wholetech.com/ \"WholeTech Network \u2014 since 1996\")\n\n100+ independent sites \u2022 publishing since 1996\n\nAdvertisement",
+  "https://www.austinchronicle.com/screens/a-single-man-11921151": "![The Austin Chronicle](https://i0.wp.com/www.austinchronicle.com/wp-content/uploads/2025/08/Chronicle-logo-SmallFormat-black_1200px.png?fit=1200%2C456&ssl=1)\n\n[The Austin Chronicle](https://www.austinchronicle.com/)\n\nThe Austin Chronicle is an independent, locally owned and operated alternative newsweekly that reflects the heart and soul of Austin, Texas.\n\n![](https://www.austinchronicle.com/wp-content/uploads/2025/10/GiftGuide2026_WrappingPaperSides-Left.png)\n![](https://www.austinchronicle.com/wp-content/uploads/2025/10/GiftGuide2026_WrappingPaperSides-Right.png)\n\n# A Single Man\n\n![](https://secure.gravatar.com/avatar/52eb67b2567f1ad2ea7a164dfd3b8d19b3cce9e578d0a693a1f75c18ea88b7e3?s=80&d=mm&r=g)\n\n### Share this:\n\n![](https://i0.wp.com/www.austinchronicle.com/wp-content/uploads/2010/01/singleman.webp?fit=450%2C187&ssl=1)\n\nGeorge Falconer (Firth) is a middle-aged British ex-pat teaching at a university in sunny Southern California in 1962. A closeted homosexual by cultural necessity, he\u2019s possessed of monumental outward conformity. Inside, however, beats the heart of a true romantic. He\u2019s the sort of fellow who keeps his tastefully decorated moderne home spotless and his reputation even more so. \u201cIt takes time in the morning for me to become George,\u201d he explains in the first of two voiceovers that bookend the film. \u201cBy the time I\u2019ve dressed and put the final layer of polish on the now slightly stiff but quite perfect George, I know fully what part I\u2019m supposed to play.\u201d On the face of it, the immaculately groomed and exceedingly dry George is preparing for yet another day in the classroom \u2013 that\u2019s his \u201cpart\u201d in the quotidian SoCal community in which he resides. But beneath that mask of staid conventionality lies the real George, a heartsick shell of a man who has found himself caught in the riptides of grief following the accidental death of his longtime companion Jim (Goode). George has decided to end it all, but it\u2019s still only 7am and there\u2019s one last day of life for George Falconer to get through. Adapted from the novel by Christopher Isherwood, *A Single Man* is an exquisite and haunting feature debut from the Austin-born fashion designer/icon Tom Ford. It\u2019s a melancholy meditation on love and death and hidden lives, and Ford brings everything he has to the film, not least of which is his picture-perfect designer\u2019s eye for detail, composition, and the infinite subtleties of narrative shading. (Spanish cinematographer Eduard Grau makes the film reflect George\u2019s mindset; Los Angeles has rarely looked so desaturated yet so inviting.) *A Single Man* is, ultimately, Firth\u2019s tour de force. He slips into the raw role of George Falconer with exactly as much precision as George brings to becoming Professor Falconer (straight, no chaser), and the masks both actor and character share are uncommonly seamless. Likewise Moore, who shows up as Charley, George\u2019s Tanqueray-drowning ex-lover, closest friend, and only confidante. Their scenes together \u2013 they get trashed and dance around her place, then fall to the white shag, panting, smoking, and blearily confessing to each other like a pair of well-heeled high school kids \u2013 have the clear-eyed sheen of those left behind, booze or no booze. When, late in the last night of his life, George runs into one of his students, the impetuous and alluring Kenny (Hoult, best remembered looking considerably younger in *About a Boy*) both Firth and Ford seize on George\u2019s equally fervid and presumably final grab at life and love (of a sort), and the sequence, which ends up in the inky midnight of the Pacific Ocean, has a magical grace to it. Few directors, much less big-screen neophytes, have conjured the ability to distill the human byproducts of love and death with such ethereal, elegiac style as Ford does here. Fittingly, Alfred Hitchcock, who did just that while driving Jimmy Stewart to madness over Kim Novak in *Vertigo*, is referenced all over the place, from Abel Korzeniowski\u2019s Bernard Herrmann-esque score to an instant-classic shot that imposes Firth against a massive, piercingly blue image of Janet Leigh\u2019s eyes on an outdoor advert for *Psycho*. *A Single Man* is an absurdly ravishing piece of filmmaking. It\u2019s not simply that Ford has a ravening and righteous eye for cinematic composition and detail (you\u2019d expect that from the Gucci resurrectionist and onetime guest editor of *Vanity Fair*); it\u2019s that *everything* fits perfectly, from titles to *fin*, but most of all Firth, who dons the role of George like a fine bespoke suit. Which, Ford being Ford, it surely was.\n\nThis article appears in [January 15 \u2022 2010](https://www.austinchronicle.com/issues/january-15-2010/).\n\n**A note to readers:**\u00a0Bold and uncensored,\u00a0*The Austin Chronicle*\u00a0has been Austin\u2019s independent news source for over 40 years, expressing the community\u2019s political and environmental concerns and supporting its active cultural scene. Now more than ever, we need your support to continue supplying Austin with independent, free press. If real news is important to you, please consider making a donation of $5, $10 or whatever you can afford, to help keep our journalism on stands.\n\n## Current Issue\n\n![December 11 \u2022 2026](https://i0.wp.com/www.austinchronicle.com/wp-content/uploads/2026/12/cover121126_WEB.jpg?fit=1200%2C1173&ssl=1)\n\n## [December 11 \u2022 2026](https://www.austinchronicle.com/issues/december-11-2026/)\n\n### [Look Inside!](/issues/)\n\n### \n\n### Special Issues\n\n![](https://www.austinchronicle.com/wp-content/uploads/2025/11/BOA2026_TarotSquare.webp)\n\n### [Best of Austin\u00ae](https://calendar.austinchronicle.com/austin/BestOf)\n\n![](https://www.austinchronicle.com/wp-content/uploads/2026/02/cover.022726_supwebp-scaled.webp)\n\n### [Austin Music Awards](/issues/2026-austin-music-awards-issue/)\n\n![](https://www.austinchronicle.com/wp-content/uploads/2026/03/cover.031326_MAIN_WEB.jpg)\n\n### [SXSW](/sxsw/)\n\n![](https://www.austinchronicle.com/wp-content/uploads/2025/11/cover_111326_WEB.jpg)\n\n### [The Drinks Issue](/issues/november-13-2026/)\n\n![](https://www.austinchronicle.com/wp-content/uploads/2025/11/cover.071726_WEB.png)\n\n### [Sweet Treat Summer](/issues/july-17-2026/)\n\n![The Burger Issue cover](https://www.austinchronicle.com/wp-content/uploads/2025/08/cover-big-443.jpg)\n\n### [The Burger Issue](/issues/july-4-2025/)\n\n### Newsletters\n\n## Gift this article\n\nLink\n\n\nCopy link\n\n![](https://www.facebook.com/tr?id=1796648420647973&ev=PageView&noscript=1&cd%5Bpage_title%5D=A+Single+Man&cd%5Buser_role%5D=guest&cd%5Bevent_url%5D=https%3A%2F%2Fwww.austinchronicle.com%2Fscreens%2Fa-single-man-11921151&cd%5Bpost_type%5D=post&cd%5Bpost_id%5D=324599)",
+  "https://www.stuff.co.nz/entertainment/stuff-to-watch/300881942/a-single-man-colin-firths-expertly-crafted-emotionally-powerful-drama-comes-to-tvnz": "BREAKING\n\n[Firefighters battle blazes through the night, with another day of high winds ahead - follow live](https://www.stuff.co.nz/nz-news/361068783/multiple-weather-warnings-heavy-rain-and-severe-gales-return)\n\n[Culture](https://www.stuff.co.nz/culture) [Television](https://www.stuff.co.nz/topics/television-0)\n\n# A Single Man: Colin Firth's expertly crafted, emotionally powerful drama comes to TVNZ+\n\nJames Croot\n\nMay 21, 2023 \u2022 6:10pm\n\nCopy Link\n\n* * *\n\nA Single Man trailer\n\nA Single Man is now available to stream on TVNZ+.\n\nVideo Player is loading.\n\nPlay Video\n\nPlay Skip Backward Skip Forward\n\nMute\n\nCurrent Time 0:00\n\n/\n\nDuration 0:00\n\nLoaded : 0%\n\n0:00\n\nStream Type LIVE\n\nSeek to live, currently behind live LIVE\n\nRemaining Time \\- 0:00\n\n1x\n\nPlayback Rate\n\nChapters\n\n* Chapters\n\nDescriptions\n\n* descriptions off , selected\n\nCaptions\n\n* captions settings , opens captions settings dialog\n* captions off , selected\n\nQuality Levels\n\nAudio Track\n\nFullscreen\n\nThis is a modal window.\n\nBeginning of dialog window. Escape will cancel and close the window.\n\nText Color White Black Red Green Blue Yellow Magenta Cyan Opacity Opaque Semi-Transparent Text Background Color Black White Red Green Blue Yellow Magenta Cyan Opacity Opaque Semi-Transparent Transparent Caption Area Background Color Black White Red Green Blue Yellow Magenta Cyan Opacity Transparent Semi-Transparent Opaque\n\nFont Size 50% 75% 100% 125% 150% 175% 200% 300% 400% Text Edge Style None Raised Depressed Uniform Drop shadow Font Family Proportional Sans-Serif Monospace Sans-Serif Proportional Serif Monospace Serif Casual Script Small Caps\n\nReset Done\n\nClose Modal Dialog\n\nEnd of dialog window.\n\nClose Modal Dialog\n\nThis is a modal window. This modal can be closed by pressing the Escape key or activating the close button.\n\nVideo starts in 2\n\nDon't autoplay\n\n## A Single Man trailer\n\n[Prefer us on Google](https://www.google.com/preferences/source?q=stuff.co.nz)\n\n3 Comments\n\n**A Single Man (M, 94min) Directed by Tom Ford \\*\\*\\*\\*\\***\n\nGeorge Falconer (Colin Firth) was never one to jump out of bed and greet the day, but lately waking up has actually hurt.\n\nThat's because his heart is broken. Eight months have passed since his partner Jim (Matthew Goode) was killed in a car crash, but George is still coming to terms with his loss.\n\n\"For the first time in my life, I can't see my future,\" he opines, adding that what he sees in the mirror isn't \"so much a face, as the expression of a predicament\".\n\n[](https://www.stuff.co.nz/politics/361067050/sources-luxon-gone-ground-little-progress-made-lethargic-coalition-talks) [Luxon and Brown relationship breaks down and 'no chance' of a deal by Christmas, sources say Talks to form the next government are frustratingly slow-going according to sources close to the negotiations.](https://www.stuff.co.nz/politics/361067050/sources-luxon-gone-ground-little-progress-made-lethargic-coalition-talks \"Luxon and Brown relationship breaks down and 'no chance' of a deal by Christmas, sources say\")\n\nOf course, it didn't help that Jim's parents shut him out of the funeral service and refused to acknowledge his part in Jim's life.\n\nThat's forced George into his shell and virtually everyday goes by in a haze, but today, he decides, is going to be different.\n\nColin Firth plays A Single Man\u2019s George Falconer. Photo: Supplied / The-Press\n\nBased on Christopher Isherwood's 1964 novel of the same name, A Single Man is an expertly crafted, elegantly shot and emotionally powerful film.\n\nThematically the story is a reminder of the excellent Wonderboys, the recent [Lucky Hank](https://www.stuff.co.nz/entertainment/stuff-to-watch/300830161/lucky-hank-bob-odenkirk-is-simply-brilliant-in-tvnzs-new-varsity-dramedy) or the Coen Brothers' A Serious Man (university professor suffers midlife and existential crises), while visually it evokes the sumptuous style and colour rich palette of Far From Heaven.\n\nBetter known as a fashion designer, first-time writer-director Tom Ford makes fantastic use of different film speeds and stocks, as well as lighting and sound. Bringing a unique cinematic style to the project, Ford scores key scenes with natural sounds like rain and wind and has colour saturation ebbing and flowing to match George's mood (a la Pleasantville).\n\nVisually arresting and incredibly moving, the now 14-year-old A Single Man is still quite simply one of the best movies of the 21st century so far. Photo: Supplied / Wairarapa-News\n\nThe fabulous evocation of early 1960s Southern California comes courtesy of the same production design team that puts together TV's Mad Men, while a multinational composing team of Poland's Abel Korzeniowski and Japan's Shigeru Umebayashi (In the Mood For Love) combine to create a string-infused soundtrack that brings back memories of Bernard Hermann's work for Alfred Hitchcock on the likes of Psycho and Vertigo.\n\nRightly nominated for an Oscar, Firth (Genova) is simply stunning as the bereft George. Always known for his dashing good looks and vulnerability, Firth ages gracefully here as a 50-something haunted by the past and questioning his future. \"If it's going to be a world with no time for sentiment . . . it's not a world that I want to live in,\" is one of the many lines delivered with both memorable panache and passion.\n\nHe is ably supported by the always luminous Julianne Moore (Still Alice), who sports an Emma Thompson- esque English accent to play George's booze-soaked and regret-filled best friend Charlie and The Great's Nicholas Hoult, who plays George's young acolyte Kenny.\n\nVisually arresting and incredibly moving, the now 14-year-old Single is still quite simply one of the best movies of the 21st century so far.\n\n**A Single Man is now available to stream on TVNZ+.**\n\n[More from James Croot \u2022 Film and TV Reviewer](https://www.stuff.co.nz/authors/james-croot)  \n[james.croot@stuff.co.nz](mailto:james.croot@stuff.co.nz)\n\n### stuff to  \nwatch\n\nThe best on every screen and streaming platform, in your inbox\n\n[Sign up now](https://accounts.stuff.co.nz/register/newsletter?type=stuff-editorial-newsletter-stufffivestars) [](https://accounts.stuff.co.nz/register/newsletter?type=stuff-editorial-newsletter-stufffivestars)\n\n\\- Stuff\n\n3 Comments [Prefer us on Google](https://www.google.com/preferences/source?q=stuff.co.nz)\n\nCopy Link [Send us a news tip](mailto:newstips@stuff.co.nz)\n\n* * *\n\n* * *\n\n[](https://www.stuff.co.nz/)\n\n[](https://www.instagram.com/nzstuff/?hl=en) [](https://www.tiktok.com/@nzstuff) [](https://www.youtube.com/@StuffNewZealand)\n\n* * *\n\n* * *\n\n[](https://www.stuff.co.nz/pou-tiaki)\n\n3 Comments\n\n* Comments\n\nOur comment section is a safe, constructive place for you to discuss stories and issues that matter to you. We ask users not to:\n\n* post offensive, abusive or inappropriate content\n* share misinformation\n* attack, bully, troll or insult others\n* breach any of our other terms and conditions.\n\nTo post a comment, create a Stuff account, then type into the box below and hit submit.\n\nComments that are identified as potentially breaching our terms and conditions may be held back for additional review. See our [full terms and conditions here](https://www.stuff.co.nz/about-us/350113201/terms-and-conditions-user-submitted-content-and-comments) to ensure your comments are good to go.\n\nYou can report comments by using the report function on published comments.\n\nStories will automatically close for comments after 24 hours.\n\nWe may contact you via email to follow up on your comment for editorial purposes. If you have a question about this platform, email [comments@stuffdigital.co.nz](mailto:comments@stuffdigital.co.nz) .\n\nComments have been closed on this story.\n\n* All Comments\n  \n  (\n  \n  3\n  \n  )\n\nSort by\n\nNewest Oldest Most replies Most Respected\n\nTop of comments Top of page",
+  "https://en.wikipedia.org/wiki/A_Single_Man_%28film%29": "(Redirected from [A Single Man (film)](https://en.wikipedia.org/w/index.php?title=A_Single_Man_\\(film\\)&redirect=no \"A Single Man (film)\") )\n\nFor other uses, see [A Single Man (disambiguation)](https://en.wikipedia.org/wiki/A_Single_Man_\\(disambiguation\\) \"A Single Man (disambiguation)\") .\n\n|A Single Man | |\n| --- | --- |\n|[](https://en.wikipedia.org/wiki/File:A_Single_Man.jpg) Theatrical release poster | |\n|Directed by |[Tom Ford](https://en.wikipedia.org/wiki/Tom_Ford \"Tom Ford\") |\n|Screenplay by |* Tom Ford\n* [David Scearce](https://en.wikipedia.org/wiki/David_Scearce \"David Scearce\") |\n|Based on |_[A Single Man](https://en.wikipedia.org/wiki/A_Single_Man_\\(novel\\) \"A Single Man (novel)\")_ by [Christopher Isherwood](https://en.wikipedia.org/wiki/Christopher_Isherwood \"Christopher Isherwood\") |\n|Produced by |* Tom Ford\n* Andrew Miano\n* Robert Salerno\n* [Chris Weitz](https://en.wikipedia.org/wiki/Chris_Weitz \"Chris Weitz\") |\n|Starring |* [Colin Firth](https://en.wikipedia.org/wiki/Colin_Firth \"Colin Firth\")\n* [Julianne Moore](https://en.wikipedia.org/wiki/Julianne_Moore \"Julianne Moore\")\n* [Matthew Goode](https://en.wikipedia.org/wiki/Matthew_Goode \"Matthew Goode\")\n* [Nicholas Hoult](https://en.wikipedia.org/wiki/Nicholas_Hoult \"Nicholas Hoult\") |\n|Cinematography |[Eduard Grau](https://en.wikipedia.org/wiki/Eduard_Grau \"Eduard Grau\") |\n|Edited by |Joan Sobel |\n|Music by |[Abel Korzeniowski](https://en.wikipedia.org/wiki/Abel_Korzeniowski \"Abel Korzeniowski\") |\n|Production companies |* Artina Films\n* [Depth of Field](https://en.wikipedia.org/wiki/Chris_Weitz \"Chris Weitz\")\n* Fade to Black |\n|Distributed by |* [The Weinstein Company](https://en.wikipedia.org/wiki/The_Weinstein_Company \"The Weinstein Company\") (United States and Germany)\n* [IM Global](https://en.wikipedia.org/wiki/IM_Global \"IM Global\") (International) [[ 1 ]]() |\n|Release dates |* September 11, 2009 ( [Venice](https://en.wikipedia.org/wiki/66th_Venice_International_Film_Festival \"66th Venice International Film Festival\") )\n* December 11, 2009 (United States) |\n|Running time |100 minutes [[ 2 ]]() |\n|Country |United States |\n|Language |English |\n|Budget |$7 million [[ 3 ]]() |\n|Box office |$25 million [[ 4 ]]() |\n\n_**A Single Man**_ is a 2009 American [period](https://en.wikipedia.org/wiki/Historical_drama_film \"Historical drama film\") [romantic drama film](https://en.wikipedia.org/wiki/Romantic_drama_film \"Romantic drama film\") based on [the 1964 novel](https://en.wikipedia.org/wiki/A_Single_Man_\\(novel\\) \"A Single Man (novel)\") by [Christopher Isherwood](https://en.wikipedia.org/wiki/Christopher_Isherwood \"Christopher Isherwood\") . The [directorial debut](https://en.wikipedia.org/wiki/List_of_directorial_debuts \"List of directorial debuts\") of fashion designer [Tom Ford](https://en.wikipedia.org/wiki/Tom_Ford \"Tom Ford\") , the film stars [Colin Firth](https://en.wikipedia.org/wiki/Colin_Firth \"Colin Firth\") , who was nominated for the [Academy Award for Best Actor](https://en.wikipedia.org/wiki/Academy_Award_for_Best_Actor \"Academy Award for Best Actor\") for his portrayal of George Falconer, a depressed gay British university professor living in Southern California in 1962.\n\nThe film premiered on September 11, 2009, at the [66th Venice International Film Festival](https://en.wikipedia.org/wiki/66th_Venice_International_Film_Festival \"66th Venice International Film Festival\") , where Firth won the [Volpi Cup for Best Actor](https://en.wikipedia.org/wiki/Volpi_Cup_for_Best_Actor \"Volpi Cup for Best Actor\") , and went on the film festival circuit. After it screened at the [34th Toronto International Film Festival](https://en.wikipedia.org/wiki/2009_Toronto_International_Film_Festival \"2009 Toronto International Film Festival\") , [The Weinstein Company](https://en.wikipedia.org/wiki/The_Weinstein_Company \"The Weinstein Company\") picked it up for distribution in the United States and Germany. An initial [limited run](https://en.wikipedia.org/wiki/Limited_release \"Limited release\") in the United States commenced on December 11, 2009, to qualify it for the [82nd Academy Awards](https://en.wikipedia.org/wiki/82nd_Academy_Awards \"82nd Academy Awards\") with a [wider release](https://en.wikipedia.org/wiki/Wide_release \"Wide release\") in early 2010. [[ 5 ]](.com-5)\n\n## Plot\n\n[ [edit](https://en.wikipedia.org/w/index.php?title=A_Single_Man&action=edit&section=1 \"Edit section: Plot\") ]\n\nOn November 30, 1962, a month after the [Cuban Missile Crisis](https://en.wikipedia.org/wiki/Cuban_Missile_Crisis \"Cuban Missile Crisis\") , George Falconer is a middle-aged English college professor living in [Los Angeles](https://en.wikipedia.org/wiki/Los_Angeles \"Los Angeles\") . George dreams that he encounters the body of his longtime partner, Jim, at the scene of the car accident that took Jim's life eight months earlier. He bends down to kiss his dead lover. After awakening, George delivers a voiceover discussing the pain and depression he has endured since Jim's death and his intention to end his life that evening.\n\nGeorge receives a phone call from his dearest friend, Charley, who projects lightheartedness despite also being miserable. George goes about his day putting his affairs in order and focusing on the beauty of isolated events, believing he is seeing things for the last time. At times, he recalls his sixteen-year-long relationship with Jim.\n\nDuring the school day, George comes into contact with a student, Kenny Potter, who shows interest in George and disregards conventional boundaries of student\u2013professor discussion. George also forms an unexpected connection with a Spanish male prostitute, Carlos. That evening, George meets Charley for dinner. Though they initially reminisce and amuse themselves by dancing, Charley's desire for a deeper relationship with George and her failure to understand his relationship with Jim angers George.\n\nGeorge goes to a bar and discovers that Kenny has followed him. They get a round of drinks, go skinny dipping, and then return to George's house and continue drinking. George passes out and wakes up in bed with Kenny asleep in another room. While watching Kenny, George discovers that he has fallen asleep holding George's gun to keep George from killing himself. George locks the gun away, burns his suicide notes and in a voiceover explains that he has rediscovered the ability \"to feel, rather than think\". As he makes peace with his grief, George suffers a heart attack and dies, while envisioning Jim appearing and kissing him.\n\n## Cast\n\n[ [edit](https://en.wikipedia.org/w/index.php?title=A_Single_Man&action=edit&section=2 \"Edit section: Cast\") ]\n\n* [Colin Firth](https://en.wikipedia.org/wiki/Colin_Firth \"Colin Firth\") as George Falconer\n* [Julianne Moore](https://en.wikipedia.org/wiki/Julianne_Moore \"Julianne Moore\") as Charlotte \"Charley\" Roberts\n* [Nicholas Hoult](https://en.wikipedia.org/wiki/Nicholas_Hoult \"Nicholas Hoult\") as Kenny Potter\n* [Matthew Goode](https://en.wikipedia.org/wiki/Matthew_Goode \"Matthew Goode\") as Jim\n* [Jon Kortajarena](https://en.wikipedia.org/wiki/Jon_Kortajarena \"Jon Kortajarena\") as Carlos\n* Paulette Lamori as Alva\n* [Ryan Simpkins](https://en.wikipedia.org/wiki/Ryan_Simpkins \"Ryan Simpkins\") as Jennifer Strunk\n* [Ginnifer Goodwin](https://en.wikipedia.org/wiki/Ginnifer_Goodwin \"Ginnifer Goodwin\") as Mrs. Strunk\n* [Teddy Sears](https://en.wikipedia.org/wiki/Teddy_Sears \"Teddy Sears\") as Mr. Strunk\n* Paul Butler as Christopher Strunk\n* Aaron Sanders as Tom Strunk\n* [Lee Pace](https://en.wikipedia.org/wiki/Lee_Pace \"Lee Pace\") as Grant Lefanu\n* [Erin Daniels](https://en.wikipedia.org/wiki/Erin_Daniels \"Erin Daniels\") as Bank Teller\n* [Aline Weber](https://en.wikipedia.org/wiki/Aline_Weber \"Aline Weber\") as Lois\n\n[Jon Hamm](https://en.wikipedia.org/wiki/Jon_Hamm \"Jon Hamm\") has an uncredited voice cameo as Jim's cousin Harold Ackerly, who calls George to tell him of Jim's death and that the funeral is \"just for family.\" [[ 6 ]]()\n\n## Production\n\n[ [edit](https://en.wikipedia.org/w/index.php?title=A_Single_Man&action=edit&section=3 \"Edit section: Production\") ]\n\nFashion designer [Tom Ford](https://en.wikipedia.org/wiki/Tom_Ford \"Tom Ford\") , as a first-time director, financed the film himself. [[ 7 ]]() The film places emphasis on the culture of the 1960s; the production design is by the same team that designed AMC television's _[Mad Men](https://en.wikipedia.org/wiki/Mad_Men \"Mad Men\")_ , which is set in the same era. [[ 8 ]](!Online-8) The actual house where the character George lives in the film was designed in 1948 by [John Lautner](https://en.wikipedia.org/wiki/John_Lautner \"John Lautner\") , his first house after leaving [Frank Lloyd Wright](https://en.wikipedia.org/wiki/Frank_Lloyd_Wright \"Frank Lloyd Wright\") . [[ 9 ]]() The film was shot in 21 days (from 3 November to 5 December 2008), according to \"The Making of _A Single Man_ \", a featurette included on the [DVD](https://en.wikipedia.org/wiki/DVD \"DVD\") release of the film.\n\n## Marketing controversy\n\n[ [edit](https://en.wikipedia.org/w/index.php?title=A_Single_Man&action=edit&section=4 \"Edit section: Marketing controversy\") ]\n\nAn early theatrical poster for _A Single Man_ featured a close-up shot of Colin Firth and Julianne Moore lying side by side, their arms and shoulders touching. This led to speculation that the work's gay content and themes were being deleted or diminished in its marketing materials to improve its chances of success with a wider audience. A new poster with Moore relocated to the background was issued. The film's original trailer placed more emphasis on the relationship between George and Jim but a re-cut trailer omitted a shot of George and Jim kissing while retaining a kiss between George and Charley. Also deleted were shots of George meeting hustler Carlos outside a liquor store, George and Kenny running nude into the ocean, and a shot of George staring into a male student's eyes, while keeping a shot of George staring into the eyes of a female student. [[ 10 ]]()\n\nSpeaking of the controversy, Moore said that director Tom Ford expressed concern that the original poster made the film appear to be a romantic comedy and that he ordered that the poster be changed. [[ 11 ]]() However Ford, noting he does not see the film in terms of gay or straight, said, \"I don't think the movie's been de-gayed. I have to say that we live in a society that's pretty weird. For example, you can have full-frontal male nudity on HBO, yet in cinema, you can't have naked male buttocks. You can't have men kissing each other without it being considered adult content. So, in order to cut a trailer that can go into broad distribution in theaters, certain things had to be edited out. But it wasn't an intentional attempt to remove the gayness of the movie.\" [[ 12 ]]() Conversely, Colin Firth said, \"[The marketing] is deceptive. I don't think they should do that because there's nothing to sanitize. It's a beautiful story of love between two men and I see no point in hiding that. People should see it for what it is.\" [[ 13 ]]() [Harvey Weinstein](https://en.wikipedia.org/wiki/Harvey_Weinstein \"Harvey Weinstein\") would only say, when asked about marketing a gay romance, \" _[Brokeback Mountain](https://en.wikipedia.org/wiki/Brokeback_Mountain \"Brokeback Mountain\")_ did pretty well. _[Midnight Cowboy](https://en.wikipedia.org/wiki/Midnight_Cowboy \"Midnight Cowboy\")_ did pretty well. If you know how to market, you can market. There's an audience for it.\" When pressed about the poster, Weinstein cut off the interview, saying, \"I'm good. You got enough. Thank you.\" [[ 14 ]]() Peter Knegt of _[IndieWire](https://en.wikipedia.org/wiki/IndieWire \"IndieWire\")_ suggested that The Weinstein Company \"de-gayed\" the trailer to better the film's chances of receiving [Academy Award](https://en.wikipedia.org/wiki/Academy_Award \"Academy Award\") nominations. [[ 10 ]]()\n\n## Reception\n\n[ [edit](https://en.wikipedia.org/w/index.php?title=",
+  "https://www.theguardian.com/film/2010/feb/14/a-single-man-film-review": "The central character is the openly gay George Falconer, a 58-year-old British exile and professor of literature at a middling Los Angeles university, living a few minutes from the beach since 1938. He's played by Colin Firth with an unforgettable intensity. Observing the world through horn-rimmed spectacles in an apparently detached, ironic, quizzical manner, he's a camera with its shutter open and appears as coldly fastidious and un-Californian as his immaculate suit, white shirt and tie. But George, like Isherwood at that time, is concealing an inner turmoil.",
+  "https://www.today.com/news/colin-firth-adds-first-oscar-awards-haul-wbna41818850": "[Editor-Approved Amazon Gifts for the Hard-to-Shop-For](https://www.today.com/shop/amazon-gifts-for-picky-people-rcna613511)\n\nTODAY\n\nStart TODAY\n\nSteals & Deals, Boxes & Last Chance Market\n\n### Sections\n\n![Health & Wellness](https://media-cldnry.s-nbcnews.com/image/upload/t_focal-120x180,f_auto,q_auto:best/newscms/2021_41/1787140/web-discovery-health-mc-211012.jpg)\n![Parenting](https://media-cldnry.s-nbcnews.com/image/upload/t_focal-120x180,f_auto,q_auto:best/newscms/2021_41/1787172/web-discovery-parents-mc-211012.jpg)\n![Food](https://media-cldnry.s-nbcnews.com/image/upload/t_focal-120x180,f_auto,q_auto:best/newscms/2021_41/1787138/web-discovery-food-mc-211012.jpg)\n![Shop](https://media-cldnry.s-nbcnews.com/image/upload/t_focal-120x180,f_auto,q_auto:best/newscms/2021_41/1787173/web-discovery-shopping-mc-211012.jpg)\n![Pop Culture](https://media-cldnry.s-nbcnews.com/image/upload/t_focal-120x180,f_auto,q_auto:best/newscms/2023_02/1956625/harry-styles-mc-220527-bcf010.jpg)\n![News](https://media-cldnry.s-nbcnews.com/image/upload/t_focal-120x180,f_auto,q_auto:best/newscms/2022_03/1831075/covid-test-main-aw-220117-3bff61.jpeg)\n![Life](https://media-cldnry.s-nbcnews.com/image/upload/t_focal-120x180,f_auto,q_auto:best/newscms/2023_02/1956581/today-navigation-life-jp-f3a42a.jpg)\n![Style](https://media-cldnry.s-nbcnews.com/image/upload/t_focal-120x180,f_auto,q_auto:best/newscms/2021_41/1787151/web-discovery-style-mc-211012_copy.jpg)\n\n### Shows\n\n![TODAY](https://media-cldnry.s-nbcnews.com/image/upload/w_10000,h_74,q_80,c_fit,f_auto,q_auto:best/rockcms/2025-01/savannah-craig-jp-250108-aa0122.png)\n![3rd Hour of TODAY](https://media-cldnry.s-nbcnews.com/image/upload/w_10000,h_74,q_80,c_fit,f_auto,q_auto:best/rockcms/2026-07/3rd-hour-nav-2026-e95933.png)\n![TODAY with Jenna & Sheinelle](https://media-cldnry.s-nbcnews.com/image/upload/w_10000,h_74,q_80,c_fit,f_auto,q_auto:best/rockcms/2026-09/jenna-sheinelle-silo-bc-090826-106ddf.png)\n![Saturday TODAY](https://media-cldnry.s-nbcnews.com/image/upload/w_10000,h_74,q_80,c_fit,f_auto,q_auto:best/rockcms/2026-12/saturday-today-silo-bc-120826-76f146.png)\n![Sunday TODAY with Willie Geist](https://media-cldnry.s-nbcnews.com/image/upload/w_10000,h_74,q_80,c_fit,f_auto,q_auto:best/rockcms/2026-07/willie-geist-1x1-avatar-bc-07282026-56c920.png)\n\n### More\n\n### Follow today\n\n### More Brands\n\n# Colin Firth adds first Oscar to awards haul\n\n![Jill Serjeant and Dean Goodman](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiBpZD0iTGF5ZXJfMiIgZGF0YS1uYW1lPSJMYXllciAyIiB2aWV3Qm94PSIwIDAgMTc5LjcyIDE3OS43MiI+CiAgPGRlZnM+CiAgICA8c3R5bGU+CiAgICAgIC5jbHMtMSB7CiAgICAgICAgZmlsbDogdXJsKCNsaW5lYXItZ3JhZGllbnQpOwogICAgICB9CiAgICAgIC5jbHMtMiB7CiAgICAgICAgZmlsbDogI2IzYjRiODsKICAgICAgfQogICAgPC9zdHlsZT4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0ibGluZWFyLWdyYWRpZW50IiB4MT0iMCIgeTE9IjAiIHgyPSIxNzkuNzIiIHkyPSIxNzkuNzIiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZTdlOGU4Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2NhY2NjZSIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CiAgPGcgaWQ9IkxheWVyXzEtMiIgZGF0YS1uYW1lPSJMYXllciAxIj4KICAgIDxnPgogICAgICA8cmVjdCBjbGFzcz0iY2xzLTEiIHdpZHRoPSIxNzkuNzIiIGhlaWdodD0iMTc5LjcyIi8+CiAgICAgIDxnPgogICAgICAgIDxjaXJjbGUgY2xhc3M9ImNscy0yIiBjeD0iODkuODYiIGN5PSI2Ny4zIiByPSI0MC44OSIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTIxLjI3IDgzLjI1KSByb3RhdGUoLTQ1KSIvPgogICAgICAgIDxwYXRoIGNsYXNzPSJjbHMtMiIgZD0ibTE1MS40MSwxNjEuMjRjMC0yNC40NS0xNy4zMS00NS4wNC00MC4yOC01MC4xNC02LjQyLDMuMTYtMTMuNjQsNC45NC0yMS4yNyw0Ljk0cy0xNC44NS0xLjc4LTIxLjI3LTQuOTRjLTIyLjk3LDUuMS00MC4yOCwyNS42OS00MC4yOCw1MC4xNHYxNC4yYzAsMS40NC4wNiwyLjg3LjE4LDQuMjloMTIyLjc0Yy4xMi0xLjQxLjE4LTIuODQuMTgtNC4yOXYtMTQuMloiLz4KICAgICAgPC9nPgogICAgPC9nPgogIDwvZz4KPC9zdmc+)\n\nJill Serjeant and Dean Goodman\n\nBritain's Colin Firth won his first Oscar on Sunday for playing a stammering monarch in \"The King's Speech\", crowning a virtual clean sweep of the movie awards season.\n\nThe best actor victory was expected for the 50-year-old veteran of the screen and stage after his acclaimed portrayal of reluctant wartime King George VI, struggling to overcome a crippling speech impediment.\n\n\"I have a feeling my career has just peaked,\" Firth deadpanned as he accepted his Academy Award. He also won Golden Globe, BAFTA and Screen Actors Guild trophies for the role.\n\n\"I am experiencing stirrings somewhere in the upper abdominals which are threatening to form themselves into dance moves, which joyous as they may be for me, would be extremely problematic if they make it to my legs before I get off stage,\" he added.\n\nFirth was Oscar-nominated last year for his role as a closeted gay professor in the drama \"A Single Man.\" He becomes the sixth best actor Oscar winner in 10 years to win for playing a real-life character.\n\nBefore his dramatic roles in \"The King's Speech\" and \"A Single Man,\" Firth had been best known for playing handsome but buttoned-up English men in romantic comedies such as \"Love Actually\" and \"Bridget Jones's Diary.\"\n\nSpeaking backstage, Firth said the royal movie, set in the 1930s, had resonated with audiences on a personal level.\n\n\"What has struck me is the emotional response to it, which seems to have been very, very personal and quite diverse,\" Firth told reporters.\n\nBut he said he was not in favor of the U.S. release of a cleaned-up PG-13 version of the movie, which removes a scene in which the shy king curses in frustration.\n\n\"I don't support it, because I think the film has an integrity where it stands. I think that scene belongs where it is, \" Firth said.\n\n\"In the context of this film, it could not be more edifying, more appropriate,\" he added. \"It's about a man trying to free himself through the use of forbidden words...so, I think the film should stand as it is.\"\n\nOn Sunday he thanked his Italian wife Livia for putting up with his \"fleeting delusions of royalty\" while filming.\n\nHe also said he was planning to cook a lot after months of red carpets and award shows. \"I don't think I'm particularly good at it (but) I do think that is a good way to decompress.\"\n\nFirth's rivals on Sunday were previous Oscar winners Javier Bardem for \"Biutiful\" and Jeff Bridges for \"True Grit\"; Jesse Eisenberg for \"The Social Network\"; and Oscars host James Franco for \"127 Hours.\"\n\n## Related\n\n![](https://media-cldnry.s-nbcnews.com/image/upload/t_focal-260x130,f_avif,q_auto:best/rockcms/2026-11/carprice-williams-zoe-grant-kvw-261117-caf684.jpg)\n\n### [\u2018She Made Me Eat It\u2019: Woman Says Accused Philadelphia Foster Mom Abused Her Years Ago](https://www.today.com/news/news/carprice-williams-malayshia-alford-death-abuse-zoe-grant-philadelphia-rcna609788)\n\n## News\n\n![](https://media-cldnry.s-nbcnews.com/image/upload/t_focal-260x130,f_avif,q_auto:best/rockcms/2026-09/260923-white-house-press-briefing-room-mn-1415-e4c494.jpg)\n\n### [Judge Orders White House To Restore Access for CNN, MS NOW and Politico](https://www.today.com/news/news/judge-orders-white-house-access-cnn-ms-now-politico-rcna599589)\n\n## News\n\n![](https://media-cldnry.s-nbcnews.com/image/upload/t_focal-260x130,f_avif,q_auto:best/rockcms/2026-09/living-former-presidents-911-ky-260911-23c06a.jpg)\n\n### [Four Former Presidents Reunite in Downtown NYC to Attend 9/11 Memorial Ceremony](https://www.today.com/news/news/former-presidents-attend-911-memorial-ceremony-nyc-rcna597216)\n\n## News\n\n![](https://media-cldnry.s-nbcnews.com/image/upload/t_focal-260x130,f_avif,q_auto:best/rockcms/2023-03/230301-gloria-steinem-jm-1357-87f6ef.jpg)\n\n### [Gloria Steinem, Fierce Feminist Trailblazer, Dies at 92](https://www.today.com/news/news/gloria-steinem-dies-92-rcna594660)\n\n## News\n\n![](https://media-cldnry.s-nbcnews.com/image/upload/t_focal-260x130,f_avif,q_auto:best/rockcms/2026-07/260714-alcatraz-island-ch-2038-f3b315.jpg)\n\n### [1 Dead, 3 Missing After Boat Capsizes Near Alcatraz in San Francisco Bay](https://www.today.com/news/news/alcatraz-san-francisco-boat-capsize-rcna587609)\n\n## News\n\n![](https://media-cldnry.s-nbcnews.com/image/upload/t_focal-260x130,f_avif,q_auto:best/rockcms/2026-07/260705-coney-island-mb-1038-7d3de3.jpg)\n\n### [Masked Gunman Opens Fire at Brooklyn Family Barbecue, Wounding 8 Including 4 Children, Police Say](https://www.today.com/news/news/masked-gunman-opens-fire-brooklyn-family-barbecue-july-4-rcna353032)\n\n## News\n\n![](https://media-cldnry.s-nbcnews.com/image/upload/t_focal-260x130,f_avif,q_auto:best/rockcms/2026-07/madison-square-just-married-ky-260703-6db770.jpg)\n\n### [Taylor Swift, Travis Kelce Confirm Marriage With \u2018Just Married\u2019 Sign Outside MSG](https://www.today.com/news/news/taylor-swift-travis-kelce-confirm-marriage-rcna352907)\n\n## Weddings\n\n![](https://media-cldnry.s-nbcnews.com/image/upload/t_focal-260x130,f_avif,q_auto:best/rockcms/2026-06/260625-vz-2-rs-6ccf04.jpg)\n\n### [Powerful Twin Earthquakes Hammer Venezuela, Killing at Least 164](https://www.today.com/news/news/venezuela-powerful-earthquakes-rcna351713)\n\n## News\n\n![](https://media-cldnry.s-nbcnews.com/image/upload/t_focal-260x130,f_avif,q_auto:best/rockcms/2026-06/260622-washington-reflecting-pool-mn-0955-529d4b.jpg)\n\n### [At Least 5 People Arrested in Alleged Tampering With Reflecting Pool, Official Says](https://www.today.com/news/news/alleged-tampering-reflecting-pool-rcna351339)\n\n## News\n\n![](https://media-cldnry.s-nbcnews.com/image/upload/t_focal-260x130,f_avif,q_auto:best/rockcms/2026-06/260622-16x9-starmer-mb-1027-5ab3f1.jpg)\n\n### [Keir Starmer Says He Will Quit As U.K. Prime Minister, Clearing the Path for the Country\u2019s 7th Leader in a Decade](https://www.today.com/news/news/keir-starmer-uk-prime-minister-resignation-rcna351125)\n\n## News\n\n\u00a9\u00a02026 NBCUniversal Media, LLCApple\u00ae, Apple logo\u00ae and App Store\u00ae are registered trademarks of Apple Inc.",
+  "https://www.latimes.com/archives/blogs/awards-tracker/story/2011-02-27/oscars-colin-firth-wins-for-lead-actor": "Oscars: Colin Firth wins for lead actor\n-   Share via\nThis article was originally on a blog post platform and may be missing photos, graphics or links. See About archive blog posts.\nColin Firth won the Oscar for lead actor for his performance in \u201cThe King\u2019s Speech\u201d at the 83rd Academy Awards on Sunday night. The 50-year-old British actor was the odds-on favorite to pick up his first Oscar. He portrays England\u2019s Prince Albert, who struggles to stop his stuttering before being crowned as King George VI.\nFirth breezed through the award season, collecting a Golden Globe, a Screen Actors Guild Award, a BAFTA (the British equivalent of the Academy Award), as well as top honors from the majority of critics\u2019 groups.\nFirth was competing against Jesse Eisenberg for \u201cThe Social Network,\u201d Oscar co-host James Franco for \u201c127 Hours,\u201d Jeff Bridges for \u201cTrue Grit\u201d and Javier Bardem for \u201cBiutiful.\u201d\nThe Academy Awards are taking place at the Kodak Theatre in Hollywood and are being televised live on ABC. We\u2019ll carry all the breaking news and reaction here on Awards Tracker.\n-- Susan King\nRELATED:",
+  "https://en.wikipedia.org/wiki/Colin_Firth?action=render": "|Colin Firth [CBE](https://en.wikipedia.org/wiki/Commander_of_the_Order_of_the_British_Empire \"Commander of the Order of the British Empire\") | |\n| --- | --- |\n|[](https://en.wikipedia.org/wiki/File:Colin_Firth_\\(36124162705\\)_\\(cropped\\).jpg) Firth at the 2017 [San Diego Comic Con](https://en.wikipedia.org/wiki/San_Diego_Comic_Con \"San Diego Comic Con\") | |\n|Born |Colin Andrew Firth 10 September 1960 (age 66) [Grayshott](https://en.wikipedia.org/wiki/Grayshott \"Grayshott\") , Hampshire, England |\n|Citizenship |United Kingdom Italy (since 2017) |\n|Education |[National Youth Theatre](https://en.wikipedia.org/wiki/National_Youth_Theatre \"National Youth Theatre\") [Drama Centre London](https://en.wikipedia.org/wiki/Drama_Centre_London \"Drama Centre London\") |\n|Occupations |* Actor\n* producer |\n|Years active |1983\u2013present |\n|Works |[Full list](https://en.wikipedia.org/wiki/List_of_Colin_Firth_performances \"List of Colin Firth performances\") |\n|Spouse |[Livia Giuggioli](https://en.wikipedia.org/wiki/Livia_Giuggioli \"Livia Giuggioli\") \u200b \u200b ( m. 1997 ; div. 2021 ) \u200b |\n|Partner |[Meg Tilly](https://en.wikipedia.org/wiki/Meg_Tilly \"Meg Tilly\") (1989\u20131994) |\n|Children |3 |\n|Relatives |* [Kate Firth](https://en.wikipedia.org/wiki/Kate_Firth \"Kate Firth\") (sister)\n* [Jonathan Firth](https://en.wikipedia.org/wiki/Jonathan_Firth \"Jonathan Firth\") (brother) |\n|Awards |[Full list](https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Colin_Firth \"List of awards and nominations received by Colin Firth\") |\n\n**Colin Andrew Firth** (born 10 September 1960) is an English actor and producer. He was identified in the mid-1980s with the \" [Brit Pack](https://en.wikipedia.org/wiki/Brit_Pack_\\(actors\\) \"Brit Pack (actors)\") \" of rising young British actors [[ 1 ]]() before gaining leading roles as well as [numerous accolades](https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Colin_Firth \"List of awards and nominations received by Colin Firth\") , including an [Academy Award](https://en.wikipedia.org/wiki/Academy_Award \"Academy Award\") , two [British Academy Film Awards](https://en.wikipedia.org/wiki/British_Academy_Film_Awards \"British Academy Film Awards\") , a [Golden Globe Award](https://en.wikipedia.org/wiki/Golden_Globe_Award \"Golden Globe Award\") , and a [Volpi Cup](https://en.wikipedia.org/wiki/Volpi_Cup_for_Best_Actor \"Volpi Cup for Best Actor\") as well as nominations for two [Primetime Emmy Awards](https://en.wikipedia.org/wiki/Primetime_Emmy_Awards \"Primetime Emmy Awards\") and three [British Academy Television Awards](https://en.wikipedia.org/wiki/British_Academy_Television_Awards \"British Academy Television Awards\") . In 2011, Firth was appointed a [CBE](https://en.wikipedia.org/wiki/Commander_of_the_Order_of_the_British_Empire \"Commander of the Order of the British Empire\") for his services to drama, [[ 2 ]]() [[ 3 ]]('s_birthday-3) and appeared in _[Time](https://en.wikipedia.org/wiki/Time_\\(magazine\\) \"Time (magazine)\")_ magazine's [100 most influential people in the world](https://en.wikipedia.org/wiki/Time_100 \"Time 100\") . [[ 4 ]]()\n\nFor his portrayal of [King George VI](https://en.wikipedia.org/wiki/King_George_VI \"King George VI\") in the historical drama _[The King's Speech](https://en.wikipedia.org/wiki/The_King's_Speech \"The King's Speech\")_ (2010) he earned the [Academy Award for Best Actor](https://en.wikipedia.org/wiki/Academy_Award_for_Best_Actor \"Academy Award for Best Actor\") . [[ 5 ]]() He was previously Oscar-nominated for playing a grieving gay man in the romantic drama _[A Single Man](https://en.wikipedia.org/wiki/A_Single_Man \"A Single Man\")_ (2009), which earned him the [BAFTA Award](https://en.wikipedia.org/wiki/BAFTA_Award_for_Best_Actor \"BAFTA Award for Best Actor\") and the [Volpi Cup for Best Actor](https://en.wikipedia.org/wiki/Volpi_Cup_for_Best_Actor \"Volpi Cup for Best Actor\") . Firth is also known for his roles in _[A Month in the Country](https://en.wikipedia.org/wiki/A_Month_in_the_Country_\\(film\\) \"A Month in the Country (film)\")_ (1987), _[Tumbledown](https://en.wikipedia.org/wiki/Tumbledown \"Tumbledown\")_ (1988), _[Valmont](https://en.wikipedia.org/wiki/Valmont_\\(film\\) \"Valmont (film)\")_ (1989), _[The English Patient](https://en.wikipedia.org/wiki/The_English_Patient_\\(film\\) \"The English Patient (film)\")_ (1996), _[Shakespeare in Love](https://en.wikipedia.org/wiki/Shakespeare_in_Love \"Shakespeare in Love\")_ (1998), _[The Importance of Being Earnest](https://en.wikipedia.org/wiki/The_Importance_of_Being_Earnest_\\(2002_film\\) \"The Importance of Being Earnest (2002 film)\")_ (2002), and _[Love Actually](https://en.wikipedia.org/wiki/Love_Actually \"Love Actually\")_ (2003).\n\nFirth portrayed Mark Darcy in the [_Bridget Jones_ film series](https://en.wikipedia.org/wiki/Bridget_Jones_\\(film_series\\) \"Bridget Jones (film series)\") (2001\u20132025), Harry Bright in the musical comedy _[Mamma Mia!](https://en.wikipedia.org/wiki/Mamma_Mia!_\\(film\\) \"Mamma Mia! (film)\")_ (2008) and [its 2018 sequel](https://en.wikipedia.org/wiki/Mamma_Mia!_Here_We_Go_Again! \"Mamma Mia! Here We Go Again!\") , and [secret agent](https://en.wikipedia.org/wiki/Secret_agent \"Secret agent\") [Harry Hart](https://en.wikipedia.org/wiki/Agent_Galahad \"Agent Galahad\") in _[Kingsman: The Secret Service](https://en.wikipedia.org/wiki/Kingsman:_The_Secret_Service \"Kingsman: The Secret Service\")_ (2014) and [its 2017 sequel](https://en.wikipedia.org/wiki/Kingsman:_The_Golden_Circle \"Kingsman: The Golden Circle\") . He also took roles in _[Tinker Tailor Soldier Spy](https://en.wikipedia.org/wiki/Tinker_Tailor_Soldier_Spy_\\(film\\) \"Tinker Tailor Soldier Spy (film)\")_ (2011), _[Mary Poppins Returns](https://en.wikipedia.org/wiki/Mary_Poppins_Returns \"Mary Poppins Returns\")_ (2018), _[1917](https://en.wikipedia.org/wiki/1917_\\(2019_film\\) \"1917 (2019 film)\")_ (2019), _[The Secret Garden](https://en.wikipedia.org/wiki/The_Secret_Garden_\\(2020_film\\) \"The Secret Garden (2020 film)\")_ (2020), _[Operation Mincemeat](https://en.wikipedia.org/wiki/Operation_Mincemeat_\\(film\\) \"Operation Mincemeat (film)\")_ (2021), and _[Disclosure Day](https://en.wikipedia.org/wiki/Disclosure_Day \"Disclosure Day\")_ (2026).\n\nOn television, he earned stardom and acclaim for his portrayal of [Mr. Darcy](https://en.wikipedia.org/wiki/Mr._Darcy \"Mr. Darcy\") in the [BBC television adaptation](https://en.wikipedia.org/wiki/Pride_and_Prejudice_\\(1995_TV_series\\) \"Pride and Prejudice (1995 TV series)\") of [Jane Austen](https://en.wikipedia.org/wiki/Jane_Austen \"Jane Austen\") 's _[Pride and Prejudice](https://en.wikipedia.org/wiki/Pride_and_Prejudice \"Pride and Prejudice\")_ (1995). He was [Primetime Emmy Award](https://en.wikipedia.org/wiki/Primetime_Emmy_Award \"Primetime Emmy Award\") \\-nominated for his portrayals of Dr [Wilhelm Stuckart](https://en.wikipedia.org/wiki/Wilhelm_Stuckart \"Wilhelm Stuckart\") in the [BBC](https://en.wikipedia.org/wiki/BBC \"BBC\") film _[Conspiracy](https://en.wikipedia.org/wiki/Conspiracy_\\(2001_film\\) \"Conspiracy (2001 film)\")_ (2001), and [Michael Peterson](https://en.wikipedia.org/wiki/Michael_Peterson_trial \"Michael Peterson trial\") in the [HBO](https://en.wikipedia.org/wiki/HBO \"HBO\") limited series _[The Staircase](https://en.wikipedia.org/wiki/The_Staircase_\\(American_miniseries\\) \"The Staircase (American miniseries)\")_ (2022). In 2012, he founded the production company Raindog Films, under which he served as a producer for _[Eye in the Sky](https://en.wikipedia.org/wiki/Eye_in_the_Sky_\\(2015_film\\) \"Eye in the Sky (2015 film)\")_ (2015) and _[Loving](https://en.wikipedia.org/wiki/Loving_\\(2016_film\\) \"Loving (2016 film)\")_ (2016). His films have grossed more than $3 billion from 42 releases worldwide. [[ 6 ]]()\n\n## Early life and education\n\nColin Andrew Firth was born on 10 September 1960 in the village of [Grayshott, Hampshire](https://en.wikipedia.org/wiki/Grayshott \"Grayshott\") , [[ 7 ]]() [[ 8 ]]() to parents who were academics and teachers. His mother, Shirley Jean ( _n\u00e9e_ Rolles), was a [comparative religion](https://en.wikipedia.org/wiki/Comparative_religion \"Comparative religion\") lecturer at King Alfred's College (now the [University of Winchester](https://en.wikipedia.org/wiki/University_of_Winchester \"University of Winchester\") ); and his father, David Norman Lewis Firth, was a history lecturer at King Alfred's and education officer for the [Nigerian government](https://en.wikipedia.org/wiki/Nigerian_government \"Nigerian government\") . [[ 9 ]]() [[ 10 ]]() [[ 11 ]]() Firth is the eldest of three children; his sister [Kate](https://en.wikipedia.org/wiki/Kate_Firth \"Kate Firth\") is an actress and voice coach, and his brother [Jonathan](https://en.wikipedia.org/wiki/Jonathan_Firth \"Jonathan Firth\") is also an actor. [[ 12 ]]() His maternal grandparents were [Congregationalist](https://en.wikipedia.org/wiki/Congregationalist \"Congregationalist\") ministers and his paternal grandfather was an [Anglican](https://en.wikipedia.org/wiki/Anglican \"Anglican\") priest. They did overseas [missionary](https://en.wikipedia.org/wiki/Missionary \"Missionary\") work, and both of his parents were born and spent part of their childhoods in India. [[ 13 ]]() [[ 14 ]]() [[ 15 ]]()\n\nAs a child, Firth frequently travelled due to his parents' work, spending some years in Nigeria. [[ 16 ]]() He also lived in [St. Louis](https://en.wikipedia.org/wiki/St._Louis \"St. Louis\") , [Missouri](https://en.wikipedia.org/wiki/Missouri \"Missouri\") , when he was 11, which he has described as \"a difficult time\". [[ 17 ]]() On returning to England, he attended the Montgomery of Alamein Secondary School (now [Kings' School, Winchester](https://en.wikipedia.org/wiki/Kings'_School,_Winchester \"Kings' School, Winchester\") ), which at the time was a state comprehensive school in [Winchester, Hampshire](https://en.wikipedia.org/wiki/Winchester,_Hampshire \"Winchester, Hampshire\") . He was still an outsider and the target of [bullying](https://en.wikipedia.org/wiki/Bullying \"Bullying\") . To counter this, he adopted the local working-class Hampshire accent and copied his schoolmates' lack of interest in schoolwork. [[ 18 ]]()\n\nFirth began attending drama workshops at age 10, and by 14 had decided to be a professional actor. Until [further education](https://en.wikipedia.org/wiki/Further_education \"Further education\") , he was not academically inclined, later saying in an interview, \"I didn't like school. I just thought it was boring and mediocre and nothing they taught me seemed to be of any interest at all.\" [[ 17 ]]() However, at [Barton Peveril Sixth Form College](https://en.wikipedia.org/wiki/Barton_Peveril_Sixth_Form_College \"Barton Peveril Sixth Form College\") in [Eastleigh](https://en.wikipedia.org/wiki/Eastleigh \"Eastleigh\") , he was imbued with a love of [English literature](https://en.wikipedia.org/wiki/English_literature \"English literature\") by an enthusiastic teacher, Penny Edwards, and has said that his two years there were among the happiest of his life. [[ 19 ]]()\n\nAfter his [sixth form](https://en.wikipedia.org/wiki/Sixth_form \"Sixth form\") years, Firth moved to London and joined the [National Youth Theatre](https://en.wikipedia.org/wiki/National_Youth_Theatre \"National Youth Theatre\") , where he made many contacts and got a job in the [wardrobe department](https://en.wikipedia.org/wiki/Wardrobe_supervisor \"Wardrobe supervisor\") at the [National Theatre](https://en.wikipedia.org/wiki/TreeHouse_School \"TreeHouse School\") . [[ 18 ]]() He subsequently studied at [Drama Centre London](https://en.wikipedia.org/wiki/Drama_Centre_London \"Drama Centre London\") . [[ 20 ]]()\n\n## Career\n\n### 1983\u20131995: Early work and breakthrough\n\nFirth played [Hamlet](https://en.wikipedia.org/wiki/Prince_Hamlet \"Prince Hamlet\") in the Drama Centre end-of-year production, and in 1984, Firth made his film debut as Tommy Judd, Guy Bennett's [straight](https://en.wikipedia.org/wiki/Heterosexuality \"Heterosexuality\") , [",
+  "https://www.theguardian.com/film/2011/feb/28/colin-firth-best-actor-oscar": "[Skip to main content](https://www.theguardian.com/film/2011/feb/28/colin-firth-best-actor-oscar#maincontent)[Skip to navigation](https://www.theguardian.com/film/2011/feb/28/colin-firth-best-actor-oscar#navigation)\n\n## Support the Guardian\n\nFund the free press \n\n[Support us](https://support.theguardian.com/us/contribute?REFPVID=mxhu9nl3f93ee48l8lre&INTCMP=header_support_2026-01-01_BAU_HEADER__US_CONTROL&acquisitionData=%7B%22source%22%3A%22GUARDIAN_WEB%22%2C%22componentId%22%3A%22header_support_2026-01-01_BAU_HEADER__US_CONTROL%22%2C%22componentType%22%3A%22ACQUISITIONS_HEADER%22%2C%22campaignCode%22%3A%22header_support_2026-01-01_BAU_HEADER__US_CONTROL%22%2C%22abTests%22%3A%5B%7B%22name%22%3A%222026-01-01_BAU_HEADER__US%22%2C%22variant%22%3A%22CONTROL%22%7D%5D%2C%22referrerPageviewId%22%3A%22mxhu9nl3f93ee48l8lre%22%2C%22referrerUrl%22%3A%22https%3A%2F%2Fwww.theguardian.com%2Ffilm%2F2011%2Ffeb%2F28%2Fcolin-firth-best-actor-oscar%22%2C%22isRemote%22%3Atrue%7D)[Support us](https://support.theguardian.com/us/contribute?REFPVID=mxhu9nl3f93ee48l8lre&INTCMP=header_support_2026-01-01_BAU_HEADER__US_CONTROL&acquisitionData=%7B%22source%22%3A%22GUARDIAN_WEB%22%2C%22componentId%22%3A%22header_support_2026-01-01_BAU_HEADER__US_CONTROL%22%2C%22componentType%22%3A%22ACQUISITIONS_HEADER%22%2C%22campaignCode%22%3A%22header_support_2026-01-01_BAU_HEADER__US_CONTROL%22%2C%22abTests%22%3A%5B%7B%22name%22%3A%222026-01-01_BAU_HEADER__US%22%2C%22variant%22%3A%22CONTROL%22%7D%5D%2C%22referrerPageviewId%22%3A%22mxhu9nl3f93ee48l8lre%22%2C%22referrerUrl%22%3A%22https%3A%2F%2Fwww.theguardian.com%2Ffilm%2F2011%2Ffeb%2F28%2Fcolin-firth-best-actor-oscar%22%2C%22isRemote%22%3Atrue%7D)\n\n[Print subscriptions](https://support.theguardian.com/subscribe/weekly?REFPVID=mxhu9nl3f93ee48l8lre&INTCMP=undefined&acquisitionData=%7B%22source%22%3A%22GUARDIAN_WEB%22%2C%22componentId%22%3A%22PrintSubscriptionsHeaderLink%22%2C%22componentType%22%3A%22ACQUISITIONS_HEADER%22%2C%22referrerPageviewId%22%3A%22mxhu9nl3f93ee48l8lre%22%2C%22referrerUrl%22%3A%22https%3A%2F%2Fwww.theguardian.com%2Ffilm%2F2011%2Ffeb%2F28%2Fcolin-firth-best-actor-oscar%22%7D)\n\n[Newsletters](https://www.theguardian.com/email-newsletters)\n\n[Sign in](https://profile.theguardian.com/signin?INTCMP=DOTCOM_NEWHEADER_SIGNIN&ABCMP=ab-sign-in&componentEventParams=componentType%3Didentityauthentication%26componentId%3Dguardian_signin_header)\n\nUS\n\n*   [US edition](https://www.theguardian.com/preference/edition/us)\n*   [UK edition](https://www.theguardian.com/preference/edition/uk)\n*   [Australia edition](https://www.theguardian.com/preference/edition/au)\n*   [Europe edition](https://www.theguardian.com/preference/edition/eur)\n*   [International edition](https://www.theguardian.com/preference/edition/int)\n\n[The Guardian - Back to home The Guardian](https://www.theguardian.com/)\n\n- [x] \n\n*   [News](https://www.theguardian.com/)\n*   [Opinion](https://www.theguardian.com/commentisfree)\n*   [Sport](https://www.theguardian.com/sport)\n*   [Culture](https://www.theguardian.com/culture)\n*   [Lifestyle](https://www.theguardian.com/lifeandstyle)\n\nShow more Hide expanded menu \n\n*   - [x] News \n    *   [View all News](https://www.theguardian.com/)\n    *   [US news](https://www.theguardian.com/us-news)\n    *   [US politics](https://www.theguardian.com/us-news/us-politics)\n    *   [Midterms 2026](https://www.theguardian.com/us-news/us-midterm-elections-2026)\n    *   [World news](https://www.theguardian.com/world)\n    *   [Climate crisis](https://www.theguardian.com/environment/climate-crisis)\n    *   [Middle East](https://www.theguardian.com/world/middleeast)\n    *   [Ukraine](https://www.theguardian.com/world/ukraine)\n    *   [US immigration](https://www.theguardian.com/us-news/usimmigration)\n    *   [Soccer](https://www.theguardian.com/us/soccer)\n    *   [Business](https://www.theguardian.com/us/business)\n    *   [Environment](https://www.theguardian.com/us/environment)\n    *   [Tech](https://www.theguardian.com/us/technology)\n    *   [Science](https://www.theguardian.com/science)\n    *   [Newsletters](https://www.theguardian.com/email-newsletters)\n    *   [The Filter](https://www.theguardian.com/thefilter-us)\n    *   [Wellness](https://www.theguardian.com/us/wellness)\n\n*   - [x] Opinion \n    *   [View all Opinion](https://www.theguardian.com/commentisfree)\n    *   [The Guardian view](https://www.theguardian.com/profile/editorial)\n    *   [Columnists](https://www.theguardian.com/us/columnists)\n    *   [Letters](https://www.theguardian.com/tone/letters)\n    *   [Opinion videos](https://www.theguardian.com/type/video+tone/comment)\n    *   [Cartoons](https://www.theguardian.com/tone/cartoons)\n\n*   - [x] Sport \n    *   [View all Sport](https://www.theguardian.com/sport)\n    *   [Soccer](https://www.theguardian.com/us/soccer)\n    *   [NFL](https://www.theguardian.com/sport/nfl)\n    *   [Tennis](https://www.theguardian.com/sport/tennis)\n    *   [MLB](https://www.theguardian.com/sport/mlb)\n    *   [MLS](https://www.theguardian.com/football/mls)\n    *   [NBA](https://www.theguardian.com/sport/nba)\n    *   [WNBA](https://www.theguardian.com/sport/wnba)\n    *   [NHL](https://www.theguardian.com/sport/nhl)\n    *   [F1](https://www.theguardian.com/sport/formulaone)\n    *   [Golf](https://www.theguardian.com/sport/golf)\n\n*   - [x] Culture \n    *   [View all Culture](https://www.theguardian.com/culture)\n    *   [Film](https://www.theguardian.com/film)\n    *   [Books](https://www.theguardian.com/books)\n    *   [Music](https://www.theguardian.com/music)\n    *   [Art & design](https://www.theguardian.com/artanddesign)\n    *   [TV & radio](https://www.theguardian.com/tv-and-radio)\n    *   [Stage](https://www.theguardian.com/stage)\n    *   [Classical](https://www.theguardian.com/music/classicalmusicandopera)\n    *   [Games](https://www.theguardian.com/games)\n    *   [Design a better world](https://www.theguardian.com/artanddesign/series/design-a-better-world)\n\n*   - [x] Lifestyle \n    *   [View all Lifestyle](https://www.theguardian.com/lifeandstyle)\n    *   [The Filter](https://www.theguardian.com/thefilter-us)\n    *   [Wellness](https://www.theguardian.com/us/wellness)\n    *   [Fashion](https://www.theguardian.com/fashion)\n    *   [Food](https://www.theguardian.com/food)\n    *   [Recipes](https://www.theguardian.com/tone/recipes)\n    *   [Love & sex](https://www.theguardian.com/lifeandstyle/love-and-sex)\n    *   [Home & garden](https://www.theguardian.com/lifeandstyle/home-and-garden)\n    *   [Health & fitness](https://www.theguardian.com/lifeandstyle/health-and-wellbeing)\n    *   [Family](https://www.theguardian.com/lifeandstyle/family)\n    *   [Travel](https://www.theguardian.com/travel)\n    *   [Money](https://www.theguardian.com/money)\n\n*   Search input   google-search  Search   \n\n    *   [Support us](https://support.theguardian.com/?acquisitionData=%7B%22source%22:%22GUARDIAN_WEB%22,%22componentType%22:%22ACQUISITIONS_HEADER%22,%22componentId%22:%22side_menu_support%22%7D&INTCMP=side_menu_support)\n    *   [Print subscriptions](https://support.theguardian.com/subscribe/weekly?REFPVID=mxhu9nl3f93ee48l8lre&INTCMP=undefined&acquisitionData=%7B%22source%22%3A%22GUARDIAN_WEB%22%2C%22componentId%22%3A%22PrintSubscriptionsHeaderLink%22%2C%22componentType%22%3A%22ACQUISITIONS_HEADER%22%2C%22referrerPageviewId%22%3A%22mxhu9nl3f93ee48l8lre%22%2C%22referrerUrl%22%3A%22https%3A%2F%2Fwww.theguardian.com%2Ffilm%2F2011%2Ffeb%2F28%2Fcolin-firth-best-actor-oscar%22%7D)\n    *   [Newsletters](https://www.theguardian.com/email-newsletters)\n    *   [Download the app](https://app.adjust.com/1hskf6nd?adgroup=USHeader)\n\n*       *   [Digital Archive](https://theguardian.newspapers.com/)\n    *   [Guardian Licensing](https://licensing.theguardian.com/)\n    *   [Advertise with us](https://usadvertising.theguardian.com/)\n    *   [Live events](https://www.theguardian.com/guardian-live-events?INTCMP=live_us_header_dropdown)\n    *   [About Us](https://www.theguardian.com/about)\n    *   [The Guardian app](https://app.adjust.com/16xt6hai)\n    *   [Video](https://www.theguardian.com/video)\n    *   [Podcasts](https://www.theguardian.com/podcasts)\n    *   [Pictures](https://www.theguardian.com/inpictures)\n    *   [Inside the Guardian](https://www.theguardian.com/insidetheguardian)\n    *   [Guardian Weekly](https://www.theguardian.com/weekly?INTCMP=gdnwb_mawns_editorial_gweekly_GW_TopNav_US)\n    *   [Crosswords](https://www.theguardian.com/crosswords)\n    *   [Puzzles & games](https://www.theguardian.com/puzzles-and-games)\n    *   [Corrections](https://www.theguardian.com/theguardian/series/corrections-and-clarifications)\n    *   [Tips](https://www.theguardian.com/tips)\n\n*   Search input   google-search  Search   \n    *   [Digital Archive](https://theguardian.newspapers.com/)\n    *   [Guardian Licensing](https://licensing.theguardian.com/)\n    *   [Advertise with us](https://usadvertising.theguardian.com/)\n    *   [Live events](https://www.theguardian.com/guardian-live-events?INTCMP=live_us_header_dropdown)\n    *   [About Us](https://www.theguardian.com/about)\n\n*   [Film](https://www.theguardian.com/film)\n*   [Books](https://www.theguardian.com/books)\n*   [Music](https://www.theguardian.com/music)\n*   [Art & design](https://www.theguardian.com/artanddesign)\n*   [TV & radio](https://www.theguardian.com/tv-and-radio)\n*   [Stage](https://www.theguardian.com/stage)\n*   [Classical](https://www.theguardian.com/music/classicalmusicandopera)\n*   [Games](https://www.theguardian.com/games)\n*   [Design a better world](https://www.theguardian.com/artanddesign/series/design-a-better-world)\n\n![Image 4: Colin Firth in The King's Speech](https://i.guim.co.uk/img/static/sys-images/Guardian/Pix/pictures/2011/2/22/1298393838385/Colin-Firth-in-The-Kings--007.jpg?width=465&dpr=1&s=none&crop=none)\n\n- [x] \n\nSovereign status ... Colin Firth has won the best actor Oscar for The King's Speech Photograph: Laurie Sparham/AP\n\nSovereign status ... Colin Firth has won the best actor Oscar for The King's Speech Photograph: Laurie Sparham/AP\n\n[Colin Firth](https://www.theguardian.com/film/colin-firth)\n\nThis article is more than **15 years old**\n\n# Colin Firth takes the best actor crown at the Oscars\n\nThis article is more than 15 years old\n\nBritish star Colin Firth beats Jeff Bridges and Jesse Eisenberg to Oscar with portrayal of King George VI in The King's Speech  \n[Follow our Oscars 2011 live coverage here](http://www.guardian.co.uk/film/filmblog/2011/feb/27/oscars-2011-live-coverage-academy-awards)\n\n[Xan Brooks](https://www.theguardian.com/profile/xanbrooks)\n\nSun 27 Feb 2011 23.25 EST\n\nShare\n\n[Prefer the Guardian on Google](https://www.google.com/preferences/source?q=theguardian.com)\n\nBritish actor [Colin Firth](https://www.theguardian.com/film/colin-firth) has won the best actor Oscar for his role in The King's Speech. Firth was the clear bookies' favourite going into the ceremony, having previously picked up acting prizes at the Baftas and the Golden Globes.\n\nIn The King's Speech Firth stars as stuttering George VI, who finds his voice in the run-up to the second world war. The 50-year-old actor was nominated last year for his turn in Tom Ford's A Single Man only to lose out to Jeff Bridges. Tonight, however, the tables were turned. Firth emerged victorious from a field that included Bridges (True Grit), Jesse Eisenberg (The Social Network), James Franco (127 Hours) and Javier Bardem (Biutiful).\n\nYear-end fundraiser\n\n$0 of $2,000,000 goal\n\n## A moment full of possibility \u2013 and risk\n\nWe hope you appreciated this article. Before you close this tab, can we ask you to spare 37 seconds to sustain the Guardian\u2019s fearless journalism in the decisive year ahead?\n\nIn the last two years alone, Donald Trump has eroded many of the pillars of US democracy \u2013 slashing funds for universities, undermining science, shutting down arts institutions, and attacking the free press as an \u201cenemy of the American people\u201d and \u201ca threat to our national security\u201d. While he a",
+  "https://www.nme.com/news/the-king-s-speech-and-colin-firth-win-big-at-2011-877204": "[](https://www.nme.com/login?redirect_uri=%2Fnews%2Fthe-king-s-speech-and-colin-firth-win-big-at-2011-877204 \"Sign in\")\n\n# \u2018The King\u2019s Speech\u2019 and Colin Firth win big at 2011 Oscars\n\nBritish film crowned at Academy Awards\n\nBy [Jamie Fullerton](https://www.nme.com/author/jamie-fullerton) | 28th February 2011\n\n[Add as a preferred source on Google](https://www.google.com/preferences/source?q=nme.com)\n\n_The King\u2019s Speech_ took home four **Oscars** from the [83rd Academy Awards](http://oscar.go.com/) last night (February 27).\n\nThe British film, a historical drama about **King George VI** , was named **Best Picture** at the ceremony in **Los Angeles** , while star **Colin Firth** walked away with the **Best Actor** gong.\n\nAccepting the award, **Firth** joked: \u201cI have a feeling my career\u2019s just peaked.\u201d\n\n**Tom Hooper** also took away the **Best Director** prize for the film, which also won **Best Original Screenplay** .\n\nElsewhere, _The Social Network_ took home three **Oscars** \u2013 for **Adapted Screenplay** , **Film Editing** and **Original Score** , which was provided by [Nine Inch Nails](https://www.nme.com/artists/nine-inch-nails) man **Trent Reznor** and **Atticus Ross** .\n\nOther big winners included **Natalie Portman** , who won **Best Actress** for _Black Swan_ .\n\n**Christian Bale** and **Melissa Leo** picked up the **Actor** and **Actress In A Supporting Role** gongs respectively for _The Fighter_ .\n\n[_NME interview \u2013 Trent Reznor_](https://www.nme.com/blog/index.php?blog=131&title=oscar_winner_trent_reznor_interview_1&more=1&c=1&tb=1&pb=1)\n\n[_Photo gallery \u2013 all the 2011 Oscars winners_](https://www.nme.com/photos/oscars-2011-the-winners/206934/1/1)\n\n[_Blog \u2013 10 things we\u2019ve learned about the Oscars_](https://www.nme.com/blog/index.php?blog=131&title=oscars_2011_ten_things_we_learned&more=1&c=1&tb=1&pb=1)\n\n**Best Picture**  \n**Winner:** _The King\u2019s Speech_  \n**Nominated:** _127 Hours_ , _Black Swan_ , _The Fighter_ , _Inception_ , _The Kids Are All Right_ , _Winter\u2019s Bone_ , _True Grit_ , _The Social Network_ , _Toy Story 3_\n\n**Best Director**  \n**Winner:** Tom Hooper ( _The King\u2019s Speech_ )  \n**Nominated:** Darren Aronofsky ( _Black Swan_ ), David O.Russell ( _The Fighter_ ), David Fincher ( _The Social Network_ ), Joel Coen and Ethan Coen ( _True Grit_ )\n\n**Best Actor**  \n**Winner:** Colin Firth ( _The King\u2019s Speech_ )  \n**Nominated:** Jesse Eisenberg ( _The Social Network_ ), James Franco ( _127 Hours_ ), Javier Bardem _Biutiful_ , Jeff Bridges ( _True Grit_ )\n\n**Best Actress**  \n**Winner:** Natalie Portman ( _Black Swan_ )  \n**Nominated:** Annette Bening ( _The Kids Are All Right_ ), Nicole Kidman ( _Rabbit Hole_ ), Jennifer Lawrence ( _Winter\u2019s Bone_ ), Michelle Williams ( _Blue Valentine_ )\n\n**Best Supporting Actor**  \n**Winner:** Christian Bale ( _The Fighter_ )  \n**Nominated:** John Hawkes ( _Winter\u2019s Bone_ ), Jeremy Renner ( _The Town_ ), Mark Ruffalo ( _The Kids Are All Right_ ), Geoffrey Rush ( _The King\u2019s Speech_ )\n\n**Best Supporting Actress**  \n**Winner:** Melissa Leo ( _The Fighter_ )  \n**Nominated:** Amy Adams ( _The Fighter_ ), Helena Bonham Carter ( _The King\u2019s Speech_ ), Hailee Steinfeld ( _True Grit_ ), Jacki Weaver _Animal Kingdom_\n\n**Best Foreign Language Film**  \n**Winner:** _In a Better World_ (Denmark)  \n**Nominated:** _Biutiful_ (Mexico), _Dogtooth_ (Greece), _Incendies_ (Canada), _Outside the Law_ (Algeria)\n\n**Best Original Screenplay**  \n**Winner:** David Seidler ( _The King\u2019s Speech_ )  \n**Nominated:** Mike Leigh ( _Another Year_ ), Scott Silver, Paul Tamasy and Eric Johnson ( _The Fighter_ ), Christopher Nolan ( _Inception_ ), Lisa Cholodenko and Stuart Blumberg ( _The Kids Are All Right_ )\n\n**Best Animated Picture**  \n**Winner:** _Toy Story 3_  \n**Nominated:** _How to Train Your Dragon_ , _The Illusionist_\n\n**Best Adapted Screenplay**  \n**Winner:** Aaron Sorkin ( _The Social Network_ )  \n**Nominated:** Danny Boyle and Simon Beaufoy ( _127 Hours_ ), Michael Arndt ( _Toy Story 3_ ), Joel Coen and Ethan Coen ( _True Grit_ ), Debra Granik and Anne Rosellini ( _Winter\u2019s Bone_ )\n\n**Best Art Direction**  \n**Winner:** _Alice in Wonderland_  \n**Nominated:** _Harry Potter and the Deathly Hallows Part 1_ , _Inception_ , _The King\u2019s Speech_ , _True Grit_\n\n**Best Cineamtography**  \n**Winner:** _Inception_  \n**Nominated:** _Black Swan_ , _The King\u2019s Speech_ , _The Social Network_ , _True Grit_\n\n**Best Sound Mixing**  \n**Winner:** _Inception_ ,  \n**Nominated:** _The King\u2019s Speech_ , _The Social Network_ , _True Grit_ , _Salt_\n\n**Best Sound Editing**  \n**Winner:** _Inception_ ,  \n**Nominated:** _True Grit_ , _Toy Story 3_ , _Tron: Legacy_ , _Unstoppable_\n\n**Best Original Song**  \n**Winner:** \u2018We Belong Together\u2019 by Randy Newman ( _Toy Story 3_ )  \n**Nominated:** _Coming Home_ by Tom Douglas, Troy Verges and Hillary Lindsey ( _Country Strong_ ), _I See the Light_ by Alan Menken and Glenn Slater ( _Tangled_ ), _If I Rise_ by AR Rahman, Dido and Rollo Armstrong ( _127 Hours_ )\n\n**Best Original Score:**  \n**Winner:** Trent Reznor and Atticus Ross ( _The Social Network_ )  \n**Nominated** : John Powell ( _How To Train Your Dragon_ ), Hans Zimmer ( _Inception_ ), Alexandre Desplat ( _The King\u2019s Speech_ ), AR Rahman ( _127 Hours_ )\n\n**Best Costumes**  \n**Winner:** _Alice in Wonderland_  \n**Nominated:** _I Am Love_ , _The King\u2019s Speech_ , _The Tempest_ , _True Grit_\n\n**Best Documentary Feature**  \n**Winner:** _Inside Job_  \n**Nominated:** _Exit Through the Gift Shop_ , _Gasland_ , _Restrepo_ , _Waste Land_\n\n**Best Documentary Short**  \n**Winner:** _Strangers No More_  \n**Nominated:** _Killing in the Name_ , _Poster Girl_ , _Sun Come Up_ , _The Warriors of Qiugang_\n\n**Best Film Editing**  \n**Winner:** _The Social Network_  \n**Nominated:** _Black Swan_ , _The Fighter_ ,  \n_The King\u2019s Speech_ , _127 Hours_\n\n**Best Animated Short Film**  \n**Winner:** _The Lost Thing_  \n**Nominated:** _Day & Night_ , _The Gruffalo_ , _Let\u2019s Pollute_ , _Madagascar, Carnet de Voyage_\n\n**Best Live Action Short Film**  \n**Winner:** _God of Love_  \n**Nominated:** _The Confession_ , _The Crush_ , _Na Wewe_ , _Wish 143_\n\n**Best Visual Effects**  \n**Winner:** _Inception_  \n**Nominated:** _Alice in Wonderland_ , _Harry Potter and the Deathly Hallows \u2013 Part 1_ , _Hereafter_ , _Iron Man 2_\n\n**Best Make Up**  \n**Winner:** _The Wolfman_  \n**Nominated:** _Barney\u2019s Version_ , _The Way Back_\n\nSee [Oscar.go.com](http://oscar.go.com/nominations) for more.  \nhttp://link.brightcove.com/services/player/?bctid=802755644001\n\n## Trending\n\n1. [Eighties icons, industrial bangers and the million-dollar needle drop: how David Fincher uses music in his blockbusters David Fincher 2026](https://www.nme.com/features/film-interviews/david-fincher-interview-cliff-booth-alien-3-fight-club-nine-inch-nails-soundtrack-3977050)\n2. [Behind the curtain with RIP Magic: \u201cIf there was some kind of formula, it wouldn\u2019t work\u201d RIP Magic (2026), photo by Bob Foster](https://www.nme.com/the-cover/rip-magic-23-11-2026-3976667)\n3. [We went to every \u2018GTA 6\u2019 club for the ultimate virtual night out in Vice City Grand Theft Auto 6 night out](https://www.nme.com/features/gaming-features/grand-theft-auto-6-role-play-every-nightclub-bar-party-3976785)\n4. [Jay Lycurgo is taking deep breaths before super-stardom Jay Lycurgo](https://www.nme.com/features/film-interviews/jay-lycurgo-interview-i-see-buildings-fall-like-lightning-steve-half-bad-3976941)\n5. [Shouting from the margins, Bricknasty give a voice to Dublin\u2019s sidelined youth Bricknasty](https://www.nme.com/features/music-interviews/bricknasty-forever-interview-radar-3976802)\n\n[NME](https://www.nme.com/)\n\nThe world's defining voice in music and pop culture: breaking what's new and what's next since 1952.\n\n### Join Our Mailing List\n\nSubscribe\n\n* [Facebook](https://www.facebook.com/nmemagazine)\n* [Instagram](https://www.instagram.com/nmemagazine/)\n* [Twitter](https://www.x.com/NME)\n* [YouTube](https://www.youtube.com/nme)\n* [TikTok](https://www.tiktok.com/@nme)\n* [BandLab](https://www.bandlab.com/nme)\n\n* [Privacy Policy](https://nmenetworks.com/policies/nme-networks-privacy-policy)\n* [Cookie Notice](https://nmenetworks.com/policies/nme-networks-cookie-notice)\n* [Terms Of Use](https://nmenetworks.com/policies/nme-networks-terms-of-use)\n* [Advertise](https://www.nme.com/advertise)\n* [Contact](https://www.nme.com/contact)\n\nWhen you purchase through affiliate links on NME.com, you may contribute to our site through commissions. [Learn More](https://nmenetworks.com/policies/nme-networks-terms-of-use)\n\n[NME Networks](https://nmenetworks.com/?utm_source=nme.com&utm_medium=footer_link&utm_campaign=network) , a part of [Caldecott Music Group](https://corp.caldecottmusic.com/) . All rights reserved.",
+  "https://www.bbc.co.uk/news/entertainment-arts-12594469": "# Oscars 2011: The King's Speech reigns\n\n* Published\n  \n  28 February 2011\n\nShare\n\nFigure caption,\n\nBritish film The King's Speech has been crowned best picture at the 83rd Academy Awards, with star Colin Firth named best actor.\n\n**British film The King's Speech has been crowned best picture at the Oscars, with star Colin Firth named best actor.**\n\nTom Hooper was named best director for the film, which also won for best original screenplay at the ceremony.\n\nIts best picture rival, The Social Network, won for adapted screenplay, film editing and score. Natalie Portman won best actress for Black Swan.\n\nBriton Christian Bale and Melissa Leo won supporting acting awards for boxing drama The Fighter.\n\nFirth, who had been firm favourite to win for his portrayal of King George VI battling a stammer, joked: \"I have a feeling my career's just peaked.\"\n\nThe success of The King's Speech denied director David Fincher and his film The Social Network, the story of the creation of Facebook that was considered its closest rival at the ceremony in Los Angeles' Kodak Theatre.\n\nPaying tribute to his film's stars, Hooper said: \"Thank you to my wonderful actors, the triangle of man-love which is Colin Firth, Geoffrey Rush and me. I'm only here because of you guys.\"\n\nScreenwriter David Seidler thanked the Queen for \"not putting me in the Tower of London\" for the swearing that featured in his Oscar-winning script.\n\n**'Truly wow'**\n\nThe King's Speech had led the nominations, competing in 12 categories, ahead of the 10 nominations for True Grit - from which the Coen brothers' Western won nothing.\n\nThere had been eight nominations each for Inception and The Social Network, the adapted screenplay for the latter winning an Oscar for The West Wing creator Aaron Sorkin.\n\nPortman had been the favourite for the best actress prize for her performance as a disturbed ballet dancer in Black Swan.\n\n\"This is insane, and I truly, sincerely wish that the prize tonight was to get to work with my fellow nominees - I'm so in awe of you,\" said the pregnant actress.\n\nAmong the women she beat to the Oscar was The Kids Are All Right actress Annette Bening, who has now been nominated four times without success.\n\nAfter being named best actress in a supporting role, Leo said: \"Really, really, really truly wow. I know there have been a lot of people saying some real, real nice things to me for several months now, but I am just shaking in my boots here.\"\n\n**Youthful feel**\n\nHer triumph denied Briton Helena Bonham Carter, nominated for her role as the future Queen Mother in The King's Speech, as well as The Fighter cast-mate Amy Adams.\n\nLeo had to be bleeped by broadcasters when she swore during her acceptance speech and later apologised, saying it had been \"very inappropriate\".\n\nDuring his acceptance speech, also for The Fighter, Bale joked: \"I'm not going to drop the F-bomb like she did.\"\n\nThe Welsh-born actor said: \"What a room full of talented, inspirational people - and what am I doing in the midst of you?\"\n\nHe also paid tribute to his wife, whom he described as \"my mast through the storms of life\".\n\nSci-fi spectacular Inception won four awards, for cinematography, visual effects, sound mixing and sound editing, while there were two for Alice in Wonderland, for art direction and costume design. The best make-up prize went to The Wolfman.\n\nDanish film In a Better World collected the best foreign language film prize.\n\nThe best animated feature award went to Toy Story 3, which also picked up the best original song Oscar for We Belong Together. The Lost Thing was named best animated short film.\n\nImage caption,\n\nThe Fighter star Melissa Leo swore during her acceptance speech for best supporting actress\n\nThe best documentary feature Academy Award went to Inside Job, an examination of the recent global financial crisis.\n\nAfter collecting his award, director Charles Ferguson said: \"Forgive me, I must start by pointing out that three years after our horrific financial crisis caused by financial fraud, not a single financial executive has gone to jail - and that's wrong.\"\n\nThe documentary short film prize went to Strangers No More, and the live action short honour to God of Love.\n\nJames Franco and Anne Hathaway hosted the 83rd Academy Awards and joked about the organisers' plans for a more youthful feel to this year's ceremony.\n\n\"You look very appealing to a younger demographic,\" Hathaway told her co-host.\n\n## Related internet links\n\n* [Oscars](http://oscar.go.com/)\n\nThe BBC is not responsible for the content of external sites.\n\n## The video playlist\n\nWatch our pick of standout clips from across the BBC\n\nPrevious Next\n\n* 2:03 Recruitment scammer exposed in undercover filming. 00:02:03, play video Recruitment scammer exposed in undercover filming\n* 1:11 Why is flooding in Gaza so bad? 00:01:11, play video Why is flooding in Gaza so bad?\n* 0:15 Robert Pattinson says he's only taking 'a few crumbs' 00:00:15, play video Robert Pattinson says he's only taking 'a few crumbs'\n* 1:40 Ex-Apprentice star selling unproven health treatments. 00:01:40, play video Ex-Apprentice star selling unproven health treatments\n* 1:10 Why has this Christmas tree been described as offensive? 00:01:10, play video Why has this Christmas tree been described as offensive?\n* 0:59 \u2018All roads have led to this\u2019: Dune cast on red carpet. 00:00:59, play video \u2018All roads have led to this\u2019: Dune cast on red carpet\n* 1:04 2027 'virtually certain' to be world's hottest on record. 00:01:04, play video 2027 'virtually certain' to be world's hottest on record\n* 0:29 What Jensen Huang's $1 Nvidia salary actually means. 00:00:29, play video What Jensen Huang's $1 Nvidia salary actually means\n* 1:04 Student's plea after meningitis left her deaf in one ear. 00:01:04, play video Student's plea after meningitis left her deaf in one ear\n* 1:00 What we know about the new charges against Andrew Tate. 00:01:00, play video What we know about the new charges against Andrew Tate\n* 1:48 Which of these artists would get your vote for the 2026 Turner Prize? 00:01:48, play video Which of these artists would get your vote for the 2026 Turner Prize?\n* 0:48 Highest civilian deaths in Ukraine since 2022, UN says. 00:00:48, play video Highest civilian deaths in Ukraine since 2022, UN says\n* 1:49 Andy Burnham's meetings with Man City to be published. 00:01:49, play video Andy Burnham's meetings with Man City to be published\n* 1:05 Can you trim your Christmas food bill? 00:01:05, play video Can you trim your Christmas food bill?\n* 1:10 Moment Diana's 'revenge dress' sells for $5.8 million at auction. 00:01:10, play video Moment Diana's 'revenge dress' sells for $5.8 million at auction\n* 0:23 Coin toss decides Fury-AJ ring walk order. 00:00:23, play video Coin toss decides Fury-AJ ring walk order\n* 1:23 Why has Iran declared a public shutdown? 00:01:23, play video Why has Iran declared a public shutdown?\n* 0:43 Badenoch and Burnham clash over BBC funding at PMQs. 00:00:43, play video Badenoch and Burnham clash over BBC funding at PMQs\n* 0:55 Captain Pat Cummins booed by Australia fans. 00:00:55, play video Captain Pat Cummins booed by Australia fans\n\n## BBC News Services\n\n* [On your mobile](https://www.bbc.co.uk/news/10628994)\n* [On smart speakers](https://www.bbc.co.uk/news/help-50068132)\n* [Get news alerts](https://www.bbc.co.uk/news/10628323)\n* [Contact BBC News](https://www.bbc.co.uk/news/20039682)",
+  "https://www.bbc.co.uk/news/newsbeat-12593902": "# Colin Firth wins best actor Oscar for The King's Speech\n\n* Published\n  \n  28 February 2011\n\nShare\n\nImage source, AFP\n\nBy Sima Kotecha\n\nNewsbeat US reporter at Elton John's party in Hollywood\n\n**The awards have been handed out but they've been partying through the night in Los Angeles after this year's Oscars ceremony.**\n\nColin Firth won the best actor Oscar for his portrayal of King George VI in the King's Speech with the movie winning four awards in total.\n\nIt also won best motion picture, David Seidler won best original screenplay and best director went to Tom Hooper.\n\nA pregnant Natalie Portman picked up the best actress Oscar for Black Swan.\n\nIt was a good night for the UK with Christian Bale winning the best supporting actor Oscar for The Fighter.\n\nThe Social Network, about the story of Facebook, won for adapted screenplay, film editing and score.\n\nBut there was disappointment for British actress Helena Bonham Carter, who lost out in the best supporting actress category to Melissa Leo from The Fighter.\n\nOne of the most glittering after parties is Elton John's annual bash.\n\nIt's been going for 19 years now and the guests are treated to the best champagne, the finest food and some first-rate entertainment.\n\nProceeds go to the Aids Foundation.\n\n## The video playlist\n\nWatch our pick of standout clips from across the BBC\n\nPrevious Next\n\n* 2:03 Recruitment scammer exposed in undercover filming. 00:02:03, play video Recruitment scammer exposed in undercover filming\n* 1:11 Why is flooding in Gaza so bad? 00:01:11, play video Why is flooding in Gaza so bad?\n* 1:07 Pregnant women in England to have named midwifery team. 00:01:07, play video Pregnant women in England to have named midwifery team\n* 0:15 Robert Pattinson says he's only taking 'a few crumbs' 00:00:15, play video Robert Pattinson says he's only taking 'a few crumbs'\n* 1:40 Ex-Apprentice star selling unproven health treatments. 00:01:40, play video Ex-Apprentice star selling unproven health treatments\n* 0:59 \u2018All roads have led to this\u2019: Dune cast on red carpet. 00:00:59, play video \u2018All roads have led to this\u2019: Dune cast on red carpet\n* 1:10 Why has this Christmas tree been described as offensive? 00:01:10, play video Why has this Christmas tree been described as offensive?\n* 1:04 2027 'virtually certain' to be world's hottest on record. 00:01:04, play video 2027 'virtually certain' to be world's hottest on record\n* 0:29 What Jensen Huang's $1 Nvidia salary actually means. 00:00:29, play video What Jensen Huang's $1 Nvidia salary actually means\n* 1:04 Student's plea after meningitis left her deaf in one ear. 00:01:04, play video Student's plea after meningitis left her deaf in one ear\n* 1:00 What we know about the new charges against Andrew Tate. 00:01:00, play video What we know about the new charges against Andrew Tate\n* 1:48 Which of these artists would get your vote for the 2026 Turner Prize? 00:01:48, play video Which of these artists would get your vote for the 2026 Turner Prize?\n* 0:48 Highest civilian deaths in Ukraine since 2022, UN says. 00:00:48, play video Highest civilian deaths in Ukraine since 2022, UN says\n* 1:49 Andy Burnham's meetings with Man City to be published. 00:01:49, play video Andy Burnham's meetings with Man City to be published\n* 1:05 Can you trim your Christmas food bill? 00:01:05, play video Can you trim your Christmas food bill?\n* 1:10 Moment Diana's 'revenge dress' sells for $5.8 million at auction. 00:01:10, play video Moment Diana's 'revenge dress' sells for $5.8 million at auction\n* 0:23 Coin toss decides Fury-AJ ring walk order. 00:00:23, play video Coin toss decides Fury-AJ ring walk order\n* 1:23 Why has Iran declared a public shutdown? 00:01:23, play video Why has Iran declared a public shutdown?\n* 0:43 Badenoch and Burnham clash over BBC funding at PMQs. 00:00:43, play video Badenoch and Burnham clash over BBC funding at PMQs\n\n## BBC News Services\n\n* [On your mobile](https://www.bbc.co.uk/news/10628994)\n* [On smart speakers](https://www.bbc.co.uk/news/help-50068132)\n* [Get news alerts](https://www.bbc.co.uk/news/10628323)\n* [Contact BBC News](https://www.bbc.co.uk/news/20039682)",
+  "https://www.aljazeera.com/features/2011/2/28/royal-win-for-the-kings-speech": "Royal win for \u2018The King\u2019s Speech\u2019\nThe British royals drama, which led the field with 12 nominations, bags four Academy awards.\n| There were few surprises among winners at the 83rd Annual Academy Awards [GALLO/GETTY] | \n\u2018The King\u2019s Speech\u2019 has been crowned the big winner with four Oscars, including best film and best actor for its star Colin Firth.\nThere were few surprises among winners at the top movie awards, on Sunday, as Natalie Portman claimed the best actress Academy Award for her portrayal of a young ballerina who grows into womanhood in \u2018Black Swan\u2019.\nFirth won over Jeff Bridges in \u2018True Grit\u2019, Jesse Eisenberg in \u2018The Social Network\u2019, James Franco in \u2018127 Hours\u2019 and Spanish heart-throb Javier Bardem in \u2018Biutiful\u2019.\nMeanwhile, Portman\u2019s rivals for best actress were veteran Annette Bening in \u2018The Kids Are All Right\u2019, Nicole Kidman for \u2018Rabbit Hole\u2019, Jennifer Lawrence in \u2018Winter\u2019s Bone\u2019 and Michelle Williams in \u2018Blue Valentine\u2019.\nTom Hooper, the film\u2019s director and David Seidler, its screenwriter also won awards for their contribution to the Academy winner. \u2018The King\u2019s Speech\u2019.\n\u201cWe have a voice, we have been heard,\u201d Seidler said, echoing a key phrase from the movie.\nAnd Melissa Leo and Christian Bale, who had both been frontrunners in their category, won best supporting actress and actor, respectively, for \u2018The Fighter\u2019.\nPortman wiped tears from her eyes onstage while cradling her gold statuette. She thanked her family, co-stars and director Darren Aronofsky.\n\u201cThis is insane,\u201d she said, \u201cand I truly, sincerely wish the prize was to get to work with my fellow nominees.\u201d\nFirth won best actor for playing stammering British King George VI in \u2018King\u2019s Speech\u2019, which showed how the monarch had to overcome his speech impediment to lead his country.\n\u201cI have a feeling my career just peaked,\u201d Firth joked.\nWhen Hooper was named best director, he thanked his mom for being first to suggest he make \u2018The King\u2019s Speech\u2019. \u201cThe moral of the story is, listen to your mother,\u201d Hooper said.\nAmong other key winners were Toy Story 3, a family comedy for best animated feature, \u2018Inside Job\u2019, a Wall Street meltdown movie and Denmark\u2019s \u2018In a Better World\u2019, took the prize for foreign language film.\nNo surprises\nAwards were split among a wide array of films.\n\u2018Inception\u2019, a science fiction thriller claimed four Oscars in categories for cinematography, sound editing, sound mixing and visual effects.\nMeanwhile, \u2018The Social Network\u2019, a film about the social media site, Facebook, claimed three awards for original score, film editing and adapted screenplay for its writer Aaron Sorkin.\nBut David Fincher, the movie\u2019s director, left the ceremony empty-handed. In fact, Fincher\u2019s loss to Hooper was the only mild surprise among top awards as many pundits thought the Hollywood veteran would beat relative newcomer Hooper.\nThe world\u2019s top film honours ceremony came packed with a lot of comedy onstage from show hosts Anne Hathaway, who at 28 is the youngest host in Oscar history, and James Franco, also nominated in the best actor category.\nFranco and Hathaway, the first man and woman team to host the Oscars, got the show started in a pre-taped sequence in which they entered the \u201cdreams\u201d of Alec Baldwin much like the characters of \u2018Inception\u2019 entered the dreams of other people.\nFrom there, the pair travelled back to scenes with other top movie nominees such as \u2018True Grit\u2019, \u2018The Social Network\u2019, \u2018The Fighter\u2019 and \u2018The King\u2019s Speech\u2019, cracking wise.\nMany sequences harkened back to Hollywood\u2019s history with film clips from \u2018Gone With the Wind\u2019, \u2018Titanic\u2019 and other films.\nAnd top actresses dazzled on the red carpet with bright and colorful fashion choices, a turnaround from more muted styles of recent years that reflected the world\u2019s economic woes.\nAl Jazeera\u2019s Rob Reynolds reported from the red carpet, \u201cIt was the year of some very dark films like \u2018Black Swan\u2019 and \u2018Biutiful\u2019 and \u2018The Social Network,\u2019 which has a very ambiguous moral message.\n\u201cHowever, the highest grossing film was an animated feature, Toy Story 3, which was for kids.\u201d",
+  "https://www.theguardian.com/film/2011/feb/28/oscars-2011-the-kings-speech": "# Oscars 2011: The King's Speech reigns triumphant\n\nThis article is more than 15 years old\n\nBritish drama takes best picture, Colin Firth wins best actor, Tom Hooper best director and David Seidler picks up best original screenplay  \nNatalie Portman wins best actress  \nThe Fighter stars take both best supporting actor and actress\n\n[Catherine Shoard](https://theguardian.com/profile/catherineshoard)\n\nSun 27 Feb 2011 23.47 EST"
+ },
+ "item": {
+  "id": "frames_604",
+  "question": "During which year did the actor who played George Falconer in the film A Single Man receive his first Academy Award? Include the name of the film for which he won.",
+  "gold": "Colin Firth won his first Academy Award in 2011 for The King's Speech.",
+  "reasoning_types": "Multiple constraints",
+  "kind": "factual"
+ }
+}

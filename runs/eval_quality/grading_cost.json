@@ -1,0 +1,17 @@
+{
+ "total_wall_s": 3.15,
+ "stage_busy_s": {},
+ "stage_calls": {},
+ "models": {
+  "jev:typesafe/jev-1.14-20261014": {
+   "calls": 421,
+   "prompt_tokens": 1138514,
+   "completion_tokens": 41370,
+   "cost_usd": 0.04781758799999996,
+   "latency_s": 41.233155727386475
+  }
+ },
+ "tokens_total": 1179884,
+ "cost_usd": 0.047818,
+ "counters": {}
+}

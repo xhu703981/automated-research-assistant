@@ -51,7 +51,9 @@ def synthesize(llm, topic, notes, metrics=None, model=None):
     if metrics:
         metrics.inc("illegal_citations_removed", stats["illegal_citations"])
         metrics.inc("illegal_urls_removed", stats["illegal_urls"])
-    return report, extract_answer(report), sources, stats
+    # final report numbering: [1..N] over cited sources only (see citations.validate_and_repair)
+    final_sources = {int(new): sources[int(old)] for old, new in stats.get("renumber_map", {}).items()}
+    return report, extract_answer(report), final_sources, stats
 
 
 def extract_answer(report):
