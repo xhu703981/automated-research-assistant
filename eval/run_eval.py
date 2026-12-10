@@ -36,6 +36,10 @@ def run_one(config, item, outdir, clients):
     if out.exists():
         return "cached"
     out.parent.mkdir(parents=True, exist_ok=True)
+    try:  # claim the item so two runner processes never duplicate work
+        os.close(os.open(out.with_suffix(".lock"), os.O_CREAT | os.O_EXCL))
+    except FileExistsError:
+        return "claimed by another runner"
     trace = out.with_suffix(".jsonl")
     trace.unlink(missing_ok=True)
     t = time.time()
@@ -48,6 +52,7 @@ def run_one(config, item, outdir, clients):
         res = {"error": f"{type(e).__name__}: {e}", "traceback": traceback.format_exc()}
     res["item"] = item
     json.dump(res, open(out, "w"), indent=1, default=str)
+    out.with_suffix(".lock").unlink(missing_ok=True)
     return f"{config} {item['id']} {res.get('status', 'ERROR')} {time.time() - t:.0f}s"
 
 

@@ -1,0 +1,611 @@
+{
+ "objective": "As of August 5, 2024, what is the name of the federal law that was found to be violated by the company that Brian Bergstein is employed by?",
+ "kind": "factual",
+ "config": {
+  "filter": "cosine+judge",
+  "max_rounds": 3,
+  "max_fetches": 100,
+  "min_notes_per_subq": 2,
+  "stall_threshold": 2,
+  "min_subq": 3,
+  "max_subq": 5,
+  "search_results": 20,
+  "cosine_top_k": 6,
+  "passages_per_page": 3,
+  "chunk_chars": 1000,
+  "page_max_chars": 12000,
+  "judge_batch": 16,
+  "relevance_threshold": 1.0,
+  "max_passages_to_extractor": 8,
+  "answered_threshold": 0.7,
+  "covered_threshold": 0.5,
+  "concurrency": 8,
+  "exclude_url_substrings": [
+   "huggingface.co",
+   "frames-benchmark",
+   "google/frames",
+   "kaggle.com"
+  ]
+ },
+ "provider": "tavily",
+ "extractor": "parallel_extract",
+ "embedder": "local:BAAI/bge-small-en-v1.5",
+ "status": "no_progress_paused",
+ "rounds": 3,
+ "answer": "The federal law violated by The Associated Press, the company that employs Brian Bergstein, is the Sherman Antitrust Act.",
+ "report": "# Federal Law Violated by Brian Bergstein's Employer\n**Answer:** The federal law violated by The Associated Press, the company that employs Brian Bergstein, is the Sherman Antitrust Act [7].\n\n## Summary\nBrian Bergstein is employed by The Associated Press (AP) as its National Technology Editor [1, 2, 3, 4]. He is an American journalist based in Boston, Massachusetts, whose work focuses on the economic, legal, and social implications of technology [1, 2, 4]. The evidence notes state that The Associated Press violated the Sherman Antitrust Act by prohibiting member newspapers from providing news to nonmember organizations and by making it difficult for nonmember newspapers to join the AP [7].\n\n## Key findings\n*   **Brian Bergstein's Employment:** Brian Bergstein is the National Technology Editor for The Associated Press (AP) news agency [1, 2, 3, 4]. He has held various technology-focused editorial roles at the AP, including technology writer and national technology correspondent [2, 3, 5].\n*   **Brian Bergstein's Professional Background:** He is an American journalist based in Boston, Massachusetts [1, 3, 4]. His career has also included roles as deputy editor and executive editor of MIT Technology Review [3, 4, 5].\n*   **The Violation by The Associated Press:** The Associated Press violated the Sherman Antitrust Act [7]. The specific violations included prohibiting member newspapers from selling or providing news to nonmember organizations and creating barriers for nonmember newspapers to join the AP [7].\n\n## Gaps and caveats\n*   The evidence does not specify the date or legal case in which this violation by The Associated Press was adjudicated [7].\n*   The notes do not provide any details on penalties, settlements, or the current compliance status of The Associated Press regarding antitrust law [7].\n*   The evidence notes about hedge fund violations [6] appear unrelated to Brian Bergstein or The Associated Press and concern different parties and a breach of an investment policy statement, not federal law.\n\n## Sources\n[1] Biography of Brian Bergstein - https://www.biographies.net/people/en/brian_bergstein\n[2] Brian Bergstein - Wikipedia - https://en.wikipedia.org/wiki/Brian_Bergstein\n[3] Brian Bergstein Explained - https://everything.explained.today/Brian_Bergstein\n[4] Brian Bergstein Biography: American journalist - https://peoplepill.com/i/brian-bergstein\n[5] Brian Bergstein - Gray Area - https://grayarea.org/community-entry/brian-bergstein\n[6] Former Movie Producer Allegedly Defrauds Investors Out Of Millions | Miami Investment Fraud Lawyers - https://www.carlson-law.net/former-movie-producer-defrauds-investors-out-of-millions\n[7] Associated Press v. United States - Wikipedia - https://en.wikipedia.org/wiki/Associated_Press_v._United_States\n",
+ "sources": {
+  "1": {
+   "url": "https://www.biographies.net/people/en/brian_bergstein",
+   "title": "Biography of Brian Bergstein"
+  },
+  "2": {
+   "url": "https://en.wikipedia.org/wiki/Brian_Bergstein",
+   "title": "Brian Bergstein - Wikipedia"
+  },
+  "3": {
+   "url": "https://everything.explained.today/Brian_Bergstein",
+   "title": "Brian Bergstein Explained"
+  },
+  "4": {
+   "url": "https://peoplepill.com/i/brian-bergstein",
+   "title": "Brian Bergstein Biography: American journalist"
+  },
+  "5": {
+   "url": "https://grayarea.org/community-entry/brian-bergstein",
+   "title": "Brian Bergstein - Gray Area"
+  },
+  "6": {
+   "url": "https://www.carlson-law.net/former-movie-producer-defrauds-investors-out-of-millions",
+   "title": "Former Movie Producer Allegedly Defrauds Investors Out Of Millions | Miami Investment Fraud Lawyers"
+  },
+  "7": {
+   "url": "https://en.wikipedia.org/wiki/Associated_Press_v._United_States",
+   "title": "Associated Press v. United States - Wikipedia"
+  }
+ },
+ "notes": [
+  {
+   "fact": "Brian Bergstein is the National Technology Editor for the American Associated Press news agency.",
+   "url": "https://www.biographies.net/people/en/brian_bergstein",
+   "title": "Biography of Brian Bergstein",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Brian Bergstein is based in Boston, Massachusetts.",
+   "url": "https://www.biographies.net/people/en/brian_bergstein",
+   "title": "Biography of Brian Bergstein",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "His work focuses mainly on the economic, legal, and social implications of upcoming technologies.",
+   "url": "https://www.biographies.net/people/en/brian_bergstein",
+   "title": "Biography of Brian Bergstein",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Brian Bergstein's nationality is United States of America.",
+   "url": "https://www.biographies.net/people/en/brian_bergstein",
+   "title": "Biography of Brian Bergstein",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Brian Bergstein's education is from Northwestern University.",
+   "url": "https://www.biographies.net/people/en/brian_bergstein",
+   "title": "Biography of Brian Bergstein",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Brian Bergstein is the National Technology Editor for the American Associated Press news agency.",
+   "url": "https://en.wikipedia.org/wiki/Brian_Bergstein",
+   "title": "Brian Bergstein - Wikipedia",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "He is based in Boston, Massachusetts.",
+   "url": "https://en.wikipedia.org/wiki/Brian_Bergstein",
+   "title": "Brian Bergstein - Wikipedia",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "His work focuses mainly on the economic, legal, and social implications of upcoming technologies.",
+   "url": "https://en.wikipedia.org/wiki/Brian_Bergstein",
+   "title": "Brian Bergstein - Wikipedia",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Previously he was a technology writer for the Associated Press's New York bureau.",
+   "url": "https://en.wikipedia.org/wiki/Brian_Bergstein",
+   "title": "Brian Bergstein - Wikipedia",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "He was promoted to Technology Editor in mid-2008 when the AP reorganised.",
+   "url": "https://en.wikipedia.org/wiki/Brian_Bergstein",
+   "title": "Brian Bergstein - Wikipedia",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Brian Bergstein is the National Technology Editor for the American Associated Press news agency.",
+   "url": "https://everything.explained.today/Brian_Bergstein",
+   "title": "Brian Bergstein Explained",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "He is based in Boston, Massachusetts.",
+   "url": "https://everything.explained.today/Brian_Bergstein",
+   "title": "Brian Bergstein Explained",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Previously he was a technology writer for the Associated Press's New York bureau.",
+   "url": "https://everything.explained.today/Brian_Bergstein",
+   "title": "Brian Bergstein Explained",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Bergstein was promoted to Technology Editor in mid-2008.",
+   "url": "https://everything.explained.today/Brian_Bergstein",
+   "title": "Brian Bergstein Explained",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "He is also deputy editor of MIT Technology Review.",
+   "url": "https://everything.explained.today/Brian_Bergstein",
+   "title": "Brian Bergstein Explained",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Brian Bergstein is the National Technology Editor for the American Associated Press news agency.",
+   "url": "https://peoplepill.com/i/brian-bergstein",
+   "title": "Brian Bergstein Biography: American journalist",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Brian Bergstein is an American journalist.",
+   "url": "https://peoplepill.com/i/brian-bergstein",
+   "title": "Brian Bergstein Biography: American journalist",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Brian Bergstein is based in Boston, Massachusetts.",
+   "url": "https://peoplepill.com/i/brian-bergstein",
+   "title": "Brian Bergstein Biography: American journalist",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "He has worked as a technology writer for the Associated Press's New York bureau.",
+   "url": "https://peoplepill.com/i/brian-bergstein",
+   "title": "Brian Bergstein Biography: American journalist",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "He is also deputy editor of MIT Technology Review.",
+   "url": "https://peoplepill.com/i/brian-bergstein",
+   "title": "Brian Bergstein Biography: American journalist",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Brian Bergstein is a science and technology journalist in Boston.",
+   "url": "https://grayarea.org/community-entry/brian-bergstein",
+   "title": "Brian Bergstein - Gray Area",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "He was the founding editor of NEO.LIFE.",
+   "url": "https://grayarea.org/community-entry/brian-bergstein",
+   "title": "Brian Bergstein - Gray Area",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "He served as executive editor of MIT Technology Review.",
+   "url": "https://grayarea.org/community-entry/brian-bergstein",
+   "title": "Brian Bergstein - Gray Area",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "He was technology editor for The Associated Press.",
+   "url": "https://grayarea.org/community-entry/brian-bergstein",
+   "title": "Brian Bergstein - Gray Area",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "He was the AP\u2019s national technology correspondent.",
+   "url": "https://grayarea.org/community-entry/brian-bergstein",
+   "title": "Brian Bergstein - Gray Area",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "The hedge fund operators engaged in unlawful practices.",
+   "url": "https://www.carlson-law.net/former-movie-producer-defrauds-investors-out-of-millions",
+   "title": "Former Movie Producer Allegedly Defrauds Investors Out Of Millions | Miami Investment Fraud Lawyers",
+   "subq_id": "sq2",
+   "root": "sq2"
+  },
+  {
+   "fact": "They breached the investment policy statement that they signed with their investors.",
+   "url": "https://www.carlson-law.net/former-movie-producer-defrauds-investors-out-of-millions",
+   "title": "Former Movie Producer Allegedly Defrauds Investors Out Of Millions | Miami Investment Fraud Lawyers",
+   "subq_id": "sq2",
+   "root": "sq2"
+  },
+  {
+   "fact": "Investing in Schwarz IP was a direct violation of the investment policy guidelines.",
+   "url": "https://www.carlson-law.net/former-movie-producer-defrauds-investors-out-of-millions",
+   "title": "Former Movie Producer Allegedly Defrauds Investors Out Of Millions | Miami Investment Fraud Lawyers",
+   "subq_id": "sq2",
+   "root": "sq2"
+  },
+  {
+   "fact": "The hedge fund managers received personal commission payments totaling more than $750,000 for investing with Bergstein.",
+   "url": "https://www.carlson-law.net/former-movie-producer-defrauds-investors-out-of-millions",
+   "title": "Former Movie Producer Allegedly Defrauds Investors Out Of Millions | Miami Investment Fraud Lawyers",
+   "subq_id": "sq2",
+   "root": "sq2"
+  },
+  {
+   "fact": "The financial advisers personally gained from their breach of investor trust.",
+   "url": "https://www.carlson-law.net/former-movie-producer-defrauds-investors-out-of-millions",
+   "title": "Former Movie Producer Allegedly Defrauds Investors Out Of Millions | Miami Investment Fraud Lawyers",
+   "subq_id": "sq2",
+   "root": "sq2"
+  },
+  {
+   "fact": "The Associated Press violated the Sherman Antitrust Act.",
+   "url": "https://en.wikipedia.org/wiki/Associated_Press_v._United_States",
+   "title": "Associated Press v. United States - Wikipedia",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "The Associated Press violated the Sherman Antitrust Act by prohibiting member newspapers from selling or providing any news to nonmember organizations.",
+   "url": "https://en.wikipedia.org/wiki/Associated_Press_v._United_States",
+   "title": "Associated Press v. United States - Wikipedia",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "The Associated Press violated the Sherman Antitrust Act by making it very difficult for nonmember newspapers to join the AP.",
+   "url": "https://en.wikipedia.org/wiki/Associated_Press_v._United_States",
+   "title": "Associated Press v. United States - Wikipedia",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "The Associated Press violated the Sherman Antitrust Act.",
+   "url": "https://en.wikipedia.org/wiki/Associated_Press_v._United_States",
+   "title": "Associated Press v. United States - Wikipedia",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  }
+ ],
+ "drafts": [
+  {
+   "round": 1,
+   "answer": "The provided evidence notes do not determine the answer. There is no information identifying the company Brian Bergstein is employed by as of August 5, 2024, or any federal law it was found to have violated.",
+   "p_answered": 0.07,
+   "coverage": {
+    "sq1": 0.71,
+    "sq2": 0.1,
+    "sq3": 0.03
+   },
+   "gaps": [
+    [
+     "sq2",
+     "What legal violation was Brian Bergstein's company found guilty of?  [only 1 supporting page(s), need 2; verifier coverage 0.10]"
+    ],
+    [
+     "sq3",
+     "What is the name of the specific federal law violated by Brian Bergstein's company as of August 5, 2024?  [only 0 supporting page(s), need 2; verifier coverage 0.03]"
+    ]
+   ],
+   "gate_failed": [
+    "sq2",
+    "sq3"
+   ],
+   "verdict": "not_achieved",
+   "notes": 30,
+   "fetches_used": 18,
+   "round_wall_s": 48.77
+  },
+  {
+   "round": 2,
+   "answer": "The federal law violated by the company employing Brian Bergstein is the Sherman Antitrust Act. The Associated Press, where Brian Bergstein is the National Technology Editor, violated this act.",
+   "p_answered": 0.78,
+   "coverage": {
+    "sq1": 0.96,
+    "sq2": 0.74,
+    "sq3": 0.94
+   },
+   "gaps": [
+    [
+     "sq3",
+     "Associated Press found guilty of violating which federal statute in 2024  [only 1 supporting page(s), need 2]"
+    ]
+   ],
+   "gate_failed": [
+    "sq3"
+   ],
+   "verdict": "not_achieved",
+   "notes": 34,
+   "fetches_used": 30,
+   "round_wall_s": 46.76
+  },
+  {
+   "round": 3,
+   "answer": "The federal law violated by The Associated Press, the company that employs Brian Bergstein, is the Sherman Antitrust Act.",
+   "p_answered": 0.75,
+   "coverage": {
+    "sq1": 0.95,
+    "sq2": 0.75,
+    "sq3": 0.39
+   },
+   "gaps": [
+    [
+     "sq3",
+     "2024 Associated Press antitrust lawsuit federal statute violation ruling  [only 1 supporting page(s), need 2; verifier coverage 0.39]"
+    ]
+   ],
+   "gate_failed": [
+    "sq3"
+   ],
+   "verdict": "not_achieved",
+   "notes": 34,
+   "fetches_used": 45,
+   "round_wall_s": 55.79
+  }
+ ],
+ "goal": {
+  "objective": "As of August 5, 2024, what is the name of the federal law that was found to be violated by the company that Brian Bergstein is employed by?",
+  "status": "no_progress_paused",
+  "phase": "executing",
+  "rounds": 3,
+  "stall_count": 2,
+  "sub_questions": [
+   {
+    "id": "sq1",
+    "root": "sq1",
+    "text": "Who is Brian Bergstein and who is his employer?",
+    "round": 0
+   },
+   {
+    "id": "sq2",
+    "root": "sq2",
+    "text": "What legal violation was Brian Bergstein's company found guilty of?",
+    "round": 0
+   },
+   {
+    "id": "sq3",
+    "root": "sq3",
+    "text": "What is the name of the specific federal law violated by Brian Bergstein's company as of August 5, 2024?",
+    "round": 0
+   },
+   {
+    "id": "sq2.r1",
+    "root": "sq2",
+    "text": "Associated Press legal violation federal law August 5 2024",
+    "round": 1
+   },
+   {
+    "id": "sq3.r1",
+    "root": "sq3",
+    "text": "Associated Press found guilty of violating which federal statute in 2024",
+    "round": 1
+   },
+   {
+    "id": "sq3.r2",
+    "root": "sq3",
+    "text": "Associated Press Sherman Antitrust Act violation 2024 court case details",
+    "round": 2
+   },
+   {
+    "id": "sq3.r2",
+    "root": "sq3",
+    "text": "\"Associated Press\" \"Sherman Antitrust Act\" 2024 guilty verdict news article",
+    "round": 2
+   },
+   {
+    "id": "sq3.r2",
+    "root": "sq3",
+    "text": "2024 Associated Press antitrust lawsuit federal statute violation ruling",
+    "round": 2
+   }
+  ],
+  "history": [
+   {
+    "event": "goal_created",
+    "round": 0,
+    "objective": "As of August 5, 2024, what is the name of the federal law that was found to be violated by the company that Brian Bergstein is employed by?"
+   },
+   {
+    "event": "planned",
+    "round": 0,
+    "sub_questions": [
+     "Who is Brian Bergstein and who is his employer?",
+     "What legal violation was Brian Bergstein's company found guilty of?",
+     "What is the name of the specific federal law violated by Brian Bergstein's company as of August 5, 2024?"
+    ]
+   },
+   {
+    "event": "round_started",
+    "round": 1,
+    "open": [
+     "sq1",
+     "sq2",
+     "sq3"
+    ]
+   },
+   {
+    "event": "verdict",
+    "round": 1,
+    "verdict": "not_achieved",
+    "p_answered": 0.07,
+    "gaps": [
+     "sq2",
+     "sq3"
+    ]
+   },
+   {
+    "event": "rewritten",
+    "round": 1,
+    "sub_questions": [
+     "Associated Press legal violation federal law August 5 2024",
+     "Associated Press found guilty of violating which federal statute in 2024"
+    ]
+   },
+   {
+    "event": "round_started",
+    "round": 2,
+    "open": [
+     "sq2.r1",
+     "sq3.r1"
+    ]
+   },
+   {
+    "event": "verdict",
+    "round": 2,
+    "verdict": "not_achieved",
+    "p_answered": 0.78,
+    "gaps": [
+     "sq3"
+    ]
+   },
+   {
+    "event": "rewritten",
+    "round": 2,
+    "sub_questions": [
+     "Associated Press Sherman Antitrust Act violation 2024 court case details",
+     "\"Associated Press\" \"Sherman Antitrust Act\" 2024 guilty verdict news article",
+     "2024 Associated Press antitrust lawsuit federal statute violation ruling"
+    ]
+   },
+   {
+    "event": "round_started",
+    "round": 3,
+    "open": [
+     "sq3.r2",
+     "sq3.r2",
+     "sq3.r2"
+    ]
+   },
+   {
+    "event": "verdict",
+    "round": 3,
+    "verdict": "not_achieved",
+    "p_answered": 0.75,
+    "gaps": [
+     "sq3"
+    ]
+   }
+  ]
+ },
+ "metrics": {
+  "total_wall_s": 160.53,
+  "stage_busy_s": {
+   "plan": 3.61,
+   "search": 12.71,
+   "embed_snippets": 7.57,
+   "fetch": 127.23,
+   "embed_chunks": 30.09,
+   "judge_relevance": 1.07,
+   "extract": 24.3,
+   "synthesize": 49.71,
+   "verify": 0.31,
+   "rewrite": 5.6
+  },
+  "stage_calls": {
+   "plan": 1,
+   "search": 8,
+   "embed_snippets": 8,
+   "fetch": 8,
+   "embed_chunks": 41,
+   "judge_relevance": 8,
+   "extract": 5,
+   "synthesize": 3,
+   "verify": 3,
+   "rewrite": 2
+  },
+  "models": {
+   "deepseek/deepseek-v3.2": {
+    "calls": 24,
+    "prompt_tokens": 19096,
+    "completion_tokens": 2944,
+    "cost_usd": 0.0064332320000000005,
+    "latency_s": 122.14974999427795
+   },
+   "jev:typesafe/jev-1.14-20261014": {
+    "calls": 19,
+    "prompt_tokens": 62242,
+    "completion_tokens": 2464,
+    "cost_usd": 0.0026141640000000004,
+    "latency_s": 2.1426732540130615
+   }
+  },
+  "tokens_total": 86746,
+  "cost_usd": 0.009047,
+  "counters": {
+   "searches": 8,
+   "duplicate_urls_skipped": 7,
+   "snippets_embedded": 153,
+   "pages_fetch_attempted": 45,
+   "fetch_method:parallel_extract": 41,
+   "pages_fetched_ok": 44,
+   "chunks_embedded": 422,
+   "judge_calls": 16,
+   "passages_judged": 142,
+   "pages_kept": 8,
+   "fetch_method:direct_html:trafilatura": 3,
+   "fetch_fail_reason:parallel_extract_empty": 5,
+   "embedding_cache_hits": 7,
+   "illegal_citations_removed": 0,
+   "illegal_urls_removed": 0,
+   "rewrites": 2,
+   "page_cache_hits": 3,
+   "fetch_method:excerpt": 1,
+   "pages_snippet_fallback": 1,
+   "fetch_fail_reason:http_403": 1,
+   "fetch_fail_reason:jina_too_short": 1
+  }
+ },
+ "page_text": {
+  "https://www.biographies.net/people/en/brian_bergstein": "[](https://www.biographies.net/search-history \"Viewing history\")\n\nSTANDS4 Network\n\nBy First Name By Last Name\n\n[\\#](https://www.biographies.net/biographies/0) [A](https://www.biographies.net/biographies/A) [B](https://www.biographies.net/biographies/B) [C](https://www.biographies.net/biographies/C) [D](https://www.biographies.net/biographies/D) [E](https://www.biographies.net/biographies/E) [F](https://www.biographies.net/biographies/F) [G](https://www.biographies.net/biographies/G) [H](https://www.biographies.net/biographies/H) [I](https://www.biographies.net/biographies/I) [J](https://www.biographies.net/biographies/J) [K](https://www.biographies.net/biographies/K) [L](https://www.biographies.net/biographies/L) [M](https://www.biographies.net/biographies/M) [N](https://www.biographies.net/biographies/N) [O](https://www.biographies.net/biographies/O) [P](https://www.biographies.net/biographies/P) [Q](https://www.biographies.net/biographies/Q) [R](https://www.biographies.net/biographies/R) [S](https://www.biographies.net/biographies/S) [T](https://www.biographies.net/biographies/T) [U](https://www.biographies.net/biographies/U) [V](https://www.biographies.net/biographies/V) [W](https://www.biographies.net/biographies/W) [X](https://www.biographies.net/biographies/X) [Y](https://www.biographies.net/biographies/Y) [Z](https://www.biographies.net/biographies/Z) [Random](https://www.biographies.net/random.php) [New Bios](https://www.biographies.net/justadded)\n\nBiographies.net\n\nby First Name\n\nby Last Name\n\nBiographies.net\n\nThe biography\n\n110 views\n\n# Brian Bergstein\n\n## Male, Person\n\nPortrait unavailable for Brian Bergstein\n\nNationality\n    United States\n\n[Read life story](https://www.biographies.net/people/en/brian_bergstein) [Key facts](https://www.biographies.net/people/en/brian_bergstein) [Cite](https://www.biographies.net/people/en/brian_bergstein)\n\n[Edit biography](https://www.biographies.net/signup.php)\n\nThe life story\n\n## Who is Brian Bergstein?\n\nBrian Bergstein is the National Technology Editor for the American Associated Press news agency, based in Boston, Massachusetts. His work focuses mainly on the economic, legal, and social implications of upcoming technologies.\n\nAt a glance\n\n## Key facts\n\nNationality\n    * United States of America\n\nEducation\n    * Northwestern University\n\n[Improve this biography](https://www.biographies.net/signup.php)\n\nSubmitted  \non July 23, 2013\n\nShare a life worth knowing\n\n## Every life has a story.\n\nKnow someone whose story belongs here? Help readers discover them.\n\n[Add a biography](https://www.biographies.net/editbio.php)\n\nReference this life story\n\n## Cite this biography\n\nChoose a citation style, then copy it into your bibliography.\n\n**Style** MLA Chicago APA\n\nCopy citation\n\n\"Brian Bergstein.\" _Biographies.net._ STANDS4 LTD, 2026. Web. 10 Dec. 2026. < [https://www.biographies.net/people/en/brian\\_bergstein](https://www.biographies.net/people/en/brian_bergstein) >.\n\nPowered by [CITE.ME](https://www.cite.me/ \"Cite.Me\") [Cite.Me](https://www.cite.me/ \"Cite.Me\")\n\n#### Discuss this [Brian Bergstein biography](https://www.biographies.net/people/en/brian_bergstein) with the community:\n\nhttps://www.biographies.net/people/en/brian\\_bergstein\n\n##### 0 Comments\n\nEmail me new comments. Email updates\n\nPublish\n\n\u00d7 Close\n\n#### Report Comment\n\nWe're doing our best to make sure our content is useful, accurate and safe.  \nIf by any chance you spot an inappropriate comment while navigating through our website please use this form to let us know, and we'll take care of it shortly.\n\nCancel Report\n\n\u00d7 Close\n\n#### Attachment\n\nClose\n\n\u00d7\n\n#### You need to be logged in to favorite .\n\n* * *\n\nor fill the form below\n\n#### Create a new account\n\nYour name: \\* Required\n\nYour email address: \\* Required\n\nPick a user name: \\* Required\n\nJoin\n\n#### Log In\n\nUsername: \\* Required\n\nPassword: \\* Required\n\nForgot your password? Retrieve it\n\n  \n\u00d7 Close\n\n#### Image Credit\n\nClose\n\n* * *\n\n### The Web's Largest Resource for\n\n## Biographies & Memoirs\n\n* * *\n\n### A Member Of The STANDS4 Network\n\n[](https://www.poetry.com/contest)\n\n[](https://www.grammar.com/grammar-check)\n\n### Browse by letter\n\n[\\#](https://www.biographies.net/biographies/0) [A](https://www.biographies.net/biographies/A) [B](https://www.biographies.net/biographies/B) [C](https://www.biographies.net/biographies/C) [D](https://www.biographies.net/biographies/D) [E](https://www.biographies.net/biographies/E) [F](https://www.biographies.net/biographies/F) [G](https://www.biographies.net/biographies/G) [H](https://www.biographies.net/biographies/H) [I](https://www.biographies.net/biographies/I) [J](https://www.biographies.net/biographies/J) [K](https://www.biographies.net/biographies/K) [L](https://www.biographies.net/biographies/L) [M](https://www.biographies.net/biographies/M) [N](https://www.biographies.net/biographies/N) [O](https://www.biographies.net/biographies/O) [P](https://www.biographies.net/biographies/P) [Q](https://www.biographies.net/biographies/Q) [R](https://www.biographies.net/biographies/R) [S](https://www.biographies.net/biographies/S) [T](https://www.biographies.net/biographies/T) [U](https://www.biographies.net/biographies/U) [V](https://www.biographies.net/biographies/V) [W](https://www.biographies.net/biographies/W) [X](https://www.biographies.net/biographies/X) [Y](https://www.biographies.net/biographies/Y) [Z](https://www.biographies.net/biographies/Z) [Random](https://www.biographies.net/random.php) [New Bios](https://www.biographies.net/justadded)\n\n[](https://www.literature.com/)\n\n### Quiz\n\n#### Are you a biography pro? [\u00bb](https://www.biographies.net/biography-quiz)\n\n##### Who is regarded as the founder of the modern German army?\n\n**A** Otto von Bismarck\n\n**B** Albrecht von Roon\n\n**C** Erwin Rommel\n\n**D** Helmuth von Moltke the Elder\n\n[](https://www.symbols.com/flags-quiz)\n\nServices\n\n* [Tell a Friend](https://www.biographies.net/invite.php)\n* [Bookmark Us](https://www.biographies.net/#)\n* [Promote](https://www.biographies.net/promotion.php)\n\nLegal & Contact\n\n* [Terms of Use](https://www.biographies.net/terms.php)\n* [Privacy Policy](https://www.biographies.net/privacy.php)\n* [Contact Us](https://www.biographies.net/contact.php)\n* [Advertise](https://www.biographies.net/advertise.php)\n\nThe STANDS4 Network\n\nAll rights reserved.\n\n[](https://www.facebook.com/STANDS4 \"Facebook\") [](https://x.com/justadded \"Twitter\") [](https://www.linkedin.com/company/stands4/ \"LinkedIn\")",
+  "https://en.wikipedia.org/wiki/Brian_Bergstein": "**Brian Bergstein** is the National [Technology](https://en.wikipedia.org/wiki/Technology \"Technology\") Editor for the American [Associated Press](https://en.wikipedia.org/wiki/Associated_Press \"Associated Press\") news agency, based in [Boston, Massachusetts](https://en.wikipedia.org/wiki/Boston,_Massachusetts \"Boston, Massachusetts\") . [[ 1 ]]() His work focuses mainly on the economic, legal, and social implications of upcoming technologies. [[ 2 ]]()\n\n## Personal\n\n[ [edit](https://en.wikipedia.org/w/index.php?title=Brian_Bergstein&action=edit&section=1 \"Edit section: Personal\") ]\n\nHe is a graduate of [Northwestern University](https://en.wikipedia.org/wiki/Northwestern_University \"Northwestern University\") . Bergstein was raised in [Los Angeles, California](https://en.wikipedia.org/wiki/Los_Angeles,_California \"Los Angeles, California\") . He, his wife, and two children currently live in [Brookline, Massachusetts](https://en.wikipedia.org/wiki/Brookline,_Massachusetts \"Brookline, Massachusetts\") . [[ 2 ]]()\n\n## Awards and honors\n\n[ [edit](https://en.wikipedia.org/w/index.php?title=Brian_Bergstein&action=edit&section=2 \"Edit section: Awards and honors\") ]\n\nFrom 2004 to 2005, he held one of the [Knight Science Journalism Fellowships](https://en.wikipedia.org/wiki/Knight_Science_Journalism_Fellowships \"Knight Science Journalism Fellowships\") . [[ 3 ]]()\n\n## Career\n\n[ [edit](https://en.wikipedia.org/w/index.php?title=Brian_Bergstein&action=edit&section=3 \"Edit section: Career\") ]\n\nBergstein has been a technology journalist for 13 years. He has worked on the Web, computing, telecom, and in the business of technology from Silicon Valley, [New York](https://en.wikipedia.org/wiki/New_York_\\(state\\) \"New York (state)\") , and [Boston](https://en.wikipedia.org/wiki/Boston \"Boston\") . [[ 4 ]]() Previously a technology writer for the Associated Press's New York bureau, [[ 1 ]]() Bergstein was promoted to Technology Editor in mid-2008 when the AP reorganised to cover stories by topic rather than geographical areas. [[ 5 ]]() He has worked as a journalism instructor at [Boston University](https://en.wikipedia.org/wiki/Boston_University \"Boston University\") . He is also deputy editor of MIT Technology Review. [[ 4 ]]()\n\n## References\n\n[ [edit](https://en.wikipedia.org/w/index.php?title=Brian_Bergstein&action=edit&section=4 \"Edit section: References\") ]\n\n1. 1 2 Morley, Tarrin (2008-07-04). [\"Media News\"](https://web.archive.org/web/20100713041949/http://www.prompt-communications.com/impromptu_weekly/04_July_08.html) . Archived from [the original](http://www.prompt-communications.com/impromptu_weekly/04_July_08.html) on 2010-07-13 . Retrieved 2010-02-05 .\n2. 1 2 [\"Brian Bergstein\"](http://events.eonetwork.org/emp/files/2011/05/Brian-Bergstein-bio-only-2011.pdf) (PDF) . Retrieved 10 May 2013 . `{{ [cite journal](https://en.wikipedia.org/wiki/Template:Cite_journal \"Template:Cite journal\") }}` : Cite journal requires `| journal=` ( [help](https://en.wikipedia.org/wiki/Help:CS1_errors \"Help:CS1 errors\") ) [ _[permanent dead link](https://en.wikipedia.org/wiki/Wikipedia:Link_rot \"Wikipedia:Link rot\")_ ]\n3. \u2191 [\"2004-05 Knight Fellows\"](http://web.mit.edu/knight-science/fellows/former/2004-05.html) . Massachusetts Institute of Technology . Retrieved 2007-08-11 .\n4. 1 2 [\"Brian Bergstein | MIT Technology Review\"](http://www.technologyreview.com/contributor/brian-bergstein/) . _Technology Review_ . Retrieved 10 May 2013 .\n5. \u2191 Austin, Kyle (2008-06-25). [\"RaceTalk(s) with Brian Bergstein, National Technology Editor at the Associated Press\"](http://racetalkblog.com/2008/06/25/racetalks-with-brian-bergstein-national-technology-editor-at-the-associated-press/) . Retrieved 2010-02-05 .\n\n|[Stub icon](https://en.wikipedia.org/wiki/File:Flag_of_the_United_States.svg) |This article about a United States journalist born in the 20th century is a [stub](https://en.wikipedia.org/wiki/Wikipedia:Stub \"Wikipedia:Stub\") . You can help Wikipedia by [adding missing information](https://en.wikipedia.org/w/index.php?title=Brian_Bergstein&action=edit) . |\n| --- | --- |\n\n* [v](https://en.wikipedia.org/wiki/Template:US-journalist-20thC-stub \"Template:US-journalist-20thC-stub\")\n* [t](https://en.wikipedia.org/wiki/Template_talk:US-journalist-20thC-stub \"Template talk:US-journalist-20thC-stub\")\n* [e](https://en.wikipedia.org/wiki/Special:EditPage/Template:US-journalist-20thC-stub \"Special:EditPage/Template:US-journalist-20thC-stub\")",
+  "https://everything.explained.today/Brian_Bergstein": "* You are here\n* [Everything](http://everything.explained.today/) [Explained.Today](http://explained.today/)\n* [A-Z Contents](https://everything.explained.today/contents/list.htm)\n* [B](https://everything.explained.today/contents/list_B.htm)\n* [BR](https://everything.explained.today/contents/list_BR.htm)\n* [BRI](https://everything.explained.today/contents/list_BRI.htm)\n* Brian Bergstein\n\nExplained Today\n\nBrian Bergstein Explained\n\n* You are here\n* [Everything](http://everything.explained.today/) [Explained.Today](http://explained.today/)\n* [A-Z Contents](https://everything.explained.today/contents/list.htm)\n* [B](https://everything.explained.today/contents/list_B.htm)\n* [BR](https://everything.explained.today/contents/list_BR.htm)\n* [BRI](https://everything.explained.today/contents/list_BRI.htm)\n* Brian Bergstein\n\nExplained Today\n\n# Brian Bergstein Explained\n\n**Brian Bergstein** is the National [Technology](https://everything.explained.today/Technology/ \"Technology is the application of conceptual knowledge to achieve practical goal s, especially in a reproducible way.\") Editor for the American [Associated Press](https://everything.explained.today/Associated_Press/ \"The Associated Press is an American not-for-profit news agency headquartered in New York City.\") news agency, based in [Boston, Massachusetts](https://everything.explained.today/Boston%2c_Massachusetts/ \"Boston is the capital and most populous city in the Commonwealth of Massachusetts in the United States.\") . [[1]]() His work focuses mainly on the economic, legal, and social implications of upcoming technologies.\n\n## Personal\n\nHe is a graduate of [Northwestern University](https://everything.explained.today/Northwestern_University/ \"Northwestern University is a private research university in Evanston, Illinois, United States.\") . Bergstein was raised in Los Angeles, California. He, his wife, and two children currently live in [Brookline, Massachusetts](https://everything.explained.today/Brookline%2c_Massachusetts/) . [[2]]()\n\n## Awards and honors\n\nFrom 2004 to 2005, he held one of the [Knight Science Journalism Fellowships](https://everything.explained.today/Knight_Science_Journalism_Fellowships/) . [[3]]()\n\n## Career\n\nBergstein has been a technology journalist for 13 years. He has worked on the Web, computing, telecom, and in the business of technology from Silicon Valley, [New York](https://everything.explained.today/New_York_\\(state\\)/ \"New York is the fourth-most populous state in the United States, with approximately 20 million residents, and the ...\") , and [Boston](https://everything.explained.today/Boston/ \"Boston is the capital and most populous city in the Commonwealth of Massachusetts in the United States.\") . [[4]]() Previously a technology writer for the Associated Press's New York bureau, [[1]]() Bergstein was promoted to Technology Editor in mid-2008 when the AP reorganised to cover stories by topic rather than geographical areas. [[5]]() He has worked as a journalism instructor at Boston University. He is also deputy editor of MIT Technology Review.\n\n## Notes and References\n\n1. Web site: [Media News](http://www.prompt-communications.com/impromptu_weekly/04_July_08.html) . Morley. Tarrin. 2008-07-04. 2010-02-05. dead. https://web.archive.org/web/20100713041949/http://www.prompt-communications.com/impromptu\\_weekly/04\\_July\\_08.html. 2010-07-13.\n2. [Brian Bergstein](http://events.eonetwork.org/emp/files/2011/05/Brian-Bergstein-bio-only-2011.pdf) . 10 May 2013.\n3. Web site: [2004-05 Knight Fellows](http://web.mit.edu/knight-science/fellows/former/2004-05.html) . 2007-08-11 . Massachusetts Institute of Technology.\n4. [Brian Bergstein MIT Technology Review](http://www.technologyreview.com/contributor/brian-bergstein/) . Technology Review. 10 May 2013.\n5. Web site: [RaceTalk(s) with Brian Bergstein, National Technology Editor at the Associated Press](http://racetalkblog.com/2008/06/25/racetalks-with-brian-bergstein-national-technology-editor-at-the-associated-press/) . 2008-06-25. 2010-02-05. Austin. Kyle.\n\nThis article is licensed under the [GNU Free Documentation License](http://www.gnu.org/copyleft/fdl.html) . It uses material from the Wikipedia article \" [Brian Bergstein](http://en.wikipedia.org/wiki/Brian_Bergstein) \".",
+  "https://grayarea.org/community-entry/brian-bergstein": "---\ntitle: Brian Bergstein\ndescription: Brian Bergstein is a science and technology journalist in Boston. He was the founding editor of NEO.LIFE after serving as executive editor of MIT Technology Review, which was nominated for two National Magazine Awards in general excellence during his tenure. Previously he was technology editor for The Associated Press, the AP\u2019s national technology correspondent, and [\u2026]\n---\n\n## Brian Bergstein\n\n- [Twitter](https://twitter.com/BrianBergstein)\n- [Website](https://www.brianbergstein.com/)\n\nBrian Bergstein is a science and technology [journalist](https://www.brianbergstein.com/) in Boston. He was the founding editor of NEO.LIFE after serving as executive editor of MIT Technology Review, which was nominated for two National Magazine Awards in general excellence during his tenure. Previously he was technology editor for The Associated Press, the AP\u2019s national technology correspondent, and head of its Silicon Valley bureau.\n\n- ![](https://grayarea.org/wp-content/plugins/mediapress/templates/mediapress/default/assets/images/loader.gif)\n\n![](https://grayarea.org/wp-content/plugins/mediapress/templates/mediapress/default/assets/images/loader.gif)\n\n```json\n{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/grayarea.org\\/community-entry\\/brian-bergstein\\/\",\"url\":\"https:\\/\\/grayarea.org\\/community-entry\\/brian-bergstein\\/\",\"name\":\"Brian Bergstein - Gray Area\",\"isPartOf\":{\"@id\":\"https:\\/\\/grayarea.org\\/#website\"},\"datePublished\":\"2020-01-08T23:17:35+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/grayarea.org\\/community-entry\\/brian-bergstein\\/#breadcrumb\"},\"inLanguage\":\"en-US\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/grayarea.org\\/community-entry\\/brian-bergstein\\/\"]}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/grayarea.org\\/community-entry\\/brian-bergstein\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/grayarea.org\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Brian Bergstein\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/grayarea.org\\/#website\",\"url\":\"https:\\/\\/grayarea.org\\/\",\"name\":\"Gray Area\",\"description\":\"We apply culture and technology for social good.\",\"publisher\":{\"@id\":\"https:\\/\\/grayarea.org\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/grayarea.org\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"en-US\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/grayarea.org\\/#organization\",\"name\":\"Gray Area\",\"url\":\"https:\\/\\/grayarea.org\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"en-US\",\"@id\":\"https:\\/\\/grayarea.org\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/grayarea.org\\/wp-content\\/uploads\\/2021\\/07\\/grayarea-banner-logo-right-gray-e1625665056848.png\",\"contentUrl\":\"https:\\/\\/grayarea.org\\/wp-content\\/uploads\\/2021\\/07\\/grayarea-banner-logo-right-gray-e1625665056848.png\",\"width\":600,\"height\":144,\"caption\":\"Gray Area\"},\"image\":{\"@id\":\"https:\\/\\/grayarea.org\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.facebook.com\\/GrayArea\",\"https:\\/\\/x.com\\/GrayAreaorg\",\"https:\\/\\/www.instagram.com\\/grayareaorg\\/\"]}]}\n```",
+  "https://peoplepill.com/i/brian-bergstein": "[](https://peoplepill.com/cdn-cgi/content?id=iICly5gHnmlzIq5xUllp31oVwTW2SFNP83_nSwDzBs4-1779700457.6462884-1.0.1.1-2EqUuxMr3hl.mOKYrCbb2ZFZtGMB9g6SJ0ucX1ocETQ)\n\n* [People](https://peoplepill.com/people)\n* \n* [United States of America](https://peoplepill.com/countries/united-states-of-america)\n* \n* [Brian Bergstein](https://peoplepill.com/i/brian-bergstein)\n\npeoplepill id: brian-bergstein\n\nBB\n\n[](https://peoplepill.com/browser/country=united-states-of-america/page/1 \"People from United States of America\")\n\n2 views today\n\n2 views this week\n\nBrian Bergstein\n\nAmerican journalist\n\n# Brian Bergstein\n\n[## Biography](https://peoplepill.com/i/brian-bergstein \"Brian Bergstein biography\") [## Lists](https://peoplepill.com/i/brian-bergstein/lists \"Brian Bergstein lists\") [## Also Viewed](https://peoplepill.com/i/brian-bergstein/also-viewed \"Brian Bergstein also viewed\")\n\nThe basics\n\n## Quick Facts\n\nIntro\n\nAmerican journalist\n\nPlaces\n\n[United States of America](https://peoplepill.com/browser/country=united-states-of-america/page/1 \"People from United States of America\")\n\nis\n\n[Journalist](https://peoplepill.com/browser/occupation=journalist/page/1 \"People who are Journalist\")\n\nWork field\n\n[Journalism](https://peoplepill.com/browser/type=journalism/page/1 \"People who are Journalism\")\n\nGender\n\nMale\n\nThe details (from wikipedia)\n\n## Biography\n\nBy: Editorial Team\n\nBrian Bergstein is the National Technology Editor for the American Associated Press news agency, based in Boston, Massachusetts. His work focuses mainly on the economic, legal, and social implications of upcoming technologies.\n\n## Personal\n\nHe is a graduate of Northwestern University and lives in Brookline, Massachusetts. Bergstein was raised in Los Angeles, California. He, his wife, and two children currently live in Brookline, Massachusetts.\n\n## Awards and honors\n\nFrom 2004 to 2005, he held one of the Knight Science Journalism Fellowships.\n\n## Career\n\nBergstein has been a technology journalist for 13 years. He has worked on the Web, computing, telecom, and in the business of technology from Silicon Valley, New York, and Boston. Previously a technology writer for the Associated Press's New York bureau, Bergstein was promoted to Technology Editor in mid-2008 when the AP reorganised to cover stories by topic rather than geographical areas. He has worked as a journalism instructor at Boston University. He is also deputy editor of MIT Technology Review.\n\nThe contents of this page are sourced from [Wikipedia article](https://en.wikipedia.org/wiki/) . The contents are available under the [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) license.\n\nLists\n\nBrian Bergstein is in following lists\n\n## By field of work\n\n[### Notable American people in journalism Gender: Male](https://peoplepill.com/browser/country=united-states-of-america,type=journalism,gender=male,years=all \"people in list: Notable American people in journalism\")\n\n## By work and/or country\n\n[### Notable American Journalists Gender: Male](https://peoplepill.com/browser/country=united-states-of-america,occupation=journalist,gender=male,years=all \"people in list: Notable American Journalists\")\n\ncomments so far.\n\nComments\n\nFrom our partners\n\nSponsored\n\nBrian Bergstein\n\nTrending today in United States of America\n\n[All](https://peoplepill.com/i/brian-bergstein) [Film/TV](https://peoplepill.com/i/brian-bergstein?tc=film-tv) [Music](https://peoplepill.com/i/brian-bergstein?tc=music) [Politics](https://peoplepill.com/i/brian-bergstein?tc=politics) [Sports](https://peoplepill.com/i/brian-bergstein?tc=sports) [Business](https://peoplepill.com/i/brian-bergstein?tc=business) [Science](https://peoplepill.com/i/brian-bergstein?tc=science) [Academia](https://peoplepill.com/i/brian-bergstein?tc=academia)\n\n[## Hospital](https://peoplepill.com/i/hospital \"Hospital Biography, Life, Facts, Career, Wiki\") [## Jason Momoa Amerilan actor](https://peoplepill.com/i/jason-momoa \"Jason Momoa Biography, Life, Facts, Career, Wiki\") [## Pamela Roylance American actress](https://peoplepill.com/i/pamela-roylance \"Pamela Roylance Biography, Life, Facts, Career, Wiki\") [## William S. Dudley American naval historian](https://peoplepill.com/i/william-s-dudley \"William S. Dudley Biography, Life, Facts, Career, Wiki\") [## Cary Judd American singer-songwriter and composer](https://peoplepill.com/i/cary-judd \"Cary Judd Biography, Life, Facts, Career, Wiki\") [## J. Edward Lumbard United States federal judge](https://peoplepill.com/i/j-edward-lumbard \"J. Edward Lumbard Biography, Life, Facts, Career, Wiki\") [## George Schaefer (film producer) American film producer](https://peoplepill.com/i/george-schaefer \"George Schaefer (film producer) Biography, Life, Facts, Career, Wiki\") [## K. C. Porter American record producer](https://peoplepill.com/i/k-c-porter \"K. C. Porter Biography, Life, Facts, Career, Wiki\") [## Mark Consuelos American actor](https://peoplepill.com/i/mark-consuelos \"Mark Consuelos Biography, Life, Facts, Career, Wiki\") [## Keith Hufnagel American skateboarder and fashion designer](https://peoplepill.com/i/keith-hufnagel-1 \"Keith Hufnagel Biography, Life, Facts, Career, Wiki\") [## Gabby Williams French-American basketball player](https://peoplepill.com/i/gabby-williams \"Gabby Williams Biography, Life, Facts, Career, Wiki\") [## Thomas James Hurst American photographer](https://peoplepill.com/i/thomas-james-hurst \"Thomas James Hurst Biography, Life, Facts, Career, Wiki\") [## Tiny Osborne American baseball player](https://peoplepill.com/i/tiny-osborne \"Tiny Osborne Biography, Life, Facts, Career, Wiki\") [## Michael Michele American actress](https://peoplepill.com/i/michael-michele \"Michael Michele Biography, Life, Facts, Career, Wiki\") [## Ralph Waite American actor](https://peoplepill.com/i/ralph-waite \"Ralph Waite Biography, Life, Facts, Career, Wiki\")\n\n[See trending people in America](https://peoplepill.com/trending/united-states-of-america/) [See trending people worldwide](https://peoplepill.com/trending/)",
+  "https://www.carlson-law.net/former-movie-producer-defrauds-investors-out-of-millions": "Miami Investment Fraud Attorney\n\n[305\\.372.9700](tel:+13053729700)\n\n[305\\.372.9700](tel:+13053729700)\n\n2655 South Le Jeune Road  \nSuite 1108  \nCoral Gables, FL 33134\n\n# Former Movie Producer Allegedly Defrauds Investors Out of Millions\n\n[invfraud2](https://www.carlson-law.net/wp-content/uploads/2016/11/InvFraud2.jpg)\n\nThe Securities and Exchange Commission (SEC) has charged a former movie producer with investment fraud. According to the complaint from the agency, which was recently filed in Southern District of New York, David R. Bergstein bilked investors out of more than $5 million. The SEC alleges that $2.3 million was intentionally misappropriated and another $3.5 million was stolen outright. According to court documents, Bergstein used complex and sophisticated corporate structures and transactions to attempt to cover up the true nature of his fraudulent actions. Additionally, Bergstein had somewhat unwitting co-conspirators. Hedge fund managers negligently enabled Bergstein without realizing the full extent of his fraud.\n\n**Understanding the Fraud Scheme Perpetrated by Bergstein**\n\nThe SEC alleges that Bergstein actually ran two concurrent [investment fraud](https://www.carlson-law.net/practice-areas/investment-fraud/) schemes. Both schemes were highly complex and involved obtaining loans from [hedge funds](https://www.carlson-law.net/practice-areas/investment-fraud/hedge-funds/) . In one of the schemes, Bergstein convinced a hedge fund to lend heavily to a company he controlled called Schwartz IP. Bergstein provided documents to the operators of the hedge fund that showed that Schwartz IP controlled approximately $16 million in assets. In reality, the documents provided were fraudulent. Schwartz IP actually did not control any assets at all. Further, the hedge fund operators were told that the loan was being made to facilitate Schwartz\u2019s investment into several medical-billing businesses. The truth was that Bergstein was simply transferring funds around, often through other companies he controlled, while siphoning off large amounts of money in the process.\n\n**The Hedge Fund Managers Were Also Charged with Investment Fraud**\n\nThis fraud also led to the SEC taking legal action against the managers of the hedge fund in question. While the hedge fund operators were not aware of the extent of the fraud committed by Bergstein, they did engage in unlawful practices. Specifically, they [breached the investment policy statement](https://www.carlson-law.net/practice-areas/investment-fraud/breach-of-investment-policy-statement/) that they signed with their investors. When financial advisers obtain money from investors, they must always manage it in a way that is consistent with the guidelines of the investment policy statement. In this case, investing in Schwarz IP was a direct violation of the investment policy guidelines. Further, the hedge fund managers received personal commission payments totaling more than $750,000 for investing with Bergstein. Clearly, the financial advisers personally gained from their breach of investor trust. While they may not have realized the extent of the Bergstein\u2019s fraud, they put their investors at risk for their own gain. As a result, their investors suffered substantial financial harm. Due to his actions, Keith Wellner, the chief operating officer and chief compliance officer of the hedge fund, was permanently barred from working in the securities industry.\n\n**Contact Our Miami Office**\n\nAt [Carlson & Associates, P.A.](https://www.carlson-law.net/) , we have many years of experience helping investment fraud victims recover compensation for the full extent of their losses. We always give each case the personalized attention that it deserves. If you have been a victim of investment fraud in South Florida, please reach out to our team at 1-(305)-372-9700 to request your fully confidential case evaluation today.\n\nResource:\n\nsec.gov/litigation/complaints/2016/comp-pr2016-235.pdf\n\n[](https://social.milemarkmedia.com/?site=fb&u=https%3A%2F%2Fwww.carlson-law.net%2Fformer-movie-producer-defrauds-investors-out-of-millions%2F) [](https://social.milemarkmedia.com/?site=tw&u=https%3A%2F%2Fwww.carlson-law.net%2Fformer-movie-producer-defrauds-investors-out-of-millions%2F) [](https://social.milemarkmedia.com/?site=li&u=https%3A%2F%2Fwww.carlson-law.net%2Fformer-movie-producer-defrauds-investors-out-of-millions%2F)\n\nBy Staff | Posted on November 30, 2016 Tags: [Bergstein](https://www.carlson-law.net/tag/bergstein) , [Florida Investment Fraud Attorney](https://www.carlson-law.net/tag/florida-investment-fraud-attorney) , [Florida Investment Fraud Attorneys](https://www.carlson-law.net/tag/florida-investment-fraud-attorneys) , [Hedge Funds](https://www.carlson-law.net/tag/hedge-funds) , [Miami Investment Fraud Lawyer](https://www.carlson-law.net/tag/miami-investment-fraud-lawyer) , [Miami Investment Fraud Lawyers](https://www.carlson-law.net/tag/miami-investment-fraud-lawyers) , [Schwartz IP](https://www.carlson-law.net/tag/schwartz-ip) , [SEC](https://www.carlson-law.net/tag/sec)\n\nJay Peak\n\nLitigation [More Info](https://www.carlson-law.net/jay-peak-litigation/)\n\nPlay Featured Video\n\n## Quick Contact\n\nBy submitting this form I acknowledge that contacting Carlson & Associates, P.A. through this website does not create an attorney-client relationship, and any information I send is not protected by attorney-client privilege.\n\nprotected by reCAPTCHA [Privacy](https://www.google.com/intl/en/policies/privacy/) \\- [Terms](https://www.google.com/intl/en/policies/terms/)\n\nJay Peak\n\nLitigation Pleadings [More Info](https://www.carlson-law.net/jay-peak-litigation/jay-peak-litigation-pleadings/)\n\n## Recent Blog Posts\n\n* [Winter Park, Florida Man Arrested for Investment Fraud](https://www.carlson-law.net/winter-park-florida-man-arrested-for-investment-fraud/)\n* [FINRA Bars Florida Broker from Securities Industry](https://www.carlson-law.net/finra-bars-florida-broker-from-securities-industry/)\n* [SEC Charges Florida-Based Company Owner With Stock Fraud](https://www.carlson-law.net/sec-charges-florida-based-company-owner-with-stock-fraud/)\n* [Miami Broker Barred After Failing to Cooperate Into Investigation into Alleged Misappropriation of Funds](https://www.carlson-law.net/miami-broker-barred-after-failing-to-cooperate-into-investigation-into-alleged-misappropriation-of-funds/)\n* [FINRA Cites Florida Broker-Dealer for Supervisory Failures](https://www.carlson-law.net/finra-cites-florida-broker-dealer-for-supervisory-failures/)\n\n* \n* \n* \n* \n* \n* \n* \n* \n* \n* \n* \n* \n*\n\nMiami Investment Fraud\n\n*\n\n## Office  \nLocation\n\n2655 South Le Jeune Road  \nSuite 1108  \nCoral Gables , Florida 33134\n\nTelephone: [305-372-9700](tel:+13053729700)  \nFax: [305-372-8265](tel:+13053728265)\n\n## Connect  \nWith Us\n\n* [](https://www.facebook.com/pages/Carlson-Associates-PA/1474035619556262)\n* [](https://twitter.com/LawCarlson)\n* [](https://www.linkedin.com/pub/curtis-carlson/a/799/252)\n\nThe information on this website is for general information purposes only. Nothing on this site should be taken as legal advice for any individual case or situation. This information is not intended to create, and receipt or viewing does not constitute, an attorney-client relationship.\n\nNo content on this site may be reused in any fashion without written permission from www.Carlson-Law.net\n\n* [Home](https://www.carlson-law.net/)\n* [Contact Us](https://www.carlson-law.net/contact-us/)\n* [Site Map](https://www.carlson-law.net/site-map/)\n* [Disclaimer](https://www.carlson-law.net/disclaimer/)\n\nMileMark Media - Practice Growth Solutions\n\n*[November 30, 2016]: 2016-11-30T10:27:59-0800",
+  "https://en.wikipedia.org/wiki/Associated_Press_v._United_States": "|Associated Press v. United States |\n| --- | --- |\n|[Supreme Court of the United States](https://en.wikipedia.org/wiki/Supreme_Court_of_the_United_States \"Supreme Court of the United States\") |\n|Argued December 5\u20136, 1944  \nDecided June 18, 1945 |\n|Full case name |_Associated Press v. United States; Tribune Company v. United States; United States v. Associated Press_ |\n|Citations |326 [U.S.](https://en.wikipedia.org/wiki/United_States_Reports \"United States Reports\") [1](https://supreme.justia.com/us/326/1/case.html) ( _[more](https://en.wikipedia.org/wiki/List_of_United_States_Supreme_Court_cases,_volume_326 \"List of United States Supreme Court cases, volume 326\")_ )\n\n65 S. Ct. 1416; 89 [L. Ed.](https://en.wikipedia.org/wiki/L._Ed. \"L. Ed.\") 2013 |\n|Case history |\n|Prior |_Appeal_ from the District Court of the United States for the Southern District of New York |\n|Holding |\n|The Associated Press violated the [Sherman Antitrust Act](https://en.wikipedia.org/wiki/Sherman_Antitrust_Act \"Sherman Antitrust Act\") by prohibiting member newspapers from selling or providing any news to nonmember organizations as well as making it very difficult for nonmember newspapers to join the AP. |\n|Court membership |\n|Chief Justice\n    [Harlan F. Stone](https://en.wikipedia.org/wiki/Harlan_F._Stone \"Harlan F. Stone\")\nAssociate Justices\n    [Owen Roberts](https://en.wikipedia.org/wiki/Owen_Roberts \"Owen Roberts\") **\u00b7** [Hugo Black](https://en.wikipedia.org/wiki/Hugo_Black \"Hugo Black\")  \n[Stanley F. Reed](https://en.wikipedia.org/wiki/Stanley_Forman_Reed \"Stanley Forman Reed\") **\u00b7** [Felix Frankfurter](https://en.wikipedia.org/wiki/Felix_Frankfurter \"Felix Frankfurter\")  \n[William O. Douglas](https://en.wikipedia.org/wiki/William_O._Douglas \"William O. Douglas\") **\u00b7** [Frank Murphy](https://en.wikipedia.org/wiki/Frank_Murphy \"Frank Murphy\")  \n[Robert H. Jackson](https://en.wikipedia.org/wiki/Robert_H._Jackson \"Robert H. Jackson\") **\u00b7** [Wiley B. Rutledge](https://en.wikipedia.org/wiki/Wiley_Blount_Rutledge \"Wiley Blount Rutledge\") |\n|Case opinions |\n|Majority |Black, joined by Reed, Douglas, Rutledge (in full); Stone, Roberts, Frankfurter, Murphy (in parts) |\n|Concurrence |Douglas |\n|Concurrence |Frankfurter (in judgment) |\n|Concur/dissent |Roberts, joined by Stone |\n|Concur/dissent |Murphy |\n|Jackson took no part in the consideration or decision of the case. |\n\n_**Associated Press v. United States**_ , 326 U.S. 1 (1945) was a ruling of the [United States Supreme Court](https://en.wikipedia.org/wiki/Supreme_Court_of_the_United_States \"Supreme Court of the United States\") concerning both [antitrust law](https://en.wikipedia.org/wiki/U.S._antitrust_law \"U.S. antitrust law\") and [freedom of the press](https://en.wikipedia.org/wiki/Freedom_of_the_press_in_the_United_States \"Freedom of the press in the United States\") . [[ 1 ]](:0-1) The ruling confirmed that anticompetitive behavior in the news industry should be subjected to a [First Amendment](https://en.wikipedia.org/wiki/First_Amendment_to_the_United_States_Constitution \"First Amendment to the United States Constitution\") analysis on the ability of the public to receive information from multiple sources. [[ 2 ]]()\n\n## Background\n\n[ [edit](https://en.wikipedia.org/w/index.php?title=Associated_Press_v._United_States&action=edit&section=1 \"Edit section: Background\") ]\n\nThe [Associated Press](https://en.wikipedia.org/wiki/Associated_Press \"Associated Press\") (AP), which included more than 1,200 American newspapers in its membership, had prohibited its members from selling or providing news content to organizations that were not members, regardless of whether that content had been created by the AP as branded content, or by its member newspapers in the form of \"spontaneous news\". [[ 1 ]](:0-1) This rule made it difficult for non-member news organizations to compete with or join the AP network. [[ 3 ]]()\n\nA similar rule had been enacted by another news conglomerate, the [Tribune Company](https://en.wikipedia.org/wiki/Tribune_Media \"Tribune Media\") , and the United States government sued both that company and the AP for violations of the [Sherman Antitrust Act](https://en.wikipedia.org/wiki/Sherman_Antitrust_Act \"Sherman Antitrust Act\") . [[ 1 ]](:0-1) Action against the AP was first heard at the [District Court for the Southern District of New York](https://en.wikipedia.org/wiki/United_States_District_Court_for_the_Southern_District_of_New_York \"United States District Court for the Southern District of New York\") , which held that the AP had violated antitrust law. [[ 4 ]]() The AP appealed, and the concurrent government action against the Tribune Company was combined into the [Supreme Court](https://en.wikipedia.org/wiki/Supreme_Court_of_the_United_States \"Supreme Court of the United States\") proceeding under the name _Associated Press v. United States_ in 1945. [[ 1 ]](:0-1)\n\n## Opinion of the court\n\n[ [edit](https://en.wikipedia.org/w/index.php?title=Associated_Press_v._United_States&action=edit&section=2 \"Edit section: Opinion of the court\") ]\n\nThe Supreme Court, in a decision written by Justice [Hugo Black](https://en.wikipedia.org/wiki/Hugo_Black \"Hugo Black\") , held that the Associated Press had violated the [Sherman Antitrust Act](https://en.wikipedia.org/wiki/Sherman_Antitrust_Act \"Sherman Antitrust Act\") . While the AP had argued that the [First Amendment](https://en.wikipedia.org/wiki/First_Amendment_to_the_United_States_Constitution \"First Amendment to the United States Constitution\") allowed it to control the distribution of its own content, the court disagreed, ruling that [freedom of the press](https://en.wikipedia.org/wiki/Freedom_of_the_press_in_the_United_States \"Freedom of the press in the United States\") did not allow news organizations to violate [antitrust law](https://en.wikipedia.org/wiki/United_States_antitrust_law \"United States antitrust law\") . The AP bylaws, as written, constituted restraint of trade. Furthermore, the bylaws restricted [interstate commerce](https://en.wikipedia.org/wiki/Commerce_Clause \"Commerce Clause\") in a fashion prohibited by the Sherman Act. The fact that the AP had not yet achieved a true [monopoly](https://en.wikipedia.org/wiki/Monopoly \"Monopoly\") on the distribution of news content was deemed irrelevant, [[ 1 ]](:0-1)\n\nWhile the ruling essentially focused on [antitrust law](https://en.wikipedia.org/wiki/United_States_antitrust_law \"United States antitrust law\") , the parts of Black's opinion discussing journalism and public knowledge have become more influential. In Black's words: \"Freedom to publish is guaranteed by the Constitution, but freedom to combine to keep others from publishing is not. Freedom of the press from governmental interference under the First Amendment does not sanction repression of that freedom by private interests.\" [[ 1 ]](:0-1)\n\n## Impact\n\n[ [edit](https://en.wikipedia.org/w/index.php?title=Associated_Press_v._United_States&action=edit&section=3 \"Edit section: Impact\") ]\n\n_Associated Press v. United States_ , thanks to Black's comment on the control of private media interests, is widely cited as an important precedent supporting efforts in the United States to restrict [media concentration](https://en.wikipedia.org/wiki/Concentration_of_media_ownership \"Concentration of media ownership\") . This applies to both the growth of news [conglomerates](https://en.wikipedia.org/wiki/Conglomerate_\\(company\\) \"Conglomerate (company)\") in that era, [[ 5 ]]() [[ 6 ]]() and the later growth of [mass media](https://en.wikipedia.org/wiki/Mass_media \"Mass media\") firms. [[ 7 ]]() [[ 8 ]]() [[ 9 ]]() The ruling has regained influence in the newspaper industry in the 2000s, this time due to the consolidation of newspaper ownership as that [industry declines](https://en.wikipedia.org/wiki/Decline_of_newspapers \"Decline of newspapers\") in profitability. [[ 10 ]]()\n\nThe ruling has also been cited as justification for many regulations by the [Federal Communications Commission](https://en.wikipedia.org/wiki/Federal_Communications_Commission \"Federal Communications Commission\") toward broadcasting content, as media firms may try to prevent certain viewpoints from being seen/heard on stations that they control. [[ 11 ]]() [[ 12 ]]() In the more recent era, Black's comments on the power of media conglomerates have been applied in arguments to regulate the size of [big tech](https://en.wikipedia.org/wiki/Big_Tech \"Big Tech\") firms, who have pioneered new techniques for controlling the flow of information to the public. [[ 13 ]]() [[ 14 ]]()\n\n## References\n\n[ [edit](https://en.wikipedia.org/w/index.php?title=Associated_Press_v._United_States&action=edit&section=4 \"Edit section: References\") ]\n\n1. 1 2 3 4 5 6 _Associated Press v. United States_ , [326 U.S. 1](https://scholar.google.com/scholar_case?case=12116214944985887583&q=326+U.S.+1&hl=en&as_sdt=6,39) (S. Ct., 1945).\n2. \u2191 Crane, Daniel (June 29, 2020). [\"Collaboration and Competition in Information and News During Antitrust's Formative Era\"](http://knightcolumbia.org/content/collaboration-and-competition-in-information-and-news-during-antitrusts-formative-era) . _knightcolumbia.org_ . Retrieved March 2, 2024 .\n3. \u2191 Blanchard, Margaret A. (Spring 1987). \"The Associated Press Antitrust Suit: A Philosophical Clash over Ownership of First Amendment Rights\". _The Business History Review_ . **61** (1): 43\u2013 85\\. [doi](https://en.wikipedia.org/wiki/Doi_\\(identifier\\) \"Doi (identifier)\") : [10\\.2307/3115774](https://doi.org/10.2307%2F3115774) . [JSTOR](https://en.wikipedia.org/wiki/JSTOR_\\(identifier\\) \"JSTOR (identifier)\") [3115774](https://www.jstor.org/stable/3115774) .\n4. \u2191 _United States v. Associated Press_ , [52 F. Supp. 362](https://scholar.google.com/scholar_case?case=4073020527820814667&q=326+U.S.+1&hl=en&as_sdt=6,39) (S.D.N.Y., 1943).\n5. \u2191 Butler, James S. (November 1947). \"News-Gathering Monopolies and the Antitrust Act\". _Georgetown Law Journal_ . **36** (1): 66\u2013 72 \u2013 via HeinOnline.\n6. \u2191 Celler, Emanuel (March\u2013April 1963). \"The Concentration of Ownership and the Decline of Competition in News Media\". _Antitrust Bulletin_ . **8** (2): 175\u2013 186 \u2013 via HeinOnline.\n7. \u2191 Katzman, Harvey L. (1976). \"Televisory Communications and the Anti-Trust Controversy\". _Glendale Law Review_ . **1** (1): 72\u2013 78 \u2013 via HeinOnline.\n8. \u2191 Jolly, Matthew (October 1992). \"Regulating Cable Television Rates: A Phantom First Amendment Problem\". _Washington Law Review_ . **67** (4): 873\u2013 892 \u2013 via HeinOnline.\n9. \u2191 McChesney, Robert W. (Spring 2007). \"Freedom of the Press for Whom - The Question to Be Answered in Our Critical Juncture\". _Hofstra Law Review_ . **35** (3): 1433\u2013 1456 \u2013 via HeinOnline.\n10. \u2191 Brand, Richard (2008). \"All the News That's Fit to Split: Newspaper Mergers, Antitrust Laws and the First Amendment\". _Cardozo Arts & Entertainment Law Journal_ . **26** (1): 1\u2013 24 \u2013 via HeinOnline.\n11. \u2191 Zack, Marilyn G. (September 1970). \"F.C.C. and the Fairness Doctrine\". _Cleveland State Law Review_ . **19** (3): 579\u2013 594 \u2013 via HeinOnline.\n12. \u2191 Van Wageningen, Henry J. (Fall 1973). \"The Right to Reply: A Challenge to Freedom of the Press\". _University of Miami Law Review_ . **28** (1): 219\u2013 225 \u2013 via HeinOnline.\n13. \u2191 Balkin, Jack M. (Fall 2012). \"The First Amendment Is an Information Policy\". _Hofstra Law Review_ . **41** (1): 1\u2013 30 \u2013 via HeinOnline.\n14. \u2191 Shulman, Daniel R. (2014). \"What's the Problem with Google\". _Sedona Conference Journal_ . **15** : 17\u2013 34 \u2013 via HeinOnline.\n\n## External links\n\n[ [edit](https://en.wikipedia.org/w/index.php?title=Associated_Press_v._United_States&action=edit&section=5 \"Edit section: External links\") ]\n\n* Text of _Associated Press v. United States_ , [326](https://en.wikipedia.org/wiki/List_of_United_States_Supreme_Court_cases,_volume_326 \"List of United States Supreme Court cases, volume 326\") [U.S.](https://en.wikipedia.org/wiki/United_States_Reports \"United States Reports\") 1 (1945) is available from: [CourtListener](https"
+ },
+ "item": {
+  "id": "frames_142",
+  "question": "As of August 5, 2024, what is the name of the federal law that was found to be violated by the company that Brian Bergstein is employed by?",
+  "gold": "The Sherman Antitrust Act",
+  "reasoning_types": "Multiple constraints",
+  "kind": "factual"
+ }
+}

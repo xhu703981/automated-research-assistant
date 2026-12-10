@@ -16,7 +16,9 @@ reason, so the eval can report fetch success rate and failure reasons.
 from __future__ import annotations
 import asyncio, io, os, re
 from dataclasses import dataclass, field
+import logging
 import httpx
+logging.getLogger("readability.readability").setLevel(logging.CRITICAL)
 
 MIN_CHARS = 400
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "

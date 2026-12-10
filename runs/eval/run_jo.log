@@ -1,0 +1,65 @@
+judge_only frames_654 budget_limited 163s
+judge_only frames_114 complete 95s
+judge_only frames_25 complete 62s
+judge_only frames_759 no_progress_paused 143s
+judge_only frames_281 complete 107s
+judge_only frames_250 complete 62s
+invalid pdf header: b'<!DOC'
+EOF marker not found
+Ignoring wrong pointing object 5 0 (offset 0)
+judge_only frames_228 no_progress_paused 141s
+judge_only frames_142 budget_limited 114s
+judge_only frames_754 no_progress_paused 116s
+judge_only frames_104 complete 85s
+judge_only frames_692 complete 108s
+judge_only frames_758 budget_limited 195s
+judge_only frames_558 budget_limited 217s
+judge_only frames_89 complete 139s
+judge_only frames_604 no_progress_paused 109s
+judge_only open_1 complete 162s
+judge_only open_2 complete 146s
+Ignoring wrong pointing object 7 0 (offset 0)
+Ignoring wrong pointing object 9 0 (offset 0)
+Ignoring wrong pointing object 23 0 (offset 0)
+Ignoring wrong pointing object 25 0 (offset 0)
+Ignoring wrong pointing object 27 0 (offset 0)
+Ignoring wrong pointing object 29 0 (offset 0)
+Ignoring wrong pointing object 31 0 (offset 0)
+Ignoring wrong pointing object 33 0 (offset 0)
+Ignoring wrong pointing object 64 0 (offset 0)
+Ignoring wrong pointing object 66 0 (offset 0)
+Ignoring wrong pointing object 79 0 (offset 0)
+Ignoring wrong pointing object 118 0 (offset 0)
+Ignoring wrong pointing object 124 0 (offset 0)
+Ignoring wrong pointing object 143 0 (offset 0)
+Ignoring wrong pointing object 166 0 (offset 0)
+Ignoring wrong pointing object 186 0 (offset 0)
+Ignoring wrong pointing object 205 0 (offset 0)
+Ignoring wrong pointing object 207 0 (offset 0)
+Ignoring wrong pointing object 209 0 (offset 0)
+Ignoring wrong pointing object 218 0 (offset 0)
+Ignoring wrong pointing object 220 0 (offset 0)
+Ignoring wrong pointing object 245 0 (offset 0)
+Ignoring wrong pointing object 266 0 (offset 0)
+Ignoring wrong pointing object 268 0 (offset 0)
+Ignoring wrong pointing object 270 0 (offset 0)
+Ignoring wrong pointing object 272 0 (offset 0)
+Ignoring wrong pointing object 274 0 (offset 0)
+Ignoring wrong pointing object 297 0 (offset 0)
+Ignoring wrong pointing object 314 0 (offset 0)
+Ignoring wrong pointing object 326 0 (offset 0)
+Ignoring wrong pointing object 345 0 (offset 0)
+Ignoring wrong pointing object 364 0 (offset 0)
+Ignoring wrong pointing object 388 0 (offset 0)
+Ignoring wrong pointing object 390 0 (offset 0)
+Ignoring wrong pointing object 397 0 (offset 0)
+Ignoring wrong pointing object 405 0 (offset 0)
+Ignoring wrong pointing object 407 0 (offset 0)
+Ignoring wrong pointing object 415 0 (offset 0)
+Ignoring wrong pointing object 417 0 (offset 0)
+Ignoring wrong pointing object 436 0 (offset 0)
+Ignoring wrong pointing object 477 0 (offset 0)
+judge_only open_3 complete 208s
+judge_only open_4 complete 159s
+judge_only open_5 budget_limited 134s
+judge_only open_6 complete 141s

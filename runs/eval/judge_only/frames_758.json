@@ -1,0 +1,821 @@
+{
+ "objective": "Who was the Mayor of Quincy, Massachusetts when the Quincy Medical Center opened and who was the Mayor when it closed?",
+ "kind": "factual",
+ "config": {
+  "filter": "judge_only",
+  "max_rounds": 3,
+  "max_fetches": 100,
+  "min_notes_per_subq": 2,
+  "stall_threshold": 2,
+  "min_subq": 3,
+  "max_subq": 5,
+  "search_results": 20,
+  "cosine_top_k": 6,
+  "passages_per_page": 3,
+  "chunk_chars": 1000,
+  "page_max_chars": 12000,
+  "judge_batch": 16,
+  "relevance_threshold": 1.0,
+  "max_passages_to_extractor": 8,
+  "answered_threshold": 0.7,
+  "covered_threshold": 0.5,
+  "concurrency": 8,
+  "exclude_url_substrings": [
+   "huggingface.co",
+   "frames-benchmark",
+   "google/frames",
+   "kaggle.com"
+  ]
+ },
+ "provider": "tavily",
+ "extractor": "parallel_extract",
+ "embedder": "local:BAAI/bge-small-en-v1.5",
+ "status": "budget_limited",
+ "rounds": 2,
+ "answer": "The evidence does not identify the Mayor of Quincy when Quincy Medical Center opened in 1890. The Mayor of Quincy when it closed in 2014 was Thomas P. Koch.",
+ "report": "# Mayors of Quincy at QMC Opening and Closing\n**Answer:** The evidence does not identify the Mayor of Quincy when Quincy Medical Center opened in 1890. The Mayor of Quincy when it closed in 2014 was Thomas P. Koch.\n\n## Summary\nQuincy Medical Center opened in 1890, originally founded as Quincy Hospital and formally dedicated as the City Hospital of Quincy on June 17, 1890 [1, 3, 4, 5, 12]. The hospital closed on December 26, 2014, after its owner, Steward Health Care, announced the closure in November of that year [1, 4, 5, 7, 8, 9]. At the time of the closure in 2014, the Mayor of Quincy was Thomas P. Koch, who was actively involved in responding to the closure by demanding investigations from the state Attorney General [11, 13, 15, 16, 17]. The evidence notes contain no information about who was mayor in 1890.\n\n## Key findings\n*   **Hospital Opening:** Quincy Medical Center first opened in 1890 as Quincy Hospital, later known as the City Hospital of Quincy [1, 3, 4, 5].\n*   **Hospital Closure:** The hospital closed its inpatient operations on December 26, 2014, following a closure announcement by Steward Health Care in November 2014 [1, 4, 5, 7, 8].\n*   **Mayor at Closure:** In November and December 2014, Mayor Thomas P. Koch publicly addressed the closure, sent letters to the Attorney General requesting an investigation, and called the event traumatic for the city [11, 13, 15, 16, 17].\n*   **Official Response:** Mayor Koch's actions focused on demanding an investigation into whether the owner violated a 2011 purchase agreement and on protecting the interests of employees and residents [13, 14, 16, 17, 19].\n\n## Gaps and caveats\n*   The evidence provides no information about who served as Mayor of Quincy in 1890, when the hospital opened and was dedicated [1, 3, 4, 5, 12].\n*   The evidence confirms Thomas P. Koch was mayor during the closure process in 2014 but does not specify his exact start date as mayor or if he was mayor for the entire year [11, 13, 15].\n*   Some notes reference a final closure of the emergency department in 2020, but the main inpatient closure relevant to the question occurred in 2014 [5].\n\n## Sources\n[1] Quincy Medical Center | Wikiland - https://wikiland.org/fr/Quincy_City_Hospital\n[3] Quincy Medical Center closes its doors at midnight - The Boston Globe - https://www.bostonglobe.com/business/2014/12/26/quincy-medical-center-closes-its-doors-midnight/tU9GOvwImj8n7S1qmz8goN/story.html\n[4] Quincy Medical Center Explained - https://everything.explained.today/Quincy_Medical_Center\n[5] Quincy Medical Center \u2014 Grokipedia - https://grokipedia.com/page/quincy_medical_center\n[7] Quincy Medical Center - Reference.org - https://reference.org/facts/Quincy_Medical_Center/MG9KR0Ug\n[8] Since redeveloped Quincy Medical Center in Quincy Massachusetts Stock Photo - Alamy - https://www.alamy.com/since-redeveloped-quincy-medical-center-in-quincy-massachusetts-image365878363.html\n[9] Quincy Medical Center - Wikipedia - https://en.wikipedia.org/wiki/Quincy_Medical_Center#:~:text=It%20was%20closed%20in%202014,the%20same%20site%20until%202020.\n[11] Coakley reviewing Quincy hospital closing - The Boston Globe - https://www.bostonglobe.com/business/2014/11/07/coakley-reviewing-quincy-hospital-closing/DB7JUC2gvQqPZlzxObnlAJ/story.html\n[12] The Neighborhoods \u2014 Hospital Hill Neighborhoods Association - https://www.hhnaquincy.org/neighborhoods\n[13] Quincy mayor questions legality of hospital closure - https://www.wickedlocal.com/story/archive/2014/11/08/quincy-mayor-questions-legality-hospital/35673415007\n[14] https://www.patriotledger.com/story/news/local/2014/11/11/quincy-official-city-deserves-better/35673632007/ - https://www.patriotledger.com/story/news/local/2014/11/11/quincy-official-city-deserves-better/35673632007\n[15] Politicians, residents blast Quincy hospital closing - The Boston Globe - https://www.bostonglobe.com/business/2014/12/03/pols-residents-blast-quincy-hospital-closing/OOOElUKX0TUonuZR3pdsOO/story.html\n[16] Quincy Medical Center closure delayed, legal action looms - Dorchester Reporter - https://www.dotnews.com/2014/11/18/quincy-medical-center-closure-delayed-legal-action-looms\n[17] Coakley probing Quincy hospital closure; Steward pushes date to Feb. 4 - https://www.patriotledger.com/story/news/2014/11/19/coakley-probing-quincy-hospital-closure/35673449007\n[19] Quincy Medical Center to close Friday - https://www.patriotledger.com/story/business/2014/12/24/quincy-medical-center-to-close/35670919007\n",
+ "sources": {
+  "1": {
+   "url": "https://wikiland.org/fr/Quincy_City_Hospital",
+   "title": "Quincy Medical Center | Wikiland"
+  },
+  "2": {
+   "url": "https://en.wikipedia.org/wiki/Quincy_Medical_Center",
+   "title": "Quincy Medical Center - Wikipedia"
+  },
+  "3": {
+   "url": "https://www.bostonglobe.com/business/2014/12/26/quincy-medical-center-closes-its-doors-midnight/tU9GOvwImj8n7S1qmz8goN/story.html",
+   "title": "Quincy Medical Center closes its doors at midnight - The Boston Globe"
+  },
+  "4": {
+   "url": "https://everything.explained.today/Quincy_Medical_Center",
+   "title": "Quincy Medical Center Explained"
+  },
+  "5": {
+   "url": "https://grokipedia.com/page/quincy_medical_center",
+   "title": "Quincy Medical Center \u2014 Grokipedia"
+  },
+  "6": {
+   "url": "https://www.wickedlocal.com/story/archive/2014/11/06/quincy-medical-center-to-close/35997016007",
+   "title": "Quincy Medical Center to close; Hospital $20m in the red"
+  },
+  "7": {
+   "url": "https://reference.org/facts/Quincy_Medical_Center/MG9KR0Ug",
+   "title": "Quincy Medical Center - Reference.org"
+  },
+  "8": {
+   "url": "https://www.alamy.com/since-redeveloped-quincy-medical-center-in-quincy-massachusetts-image365878363.html",
+   "title": "Since redeveloped Quincy Medical Center in Quincy Massachusetts Stock Photo - Alamy"
+  },
+  "9": {
+   "url": "https://en.wikipedia.org/wiki/Quincy_Medical_Center#:~:text=It%20was%20closed%20in%202014,the%20same%20site%20until%202020.",
+   "title": "Quincy Medical Center - Wikipedia"
+  },
+  "10": {
+   "url": "https://patch.com/massachusetts/quincy/developer-buys-former-quincy-medical-center",
+   "title": "Developer Buys Former Quincy Medical Center | Quincy, MA Patch"
+  },
+  "11": {
+   "url": "https://www.bostonglobe.com/business/2014/11/07/coakley-reviewing-quincy-hospital-closing/DB7JUC2gvQqPZlzxObnlAJ/story.html",
+   "title": "Coakley reviewing Quincy hospital closing - The Boston Globe"
+  },
+  "12": {
+   "url": "https://www.hhnaquincy.org/neighborhoods",
+   "title": "The Neighborhoods \u2014 Hospital Hill Neighborhoods Association"
+  },
+  "13": {
+   "url": "https://www.wickedlocal.com/story/archive/2014/11/08/quincy-mayor-questions-legality-hospital/35673415007",
+   "title": "Quincy mayor questions legality of hospital closure"
+  },
+  "14": {
+   "url": "https://www.patriotledger.com/story/news/local/2014/11/11/quincy-official-city-deserves-better/35673632007",
+   "title": "https://www.patriotledger.com/story/news/local/2014/11/11/quincy-official-city-deserves-better/35673632007/"
+  },
+  "15": {
+   "url": "https://www.bostonglobe.com/business/2014/12/03/pols-residents-blast-quincy-hospital-closing/OOOElUKX0TUonuZR3pdsOO/story.html",
+   "title": "Politicians, residents blast Quincy hospital closing - The Boston Globe"
+  },
+  "16": {
+   "url": "https://www.dotnews.com/2014/11/18/quincy-medical-center-closure-delayed-legal-action-looms",
+   "title": "Quincy Medical Center closure delayed, legal action looms - Dorchester Reporter"
+  },
+  "17": {
+   "url": "https://www.patriotledger.com/story/news/2014/11/19/coakley-probing-quincy-hospital-closure/35673449007",
+   "title": "Coakley probing Quincy hospital closure; Steward pushes date to Feb. 4"
+  },
+  "18": {
+   "url": "https://www.patriotledger.com/story/news/2014/11/18/concerns-about-quincy-medical-center/35673473007",
+   "title": "Concerns about Quincy Medical Center closure aired at hearing"
+  },
+  "19": {
+   "url": "https://www.patriotledger.com/story/business/2014/12/24/quincy-medical-center-to-close/35670919007",
+   "title": "Quincy Medical Center to close Friday"
+  }
+ },
+ "notes": [
+  {
+   "fact": "Quincy Medical Center was founded in 1890.",
+   "url": "https://wikiland.org/fr/Quincy_City_Hospital",
+   "title": "Quincy Medical Center | Wikiland",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Quincy Medical Center opened in 1890.",
+   "url": "https://wikiland.org/fr/Quincy_City_Hospital",
+   "title": "Quincy Medical Center | Wikiland",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Quincy Medical Center opened in 1890.",
+   "url": "https://en.wikipedia.org/wiki/Quincy_Medical_Center",
+   "title": "Quincy Medical Center - Wikipedia",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Quincy Medical Center first opened its doors as Quincy Hospital in 1890.",
+   "url": "https://www.bostonglobe.com/business/2014/12/26/quincy-medical-center-closes-its-doors-midnight/tU9GOvwImj8n7S1qmz8goN/story.html",
+   "title": "Quincy Medical Center closes its doors at midnight - The Boston Globe",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Quincy Medical Center was founded in 1890 as Quincy Hospital.",
+   "url": "https://everything.explained.today/Quincy_Medical_Center",
+   "title": "Quincy Medical Center Explained",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Quincy Medical Center was originally established in 1890 as Quincy Hospital.",
+   "url": "https://grokipedia.com/page/quincy_medical_center",
+   "title": "Quincy Medical Center \u2014 Grokipedia",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Quincy Hospital was founded in 1890 in Quincy, Massachusetts.",
+   "url": "https://grokipedia.com/page/quincy_medical_center",
+   "title": "Quincy Medical Center \u2014 Grokipedia",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "The hospital opened as a modest cottage-style operation.",
+   "url": "https://grokipedia.com/page/quincy_medical_center",
+   "title": "Quincy Medical Center \u2014 Grokipedia",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Dedicated formally as the City Hospital of Quincy on June 17, 1890.",
+   "url": "https://grokipedia.com/page/quincy_medical_center",
+   "title": "Quincy Medical Center \u2014 Grokipedia",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Quincy Medical Center opened in 1890.",
+   "url": "https://www.wickedlocal.com/story/archive/2014/11/06/quincy-medical-center-to-close/35997016007",
+   "title": "Quincy Medical Center to close; Hospital $20m in the red",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Quincy Medical Center was a small community hospital located in Quincy, Massachusetts for 124 years, from 1890 to 2014.",
+   "url": "https://reference.org/facts/Quincy_Medical_Center/MG9KR0Ug",
+   "title": "Quincy Medical Center - Reference.org",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Quincy Medical Center was founded in 1890 as Quincy Hospital.",
+   "url": "https://reference.org/facts/Quincy_Medical_Center/MG9KR0Ug",
+   "title": "Quincy Medical Center - Reference.org",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Closed December 26, 2014 ( 2014-12-26 ).",
+   "url": "https://wikiland.org/fr/Quincy_City_Hospital",
+   "title": "Quincy Medical Center | Wikiland",
+   "subq_id": "sq3",
+   "root": "sq3"
+  },
+  {
+   "fact": "Steward announced in November 2014 that the hospital would close on December 31.",
+   "url": "https://wikiland.org/fr/Quincy_City_Hospital",
+   "title": "Quincy Medical Center | Wikiland",
+   "subq_id": "sq3",
+   "root": "sq3"
+  },
+  {
+   "fact": "The hospital was given a waiver allowing them to close inpatient operations on December 26, 2014.",
+   "url": "https://wikiland.org/fr/Quincy_City_Hospital",
+   "title": "Quincy Medical Center | Wikiland",
+   "subq_id": "sq3",
+   "root": "sq3"
+  },
+  {
+   "fact": "It was closed in 2014 due to year of financial difficulties.",
+   "url": "https://wikiland.org/fr/Quincy_City_Hospital",
+   "title": "Quincy Medical Center | Wikiland",
+   "subq_id": "sq3",
+   "root": "sq3"
+  },
+  {
+   "fact": "The remainder of the hospital was closed on December 26, 2014.",
+   "url": "https://www.alamy.com/since-redeveloped-quincy-medical-center-in-quincy-massachusetts-image365878363.html",
+   "title": "Since redeveloped Quincy Medical Center in Quincy Massachusetts Stock Photo - Alamy",
+   "subq_id": "sq3",
+   "root": "sq3"
+  },
+  {
+   "fact": "It was originally scheduled to close December 31, 2014.",
+   "url": "https://www.alamy.com/since-redeveloped-quincy-medical-center-in-quincy-massachusetts-image365878363.html",
+   "title": "Since redeveloped Quincy Medical Center in Quincy Massachusetts Stock Photo - Alamy",
+   "subq_id": "sq3",
+   "root": "sq3"
+  },
+  {
+   "fact": "Quincy Medical Center was closed in 2014.",
+   "url": "https://en.wikipedia.org/wiki/Quincy_Medical_Center#:~:text=It%20was%20closed%20in%202014,the%20same%20site%20until%202020.",
+   "title": "Quincy Medical Center - Wikipedia",
+   "subq_id": "sq3",
+   "root": "sq3"
+  },
+  {
+   "fact": "It was closed on December 26, 2014.",
+   "url": "https://en.wikipedia.org/wiki/Quincy_Medical_Center#:~:text=It%20was%20closed%20in%202014,the%20same%20site%20until%202020.",
+   "title": "Quincy Medical Center - Wikipedia",
+   "subq_id": "sq3",
+   "root": "sq3"
+  },
+  {
+   "fact": "The hospital faced its abrupt closure on December 26, 2014.",
+   "url": "https://grokipedia.com/page/quincy_medical_center",
+   "title": "Quincy Medical Center \u2014 Grokipedia",
+   "subq_id": "sq3",
+   "root": "sq3"
+  },
+  {
+   "fact": "By November 2014, Steward announced closure by December 31.",
+   "url": "https://grokipedia.com/page/quincy_medical_center",
+   "title": "Quincy Medical Center \u2014 Grokipedia",
+   "subq_id": "sq3",
+   "root": "sq3"
+  },
+  {
+   "fact": "Its emergency department persisted briefly until final closure in 2020.",
+   "url": "https://grokipedia.com/page/quincy_medical_center",
+   "title": "Quincy Medical Center \u2014 Grokipedia",
+   "subq_id": "sq3",
+   "root": "sq3"
+  },
+  {
+   "fact": "Quincy Medical Center was closed in 2014.",
+   "url": "https://everything.explained.today/Quincy_Medical_Center",
+   "title": "Quincy Medical Center Explained",
+   "subq_id": "sq3",
+   "root": "sq3"
+  },
+  {
+   "fact": "Steward announced in November 2014 that the hospital would close on December 31.",
+   "url": "https://everything.explained.today/Quincy_Medical_Center",
+   "title": "Quincy Medical Center Explained",
+   "subq_id": "sq3",
+   "root": "sq3"
+  },
+  {
+   "fact": "The hospital was given a waiver allowing them to close inpatient operations on December 26, 2014.",
+   "url": "https://everything.explained.today/Quincy_Medical_Center",
+   "title": "Quincy Medical Center Explained",
+   "subq_id": "sq3",
+   "root": "sq3"
+  },
+  {
+   "fact": "Quincy Medical Center closes its doors at midnight on December 26, 2014.",
+   "url": "https://everything.explained.today/Quincy_Medical_Center",
+   "title": "Quincy Medical Center Explained",
+   "subq_id": "sq3",
+   "root": "sq3"
+  },
+  {
+   "fact": "Closed December 26, 2014.",
+   "url": "https://reference.org/facts/Quincy_Medical_Center/MG9KR0Ug",
+   "title": "Quincy Medical Center - Reference.org",
+   "subq_id": "sq3",
+   "root": "sq3"
+  },
+  {
+   "fact": "The hospital was closed in 2014.",
+   "url": "https://reference.org/facts/Quincy_Medical_Center/MG9KR0Ug",
+   "title": "Quincy Medical Center - Reference.org",
+   "subq_id": "sq3",
+   "root": "sq3"
+  },
+  {
+   "fact": "Ultimately due to low inpatient volume, the hospital was given a waiver allowing them to close inpatient operations on December 26, 2014.",
+   "url": "https://reference.org/facts/Quincy_Medical_Center/MG9KR0Ug",
+   "title": "Quincy Medical Center - Reference.org",
+   "subq_id": "sq3",
+   "root": "sq3"
+  },
+  {
+   "fact": "The hospital management company that owned Quincy Medical Center closed down the hospital in 2014.",
+   "url": "https://patch.com/massachusetts/quincy/developer-buys-former-quincy-medical-center",
+   "title": "Developer Buys Former Quincy Medical Center | Quincy, MA Patch",
+   "subq_id": "sq3",
+   "root": "sq3"
+  },
+  {
+   "fact": "Steward Health Care announced on Thursday, November 6, 2014, that Quincy Medical Center will close.",
+   "url": "https://www.wickedlocal.com/story/archive/2014/11/06/quincy-medical-center-to-close/35997016007",
+   "title": "Quincy Medical Center to close; Hospital $20m in the red",
+   "subq_id": "sq3",
+   "root": "sq3"
+  },
+  {
+   "fact": "The hospital will close by Dec. 31, 2014.",
+   "url": "https://www.wickedlocal.com/story/archive/2014/11/06/quincy-medical-center-to-close/35997016007",
+   "title": "Quincy Medical Center to close; Hospital $20m in the red",
+   "subq_id": "sq3",
+   "root": "sq3"
+  },
+  {
+   "fact": "Steward announced the hospital will close at the end of the year in 2014.",
+   "url": "https://www.wickedlocal.com/story/archive/2014/11/06/quincy-medical-center-to-close/35997016007",
+   "title": "Quincy Medical Center to close; Hospital $20m in the red",
+   "subq_id": "sq3",
+   "root": "sq3"
+  },
+  {
+   "fact": "Quincy Mayor Thomas P. Koch sent a letter to Coakley Friday demanding a thorough investigation.",
+   "url": "https://www.bostonglobe.com/business/2014/11/07/coakley-reviewing-quincy-hospital-closing/DB7JUC2gvQqPZlzxObnlAJ/story.html",
+   "title": "Coakley reviewing Quincy hospital closing - The Boston Globe",
+   "subq_id": "sq4",
+   "root": "sq4"
+  },
+  {
+   "fact": "Quincy Mayor Thomas P. Koch told the Globe Thursday that the hospital\u2019s closing was not surprising given its financial circumstances.",
+   "url": "https://www.bostonglobe.com/business/2014/11/07/coakley-reviewing-quincy-hospital-closing/DB7JUC2gvQqPZlzxObnlAJ/story.html",
+   "title": "Coakley reviewing Quincy hospital closing - The Boston Globe",
+   "subq_id": "sq4",
+   "root": "sq4"
+  },
+  {
+   "fact": "It was dedicated as the City Hospital of Quincy on June 17, 1890.",
+   "url": "https://www.hhnaquincy.org/neighborhoods",
+   "title": "The Neighborhoods \u2014 Hospital Hill Neighborhoods Association",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "Mayor Thomas Koch sent a letter to Attorney General Martha Coakley's office Friday afternoon asking the AG to investigate whether Steward violated its 2011 hospital purchase agreement.",
+   "url": "https://www.wickedlocal.com/story/archive/2014/11/08/quincy-mayor-questions-legality-hospital/35673415007",
+   "title": "Quincy mayor questions legality of hospital closure",
+   "subq_id": "sq4.r1",
+   "root": "sq4"
+  },
+  {
+   "fact": "Koch, in his letter to Coakley, also questioned whether Steward met its financial obligations to Quincy Medical as part of the 2011 agreement.",
+   "url": "https://www.wickedlocal.com/story/archive/2014/11/08/quincy-mayor-questions-legality-hospital/35673415007",
+   "title": "Quincy mayor questions legality of hospital closure",
+   "subq_id": "sq4.r1",
+   "root": "sq4"
+  },
+  {
+   "fact": "Koch wrote in a letter sent to Coakley on Friday afternoon: 'Only a full investigation can meet that goal.'",
+   "url": "https://www.wickedlocal.com/story/archive/2014/11/08/quincy-mayor-questions-legality-hospital/35673415007",
+   "title": "Quincy mayor questions legality of hospital closure",
+   "subq_id": "sq4.r1",
+   "root": "sq4"
+  },
+  {
+   "fact": "The letter was sent regarding Steward Health Care's plan to close Quincy Medical Center by the end of the year.",
+   "url": "https://www.wickedlocal.com/story/archive/2014/11/08/quincy-mayor-questions-legality-hospital/35673415007",
+   "title": "Quincy mayor questions legality of hospital closure",
+   "subq_id": "sq4.r1",
+   "root": "sq4"
+  },
+  {
+   "fact": "The letter was sent in November 2014, as indicated by the article date (2014/11/08).",
+   "url": "https://www.wickedlocal.com/story/archive/2014/11/08/quincy-mayor-questions-legality-hospital/35673415007",
+   "title": "Quincy mayor questions legality of hospital closure",
+   "subq_id": "sq4.r1",
+   "root": "sq4"
+  },
+  {
+   "fact": "Last week, Koch sent a letter urging Attorney General Martha Coakley to investigate whether Steward would be in violation of a 2011 agreement.",
+   "url": "https://www.patriotledger.com/story/news/local/2014/11/11/quincy-official-city-deserves-better/35673632007",
+   "title": "https://www.patriotledger.com/story/news/local/2014/11/11/quincy-official-city-deserves-better/35673632007/",
+   "subq_id": "sq4.r1",
+   "root": "sq4"
+  },
+  {
+   "fact": "The letter was sent in November 2014.",
+   "url": "https://www.patriotledger.com/story/news/local/2014/11/11/quincy-official-city-deserves-better/35673632007",
+   "title": "https://www.patriotledger.com/story/news/local/2014/11/11/quincy-official-city-deserves-better/35673632007/",
+   "subq_id": "sq4.r1",
+   "root": "sq4"
+  },
+  {
+   "fact": "The letter concerns the Quincy Medical Center closure.",
+   "url": "https://www.patriotledger.com/story/news/local/2014/11/11/quincy-official-city-deserves-better/35673632007",
+   "title": "https://www.patriotledger.com/story/news/local/2014/11/11/quincy-official-city-deserves-better/35673632007/",
+   "subq_id": "sq4.r1",
+   "root": "sq4"
+  },
+  {
+   "fact": "The agreement required Steward to keep the hospital open for at least six to seven years.",
+   "url": "https://www.patriotledger.com/story/news/local/2014/11/11/quincy-official-city-deserves-better/35673632007",
+   "title": "https://www.patriotledger.com/story/news/local/2014/11/11/quincy-official-city-deserves-better/35673632007/",
+   "subq_id": "sq4.r1",
+   "root": "sq4"
+  },
+  {
+   "fact": "The agreement required Steward to give officials at least six months notice of any closure.",
+   "url": "https://www.patriotledger.com/story/news/local/2014/11/11/quincy-official-city-deserves-better/35673632007",
+   "title": "https://www.patriotledger.com/story/news/local/2014/11/11/quincy-official-city-deserves-better/35673632007/",
+   "subq_id": "sq4.r1",
+   "root": "sq4"
+  },
+  {
+   "fact": "Mayor Thomas P. Koch called the hospital closing a \u201ctraumatic\u201d experience for Quincy.",
+   "url": "https://www.bostonglobe.com/business/2014/12/03/pols-residents-blast-quincy-hospital-closing/OOOElUKX0TUonuZR3pdsOO/story.html",
+   "title": "Politicians, residents blast Quincy hospital closing - The Boston Globe",
+   "subq_id": "sq4.r1",
+   "root": "sq4"
+  },
+  {
+   "fact": "\u201cWe\u2019re going to continue to hold Steward Health Care to the commitments they made back in 2011,\u201d when Steward bought the hospital, Koch said.",
+   "url": "https://www.bostonglobe.com/business/2014/12/03/pols-residents-blast-quincy-hospital-closing/OOOElUKX0TUonuZR3pdsOO/story.html",
+   "title": "Politicians, residents blast Quincy hospital closing - The Boston Globe",
+   "subq_id": "sq4.r1",
+   "root": "sq4"
+  },
+  {
+   "fact": "Quincy Mayor Thomas Koch wrote a letter to Coakley last week asking for a \u201cthorough investigation\u201d of the terms of the closure.",
+   "url": "https://www.dotnews.com/2014/11/18/quincy-medical-center-closure-delayed-legal-action-looms",
+   "title": "Quincy Medical Center closure delayed, legal action looms - Dorchester Reporter",
+   "subq_id": "sq4.r1",
+   "root": "sq4"
+  },
+  {
+   "fact": "The letter was written in November 2014.",
+   "url": "https://www.dotnews.com/2014/11/18/quincy-medical-center-closure-delayed-legal-action-looms",
+   "title": "Quincy Medical Center closure delayed, legal action looms - Dorchester Reporter",
+   "subq_id": "sq4.r1",
+   "root": "sq4"
+  },
+  {
+   "fact": "The letter was about the Quincy Medical Center closure investigation.",
+   "url": "https://www.dotnews.com/2014/11/18/quincy-medical-center-closure-delayed-legal-action-looms",
+   "title": "Quincy Medical Center closure delayed, legal action looms - Dorchester Reporter",
+   "subq_id": "sq4.r1",
+   "root": "sq4"
+  },
+  {
+   "fact": "Mayor Koch stated: \u201cOnly a full investigation can meet that goal.\u201d",
+   "url": "https://www.dotnews.com/2014/11/18/quincy-medical-center-closure-delayed-legal-action-looms",
+   "title": "Quincy Medical Center closure delayed, legal action looms - Dorchester Reporter",
+   "subq_id": "sq4.r1",
+   "root": "sq4"
+  },
+  {
+   "fact": "Mayor Koch wrote: \u201cI firmly believe that we must do everything in our power to ensure that the interests of the employees of Quincy Medical Center and the residents of the City of Quincy are protected to every extent possible.\u201d",
+   "url": "https://www.dotnews.com/2014/11/18/quincy-medical-center-closure-delayed-legal-action-looms",
+   "title": "Quincy Medical Center closure delayed, legal action looms - Dorchester Reporter",
+   "subq_id": "sq4.r1",
+   "root": "sq4"
+  },
+  {
+   "fact": "Quincy Mayor Thomas Koch wrote to Coakley last week asking for a \u201cthorough investigation\u201d into Quincy Medical Center\u2019s closure.",
+   "url": "https://www.patriotledger.com/story/news/2014/11/19/coakley-probing-quincy-hospital-closure/35673449007",
+   "title": "Coakley probing Quincy hospital closure; Steward pushes date to Feb. 4",
+   "subq_id": "sq4.r1",
+   "root": "sq4"
+  },
+  {
+   "fact": "Quincy Mayor Thomas Koch wrote to Coakley in November 2014.",
+   "url": "https://www.patriotledger.com/story/news/2014/11/19/coakley-probing-quincy-hospital-closure/35673449007",
+   "title": "Coakley probing Quincy hospital closure; Steward pushes date to Feb. 4",
+   "subq_id": "sq4.r1",
+   "root": "sq4"
+  },
+  {
+   "fact": "Quincy Mayor Thomas Koch asked for a thorough investigation into Quincy Medical Center's closure.",
+   "url": "https://www.patriotledger.com/story/news/2014/11/19/coakley-probing-quincy-hospital-closure/35673449007",
+   "title": "Coakley probing Quincy hospital closure; Steward pushes date to Feb. 4",
+   "subq_id": "sq4.r1",
+   "root": "sq4"
+  },
+  {
+   "fact": "Quincy Mayor Thomas Koch wrote to Coakley about Quincy Medical Center's closure.",
+   "url": "https://www.patriotledger.com/story/news/2014/11/19/coakley-probing-quincy-hospital-closure/35673449007",
+   "title": "Coakley probing Quincy hospital closure; Steward pushes date to Feb. 4",
+   "subq_id": "sq4.r1",
+   "root": "sq4"
+  },
+  {
+   "fact": "Quincy Mayor Thomas Koch wrote to Coakley to ensure the interests of employees and residents are protected.",
+   "url": "https://www.patriotledger.com/story/news/2014/11/19/coakley-probing-quincy-hospital-closure/35673449007",
+   "title": "Coakley probing Quincy hospital closure; Steward pushes date to Feb. 4",
+   "subq_id": "sq4.r1",
+   "root": "sq4"
+  },
+  {
+   "fact": "Mayor Thomas Koch and Quincy\u2019s State House delegation have also called on the AG to challenge the closure.",
+   "url": "https://www.patriotledger.com/story/news/2014/11/18/concerns-about-quincy-medical-center/35673473007",
+   "title": "Concerns about Quincy Medical Center closure aired at hearing",
+   "subq_id": "sq4.r1",
+   "root": "sq4"
+  },
+  {
+   "fact": "Mayor Thomas Koch said the attorney general\u2019s office is the only agency that can enforce the agreement.",
+   "url": "https://www.patriotledger.com/story/business/2014/12/24/quincy-medical-center-to-close/35670919007",
+   "title": "Quincy Medical Center to close Friday",
+   "subq_id": "sq4.r1",
+   "root": "sq4"
+  },
+  {
+   "fact": "Koch said Tuesday, \u201cOur legal team is still working with the attorney general\u2019s office to make the best out of a difficult situation.\u201d",
+   "url": "https://www.patriotledger.com/story/business/2014/12/24/quincy-medical-center-to-close/35670919007",
+   "title": "Quincy Medical Center to close Friday",
+   "subq_id": "sq4.r1",
+   "root": "sq4"
+  },
+  {
+   "fact": "Christopher Loh, a spokesman for Coakley, said the office was still in discussions with Steward about the 2011 agreement.",
+   "url": "https://www.patriotledger.com/story/business/2014/12/24/quincy-medical-center-to-close/35670919007",
+   "title": "Quincy Medical Center to close Friday",
+   "subq_id": "sq4.r1",
+   "root": "sq4"
+  }
+ ],
+ "drafts": [
+  {
+   "round": 1,
+   "answer": "The evidence notes do not contain information identifying the Mayor of Quincy, Massachusetts when Quincy Medical Center opened in 1890 or when it closed in 2014.",
+   "p_answered": 0.05,
+   "coverage": {
+    "sq1": 0.98,
+    "sq2": 0.03,
+    "sq3": 0.98,
+    "sq4": 0.22
+   },
+   "gaps": [
+    [
+     "sq2",
+     "Who was the Mayor of Quincy, Massachusetts at that opening date?  [only 0 supporting page(s), need 2; verifier coverage 0.03]"
+    ],
+    [
+     "sq4",
+     "Who was the Mayor of Quincy, Massachusetts at that closing date?  [only 1 supporting page(s), need 2; verifier coverage 0.22]"
+    ]
+   ],
+   "gate_failed": [
+    "sq2",
+    "sq4"
+   ],
+   "verdict": "not_achieved",
+   "notes": 36,
+   "fetches_used": 79,
+   "round_wall_s": 130.21
+  },
+  {
+   "round": 2,
+   "answer": "The evidence does not identify the Mayor of Quincy when Quincy Medical Center opened in 1890. The Mayor of Quincy when it closed in 2014 was Thomas P. Koch.",
+   "p_answered": 0.14,
+   "coverage": {
+    "sq1": 0.98,
+    "sq2": 0.04,
+    "sq3": 0.98,
+    "sq4": 0.95
+   },
+   "gaps": [
+    [
+     "sq2",
+     "Who was Mayor of Quincy, Massachusetts in June 1890 when Quincy Hospital was formally dedicated as City Hospital of Quincy?  [only 1 supporting page(s), need 2; verifier coverage 0.04]"
+    ]
+   ],
+   "gate_failed": [
+    "sq2"
+   ],
+   "verdict": "not_achieved",
+   "notes": 63,
+   "fetches_used": 100,
+   "round_wall_s": 59.27
+  }
+ ],
+ "goal": {
+  "objective": "Who was the Mayor of Quincy, Massachusetts when the Quincy Medical Center opened and who was the Mayor when it closed?",
+  "status": "budget_limited",
+  "phase": "executing",
+  "rounds": 2,
+  "stall_count": 1,
+  "sub_questions": [
+   {
+    "id": "sq1",
+    "root": "sq1",
+    "text": "When did Quincy Medical Center in Massachusetts open?",
+    "round": 0
+   },
+   {
+    "id": "sq2",
+    "root": "sq2",
+    "text": "Who was the Mayor of Quincy, Massachusetts at that opening date?",
+    "round": 0
+   },
+   {
+    "id": "sq3",
+    "root": "sq3",
+    "text": "When did Quincy Medical Center in Massachusetts close?",
+    "round": 0
+   },
+   {
+    "id": "sq4",
+    "root": "sq4",
+    "text": "Who was the Mayor of Quincy, Massachusetts at that closing date?",
+    "round": 0
+   },
+   {
+    "id": "sq2.r1",
+    "root": "sq2",
+    "text": "Who was Mayor of Quincy, Massachusetts in June 1890 when Quincy Hospital was formally dedicated as City Hospital of Quincy?",
+    "round": 1
+   },
+   {
+    "id": "sq4.r1",
+    "root": "sq4",
+    "text": "Quincy Mayor Thomas P. Koch letter to Coakley November 2014 about Quincy Medical Center closure investigation",
+    "round": 1
+   }
+  ],
+  "history": [
+   {
+    "event": "goal_created",
+    "round": 0,
+    "objective": "Who was the Mayor of Quincy, Massachusetts when the Quincy Medical Center opened and who was the Mayor when it closed?"
+   },
+   {
+    "event": "planned",
+    "round": 0,
+    "sub_questions": [
+     "When did Quincy Medical Center in Massachusetts open?",
+     "Who was the Mayor of Quincy, Massachusetts at that opening date?",
+     "When did Quincy Medical Center in Massachusetts close?",
+     "Who was the Mayor of Quincy, Massachusetts at that closing date?"
+    ]
+   },
+   {
+    "event": "round_started",
+    "round": 1,
+    "open": [
+     "sq1",
+     "sq2",
+     "sq3",
+     "sq4"
+    ]
+   },
+   {
+    "event": "verdict",
+    "round": 1,
+    "verdict": "not_achieved",
+    "p_answered": 0.05,
+    "gaps": [
+     "sq2",
+     "sq4"
+    ]
+   },
+   {
+    "event": "rewritten",
+    "round": 1,
+    "sub_questions": [
+     "Who was Mayor of Quincy, Massachusetts in June 1890 when Quincy Hospital was formally dedicated as City Hospital of Quincy?",
+     "Quincy Mayor Thomas P. Koch letter to Coakley November 2014 about Quincy Medical Center closure investigation"
+    ]
+   },
+   {
+    "event": "round_started",
+    "round": 2,
+    "open": [
+     "sq2.r1",
+     "sq4.r1"
+    ]
+   },
+   {
+    "event": "verdict",
+    "round": 2,
+    "verdict": "not_achieved",
+    "p_answered": 0.14,
+    "gaps": [
+     "sq2"
+    ]
+   },
+   {
+    "event": "budget_limited",
+    "round": 2
+   }
+  ]
+ },
+ "metrics": {
+  "total_wall_s": 194.79,
+  "stage_busy_s": {
+   "plan": 2.16,
+   "search": 3.82,
+   "fetch": 343.14,
+   "judge_relevance": 3.03,
+   "extract": 19.48,
+   "synthesize": 20.69,
+   "verify": 0.16,
+   "rewrite": 3.15
+  },
+  "stage_calls": {
+   "plan": 1,
+   "search": 6,
+   "fetch": 6,
+   "judge_relevance": 6,
+   "extract": 6,
+   "synthesize": 2,
+   "verify": 2,
+   "rewrite": 1
+  },
+  "models": {
+   "deepseek/deepseek-v3.2": {
+    "calls": 40,
+    "prompt_tokens": 32925,
+    "completion_tokens": 4068,
+    "cost_usd": 0.01171456,
+    "latency_s": 119.28423857688904
+   },
+   "jev:typesafe/jev-1.14-20261014": {
+    "calls": 65,
+    "prompt_tokens": 380356,
+    "completion_tokens": 15384,
+    "cost_usd": 0.015974952,
+    "latency_s": 10.024258613586426
+   }
+  },
+  "tokens_total": 432733,
+  "cost_usd": 0.02769,
+  "counters": {
+   "searches": 6,
+   "duplicate_urls_skipped": 2,
+   "pages_fetch_attempted": 100,
+   "fetch_method:direct_html:trafilatura": 27,
+   "pages_fetched_ok": 89,
+   "fetch_fail_reason:parallel_extract_error_readtimeout": 50,
+   "fetch_method:parallel_extract": 51,
+   "fetch_fail_reason:too_short": 3,
+   "fetch_fail_reason:jina_too_short": 8,
+   "fetch_fail_reason:http_403": 14,
+   "fetch_method:jina": 11,
+   "judge_calls": 63,
+   "passages_judged": 973,
+   "fetch_fail_reason:parallel_extract_empty": 22,
+   "fetch_method:excerpt": 11,
+   "pages_snippet_fallback": 11,
+   "fetch_fail_reason:http_402": 12,
+   "fetch_fail_reason:jina_timeout": 13,
+   "fetch_fail_reason:empty_extract": 1,
+   "fetch_fail_reason:deadline": 2,
+   "fetch_fail_reason:http_400": 2,
+   "pages_kept": 24,
+   "illegal_citations_removed": 0,
+   "illegal_urls_removed": 0,
+   "rewrites": 1,
+   "page_cache_hits": 6,
+   "skipped_budget": 12
+  }
+ },
+ "page_text": {
+  "https://www.bostonglobe.com/business/2014/11/07/coakley-reviewing-quincy-hospital-closing/DB7JUC2gvQqPZlzxObnlAJ/story.html": "It remained unclear Friday whether Steward Health Care System would face any penalties for the planned closing of its struggling community hospital in Quincy, a move that appears to violate an agreement with Attorney General Martha Coakley.\nWhen the for-profit hospital chain Steward acquired Quincy Medical Center in 2011, it promised to keep the hospital open for at least 10 years, or 6\u00bd years under poor financial conditions, and to give 18 months\u2019 notice before closing the facility. But just three years later, Steward plans to close Quincy Medical, citing a shortage of patients and deteriorating finances. The hospital would shut its doors Dec. 31.\nCoakley\u2019s office declined to comment on whether it believes Steward has violated the agreement and whether it would take actions to enforce the agreement. \u201cOur review is ongoing,\u201d Coakley\u2019s spokesman Brad Puffer said.\nQuincy Mayor Thomas P. Koch, who told the Globe Thursday that the hospital\u2019s closing was not surprising given its financial circumstances, sent a letter to Coakley Friday demanding a thorough investigation.\n\u201cWhile I understand the financial principles guiding Steward\u2019s decision-making process, I firmly believe that we must do everything in our power to ensure that the interests of the employees of Quincy Medical Center and the residents of the city of Quincy are protected to every extent possible,\u201d Koch said. \u201cOnly a full investigation can meet that goal.\u201d\nState law also requires hospitals to give 90 days\u2019 notice before closing. The Department of Public Health said it received Steward\u2019s notice Thursday night, fewer than 60 days before the planned closing date.\nSpokeswoman Anne Roach said the department intends to hold a public hearing on the hospital closing, as required by law.\nSteward representatives did not specifically address potential violations but said they would keep some services in Quincy even after shutting down the city\u2019s only hospital. Steward spokeswoman Brooke Thurston said the company is scouting locations for an urgent care center and an emergency room in Quincy, which are scheduled to open in January after the hospital closes.\n\u201cWe remain committed to Quincy,\u201d Thurston said.\nCoakley\u2019s office told Steward in 2011 that it must spend at least $34 million to improve and expand services at Quincy Medical Center within five years. Steward said it has met that measure, by spending $72 million on capital projects.\nThe company said it also spent more than $34 million to support operations as the hospital continued to lose money.\nQuincy Medical Center struggled for many years before going into bankruptcy in 2011. Steward then took over the 124-year-old hospital, as part of a plan to transform health care by providing low-cost, high-quality care in communities.\nBut the number of patients choosing Quincy Medical has continued to slide as more seek care at hospitals on the South Shore and in Boston.\nThis year, only 20 percent of Quincy Medical Center\u2019s 196 beds have been full, and the hospital is expected to lose $20 million.\n\u201cKeeping a hospital open under these circumstances makes no sense,\u201d Thurston said. \u201cThat is why we are transitioning to a system of health care options that better meet the long-term needs of the Quincy community.\u201d\nThe hospital closing will displace nearly 700 workers, many of them members of the Massachusetts Nurses Association or the Service Employees International Union Local 1199. Steward said it will help workers find positions at its other facilities.\nRelated coverage:\n\u2022 Quincy hospital set for closure\n\u2022 Mass. hospital profits rose last year, report says\n\u2022 Quincy Medical Center seeks fiscal turnaround\n\u2022 Boston Capital: Steward hospital finances prompt protest\n\u2022 Quincy Medical Center puts its new face forward\nPriyanka Dayal McCluskey can be reached at priyanka.mccluskey\n@globe.com. Follow her on Twitter @priyanka_dayal.",
+  "https://wikiland.org/fr/Quincy_City_Hospital": "[leer wikipedia con nuevo dise\u00f1o](https://wikiland.org/)\n\n[# Quincy Medical Center](https://wikiland.org/wiki/Quincy_City_Hospital)\n\nFormer hospital in Quincy, Massachusetts\n\nHospital in Massachusetts, United States\n\n|Quincy Medical Center | |\n| --- | --- |\n|[Steward Health Care System](https://wikiland.org/fr/Steward_Health_Care_System \"Steward Health Care System\") | |\n| | |\n|Geography | |\n|Location |Hospital Hill, Quincy, Massachusetts, United States |\n|[Coordinates](https://wikiland.org/fr/Geographic_coordinate_system \"Geographic coordinate system\") |42\u00b015\u203204\u2033N 71\u00b000\u203247\u2033W\ufeff / \ufeff42.25111\u00b0N 71.01306\u00b0W\ufeff / 42.25111; -71.01306 |\n|Organization | |\n|[Care system](https://wikiland.org/fr/Health_system \"Health system\") |Private |\n|[Funding](https://wikiland.org/fr/Hospital \"Hospital\") |[For-profit hospital](https://wikiland.org/fr/For-profit_hospital \"For-profit hospital\") |\n|[Type](https://wikiland.org/fr/Hospital \"Hospital\") |[Teaching](https://wikiland.org/fr/Teaching_hospital \"Teaching hospital\") |\n|[Affiliated university](https://wikiland.org/fr/University \"University\") |Boston University |\n|Services | |\n|[Emergency department](https://wikiland.org/fr/Emergency_department \"Emergency department\") |Yes |\n|Beds |90 |\n|Public transit access |Massachusetts Bay Transportation Authority |\n|History | |\n|Former names |* Quincy Hospital\n* Quincy City Hospital |\n|Opened |1890 ( 1890 ) |\n|Closed |December 26, 2014 ( 2014-12-26 ) |\n|Demolished |2021 |\n|Links | |\n|Website |Official site |\n|Lists |[Hospitals in Massachusetts](https://wikiland.org/fr/List_of_hospitals_in_Massachusetts \"List of hospitals in Massachusetts\") |\n\n**Quincy Medical Center** was a small [for-profit](https://wikiland.org/fr/For-profit \"For-profit\") [community hospital](https://wikiland.org/fr/Community_hospital \"Community hospital\") located in [Quincy, Massachusetts](https://wikiland.org/fr/Quincy,_Massachusetts \"Quincy, Massachusetts\") for 124 years, from 1890 to 2014. [1] A [municipal hospital](https://wikiland.org/fr/Municipal_hospital \"Municipal hospital\") for most of its existence, it transitioned to [non-profit](https://wikiland.org/fr/Non-profit_hospital \"Non-profit hospital\") in 1999 and then for-profit when it was purchased by [Steward Health Care](https://wikiland.org/fr/Steward_Health_Care \"Steward Health Care\") in 2011. It was closed in 2014 due to year of financial difficulties, though Steward's nearby [Carney Hospital](https://wikiland.org/fr/Carney_Hospital \"Carney Hospital\") continued to operate the former hospital's ED as a stand-alone on the same site until 2020. [2]\n\nDuring its history, the hospital offered a varying range of services, including [emergency care](https://wikiland.org/fr/Emergency_department \"Emergency department\") , [behavioral health](https://wikiland.org/fr/Psychiatric_hospital \"Psychiatric hospital\") , [obstetrics](https://wikiland.org/fr/Obstetrics \"Obstetrics\") , [surgery](https://wikiland.org/fr/Surgery \"Surgery\") , and [orthopedics](https://wikiland.org/fr/Orthopedics \"Orthopedics\") .\n\nIn 2013, its final full fiscal year, Quincy Medical Center operated with total revenues of $79 million, at a loss of $19.7 million, and discharged 4,803 [inpatients](https://wikiland.org/fr/Inpatient_care \"Inpatient care\") . [3] In 2014, the year it closed, the hospital operated with total revenues of $68 million and losses of $39 million, and discharged 4,419 inpatients. [4]\n\n## History\n\nQuincy Medical Center was founded in 1890 as Quincy Hospital, established to treat local [granite](https://wikiland.org/fr/Granite \"Granite\") workers suffering from dust inhalation. [1] Initially operated as a private corporation, the city began assisting in the funding of the hospital in 1896, providing $1,000 to $5,000 per year. [5] This ended in 1919, when the city took over the hospital following the ratification of Article CIII, an amendment to the [Constitution of Massachusetts](https://wikiland.org/fr/Constitution_of_Massachusetts \"Constitution of Massachusetts\") which prohibited the public funding of privately owned hospitals. [5] [6] Throughout most of the rest of the 20th century, the city provided millions in funding on reconstruction and improvement projects for the hospital. [5]\n\nIn late 1999, amid mounting financial difficulties affecting hospitals across Massachusetts and a state legislature gridlocked over which hospitals should receive aid, Quincy Mayor James A. Sheets raised the possibility that the City may need to close the hospital. Sheets followed this by appealing to the legislature requesting they reconsider. Finally, in October, the legislature approved a bill which would provide a $12.1 million loan to save the hospital, with an additional $7 million to be placed in a fund for other struggling hospitals. Thanks to this loan, Quincy Hospital reopened as Quincy Medical Center, affiliating itself with [Boston Medical Center](https://wikiland.org/fr/Boston_Medical_Center \"Boston Medical Center\") . [7]\n\nThe hospital's new affiliation with BMC made it a teaching hospital, and brought with it 25 clinical specialists to expand care at the facility [7] as well as the appointment of BMC administrators as chiefs of medicine and surgery. However, the hospital's previous financial hardships remained, and the new board of trustees set out to strategize for the future of the hospital, which retained $60 million in debt. Before long, the city pledged $33 million over six years, and unions representing 1,100 hospital workers agreed to 10 percent cuts in compensation, which would lead to savings of $3.6 million annually. [8]\n\nDespite collective efforts, Quincy Medical Center's financial struggles continued. This led to a change in June 2011, when the hospital's board of trustees approved a deal that would see the hospital acquired by Steward Health Care, a for-profit Massachusetts health care system then owned by New York private equity firm [Cerberus Capital Management](https://wikiland.org/fr/Cerberus_Capital_Management \"Cerberus Capital Management\") . Four days later, the hospital filed for [bankruptcy](https://wikiland.org/fr/Bankruptcy \"Bankruptcy\") , [9] citing $50 million in debt, inability to make monthly payments to bondholders, and the unwillingness of Steward or other potential buyers the invest enough to pay off the hospital's debts. [10] Steward received necessary approvals from state officials, including the Public Health Council and [Attorney General](https://wikiland.org/fr/Massachusetts_Attorney_General \"Massachusetts Attorney General\") [Martha Coakley](https://wikiland.org/fr/Martha_Coakley \"Martha Coakley\") , [11] and the acquisition was completed September 30, 2011. [12] Coakley's approval contained several stipulations, including that the hospital remain open for 10 years (6.5 under poor financial conditions), that 18 months notice be provided to the state if the hospital is to be closed, that Steward pay off at least $35 million of the hospital's bankruptcy debt, and that they commit to spend no less than $44 million on the needs of the hospital in the first 10 years. [13]\n\nDespite the agreement to keep the hospital open for 6.5\u201310 years, Steward announced in November 2014 that the hospital would close on December 31. This not only violated the terms of their agreement with the Coakley, but also violated state law requiring that any hospital give 90 days' notice before closing. Given declining numbers in ED visits and admissions, the hospital system came to an agreement with the state which would see the hospital remain open until February 2015, and maintain a satellite emergency department (i.e., an ED independent of an inpatient hospital) in the city until the end of that year. [14] Ultimately due to low inpatient volume, the hospital was given a waiver allowing them to close inpatient operations on December 26, 2014. [15]\n\nFollowing the closure of the main hospital, the emergency department at Quincy Medical Center was kept open as a \"satellite\" facility, operated under the license of Steward's nearby Carney Hospital. [16]\n\nIn 2016, Steward sold the hospital's property to developer FoxRock Properties in a temporary [sale-leaseback deal](https://wikiland.org/fr/Leaseback \"Leaseback\") which would allow them to continue running the satellite ED. The lease arrangement, originally written to terminate in 2021, lasted until 2020 when FoxRock utilized a clause allowing for early termination. Steward reported that they had attempted to find adequate space elsewhere in the city to move the ED, but were unable to find a landlord willing to host it. While city officials criticized Steward for closing the hospital and for their failure to open another ED in the city, they conceded that \"we know the marketplace will not sustain a hospital in that location or in the city.\" [2]\n\nDemolition of the hospital campus was completed by FoxRock in 2021 to make way for residential development. The only building left standing was the hospital's administrative building, which would be restored and remain as part of the development. [17]\n\n## Legacy\n\nQuincy Medical Center grew with and helped shape the City of Quincy through the end of the 19th century and the whole of the 20th. Its establishment as a center of care for granite workers [1] was representative of Quincy's overall history as a prominent exporter of granite. [18] The surrounding neighborhood gained its current name, Hospital Hill, due to the prominence of the hospital, and generations of Quincy residents were born, cared for, and died at the hospital. [19]\n\nHowever, the hospital faced financial difficulty throughout its existence, escalating in the late 20th century and culminating with its closure in the new millennium - leaving Quincy as the largest city in Massachusetts without an acute care hospital or emergency department. [5] In its later years, the saturation of the health care market took its toll on Quincy Medical Center. While it provided convenience to residents of Quincy, the hospital's deteriorating relationships with other providers left more preferable options for a wider range of care, [5] and the presence of nearby regional competitors like [South Shore Hospital](https://wikiland.org/fr/South_Shore_Hospital \"South Shore Hospital\") in Weymouth, [Beth Israel Deaconess Medical Center](https://wikiland.org/fr/Beth_Israel_Deaconess_Medical_Center \"Beth Israel Deaconess Medical Center\") 's [campus in Milton](https://wikiland.org/fr/Milton_Hospital \"Milton Hospital\") , and numerous hospitals in Boston offered more convenience and higher level of care for those not within city limits. [19] These factors were commonly blamed for the inability of the hospital to become financially viable.\n\n## References\n\n1. ^ a b c Ronan, Patrick (December 27, 2014). \"Quincy's 124-year-old hospital shuts its doors\". _The Patriot Ledger_ . Quincy, Massachusetts. Archived from the original on February 5, 2023 . Retrieved March 12, 2024 .\n2. ^ a b Cowperthwaite, Wheeler (July 3, 2020). \"Quincy emergency room to close in November\". _The Patriot Ledger_ . Archived from the original on March 1, 2024 . Retrieved March 12, 2024 .\n3. **^** Massachusetts Center for Health Information and Analysis (2013). \"2013 Hospital Profile: Quincy Medical Center\" (PDF) . Archived from the original (PDF) on July 8, 2017 . Retrieved March 12, 2024 .\n4. **^** Massachusetts Center for Health Information and Analysis (2014). \"Quincy Medical Center 2014 Hospital Profile\" (PDF) . Archived from the original (PDF) on January 21, 2022 . Retrieved March 12, 2024 .\n5. ^ a b c d e Ronan, Patrick (November 6, 2014). \"Quincy Medical Center to close; Hospital $20m in the red\". _WickedLocal.com_ . Archived from the original on March 13, 2024 . Retrieved March 13, 2024 .\n6. **^** \"Massachusetts Constitution\". _General Court_ . Commonwealth of Massachusetts . Retrieved March 13, 2024 .\n7. ^ a b Bushnell, Davis (October 8, 1999). \"Loan allows Quincy Hospital to stay open\". _The Boston Globe_",
+  "https://en.wikipedia.org/wiki/Quincy_Medical_Center#:~:text=It%20was%20closed%20in%202014,the%20same%20site%20until%202020.": "From Wikipedia, the free encyclopedia\n\n| Quincy Medical Center |\n| --- |\n| [Steward Health Care System](https://en.wikipedia.org/wiki/Steward_Health_Care_System \"Steward Health Care System\") |\n| [![Image 1: Map](https://maps.wikimedia.org/img/osm-intl,13,a,a,250x200.png?lang=en&domain=en.wikipedia.org&title=Quincy_Medical_Center&revid=1364668676&groups=_083968464ddc264755b11198c2130e346bffc933&parser=parsoid) [Wikimedia](https://foundation.wikimedia.org/wiki/Maps_Terms_of_Use) | \u00a9 [OpenStreetMap](https://www.openstreetmap.org/copyright)](https://en.wikipedia.org/wiki/Quincy_Medical_Center#/map/0 \"Show in full screen\") |\n| Geography |\n| Location | Hospital Hill, Quincy, Massachusetts, United States |\n| Coordinates | ![Image 2: Show location on an interactive map](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/WMA_button2b.png/20px-WMA_button2b.png)[42\u00b015\u203204\u2033N 71\u00b000\u203247\u2033W / 42.25111\u00b0N 71.01306\u00b0W](https://geohack.toolforge.org/geohack.php?pagename=Quincy_Medical_Center&params=42_15_04_N_71_00_47_W_region:US_type:landmark) |\n| Organization |\n| [Care system](https://en.wikipedia.org/wiki/Health_system \"Health system\") | Private |\n| [Type](https://en.wikipedia.org/wiki/Hospital#Types \"Hospital\") | [Teaching](https://en.wikipedia.org/wiki/Teaching_hospital \"Teaching hospital\") |\n| [Affiliated university](https://en.wikipedia.org/wiki/University \"University\") | Boston University |\n| Services |\n| [Emergency department](https://en.wikipedia.org/wiki/Emergency_department \"Emergency department\") | Yes |\n| Beds | 90 |\n| History |\n| Former names | * Quincy Hospital * Quincy City Hospital |\n| Opened | 1890 |\n| Closed | December 26,2014 |\n| Demolished | 2021 |\n| Links |\n| Website | [Official site](https://web.archive.org/web/20080315070150/http://www.quincymc.org/) |\n| Lists | [Hospitals in Massachusetts](https://en.wikipedia.org/wiki/List_of_hospitals_in_Massachusetts \"List of hospitals in Massachusetts\") |\n\n**Quincy Medical Center** was a small [for-profit](https://en.wikipedia.org/wiki/For-profit \"For-profit\")[community hospital](https://en.wikipedia.org/wiki/Community_hospital \"Community hospital\") located in [Quincy, Massachusetts](https://en.wikipedia.org/wiki/Quincy,_Massachusetts \"Quincy, Massachusetts\") for 124 years, from 1890 to 2014.[[1]](https://en.wikipedia.org/wiki/Quincy_Medical_Center#cite_note-PATLED1214-1) A [municipal hospital](https://en.wikipedia.org/wiki/Municipal_hospital \"Municipal hospital\") for most of its existence, it transitioned to [non-profit](https://en.wikipedia.org/wiki/Non-profit_hospital \"Non-profit hospital\") in 1999 and then for-profit when it was purchased by [Steward Health Care](https://en.wikipedia.org/wiki/Steward_Health_Care \"Steward Health Care\") in 2011. It was closed in 2014 due to year of financial difficulties, though Steward's nearby [Carney Hospital](https://en.wikipedia.org/wiki/Carney_Hospital \"Carney Hospital\") continued to operate the former hospital's ED as a stand-alone on the same site until 2020.[[2]](https://en.wikipedia.org/wiki/Quincy_Medical_Center#cite_note-PATLED0720-2)\n\nDuring its history, the hospital offered a varying range of services, including [emergency care](https://en.wikipedia.org/wiki/Emergency_department \"Emergency department\"), [behavioral health](https://en.wikipedia.org/wiki/Psychiatric_hospital \"Psychiatric hospital\"), [obstetrics](https://en.wikipedia.org/wiki/Obstetrics \"Obstetrics\"), [surgery](https://en.wikipedia.org/wiki/Surgery \"Surgery\"), and [orthopedics](https://en.wikipedia.org/wiki/Orthopedics \"Orthopedics\").\n\nIn 2013, its final full fiscal year, Quincy Medical Center operated with total revenues of $79 million, at a loss of $19.7 million, and discharged 4,803 [inpatients](https://en.wikipedia.org/wiki/Inpatient_care \"Inpatient care\").[[3]](https://en.wikipedia.org/wiki/Quincy_Medical_Center#cite_note-CHIA2013-3) In 2014, the year it closed, the hospital operated with total revenues of $68 million and losses of $39 million, and discharged 4,419 inpatients.[[4]](https://en.wikipedia.org/wiki/Quincy_Medical_Center#cite_note-CHIA2014-4)\n\nQuincy Medical Center was founded in 1890 as Quincy Hospital, established to treat local [granite](https://en.wikipedia.org/wiki/Granite \"Granite\") workers suffering from dust inhalation.[[1]](https://en.wikipedia.org/wiki/Quincy_Medical_Center#cite_note-PATLED1214-1) Initially operated as a private corporation, the city began assisting in the funding of the hospital in 1896, providing $1,000 to $5,000 per year.[[5]](https://en.wikipedia.org/wiki/Quincy_Medical_Center#cite_note-WICKED110614-5) This ended in 1919, when the city took over the hospital following the ratification of Article CIII, an amendment to the [Constitution of Massachusetts](https://en.wikipedia.org/wiki/Constitution_of_Massachusetts \"Constitution of Massachusetts\") which prohibited the public funding of privately owned hospitals.[[5]](https://en.wikipedia.org/wiki/Quincy_Medical_Center#cite_note-WICKED110614-5)[[6]](https://en.wikipedia.org/wiki/Quincy_Medical_Center#cite_note-MACONST-6) Throughout most of the rest of the 20th century, the city provided millions in funding on reconstruction and improvement projects for the hospital.[[5]](https://en.wikipedia.org/wiki/Quincy_Medical_Center#cite_note-WICKED110614-5)\n\nIn late 1999, amid mounting financial difficulties affecting hospitals across Massachusetts and a state legislature gridlocked over which hospitals should receive aid, Quincy Mayor James A. Sheets raised the possibility that the City may need to close the hospital. Sheets followed this by appealing to the legislature requesting they reconsider. Finally, in October, the legislature approved a bill which would provide a $12.1 million loan to save the hospital, with an additional $7 million to be placed in a fund for other struggling hospitals. Thanks to this loan, Quincy Hospital reopened as Quincy Medical Center, affiliating itself with [Boston Medical Center](https://en.wikipedia.org/wiki/Boston_Medical_Center \"Boston Medical Center\").[[7]](https://en.wikipedia.org/wiki/Quincy_Medical_Center#cite_note-GLOBE100899-7)\n\nThe hospital's new affiliation with BMC made it a teaching hospital, and brought with it 25 clinical specialists to expand care at the facility[[7]](https://en.wikipedia.org/wiki/Quincy_Medical_Center#cite_note-GLOBE100899-7) as well as the appointment of BMC administrators as chiefs of medicine and surgery. However, the hospital's previous financial hardships remained, and the new board of trustees set out to strategize for the future of the hospital, which retained $60 million in debt. Before long, the city pledged $33 million over six years, and unions representing 1,100 hospital workers agreed to 10 percent cuts in compensation, which would lead to savings of $3.6 million annually.[[8]](https://en.wikipedia.org/wiki/Quincy_Medical_Center#cite_note-GLOBE102499-8)\n\nDespite collective efforts, Quincy Medical Center's financial struggles continued. This led to a change in June 2011, when the hospital's board of trustees approved a deal that would see the hospital acquired by Steward Health Care, a for-profit Massachusetts health care system then owned by New York private equity firm [Cerberus Capital Management](https://en.wikipedia.org/wiki/Cerberus_Capital_Management \"Cerberus Capital Management\"). Four days later, the hospital filed for [bankruptcy](https://en.wikipedia.org/wiki/Bankruptcy \"Bankruptcy\"),[[9]](https://en.wikipedia.org/wiki/Quincy_Medical_Center#cite_note-GLOBE070211-9) citing $50 million in debt, inability to make monthly payments to bondholders, and the unwillingness of Steward or other potential buyers the invest enough to pay off the hospital's debts.[[10]](https://en.wikipedia.org/wiki/Quincy_Medical_Center#cite_note-BOSCOM070111-10) Steward received necessary approvals from state officials, including the Public Health Council and [Attorney General](https://en.wikipedia.org/wiki/Massachusetts_Attorney_General \"Massachusetts Attorney General\")[Martha Coakley](https://en.wikipedia.org/wiki/Martha_Coakley \"Martha Coakley\"),[[11]](https://en.wikipedia.org/wiki/Quincy_Medical_Center#cite_note-GLOBE111511-11) and the acquisition was completed September 30, 2011.[[12]](https://en.wikipedia.org/wiki/Quincy_Medical_Center#cite_note-STEWARD093011-12) Coakley's approval contained several stipulations, including that the hospital remain open for 10 years (6.5 under poor financial conditions), that 18 months notice be provided to the state if the hospital is to be closed, that Steward pay off at least $35 million of the hospital's bankruptcy debt, and that they commit to spend no less than $44 million on the needs of the hospital in the first 10 years.[[13]](https://en.wikipedia.org/wiki/Quincy_Medical_Center#cite_note-13)\n\nDespite the agreement to keep the hospital open for 6.5\u201310 years, Steward announced in November 2014 that the hospital would close on December 31. This not only violated the terms of their agreement with the Coakley, but also violated state law requiring that any hospital give 90 days' notice before closing. Given declining numbers in ED visits and admissions, the hospital system came to an agreement with the state which would see the hospital remain open until February 2015, and maintain a satellite emergency department (i.e., an ED independent of an inpatient hospital) in the city until the end of that year.[[14]](https://en.wikipedia.org/wiki/Quincy_Medical_Center#cite_note-GLOBE111914-14) Ultimately due to low inpatient volume, the hospital was given a waiver allowing them to close inpatient operations on December 26, 2014.[[15]](https://en.wikipedia.org/wiki/Quincy_Medical_Center#cite_note-GLOBE122614-15)\n\nFollowing the closure of the main hospital, the emergency department at Quincy Medical Center was kept open as a \"satellite\" facility, operated under the license of Steward's nearby Carney Hospital.[[16]](https://en.wikipedia.org/wiki/Quincy_Medical_Center#cite_note-GLOBE121714-16)\n\nIn 2016, Steward sold the hospital's property to developer FoxRock Properties in a temporary [sale-leaseback deal](https://en.wikipedia.org/wiki/Leaseback \"Leaseback\") which would allow them to continue running the satellite ED. The lease arrangement, originally written to terminate in 2021, lasted until 2020 when FoxRock utilized a clause allowing for early termination. Steward reported that they had attempted to find adequate space elsewhere in the city to move the ED, but were unable to find a landlord willing to host it. While city officials criticized Steward for closing the hospital and for their failure to open another ED in the city, they conceded that \"we know the marketplace will not sustain a hospital in that location or in the city.\"[[2]](https://en.wikipedia.org/wiki/Quincy_Medical_Center#cite_note-PATLED0720-2)\n\nDemolition of the hospital campus was completed by FoxRock in 2021 to make way for residential development. The only building left standing was the hospital's administrative building, which would be restored and remain as part of the development.[[17]](https://en.wikipedia.org/wiki/Quincy_Medical_Center#cite_note-PATLED080721-17)\n\nQuincy Medical Center grew with and helped shape the City of Quincy through the end of the 19th century and the whole of the 20th. Its establishment as a center of care for granite workers[[1]](https://en.wikipedia.org/wiki/Quincy_Medical_Center#cite_note-PATLED1214-1) was representative of Quincy's overall history as a prominent exporter of granite.[[18]](https://en.wikipedia.org/wiki/Quincy_Medical_Center#cite_note-MASSMOMENTS-18) The surrounding neighborhood gained its current name, Hospital Hill, due to the prominence of the hospital, and generations of Quincy residents were born, cared for, and died at the hospital.[[19]](https://en.wikipedia.org/wiki/Quincy_Medical_Center#cite_note-GLOBE112914-19)\n\nHowever, the hospital faced financial difficulty throughout its existence, escalating in the lat",
+  "https://reference.org/facts/Quincy_Medical_Center/MG9KR0Ug": "[Reference.org](https://reference.org/)\n\n[](https://reference.org/search)\n\n* Light \u2713\n* Dark \u2713\n* * * *\n* System \u2713\n\nSign In\n\nOn this page\n\nFacts\n\nType [Teaching](https://reference.org/facts/Teaching_hospital/I6gMyvfr)\n\nClosed December 26, 2014\n\nType [Teaching](https://reference.org/facts/Teaching_hospital/I6gMyvfr)\n\nClosed December 26, 2014\n\nAdditional information\n\nQuincy Medical Center\n\nHospital\n\nQuincy Medical Center was a small [for-profit](https://reference.org/facts/For-profit/For1e8Nh) [community hospital](https://reference.org/facts/Community_hospital/PJD2vbKJ) located in [Quincy, Massachusetts](https://reference.org/facts/Quincy%2c_Massachusetts/2BYxlKjT) for 124 years, from 1890 to 2014. A [municipal hospital](https://reference.org/facts/Municipal_hospital/skI5BvEp) for most of its existence, it transitioned to [non-profit](https://reference.org/facts/Non-profit_hospital/loPuLaJ2) in 1999 and then for-profit when it was purchased by [Steward Health Care](https://reference.org/facts/Steward_Health_Care/K6FE7Dsb) in 2011. It was closed in 2014 due to year of financial difficulties, though Steward's nearby [Carney Hospital](https://reference.org/facts/Carney_Hospital/Lv2bPGcx) continued to operate the former hospital's ED as a stand-alone on the same site until 2020.\n\nDuring its history, the hospital offered a varying range of services, including [emergency care](https://reference.org/facts/Emergency_department/Qo4NcDeP) , [behavioral health](https://reference.org/facts/Psychiatric_hospital/d6BxCD3e) , [obstetrics](https://reference.org/facts/Obstetrics/JbYHxtCd) , [surgery](https://reference.org/facts/Surgery/fG8tWf5Y) , and [orthopedics](https://reference.org/facts/Orthopedics/ahXDk3gD) .\n\nIn 2013, its final full fiscal year, Quincy Medical Center operated with total revenues of $79 million, at a loss of $19.7 million, and discharged 4,803 [inpatients](https://reference.org/facts/Inpatient_care/SWI6UE6E) . In 2014, the year it closed, the hospital operated with total revenues of $68 million and losses of $39 million, and discharged 4,419 inpatients.\n\nImages Videos Documents Books Articles\n\nWe don't have any images related to Quincy Medical Center yet.\n\nYou can login to add one .\n\nWe don't have any YouTube videos related to Quincy Medical Center yet.\n\nYou can login to add one .\n\nWe don't have any PDF documents related to Quincy Medical Center yet.\n\nYou can login to add one .\n\nWe don't have any books related to Quincy Medical Center yet.\n\nYou can login to add one .\n\n[Archived Web Articles](https://reference.org/newsarticles/quincy_medical_center/MG9KR0Ug)\n\n[Quincy hospital files for bankruptcy Jul 1 2011](https://reference.org/news/Quincy+Medical+Center/1CTzCGty)\n\n## History\n\nQuincy Medical Center was founded in 1890 as Quincy Hospital, established to treat local [granite](https://reference.org/facts/Granite/G2evuVKo) workers suffering from dust inhalation. \u2075 Initially operated as a private corporation, the city began assisting in the funding of the hospital in 1896, providing $1,000 to $5,000 per year. \u2076 This ended in 1919, when the city took over the hospital following the ratification of Article CIII, an amendment to the [Constitution of Massachusetts](https://reference.org/facts/Constitution_of_Massachusetts/DGw2dgMC) which prohibited the public funding of privately-owned hospitals. \u2077 \u2078 Throughout most of the rest of the 20th century, the city provided millions in funding on reconstruction and improvement projects for the hospital. \u2079\n\nIn late 1999, amid mounting financial difficulties affecting hospitals across Massachusetts and a state legislature gridlocked over which hospitals should receive aid, Quincy Mayor James A. Sheets raised the possibility that the City may need to close the hospital. Sheets followed this by appealing to the legislature requesting they reconsider. Finally, in October, the legislature approved a bill which would provide a $12.1 million loan to save the hospital, with an additional $7 million to be placed in a fund for other struggling hospitals. Thanks to this loan, Quincy Hospital reopened as Quincy Medical Center, affiliating itself with [Boston Medical Center](https://reference.org/facts/Boston_Medical_Center/6SPI7xLN) . \u00b9\u2070\n\nThe hospital's new affiliation with BMC made it a teaching hospital, and brought with it 25 clinical specialists to expand care at the facility \u00b9\u00b9 as well as the appointment of BMC administrators as chiefs of medicine and surgery. However, the hospital's previous financial hardships remained, and the new board of trustees set out to strategize for the future of the hospital, which retained $60 million in debt. Before long, the city pledged $33 million over six years, and unions representing 1,100 hospital workers agreed to 10 percent cuts in compensation, which would lead to savings of $3.6 million annually. \u00b9\u00b2\n\nDespite collective efforts, Quincy Medical Center's financial struggles continued. This led to a change in June 2011, when the hospital's board of trustees approved a deal that would see the hospital acquired by Steward Health Care, a for-profit Massachusetts health care system then owned by New York private equity firm [Cerberus Capital Management](https://reference.org/facts/Cerberus_Capital_Management/uGm6hF6h) . Four days later, the hospital filed for [bankruptcy](https://reference.org/facts/Bankruptcy/EAztPnMf) , \u00b9\u00b3 citing $50 million in debt, inability to make monthly payments to bondholders, and the unwillingness of Steward or other potential buyers the invest enough to pay off the hospital's debts. \u00b9\u2074 Steward received necessary approvals from state officials, including the Public Health Council and [Attorney General](https://reference.org/facts/Massachusetts_Attorney_General/VsuJcbFS) [Martha Coakley](https://reference.org/facts/Martha_Coakley/q3EUmn3c) , \u00b9\u2075 and the acquisition was completed September 30, 2011. \u00b9\u2076 Coakley's approval contained several stipulations, including that the hospital remain open for 10 years (6.5 under poor financial conditions), that 18 months notice be provided to the state if the hospital is to be closed, that Steward pay off at least $35 million of the hospital's bankruptcy debt, and that they commit to spend no less than $44 million on the needs of the hospital in the first 10 years. \u00b9\u2077\n\nDespite the agreement to keep the hospital open for 6.5\u201310 years, Steward announced in November 2014 that the hospital would close on December 31. This not only violated the terms of their agreement with the Coakley, but also violated state law requiring that any hospital give 90 days' notice before closing. Given declining numbers in ED visits and admissions, the hospital system came to an agreement with the state which would see the hospital remain open until February 2015, and maintain a satellite emergency department (i.e., an ED independent of an inpatient hospital) in the city until the end of that year. \u00b9\u2078 Ultimately due to low inpatient volume, the hospital was given a waiver allowing them to close inpatient operations on December 26, 2014. \u00b9\u2079\n\nFollowing the closure of the main hospital, the emergency department at Quincy Medical Center was kept open as a \"satellite\" facility, operated under the license of Steward's nearby Carney Hospital. \u00b2\u2070\n\nIn 2016, Steward sold the hospital's property to developer FoxRock Properties in a temporary [sale-leaseback deal](https://reference.org/facts/Leaseback/14cU9zR2) which would allow them to continue running the satellite ED. The lease arrangement, originally written to terminate in 2021, lasted until 2020 when FoxRock utilized a clause allowing for early termination. Steward reported that they had attempted to find adequate space elsewhere in the city to move the ED, but were unable to find a landlord willing to host it. While city officials criticized Steward for closing the hospital and for their failure to open another ED in the city, they conceded that \"we know the marketplace will not sustain a hospital in that location or in the city.\" \u00b2\u00b9\n\nDemolition of the hospital campus was completed by FoxRock in 2021 to make way for residential development. The only building left standing was the hospital's administrative building, which would be restored and remain as part of the development. \u00b2\u00b2\n\n## Legacy\n\nQuincy Medical Center grew with and helped shape the City of Quincy through the end of the 19th century and the whole of the 20th. Its establishment as a center of care for granite workers \u00b2\u00b3 was representative of Quincy's overall history as a prominent exporter of granite. \u00b2\u2074 The surrounding neighborhood gained its current name, Hospital Hill, due to the prominence of the hospital, and generations of Quincy residents were born, cared for, and died at the hospital. \u00b2\u2075\n\nHowever, the hospital faced financial difficulty throughout its existence, escalating in the late 20th century and culminating with its closure in the new millennium - leaving Quincy as the largest city in Massachusetts without an acute care hospital or emergency department. \u00b2\u2076 In its later years, the saturation of the health care market took its toll on Quincy Medical Center. While it provided convenience to residents of Quincy, the hospital's deteriorating relationships with other providers left more preferable options for a wider range of care, \u00b2\u2077 and the presence of nearby regional competitors like [South Shore Hospital](https://reference.org/facts/South_Shore_Hospital/lSoYlhpA) in Weymouth, [Beth Israel Deaconess Medical Center](https://reference.org/facts/Beth_Israel_Deaconess_Medical_Center/V1W0uYCE) 's [campus in Milton](https://reference.org/facts/Milton_Hospital/6K3k3Qbm) , and numerous hospitals in Boston offered more convenience and higher level of care for those not within city limits. \u00b2\u2078 These factors were commonly blamed for the inability of the hospital to become financially viable.\n\n## External links\n\n* [Official site](https://web.archive.org/web/20080315070150/http://www.quincymc.org/)\n* [Unofficial historical site](https://www.quincymedicalcenter.com/) with timeline and photographs\n\n## References\n\n1. Ronan, Patrick (December 27, 2014). \"Quincy's 124-year-old hospital shuts its doors\". The Patriot Ledger. Quincy, Massachusetts. Archived from the original on February 5, 2023. Retrieved March 12, 2024. <https://web.archive.org/web/20230205144826/https://www.patriotledger.com/story/business/2014/12/27/quincy-s-124-year-old/35653799007/> \u21a9\n2. Cowperthwaite, Wheeler (July 3, 2020). \"Quincy emergency room to close in November\". The Patriot Ledger. Archived from the original on March 1, 2024. Retrieved March 12, 2024. <https://web.archive.org/web/20240301133953/https://www.patriotledger.com/story/news/local/2020/07/03/quincy-er-to-close-in-november-after-developer-terminates-lease/113930454/> \u21a9\n3. Massachusetts Center for Health Information and Analysis (2013). \"2013 Hospital Profile: Quincy Medical Center\" (PDF). Archived from the original (PDF) on July 8, 2017. Retrieved March 12, 2024. <https://web.archive.org/web/20170708104127/http://www.chiamass.gov/assets/docs/r/hospital-profiles/2013/quincy.pdf> \u21a9\n4. Massachusetts Center for Health Information and Analysis (2014). \"Quincy Medical Center 2014 Hospital Profile\" (PDF). Archived from the original (PDF) on January 21, 2022. Retrieved March 12, 2024. <https://web.archive.org/web/20220121050741/https://www.chiamass.gov/assets/docs/r/hospital-profiles/2014/quincy.pdf> \u21a9\n5. Ronan, Patrick (December 27, 2014). \"Quincy's 124-year-old hospital shuts its doors\". The Patriot Ledger. Quincy, Massachusetts. Archived from the original on February 5, 2023. Retrieved March 12, 2024. <https://web.archive.org/web/20230205144826/https://www.patriotledger.com/story/business/2014/12/27/quincy-s-124-year-old/35653799007/> \u21a9\n6. Ronan, Patrick (November 6, 2014). \"Quincy Medical Center to close; Hospital $20m in the red\". WickedLocal.com. Archived from the original on March 13, 2024. Retrieved March 13, 2024. <https://web.archive.or",
+  "https://everything.explained.today/Quincy_Medical_Center": "- You are here\n- Everything Explained.Today\n- A-Z Contents\n- Q\n- QU\n- QUI\n- Quincy Medical Center\n| Quincy Medical Center |  | \n| Org Group: | Steward Health Care System | \n| Location: | Hospital Hill | \n| Region: | Quincy | \n| State: | Massachusetts | \n| Country: | US | \n| Coordinates: | 42.2511\u00b0N -71.0131\u00b0W | \n| Healthcare: | Private | \n| Funding: | For-profit | \n| Type: | Teaching | \n| Affiliation: | Boston University | \n| Emergency: | Yes | \n| Beds: | 90 | \n| Demolished: | 2021 | \n| Website: | Official site | \nQuincy Medical Center was a small for-profit community hospital located in Quincy, Massachusetts for 124 years, from 1890 to 2014.[1] A municipal hospital for most of its existence, it transitioned to non-profit in 1999 and then for-profit when it was purchased by Steward Health Care in 2011. It was closed in 2014 due to year of financial difficulties, though Steward's nearby Carney Hospital continued to operate the former hospital's ED as a stand-alone on the same site until 2020.[2]\nDuring its history, the hospital offered a varying range of services, including emergency care, behavioral health, obstetrics, surgery, and orthopedics.\nIn 2013, its final full fiscal year, Quincy Medical Center operated with total revenues of $79 million, at a loss of $19.7 million, and discharged 4,803 inpatients.[3] In 2014, the year it closed, the hospital operated with total revenues of $68 million and losses of $39 million, and discharged 4,419 inpatients.[4]\nQuincy Medical Center was founded in 1890 as Quincy Hospital, established to treat local granite workers suffering from dust inhalation. Initially operated as a private corporation, the city began assisting in the funding of the hospital in 1896, providing $1,000 to $5,000 per year.[5] This ended in 1919, when the city took over the hospital following the ratification of Article CIII, an amendment to the Constitution of Massachusetts which prohibited the public funding of privately owned hospitals.[6] Throughout most of the rest of the 20th century, the city provided millions in funding on reconstruction and improvement projects for the hospital.\nIn late 1999, amid mounting financial difficulties affecting hospitals across Massachusetts and a state legislature gridlocked over which hospitals should receive aid, Quincy Mayor James A. Sheets raised the possibility that the City may need to close the hospital. Sheets followed this by appealing to the legislature requesting they reconsider. Finally, in October, the legislature approved a bill which would provide a $12.1 million loan to save the hospital, with an additional $7 million to be placed in a fund for other struggling hospitals. Thanks to this loan, Quincy Hospital reopened as Quincy Medical Center, affiliating itself with Boston Medical Center.[7]\nThe hospital's new affiliation with BMC made it a teaching hospital, and brought with it 25 clinical specialists to expand care at the facility as well as the appointment of BMC administrators as chiefs of medicine and surgery. However, the hospital's previous financial hardships remained, and the new board of trustees set out to strategize for the future of the hospital, which retained $60 million in debt. Before long, the city pledged $33 million over six years, and unions representing 1,100 hospital workers agreed to 10 percent cuts in compensation, which would lead to savings of $3.6 million annually.[8]\nDespite collective efforts, Quincy Medical Center's financial struggles continued. This led to a change in June 2011, when the hospital's board of trustees approved a deal that would see the hospital acquired by Steward Health Care, a for-profit Massachusetts health care system then owned by New York private equity firm Cerberus Capital Management. Four days later, the hospital filed for bankruptcy,[9] citing $50 million in debt, inability to make monthly payments to bondholders, and the unwillingness of Steward or other potential buyers the invest enough to pay off the hospital's debts.[10] Steward received necessary approvals from state officials, including the Public Health Council and Attorney General Martha Coakley,[11] and the acquisition was completed September 30, 2011.[12] Coakley's approval contained several stipulations, including that the hospital remain open for 10 years (6.5 under poor financial conditions), that 18 months notice be provided to the state if the hospital is to be closed, that Steward pay off at least $35 million of the hospital's bankruptcy debt, and that they commit to spend no less than $44 million on the needs of the hospital in the first 10 years.[13]\nDespite the agreement to keep the hospital open for 6.5\u201310 years, Steward announced in November 2014 that the hospital would close on December 31. This not only violated the terms of their agreement with the Coakley, but also violated state law requiring that any hospital give 90 days' notice before closing. Given declining numbers in ED visits and admissions, the hospital system came to an agreement with the state which would see the hospital remain open until February 2015, and maintain a satellite emergency department (i.e., an ED independent of an inpatient hospital) in the city until the end of that year.[14] Ultimately due to low inpatient volume, the hospital was given a waiver allowing them to close inpatient operations on December 26, 2014.[15]\nFollowing the closure of the main hospital, the emergency department at Quincy Medical Center was kept open as a \"satellite\" facility, operated under the license of Steward's nearby Carney Hospital.[16]\nIn 2016, Steward sold the hospital's property to developer FoxRock Properties in a temporary sale-leaseback deal which would allow them to continue running the satellite ED. The lease arrangement, originally written to terminate in 2021, lasted until 2020 when FoxRock utilized a clause allowing for early termination. Steward reported that they had attempted to find adequate space elsewhere in the city to move the ED, but were unable to find a landlord willing to host it. While city officials criticized Steward for closing the hospital and for their failure to open another ED in the city, they conceded that \"we know the marketplace will not sustain a hospital in that location or in the city.\"\nDemolition of the hospital campus was completed by FoxRock in 2021 to make way for residential development. The only building left standing was the hospital's administrative building, which would be restored and remain as part of the development.[17]\nQuincy Medical Center grew with and helped shape the City of Quincy through the end of the 19th century and the whole of the 20th. Its establishment as a center of care for granite workers was representative of Quincy's overall history as a prominent exporter of granite.[18] The surrounding neighborhood gained its current name, Hospital Hill, due to the prominence of the hospital, and generations of Quincy residents were born, cared for, and died at the hospital.[19]\nHowever, the hospital faced financial difficulty throughout its existence, escalating in the late 20th century and culminating with its closure in the new millennium - leaving Quincy as the largest city in Massachusetts without an acute care hospital or emergency department. In its later years, the saturation of the health care market took its toll on Quincy Medical Center. While it provided convenience to residents of Quincy, the hospital's deteriorating relationships with other providers left more preferable options for a wider range of care, and the presence of nearby regional competitors like South Shore Hospital in Weymouth, Beth Israel Deaconess Medical Center's campus in Milton, and numerous hospitals in Boston offered more convenience and higher level of care for those not within city limits. These factors were commonly blamed for the inability of the hospital to become financially viable.\n- Official site\n- Unofficial historical site with timeline and photographs\n- News: Quincy's 124-year-old hospital shuts its doors . December 27, 2014 . Ronan . Patrick . The Patriot Ledger . Quincy, Massachusetts . March 12, 2024 . https://web.archive.org/web/20230205144826/https://www.patriotledger.com/story/business/2014/12/27/quincy-s-124-year-old/35653799007/ . February 5, 2023.\n- Web site: Quincy emergency room to close in November . July 3, 2020 . Cowperthwaite . Wheeler . The Patriot Ledger . March 12, 2024 . https://web.archive.org/web/20240301133953/https://www.patriotledger.com/story/news/local/2020/07/03/quincy-er-to-close-in-november-after-developer-terminates-lease/113930454/ . March 1, 2024.\n- Web site: 2013 Hospital Profile: Quincy Medical Center . 2013 . Massachusetts Center for Health Information and Analysis . March 12, 2024 . https://web.archive.org/web/20170708104127/http://www.chiamass.gov/assets/docs/r/hospital-profiles/2013/quincy.pdf . July 8, 2017.\n- Web site: Quincy Medical Center 2014 Hospital Profile . 2014 . Massachusetts Center for Health Information and Analysis . March 12, 2024 . https://web.archive.org/web/20220121050741/https://www.chiamass.gov/assets/docs/r/hospital-profiles/2014/quincy.pdf . January 21, 2022.\n- News: Quincy Medical Center to close; Hospital $20m in the red . November 6, 2014 . Ronan . Patrick . WickedLocal.com . March 13, 2024 . https://web.archive.org/web/20240313190726/https://www.wickedlocal.com/story/archive/2014/11/06/quincy-medical-center-to-close/35997016007/ . March 13, 2024.\n- Web site: Massachusetts Constitution . General Court . Commonwealth of Massachusetts . March 13, 2024 .\n- News: Loan allows Quincy Hospital to stay open . October 8, 1999 . Bushnell . Davis . The Boston Globe . Newspapers.com . March 12, 2024.\n- News: It's back to business for hospital . October 24, 1999 . Bushnell . Davis . The Boston Globe . Newspapers.com . March 12, 2024.\n- News: Quincy hospital says it is bankrupt . July 2, 2011 . Weisman . Robert . The Boston Globe . Newspapers.com . March 12, 2024.\n- News: Quincy hospital files for bankruptcy . July 1, 2011 . Weisman . Robert . Boston.com . March 12, 2024 . https://web.archive.org/web/20240312232354/https://www.boston.com/uncategorized/noprimarytagmatch/2011/07/01/quincy-hospital-files-for-bankruptcy/ . March 12, 2024.\n- News: Steward gets key OK for acquisitions . September 15, 2011 . Weisman . Robert . The Boston Globe . Newspapers.com . March 12, 2024.\n- Steward Health Care System Finalizes Acquisitions of Morton Hospital and Medical Center and Quincy Medical Center . 2011-09-30 . . 2024-09-11 . https://web.archive.org/web/20111003140027/http://www.quincymc.org/documents/QMCJoinsStewardHealthCareSystem.pdf . 2011-10-03 . Boston . Murphy . Chris . dead.\n- 2011-09-07 . AG Enhances, Approves Transactions with Steward . 2024-02-12 . Attorney General of Massachusetts . https://wayback.archive-it.org/1101/20180104140227/http://www.mass.gov/ago/news-and-updates/press-releases/2011/ag-enhances-approves-transactions-with-steward.html . January 4, 2018 . en . live .\n- News: Quincy hospital gets reprieve until Feb. 4 . November 19, 2014 . Newsham . Jack . The Boston Globe . Newspapers.com . March 12, 2024.\n- News: Quincy Medical Center closes its doors at midnight . December 26, 2014 . McCluskey . Priyanka Dayal . The Boston Globe . Newspapers.com . March 12, 2024 . https://web.archive.org/web/20240131232845/https://www.bostonglobe.com/business/2014/12/26/quincy-medical-center-closes-its-doors-midnight/tU9GOvwImj8n7S1qmz8goN/story.html . January 31, 2024.\n- News: Emergency room to stay open in Quincy . December 17, 2014 . McCluskey . Priyanka Dayal . The Boston Globe . Newspapers.com . March 13, 2024 . https://web.archive.org/web/20240313182008/https://bostonglobe.newspapers.com/image/444595313/ . March 13, 2024.\n- News: Demolition of former Quincy hospital complete, new construction starts this month . August 7, 2021 . Whitfill . Mary . The Patriot Ledger . March 13, 2024 . https://web.archive.org/web/2024012020042",
+  "https://www.bostonglobe.com/business/2014/12/26/quincy-medical-center-closes-its-doors-midnight/tU9GOvwImj8n7S1qmz8goN/story.html": "Quincy Medical Center, which first opened its doors as Quincy Hospital in 1890, closes at midnight Friday for all services except emergency care.\nThe 24-hour emergency room in Quincy will stay open after other services shut down, Steward Health Care System said Tuesday. Steward has agreed to keep emergency services in the city until the end of 2015, as part of a plan approved Tuesday by the state Department of Public Health.\n\u201cQuality, patient care, patient safety, and uninterrupted patient access to Emergency Room services have been top priorities of our transition plan,\u201d Dr. Mark Girard, president of Steward\u2019s hospitals, said in a statement.\nQuincy Medical Center stopped admitting patients last weekend, and all of its 196 beds are empty, Steward said. The hospital is closing sooner than the Dec. 31 date executives initially projected.\nHospitals are supposed to give 90 days\u2019 notice before closing, which would have kept Quincy Medical Center open until February. But public health officials waived the requirement.\n\u201cBecause of significant declines in patient volume, the Department has determined that this closure timeline is necessary and appropriate to protect the health and safety of patients,\u201d Sherman Lohnes, a division director at the Department of Public Health, wrote to Steward.\nQuincy\u2019s emergency room will remain open under the license of Carney Hospital, Steward\u2019s facility in Dorchester.\nSteward, a for-profit company headquartered in Boston, bought Quincy Medical Center out of bankruptcy in 2011. Steward said it spent tens of millions of dollars to revive the failing hospital, but it could not attract enough patients to make the operation profitable \u2014 or break even.\nThe company is closing the hospital despite promising in a contract with Attorney General Martha Coakley to keep it open until at least 2017. Coakley\u2019s office said last week it would consider legal action if Steward did not maintain an emergency room in Quincy.\n\u201cWe have made clear that any efforts to close Quincy Medical Center must maintain emergency services beyond Dec. 31,\u201d said Christopher Loh, a Coakley spokesman. \u201cThis is an important step in that process, and we are continuing our discussions with Steward.\u201d\nThe hospital closing provoked a backlash from many residents in Quincy, which will become the state\u2019s largest city without a hospital. Steward will run an urgent care center and other outpatient clinics in Quincy after the hospital shuts down.\nA VA clinic in the hospital building will remain open past Friday, though officials are looking for a new location. \u201cWe\u2019ll continue to see our patients there until further arrangements are made,\u201d said Pallas Wahl, a spokeswoman for VA Boston Healthcare System.\nPriyanka Dayal McCluskey can be reached at priyanka.mccluskey@globe.com. Follow her on Twitter @priyanka_dayal.",
+  "https://grokipedia.com/page/quincy_medical_center": "Quincy Medical Center was a 196-bed acute-care community hospital in Quincy, Massachusetts, originally established in 1890 as Quincy Hospital to treat local granite workers suffering from dust inhalation-related illnesses.[1][2] The facility provided essential services including emergency care, surgery, and inpatient treatment across various medical specialties, while maintaining a psychiatric ward until state intervention in 2013 due to substandard conditions.[1][3] Acquired by Steward Health Care in 2011 through bankruptcy proceedings amid ongoing financial losses, the hospital faced escalating deficits from low reimbursements for Medicare and Medicaid patients, declining referrals, and regional competition, culminating in its abrupt closure on December 26, 2014, despite prior commitments to maintain operations.[1][3] The shutdown sparked controversy, including a nurses' strike over contract disputes, violations of a 2011 agreement requiring extended notice and operational continuity, and an investigation by the Massachusetts Attorney General, highlighting tensions between for-profit ownership models and community healthcare access.[1][4] Its emergency department persisted briefly until final closure in 2020, leaving Quincy as the largest Massachusetts city without a full-service hospital and underscoring broader challenges in sustaining independent community facilities.[5][6]\nHistory\nFounding and Early Years (1890\u20131950)\nQuincy Hospital was founded in 1890 in Quincy, Massachusetts, as a private corporation established specifically to treat granite workers suffering from respiratory ailments caused by chronic dust inhalation in local quarries and cutting sheds.[1] Local benefactors, primarily neighboring residents concerned with the health crisis among the workforce, donated three acres of land atop Merrymount Hill and financed the construction of the original single-building facility, marking the inception of what would become a key community institution.[7] The hospital opened as a modest cottage-style operation, emphasizing basic inpatient care for industrial injuries and illnesses prevalent in Quincy's granite industry, which employed thousands and contributed significantly to the local economy.[1] Dedicated formally as the City Hospital of Quincy on June 17, 1890, the facility quickly garnered municipal interest due to the scale of occupational health needs, though it retained private status initially.[8] By 1896, the city of Quincy began providing supplemental funding to sustain operations, reflecting early public recognition of the hospital's role in addressing widespread silicosis and tuberculosis among workers.[1] This support enabled gradual enhancements in capacity, including provisions for emergency services and general medical admissions, expanding beyond specialized treatment for dust-related diseases to serve a broader population of families and residents.[7] In 1919, the hospital transitioned to full municipal ownership, officially renaming as Quincy City Hospital and solidifying its status as a city institution dedicated to public welfare.[8] Under city control, it weathered economic pressures of the interwar period, maintaining operations through modest expansions such as additional wards to accommodate growing demand from urban industrialization and population influx.[1] By the mid-20th century, leading into the 1950s, the facility had evolved into a foundational community hospital, handling routine surgeries, obstetrics, and infectious disease cases, though it remained relatively small-scale compared to larger urban centers, with city oversight ensuring accessibility for lower-income patients.[7]\nExpansion and Modernization (1950\u20132000)\nDuring the early 1950s, Quincy City Hospital, facing a surge in patient volume post-World War II, contracted for a significant addition to its facilities to accommodate growing demand. The project, awarded in 1949 to contractor Brooks-Skinner, Inc., involved constructing a new wing, with work commencing promptly despite subsequent disputes over contract terms and payments that reached the Massachusetts Supreme Judicial Court.[9] This expansion addressed overcrowding but highlighted administrative challenges in municipal hospital management. The hospital's most substantial modernization effort occurred in the late 1980s amid broader industry pressures for updated infrastructure. In 1986, while still city-owned, Quincy City Hospital borrowed $60 million in bonds to fund a comprehensive expansion and renovation project, which was completed in 1989 and effectively replaced two-thirds of the aging physical plant.[10][11] These upgrades included modernized patient care areas and operational efficiencies, though the debt servicing\u2014refinanced in 1993\u2014later strained finances as reimbursement rates from insurers declined and competition from larger Boston-area facilities intensified.[10] By the 1990s, incremental improvements focused on operational adaptations rather than large-scale construction, coinciding with the hospital's shift from municipal to nonprofit status in 1999, when it was renamed Quincy Hospital. This transition involved state-forgiven loans totaling $12 million to cover severance and related costs, enabling privatization but not triggering major physical expansions before 2000.[10] Overall, these efforts reflected efforts to sustain community service amid evolving healthcare economics, though they did not fully offset long-term viability issues stemming from outdated core structures predating the period.\nAcquisition and Pre-Closure Operations (2000\u20132014)\nIn the early 2000s, Quincy Medical Center faced persistent financial challenges, including a reported operating loss of $5.9 million in 2002 amid declining patient volumes and competition from larger regional hospitals.[12] By 2010, the hospital incurred nearly $6 million in losses, contributing to a cumulative debt exceeding $56 million and an inability to meet bond payments, which prompted exploratory efforts to find a partner for stabilization.[13][12] These issues traced back to longer-term insolvency, with the facility rarely covering its debts since 1996 despite prior state interventions, such as forgiveness of a $12 million loan.[10] Facing deteriorating finances, Quincy Medical Center engaged consultants in March 2011 to solicit acquisition interest from both non-profit and for-profit entities, culminating in a bankruptcy filing that enabled asset sales.[14] On June 27, 2011, the hospital's board approved a deal to sell to an affiliate of Steward Health Care System LLC, announced the following day to employees; the transaction received court approval on September 27, 2011, though specific financial terms remained undisclosed pending bondholder negotiations.[13][15] As a for-profit operator, Steward integrated Quincy into its network, committing initially to maintain operations while addressing inherited deficits through system efficiencies.[14] Under Steward ownership from late 2011 onward, the hospital continued providing acute care services, including emergency, inpatient, and outpatient treatments, but utilization declined sharply. In fiscal year 2014, it recorded $68.5 million in total revenue (with outpatient services comprising 59%), 4,419 inpatient discharges (a 27.2% drop from FY2010), and 46,899 outpatient visits (down 24.1% from FY2010), while operating at reduced capacity with only about 100 of its 196 licensed beds staffed and an average nightly occupancy of 40 beds.[3][12] Financial losses escalated, reaching $19.7 million in 2013 on approximately $79 million in revenue and projecting $20 million for 2014, driven by sustained low patient volumes and failure to achieve viability despite Steward's investments.[12] These trends reflected broader pressures on smaller community hospitals competing with facilities like South Shore Hospital, which reported $21.6 million in profits that same year.[12] By November 2014, Steward deemed the facility unsustainable, announcing closure by December 31 after exhausting turnaround efforts.[12]\nFacilities and Services\nDepartments and Specialties\nQuincy Medical Center operated an emergency department that recorded 35,837 visits in fiscal year 2013, serving as a key entry point for acute care in the community.[16] The hospital provided inpatient services across 87 staffed beds, with a focus on common conditions including heart failure (cardiology), chronic obstructive pulmonary disease and other respiratory issues (pulmonology), orthopedic procedures such as hip and knee joint replacements, renal failure management, and sepsis treatment.[16] Surgical services encompassed general surgery along with subspecialties like thoracic, vascular, plastics, oncology, colorectal, gastrointestinal, endocrine, breast, trauma, and minimally invasive procedures, as evidenced by resident training rotations averaging 80 to 100 major cases.[17] The facility also offered emergency services, vascular and endovascular surgery, and surgical oncology. Additional specialties included cardiology, orthopedics, oncology, women's healthcare, and hospice care, supporting a broad spectrum of community needs prior to its 2014 closure. The hospital maintained psychiatric inpatient services until state intervention in 2013.[18][3] Outpatient visits totaled 55,183 in FY2013, reflecting ongoing ambulatory care in these areas.[16]\nInfrastructure and Capacity\nQuincy Medical Center maintained a licensed capacity of 196 beds as an acute care community hospital, including 160 routine medical-surgical beds and 14 special care beds, with no nursery facilities.[19][20] By fiscal year 2014, however, the hospital operated with only 90 staffed beds amid declining admissions, achieving an occupancy rate of 71.9%\u2014above the regional cohort average of 65%\u2014while handling 4,419 inpatient discharges.[3] This reduction reflected broader financial pressures and underutilization, with inpatient volumes dropping 15% from FY2013 and 24.1% from FY2010. The facility's infrastructure supported emergency, inpatient, and outpatient services across a compact urban campus in Quincy, Massachusetts, without expansive specialized units like obstetrics. Its emergency department processed 32,521 visits in FY2014, while outpatient encounters totaled 46,899, indicating sustained demand for ambulatory care despite inpatient contraction.[3] Surgical infrastructure included general and vascular capabilities, though capacity constraints limited high-volume procedures; common inpatient cases encompassed sepsis, heart failure, pneumonia, and joint replacements, treated in the downsized bed complement.[3] No public records detail total square footage, but the hospital's for-profit model under Steward Health Care prioritized efficient, low-overhead operations over large-scale physical expansions in its later years.[21]\nFinancial Challenges\nEconomic Pressures and Declining Viability\nQuincy Medical Center experienced persistent financial strain as an independent community hospital, exacerbated by declining patient volumes and inability to compete with larger regional systems. Discharges fell 8.7% from 6,643 in fiscal year (FY) 2008 to 6,064 in FY 2010, with patient days decreasing 5.9% over the same period to 31,537. Emergency department visits dropped 3.1% to 37,896, while outpatient surgeries declined 7.9% to 2,500 cases. These trends reflected broader competitive pressures from affiliated hospitals and loss of key partnerships, such as the 2009 termination of its clinical affiliation with Boston Medical Center, which further eroded referral bases and revenue streams.[14] Revenues failed to keep pace with rising expenses, yielding negative operating margins that worsened from -2.4% in FY 2008 to a projected -10.4% in FY 2011, alongside net margins dropping to -10.9%. Total net assets plummeted from $6.49 million in September 2007 to a negative $7.92 million by June 2011, with long-term de",
+  "https://www.alamy.com/since-redeveloped-quincy-medical-center-in-quincy-massachusetts-image365878363.html": "Since redeveloped Quincy Medical Center in Quincy Massachusetts\nCaptions are provided by our contributors.\nImage details\nContributor:\nculliganphoto\nImage ID:\n2C775GB\nFile size:\n31.1 MB (1.5 MB Compressed download)\nReleases:\nModel - no | Property - noDo I need a release?\nDimensions:\n3821 x 2845 px | 32.4 x 24.1 cm | 12.7 x 9.5 inches | 300dpi\nDate taken:\n1 July 2020\nLocation:\nQuincy Massachusetts USA\nMore information:\nQuincy Medical Center was a 124-year-old teaching hospital located in Quincy, Massachusetts. It was operated by Steward Health Care System the largest fully integrated community care organization in New England. The Hospital's maternity ward was closed in 1998 but was expected to reopen. The remainder of the hospital was closed on December 26, 2014 after receiving a waiver from the department of health of the 90-day public notification rule.It was originally scheduled to close December 31, 2014 despite a legal agreement with the state's attorney general's office it made when purchasing the hospital from bankruptcy in 2011 which stated it would not close the hospital before 2017. Steward did agree to maintain an emergency room open under the license of Carney Hospital, Steward's facility in Dorchester in an off site location until the end of 2015. Any inpatient care would be transferred to other hospitals. Brook Thurston, a spokesman from Steward Health Care System, responded to the controversy that Steward plans to close Quincy Medical stating \"North Adams and Radius (which Steward owned) gave virtually no notice and no transition plan.\" Quincy, a city of over 90, 000 people, has become the largest city in Massachusetts without a hospital.",
+  "https://patch.com/massachusetts/quincy/developer-buys-former-quincy-medical-center": "Health & Fitness\nDeveloper Buys Former Quincy Medical Center\nFoxRock Properties announced Friday that they have purchased the former hospital with a commitment to pursue medical related uses. \nQUINCY, MA \u2014 The building that was once home to Quincy Medical Center now has a new owner.\nFoxRock Properties announced Friday that they have purchased the former hospital with a commitment to pursue medical related uses. The company will also develop the the former Ross Parking Garage parcel at 1 Parkingway.\nAlong with the purchase is a commitment from Steward Health Care to continue operating an emergency room for five more years. The hospital management company that owned Quincy Medical Center closed down the hospital in 2014.\nFind out what's happening in Quincyfor free with the latest updates from Patch.\n\u201cThis is an incredibly important moment for the future of both the Quincy Medical Center property and our downtown. FoxRock has the vision, experience and commitment to this community to bring appropriate medical uses to Whitwell Street and major commercial development to the downtown,\u201d said Mayor Thomas Koch said in a statement. \u201cI am looking forward to working closely with their team, our City Council, and the community on unlocking the potential at both sites.\u201d \nNo word yet on what will go on the property. A website has been announced for further updates.\nFind out what's happening in Quincyfor free with the latest updates from Patch.\nImage via FoxRock Properties",
+  "https://www.wickedlocal.com/story/archive/2014/11/06/quincy-medical-center-to-close/35997016007": "[](https://www.wickedlocal.com/) [](https://www.wickedlocal.com/)\n\nARCHIVE\n\n# Quincy Medical Center to close; Hospital $20m in the red\n\nPatrick Ronan\n\npronan@ledger.com\n\nUpdated Nov. 6, 2014, 5:49 p.m. ET\n\n[](https://www.facebook.com/dialog/share?display=popup&app_id=2604159256462751&href=https%3A%2F%2Fwww.wickedlocal.com%2Fstory%2Farchive%2F2014%2F11%2F06%2Fquincy-medical-center-to-close%2F35997016007%2F) [](https://x.com/intent/post?url=https%3A%2F%2Fwww.wickedlocal.com%2Fstory%2Farchive%2F2014%2F11%2F06%2Fquincy-medical-center-to-close%2F35997016007%2F&text=Quincy%20Medical%20Center%20to%20close%3B%20Hospital%20%2420m%20in%20the%20red&via=WickedLocal) [](mailto:?subject=Quincy%20Medical%20Center%20to%20close%3B%20Hospital%20%2420m%20in%20the%20red%20-%20from%20Wicked%20Local&body=Quincy%20Medical%20Center%20to%20close%3B%20Hospital%20%2420m%20in%20the%20red%0A%0AQuincy%20will%20become%20the%20largest%20city%20in%20New%20England%20without%20a%20hospital%20when%20Quincy%20Medical%20Center%20%E2%80%93%20with%20its%20680%20employees%20and%20roughly%20100%20patient%20beds%20-%20shuts%20its%20doors%20by%20the%20end%20of%20the%20year.%0A%0ACheck%20out%20this%20story%20on%20wickedlocal.com%3A%20https%3A%2F%2Fwww.wickedlocal.com%2Fstory%2Farchive%2F2014%2F11%2F06%2Fquincy-medical-center-to-close%2F35997016007%2F)\n\nQuincy Medical Center, Whitwell Street,Quincy, which is planning a major change in its services and operation at the end of the year.\n\nThursday, Nov.6, 2014. Greg Derr/The Patriot Ledger\n\nQuincy Medical Center, Whitwell Street,Quincy, which is planning a major change in its services and operation at the end of the year. Thursday, Nov.6, 2014. Greg Derr/The Patriot Ledger Wicked Local\n\nQuincy will become the largest city in New England without a hospital when Quincy Medical Center \u2013 with its 680 employees and roughly 100 patient beds - shuts its doors by the end of the year.\n\nThe hospital\u2019s owner, Steward Health Care, announced Thursday that it will close the financially-troubled facility at 114 Whitwell St., which opened in 1890, because the hospital isn't sustainable with existing patient flow. Steward said Thursday it has plans to open an urgent-care facility and possibly an emergency department in Quincy to accommodate patients who rely on the hospital.\n\nBut the hospital itself will close by Dec. 31, and Steward said it will try to move its 680 employees to new positions within the Steward network of medical facilities. Steward owns 10 other hospitals in Eastern Massachusetts including facilities in Brockton, Norwood and Taunton.\n\nSteward said it was meeting with Quincy Medical staff throughout the day Thursday to inform them of the closure and transition plan.\n\nSteward, a private for-profit company, purchased the acute-care community hospital in bankruptcy court in 2011, and the hospital has been bleeding money ever since as patient visits continue to decline. The hospital has projected a $20 million loss for 2014.\n\nQuincy, with a population of more 90,000 people and growing, hasn't been without an operational hospital in 124 years. However, today there are a number of hospitals in neighboring communities including several world-renowned facilities in Boston, South Shore Hospital in Weymouth and Milton Hospital, an affiliate of Beth Israel Deaconess.\n\nThough Quincy Medical Center's financial woes are well-documented, the announcement of the hospital\u2019s closure is sure to send shockwaves throughout the city and region. For starters, the hospital is one of the city\u2019s biggest taxpayers; last budget year, Quincy Medical paid $2.1 million in property taxes, second only to State Street Bank in North Quincy.\n\nQuincy Medical offers a range of services including emergency medicine, behavioral health, cardiac and vascular, diagnostic imagine/radiology, neurology, orthopedic and surgical care.\n\nThe hospital is such an important part of Quincy\u2019s history that the section of the city where it\u2019s located is known as Hospital Hill. The hospital came under city control in 1919 and served as municipal facility until it became a private, nonprofit in 1999. In 2011, Steward purchased the hospital, which at the time had 198 beds and more than 1,000 employees, in bankruptcy court.\n\nSteward is licensed to hold 196 beds, but has only been staffing about 100 in recent years. On average, the hospital has been filling only about 40 beds per night, Steward said.\n\nSteward has since cut the staff size and number of patient beds while simultaneously investing in structural upgrades to the building itself. It rolled out a $30 million capital plan that included a new 12-bed orthopedic suite, an expansion of the rear-entrance lobby and a yet-to-be-built maternity ward.\n\nThe hospital saw a change in leadership last year following a particularly rough spring of 2013. The hospital\u2019s nurses\u2019 union staged a one-day strike amid tumultuous contract negotiations with Steward, then a month later the state temporarily shut down the hospital's 22-bedroom psychiatric unit for seniors after discovering filthy conditions.\n\nIn July 2013, Steward named Donna Rubinate, formerly the chief operating officer of Good Samaritan Hospital in Brockton, as the hospital\u2019s president following the resignation of Daniel Knell.\n\nQuincy Medical Center lost $19.7 million last year, while South Shore Hospital in Weymouth posted the second-highest profit $21.6 million \u2013 of any community hospital in Massachusetts. Partners HealthCare, the largest healthcare provider in the state, is trying to purchase South Shore Hospital, a deal that critics say will run smaller hospitals out of business and increase medical costs.\n\nQuincy Medical\u2019s links to other providers have deteriorated in recent years. Last year, the Granite Medical physicians group, headquartered in Quincy and affiliated with Atrius Health, the largest physicians alliance in Massachusetts, started redirecting more of its patients to South Shore Hospital and Milton Hospital rather than Quincy Medical. In response, dozens of Quincy Medical workers protested outside of Granite\u2019s offices on multiple occasions, setting off a public spat between the two companies.\n\nThis past September, Radius Specialty Hospital, which offers specialized services in areas such as respiratory and pulmonary care, cited a decline in patients when it closed its 38-bed unit that it had operated out of Quincy Medical since 2007. Radius also shut down its 207-bed unit in Roxbury, laying off 365 workers in total.\n\n> 1890 \u2013 Quincy Hospital founded as a private corporation to treat granite workers suffering from dust inhalation.\n> \n> 1896 \u2013 City starts helping to fund the hospital. For the next 23 years, Quincy appropriates $1,000 to $5,000 a year to subsidize the hospital.\n> \n> 1919 \u2013 City takes over the hospital after a state constitutional amendment prohibits public funding of private hospitals.\n> \n> 1989 \u2013 Hospital changes its name from Quincy City Hospital to Quincy Hospital and begins a $60 million project that replaces two-thirds of the physical plant.\n> \n> 1993 \u2013 City refinances the $60 million reconstruction bond that rebuilt the hospital.\n> \n> 1997 \u2013 Hospital hires Brigham and Women\u2019s Hospital surgeon to revive its surgery department. Two surgeons had removed the wrong kidney from a patient the previous year.\n> \n> 1999 \u2013 Formerly publicly financed Quincy Hospital reaches deal to align with Boston Medical Center, switching from municipal to nonprofit.\n> \n> 2001 \u2013 Quincy mayor\u2019s budget includes a $4.5 million payment for Quincy Medical Center, part of a deal struck with Boston Medical Center in 1999 to keep the hospital open.\n> \n> 2002 \u2013 Hospital reports a $5.9 million loss, and a bill signed by Gov. Jane Swift gives the city more time to pay off $15 million as part of its hospital deal.\n> \n> 2006 \u2013 State forgives the city\u2019s $12 million debt for the center.\n> \n> 2009 \u2013 Quincy Medical Center\u2019s affiliation with Boston Medical Center ends.\n> \n> 2011 \u2013 After the hospital lost nearly $6 million in 2010, its board agrees to sell the hospital to Steward Health Care System.\n> \n> 2013 - Nurses stage a one-day strike amid acrimonious contract dispute with Steward. The next month, the state shuts down the hospital\u2019s psychiatric ward to new patients, citing squalid conditions.\n> \n> 2014 - Steward announces the hospital will close at the end of the year.\n> \n> \n\n## Timeline\n\nWicked Local Wicked Local Wicked Local Wicked Local Wicked Local\n\n[](https://www.facebook.com/dialog/share?display=popup&app_id=2604159256462751&href=https%3A%2F%2Fwww.wickedlocal.com%2Fstory%2Farchive%2F2014%2F11%2F06%2Fquincy-medical-center-to-close%2F35997016007%2F) [](https://x.com/intent/post?url=https%3A%2F%2Fwww.wickedlocal.com%2Fstory%2Farchive%2F2014%2F11%2F06%2Fquincy-medical-center-to-close%2F35997016007%2F&text=Quincy%20Medical%20Center%20to%20close%3B%20Hospital%20%2420m%20in%20the%20red&via=WickedLocal) [](mailto:?subject=Quincy%20Medical%20Center%20to%20close%3B%20Hospital%20%2420m%20in%20the%20red%20-%20from%20Wicked%20Local&body=Quincy%20Medical%20Center%20to%20close%3B%20Hospital%20%2420m%20in%20the%20red%0A%0AQuincy%20will%20become%20the%20largest%20city%20in%20New%20England%20without%20a%20hospital%20when%20Quincy%20Medical%20Center%20%E2%80%93%20with%20its%20680%20employees%20and%20roughly%20100%20patient%20beds%20-%20shuts%20its%20doors%20by%20the%20end%20of%20the%20year.%0A%0ACheck%20out%20this%20story%20on%20wickedlocal.com%3A%20https%3A%2F%2Fwww.wickedlocal.com%2Fstory%2Farchive%2F2014%2F11%2F06%2Fquincy-medical-center-to-close%2F35997016007%2F)\n\nFeatured Weekly Ad\n\n[](https://cm.wickedlocal.com/site-feedback/?platform=Tangent-Desktop&url=https%3A%2F%2Fwww.wickedlocal.com%2Fstory%2Farchive%2F2014%2F11%2F06%2Fquincy-medical-center-to-close%2F35997016007%2F&marketName=wickedlocal&cta=Right-Rail)\n\n[](https://www.wickedlocal.com/)",
+  "https://www.hhnaquincy.org/neighborhoods": "HH_1877.jpg\n\n* About\n* [The Association](https://www.hhnaquincy.org/association)\n* [The Neighborhoods](https://www.hhnaquincy.org/neighborhoods)\n\nPeacefield as it was in 1787. (181 Adams Street)www.nps.gov/adam\n\nPeacefield as it was in 1787. (181 Adams Street)\n\nwww.nps.gov/adam\n\nCharles Francis Adams II House\n\nCharles Francis Adams II House\n\nQuincy Square, 1920\n\nQuincy Square, 1920\n\nPostcard of Quincy City Hospital (114 Whitwell St.)\n\nPostcard of Quincy City Hospital (114 Whitwell St.)\n\n# The Neighborhoods\n\nIn the 18th century, the hill rising to the west of Quincy Center was pasture land commonly referred to as Stony Field. In September 1787, while he was still Minister to Great Britain, John Adams bought the property, including the estate at the foot of the hill that he would later call Peacefield. Shortly thereafter, Adams purchased adjacent land to the west from the Honorable Richard Cranch, his brother-in-law and well-known state legislator.\n\nDuring the 19th century, Charles Francis Adams built a Greek revival estate \u2013 \u201cThe New House\u201d \u2013 along Presidents Lane. A second Adams property, a house built by his son, Charles Francis Adams, II was located further up what had become known as Presidents Hill. In 1894, the Adams Real Estate Trust, comprised of five heirs of Charles Francis Adams, who died in 1886, subdivided the Adams family property into three contiguous real estate trusts: Presidents Hill, Presidents Hill Annex and Cranch Hill.  These would become the constituent neighborhoods of the neighborhood association.\n\nThe arrival of the Old Colony Railroad in 1845 and the electric street railway in 1888 dramatically hastened suburban housing development throughout the city. The main line of the Quincy and Boston Railway Company extended from Boston through Quincy Center on route to a main juncture in Braintree. The area witnessed its most active period of development beginning in the late 1890s through the 1920s as commuters clamored for homes in the suburbs with easy access to their jobs in Boston.\n\nAt the same time, the hospital that lends its name to the neighborhood opened in1888 as a twenty-five bed cottage. Dr. John A. Gordon, one of the founders, was concerned about the lung ailments that affected granite quarry workers who inhaled dust particles while stone cutting. With the support of William Ball Rice, donor of the site and building, and others, funds were raised and a state charter was granted. It was dedicated as the City Hospital of Quincy on June 17, 1890. In 1919 the hospital became a city institution called Quincy City Hospital, later to become Quincy Medical Center and currently serving as the site for the Quincy Emergency Department operated by Steward Health Care. Through its 126 year history, the hospital at 114 Whitwell Street has been a cornerstone of our neighborhoods and Quincy at large.\n\n_Adapted from from the [Quincy Historical and Architectural Survey](http://thomascranelibrary.org/htm/housex.htm) (1986) and the [Inventory of Presidents Hill \u2013 Hospital Hill \u2013 Cranch Hill](http://mhc-macris.net/Details.aspx?MhcId=QUI.A) submitted to the Massachusetts Historical Commission (1989)._\n\n[](mailto:HospitalHillNA@gmail.com)\n\nBack to Top\n\nPowered by [Squarespace](http://www.squarespace.com/?channel=word_of_mouth&subchannel=customer&source=footer&campaign=4fd1028ee4b02be53c65dfb3)",
+  "https://www.wickedlocal.com/story/archive/2014/11/08/quincy-mayor-questions-legality-hospital/35673415007": "[](https://www.wickedlocal.com/)\n\n[](https://subscribe.wickedlocal.com/rr/nanobar?gps-source=CPTILELEFT&itm_campaign=2024BAU&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.wickedlocal.com%2Fstory%2Farchive%2F2014%2F11%2F08%2Fquincy-mayor-questions-legality-hospital%2F35673415007%2F)\n\n[](https://subscribe.wickedlocal.com/rr/masthead?gps-source=CPMASTHEAD&itm_campaign=2024BAU&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.wickedlocal.com%2Fstory%2Farchive%2F2014%2F11%2F08%2Fquincy-mayor-questions-legality-hospital%2F35673415007%2F)\n\n[News](https://www.wickedlocal.com/news/) [Sports](https://www.wickedlocal.com/sports/) [Entertainment](https://www.wickedlocal.com/entertainment/) [Lifestyle](https://www.wickedlocal.com/lifestyle/) [Real Estate](https://www.wickedlocal.com/real-estate) [Advertise](https://advertising.usatoday.com/advertise-with-us/?cid=Web_LiQ_Network_AdvertiseWithUs_AdvertiseInquiry&publication=wicked_local&utm_source=local_publication&utm_medium=menu&utm_campaign=advertise_with_us) [Obituaries](https://www.wickedlocal.com/obituaries) [eNewspaper](https://cm.wickedlocal.com/enewspapers) [Legals](https://www.wickedlocal.com/public-notices)\n\n[](https://www.wickedlocal.com/search/ \"Search\")\n\n[](https://subscribe.wickedlocal.com/rr/navsub?gps-source=CPTOPNAVBAR&itm_campaign=2024BAU&itm_medium=ONSITE&success-url=https%3A%2F%2Fwww.wickedlocal.com%2Fstory%2Farchive%2F2014%2F11%2F08%2Fquincy-mayor-questions-legality-hospital%2F35673415007%2F)\n\n[](https://login.wickedlocal.com/NWKL-GUP/authenticate/?success-url=https%3A%2F%2Fwww.wickedlocal.com%2Fstory%2Farchive%2F2014%2F11%2F08%2Fquincy-mayor-questions-legality-hospital%2F35673415007%2F&cancel-url=https%3A%2F%2Fwww.wickedlocal.com%2Fstory%2Farchive%2F2014%2F11%2F08%2Fquincy-mayor-questions-legality-hospital%2F35673415007%2F)\n\n[](https://www.wickedlocal.com/) [](https://www.wickedlocal.com/)\n\nARCHIVE\n\n# Quincy mayor questions legality of hospital closure\n\nPatrick Ronan\n\nNov. 8, 2014, 7:00 a.m. ET\n\n[](https://www.facebook.com/dialog/share?display=popup&app_id=2604159256462751&href=https%3A%2F%2Fwww.wickedlocal.com%2Fstory%2Farchive%2F2014%2F11%2F08%2Fquincy-mayor-questions-legality-hospital%2F35673415007%2F) [](https://x.com/intent/post?url=https%3A%2F%2Fwww.wickedlocal.com%2Fstory%2Farchive%2F2014%2F11%2F08%2Fquincy-mayor-questions-legality-hospital%2F35673415007%2F&text=Quincy%20mayor%20questions%20legality%20of%20hospital%20closure&via=WickedLocal) [](mailto:?subject=Quincy%20mayor%20questions%20legality%20of%20hospital%20closure%20-%20from%20Wicked%20Local&body=Quincy%20mayor%20questions%20legality%20of%20hospital%20closure%0A%0AMayor%20Thomas%20Koch%20is%20challenging%20whether%20Steward%20Health%20Care%20can%20legally%20follow%20through%20with%20its%20plan%20to%20close%20Quincy%20Medical%20Center%2C%20a%20124-year-old%20hospital%20with%20680%20employees%2C%20by%20the%20end%20of%20the%20yea%E2%80%A6%0A%0ACheck%20out%20this%20story%20on%20wickedlocal.com%3A%20https%3A%2F%2Fwww.wickedlocal.com%2Fstory%2Farchive%2F2014%2F11%2F08%2Fquincy-mayor-questions-legality-hospital%2F35673415007%2F)\n\nMayor Thomas Koch is challenging whether Steward Health Care can legally follow through with its plan to close Quincy Medical Center, a 124-year-old hospital with 680 employees, by the end of the year.\n\nKoch sent a letter to Attorney General Martha Coakley\u2019s office Friday afternoon asking the AG to investigate whether Steward violated its 2011 hospital purchase agreement, which included a 10-year, no-close stipulation.\n\nThe agreement, approved by Coakley in September 2011, says that Steward can close or limit services at Quincy Medical after the seven-year anniversary of the closing - September 2018 - but only if the hospital loses money for two consecutive years. Otherwise, the hospital must remain open for 10 years, the agreement said.\n\nOn Thursday, Steward, a for-profit company, announced it would close the hospital at 114 Whitwell St. on Dec. 31 due to years of financial struggles due to patient decline. The hospital is projecting a $20 million loss this year following a similar deficit in 2013.\n\n\"While I understand the financial principles guiding Steward's decision-making process, I firmly believe that we must do everything in our power to ensure that the interests of the employees of Quincy Medical Center and the residents of the City of Quincy are protected to every extent possible. Only a full investigation can meet that goal,\" Koch wrote in a letter sent to Coakley on Friday afternoon.\n\nBrad Puffer, a spokesman for Attorney General Martha Coakley, released the following statement regarding Steward's announcement to close the hospital: \"We have been notified about this decision and are currently reviewing it in the context of Steward\u2019s legal obligations.\"\n\nBrooke Thurston, a spokeswoman for Steward, is referring to the hospital closure as a \"transition\" because Steward plans to open a new urgent-care facility on Jan. 1 elsewhere in the city, possibly in South Quincy, to replace the outpatient services lost with the closure of Quincy Medical.\n\nSteward also said it intends to open a separate satellite emergency department in Quincy \u2013 but not at the hospital campus at 114 Whitwell St. \u2013 if the state allows it to do so. Dr. Mark Girard, the president of Steward Hospitals, said there are state regulations that may stop Steward from opening a new ER.\n\nWhen asked about the 2011 agreement in which Steward agreed not to close the hospital for at least seven years, Thurston said Steward will fulfill its obligations to the city by opening the new urgent-care and emergency facilities.\n\n\"The operating environment has fundamentally changed, but our commitment to meeting the needs of the Quincy community has not changed,\" Thurston said. \"\n\nThe 2011 agreement also requires Steward to give the state's Department of Public Health six-months notice before closing or limiting hospital services. State law requires all hospital owners to give DPH 90-days notice before closing a hospital and hold a public hearing. DPH spokeswoman Anne Roach said Steward notified the agency of its plan Thursday evening, meaning according to state law, the hospital couldn't close until early February, and according to the 2011 agreement, it couldn't close until May 2015.\n\nHowever, Thurston said Quincy Medical still plans to close on Dec. 31. She said Steward has been in talks with DPH, government officials and labor leaders throughout the year regarding the future of the hospital, and that Steward's plans to close Quincy Medical include far more notice than what was given before North Adams Regional Hospital and Radius Hospital, which had locations in Roxbury and inside Quincy Medical Center, closed abruptly this year.\n\n\"North Adams and Radius gave virtually no notice and no transition plan,\" Thurston said Friday afternoon.\n\nKoch, in his letter to Coakley, also questioned whether Steward met its financial obligations to Quincy Medical as part of the 2011 agreement. The financial stipulations included payments to the city to help it pay off its debt tied to the hospital and capital investments in the property.\n\nThe agreement also incorporates a 1999 state law that says Quincy's mayor and city council must approve the termination of the site's emergency services. The law was approved when the hospital became a private, nonprofit company.\n\nThe closure of Quincy Medical Center, which opened in 1890 and was a city-owned hospital for most of the 20th century, will put 680 employees out of work, but Steward said it will try to secure them other jobs within the Steward network of hospitals, which includes facilities in Dorchester, Brockton and Taunton.\n\nQuincy Medical is licensed for 196 beds but has only been staffing about 100 in recent years. On average, the hospital only fills about 40 beds per night, Girard said.\n\nComplicating any challenge to stop Quincy Medical from closing is the timing of Steward\u2019s announcement, which came two days after election day. Democratic Attorney General Martha Coakley, who approved the conditions of Steward\u2019s purchase of Quincy Medical through Bankruptcy Court in 2011, lost a tight race to Charlie Baker, a Republican, for governor.\n\nCoakley is in her final two months as attorney general and will be succeeded by Democrat Maura Healey, who was elected Tuesday.\n\nIn January, Baker will succeed Deval Patrick, a Democrat, as the state\u2019s chief executive. When a new administration heads to Beacon Hill, particularly when it\u2019s a different political party, turnover is expected in many state agencies.\n\nIf Steward sticks with the Dec. 31 date, Quincy Medical will already be closed by the time the new governor and attorney general are sworn in.\n\nQuincy Medical has been suffering financially for decades, long before Steward bought the hospital, as a result of increased competition from hospitals within 10 miles of Quincy, including Boston\u2019s world-renowned facilities, South Shore Hospital in Weymouth and Milton Hospital.\n\nWithout Quincy Medical, the city of Quincy, which has a growing population that at last count totaled more than 93,000, will be the largest city in New England without its own hospital.\n\n[](https://www.facebook.com/dialog/share?display=popup&app_id=2604159256462751&href=https%3A%2F%2Fwww.wickedlocal.com%2Fstory%2Farchive%2F2014%2F11%2F08%2Fquincy-mayor-questions-legality-hospital%2F35673415007%2F) [](https://x.com/intent/post?url=https%3A%2F%2Fwww.wickedlocal.com%2Fstory%2Farchive%2F2014%2F11%2F08%2Fquincy-mayor-questions-legality-hospital%2F35673415007%2F&text=Quincy%20mayor%20questions%20legality%20of%20hospital%20closure&via=WickedLocal) [](mailto:?subject=Quincy%20mayor%20questions%20legality%20of%20hospital%20closure%20-%20from%20Wicked%20Local&body=Quincy%20mayor%20questions%20legality%20of%20hospital%20closure%0A%0AMayor%20Thomas%20Koch%20is%20challenging%20whether%20Steward%20Health%20Care%20can%20legally%20follow%20through%20with%20its%20plan%20to%20close%20Quincy%20Medical%20Center%2C%20a%20124-year-old%20hospital%20with%20680%20employees%2C%20by%20the%20end%20of%20the%20yea%E2%80%A6%0A%0ACheck%20out%20this%20story%20on%20wickedlocal.com%3A%20https%3A%2F%2Fwww.wickedlocal.com%2Fstory%2Farchive%2F2014%2F11%2F08%2Fquincy-mayor-questions-legality-hospital%2F35673415007%2F)\n\nFeatured Weekly Ad\n\n[](https://cm.wickedlocal.com/site-feedback/?platform=Tangent-Desktop&url=https%3A%2F%2Fwww.wickedlocal.com%2Fstory%2Farchive%2F2014%2F11%2F08%2Fquincy-mayor-questions-legality-hospital%2F35673415007%2F&marketName=wickedlocal&cta=Right-Rail)\n\n[](https://www.wickedlocal.com/)\n\n[Careers](https://www.gannett.com/careers/) [Accessibility](https://cm.wickedlocal.com/accessibility/) [Sitemap](https://www.wickedlocal.com/sitemap/) [Legals](https://www.wickedlocal.com/public-notices) [Our Ethical Principles](https://cm.wickedlocal.com/ethical-conduct/) [USA TODAY Network Style Guide](https://content-static.usatoday.com/styleguide/USA_TODAY_NETWORK_Style_Guide_Final_v1.pdf) [Responsible Disclosure](https://www.gannett.com/responsible-disclosure-program/) [Advertiser Acceptance Policy](https://cm.wickedlocal.com/advertising-acceptance-policy/) [Terms of Service](https://cm.wickedlocal.com/terms/) [Text Message Terms](https://cm.wickedlocal.com/text-messaging-terms/) [Privacy Policy](https://cm.wickedlocal.com/privacy/) [California Notice at Collection](https://cm.wickedlocal.com/california-collection-notice/) [Do Not Sell or Share My Personal Information](https://cm.wickedlocal.com/do-not-sell/) [Your Privacy Choices](https://cm.wickedlocal.com/your-privacy-choices/)\n\n[Contact Us](https://help.wickedlocal.com/contact-us) [Support Local Business](https://supportlocal.usatoday.com/) [Advertise Your Business](https://advertising.usatoday.com/advertise-with-us/?cid=Web_LiQ_Network_AdvertiseWithUs_AdvertiseInquiry&publication=wicked_local&utm_source=local_publication&utm_medium=menu&utm_campaign=advertise_with_us) [Help Center](https://help.wickedloc",
+  "https://www.patriotledger.com/story/news/local/2014/11/11/quincy-official-city-deserves-better/35673632007": "# Quincy official: City deserves better from Steward\nPatrick Ronan\n\nQUINCY \u2013 A city councilor says Steward Health Care hasn\u2019t done enough to keep officials and residents informed about the impending closure of Quincy Medical Center, an event that is expected to end 124 years of inpatient medical care in the city and eliminate 680 jobs. [...] Ward 3 Councilor Kevin Coughlin on Monday night said he\u2019s troubled that all the city has heard from Steward regarding its plan to close Quincy Medical on Dec. 31 has come from media reports and automated phone calls placed to city homes.\n\nA spokesman for Mayor Thomas Koch said the mayor wasn\u2019t wasn\u2019t notified of the closure beforehand. [...] City officials are questioning the legality of the hospital closure. Last week, Koch sent a letter urging Attorney General Martha Coakley to investigate whether Steward would be in violation of a 2011 agreement \u2013 approved by Coakley \u2013 that requires Steward, which bought the hospital in Bankruptcy Court, to keep the hospital open for at least six to seven years and to give officials at least six months notice of any closure.",
+  "https://www.dotnews.com/2014/11/18/quincy-medical-center-closure-delayed-legal-action-looms": "* Uncategorized\n\n# Quincy Medical Center closure delayed, legal action looms\n\nThe proposed\n\n..\n\n* November 18, 2014\n* admin\n\n* November 18, 2014\n* admin\n\nThe proposed closure of Quincy Medical Center has been pushed back to Feb. 4, 2015, and the attorney general\u2019s office on Tuesday raised the possibility of legal action against the hospital\u2019s owners.\n\nThe original Dec. 31 closure date, announced on Nov. 6 by Steward Health Care System, would have violated the hospital owner\u2019s statutory obligations requiring 90 days notice to the state Department of Public Health (DPH), according to a letter from Attorney General Martha Coakley\u2019s office to an attorney for Steward, which owns the hospital.\n\nSteward cited financial losses and a host of local competitors in the area in its decision to close the hospital, while saying they will have a new outpatient delivery system in Quincy that will include an emergency department and an urgent care center.\n\nA Steward spokeswoman said on Tuesday that the for-profit company is working \u201cclosely\u201d with DPH to ensure patient safety in the transition.\n\n\u201cThe hospital will cease operations as dictated by patient volume, employee and community needs,\u201d Brooke Thurston, the spokeswoman, said in an email. \u201cBased on our analysis, we believe that patient volume will drop off significantly before the end of the year but the State wanted assurances that we would maintain operations until early February if need be.\u201d\n\nWhen they announced their closure plans, Quincy Medical officials said only one fifth of beds at the facility are occupied on average day.\n\nAccording to Steward, the company has grappled with operating losses of almost $20 million a year despite an investment of $100 million in the hospital after purchasing it in 2011. The majority of patients leave Quincy for inpatient care elsewhere, the company added.\n\nThe Department of Public Health has scheduled a Dec. 2 public hearing at Quincy\u2019s Point Webster Middle School on the closure.\n\n\u201cThe 90 day notice requirement, which we strongly urged the Attorney General to enforce in this case, exists so that state agencies can sufficiently assess the community\u2019s needs and carefully plan for a safe and smooth transition,\u201d Sen. John Keenan (D-Quincy) said in a statement. \u201cWith this change, we understand that Steward is now committed to working closely with the Department of Public Health over the next 90 days to ensure appropriate continuity of access.\u201d\n\nIn his letter to Steward attorney David Szabo, Bob Ross, chief of Coakley\u2019s business and labor bureau, called the delay \u201cpositive,\u201d and added that the company must also comply with contractual obligations it agreed to when the company acquired the bankrupt hospital in 2011.\n\nThe asset purchase agreement requires Steward to maintain an acute care hospital in Quincy for ten years from the date of the deal\u2019s closure.\n\nRoss said in the letter that the attorney general\u2019s office has the right to enforce several provisions in the agreement, \u201cincluding the \u2018no close period\u2019 provision as well as other provisions that serve the public interest.\u201d\n\nRoss said that Coakley\u2019s office disagrees with some of Szabo\u2019s contentions that Steward\u2019s contractual obligations under the agreement should be changed, but her office is willing to have a discussion \u201cprior to pressing our contractual rights in court\u201d as long as Steward is \u201cunequivocal\u201d in its compliance with state hospital closure laws.\n\n\u201cWhile we evaluate Steward\u2019s contentions that its contractual obligations should be altered, we reserve all of our rights to proceed with an appropriate court action to enforce the terms of the [agreement] and related agreements,\u201d he wrote.\n\nQuincy Mayor Thomas Koch wrote a letter to Coakley last week asking for a \u201cthorough investigation\u201d of the terms of the closure.\n\n\u201cWhile I understand the financial principles guiding Steward\u2019s decision-making process, I firmly believe that we must do everything in our power to ensure that the interests of the employees of Quincy Medical Center and the residents of the City of Quincy are protected to every extent possible,\u201d he wrote. \u201cOnly a full investigation can meet that goal.\u201d\n\nQuincy\u2019s legislative delegation \u2014 including Sen. Keenan and House Majority Leader Ron Mariano, and Reps. Bruce Ayers, Tackey Chan and Daniel Hunt \u2014 followed up in its own letter on Nov. 10, saying its members were unaware of any plans to close the hospital prior to Nov. 6.\n\n\u201cThis unannounced closure also follows closely behind a similar incident, in which North Adams Hospital was closed with little notice to the affected residents and employees,\u201d they wrote. \u201cThis troubling pattern must be met with strong action by regulatory and enforcement agencies. Absent a clear demonstration that we will enforce our laws and regulations around the closure of essential health services, we can only expect this pattern to continue.\u201d\n\nshare this article:\n\nFacebook\n\nX\n\nThreads\n\nEmail\n\nPrint\n\nPicture of admin\n\n#### admin\n\n[All articles](https://www.dotnews.com/author/admin/)\n\nRecent News\n\n### [Boston School Committee votes to close three schools, despite protests from students and staff](https://www.dotnews.com/2026/12/03/boston-school-committee-votes-to-close-three-schools-despite-protests-from-students-and-staff/)\n\n### [At Charlestown High, students with disabilities found independence. Now their school may close](https://www.dotnews.com/2026/12/03/at-charlestown-high-students-with-disabilities-found-independence-now-their-school-may-close/)\n\n### [Boston Foundation names Michael Curry as next president and CEO](https://www.dotnews.com/2026/12/03/boston-foundation-names-michael-curry-as-next-president-and-ceo/)\n\n### [Freshmen from Dot, Roxbury do their part in UMass volleyball team\u2019s historic season](https://www.dotnews.com/2026/12/03/freshmen-from-dot-roxbury-do-their-part-in-umass-volleyball-teams-historic-season/)\n\n### [Dec. 3](https://www.dotnews.com/2026/12/03/dec-3/)\n\n### [AG opens civil investigation into excessive force by South Bay jail officers](https://www.dotnews.com/2026/12/02/ag-opens-civil-investigation-into-excessive-force-by-south-bay-jail-officers/)\n\n[Dorchester Reporter](https://www.dotnews.com/)\n\n### Follow Us\n\n[Facebook](https://www.facebook.com/DorchesterReporter) [Instagram](https://www.instagram.com/dorchesterreporter/) [](https://bsky.app/profile/dotnews.bsky.social)\n\n### Important Links\n\n[Donate](https://www.paypal.com/donate/?hosted_button_id=C962LVSENHSBY)\n\n[Newsletter](https://dotnews.us20.list-manage.com/subscribe?u=a661358d8db43ef60837f093b&id=cc4ded5cc9)\n\n[Podcast](https://www.dotlifepod.com/)\n\nForry Foundation\n\n[Boston Irish](https://bostonirish.com/)\n\n[Boston Haitian](https://www.bostonhaitian.com/)\n\n### Quick Links\n\n[About Us](https://www.dotnews.com/about-us)\n\n[Advertising](https://www.dotnews.com/advertising)\n\n[Print Issues](https://www.dotnews.com/inprint)\n\n[Legal Notices](https://www.dotnews.com/legal)\n\n### News Categories\n\n[News](https://www.dotnews.com/news)\n\n[Art](https://www.dotnews.com/art)\n\n[Business](https://www.dotnews.com/business)\n\n[Opinion](https://www.dotnews.com/ppinion)\n\n[School](https://www.dotnews.com/school)\n\n[Sports](https://www.dotnews.com/sports)",
+  "https://www.patriotledger.com/story/news/2014/11/19/coakley-probing-quincy-hospital-closure/35673449007": "# Coakley probing Quincy hospital closure; Steward pushes date to Feb. 4\nChris Burrell\n\nNov. 19, 2014, 4:30 a.m. ET\n\nQUINCY \u2013 With a strong prod from Quincy\u2019s legislative delegation, Attorney General Martha Coakley\u2019s office is pushing back against a decision by Steward Health Care System to close Quincy Medical Center. [...] \u201cWhile we evaluate Steward\u2019s contentions that its contractual obligations should be altered, we reserve all of our rights to proceed with an appropriate court action to enforce the terms of the (agreement) and related agreements,\u201d Ross wrote.\n\nQuincy Mayor Thomas Koch wrote to Coakley last week asking for a \u201cthorough investigation\u201d into Quincy Medical Center\u2019s closure. [...] \u201cWhile I understand the financial principles guiding Steward\u2019s decision-making process, I firmly believe that we must do everything in our power to ensure that the interests of the employees of Quincy Medical Center and the residents of the City of Quincy are protected to every extent possible,\u2019\u2019 he wrote. \u201cOnly a full investigation can meet that goal.\u201d",
+  "https://www.bostonglobe.com/business/2014/12/03/pols-residents-blast-quincy-hospital-closing/OOOElUKX0TUonuZR3pdsOO/story.html": "QUINCY \u2014 Local politicians, cheered by residents, blasted Steward Health Care System at a hearing Tuesday night for planning to shutter its community hospital in Quincy and vowed to make sure Steward keeps needed medical services in the city.\nThe closing of Quincy Medical Center will displace hundreds of workers and make Quincy, a city of about 93,000, the largest Massachusetts community without its own hospital.\n\u201cI\u2019m asking you to protect the residents of this city\u2026 and to hold accountable the entity that you licensed,\u201d City Councilor Kevin Coughlin told state health officials. \u201cSteward, in my humble opinion, has failed.\u201d\nThe angry comments came at a Department of Public Health hearing at Quincy High School, attended by hundreds of residents and hospital workers. Quincy Medical Center is scheduled to close no later than Feb. 4, but Steward executives say the hospital, working with state officials, will wind down operations this month.\nDespite the outpouring from residents and political leaders, Quincy Medical Center has struggled for years, largely because patients have sought care elsewhere, at South Shore Hospital in Weymouth, Beth Israel Deaconess Hospital-Milton in Milton, and teaching hospitals in Boston. Steward executive say Quincy Medical Center is on track to lose $20 million this year.\nDr. Mark Girard, president of Steward\u2019s hospitals, sought to convince the crowd that the company was not abandoning Quincy. Steward plans to keep some medical services in Quincy even after closing the hospital.\nGirard said Steward would open a new, 24-hour urgent care center at 54 Miller St. in South Quincy before Christmas. The facility will accommodate \u201cthe vast majority\u201d of patients who currently use the emergency room at Quincy Medical Center, according to Steward.\nIt plans to open two other clinics by Jan. 1: one at Manet Community Health Center in North Quincy and another at 700 Congress St. in South Quincy. These sites will offer specialty care such as cardiology, podiatry, endocrinology, general surgery and, geriatrics, Steward said.\nSteward still has not said where or when it will open a standalone emergency department in Quincy, as promised when it announced it would close the hospital. a month ago.\n\u201cWe are committed to providing health care services that patients need in the Quincy community,\u201d Girard said. \u201cWe are committed to making the transition as easy as possible.\u201d\nSteward, backed by the New York private equity firm Cerberus Capital Management, entered the Massachusetts market in 2010 when it acquired a string of hospitals from the Archdiocese of Boston. The following year, Steward bought Quincy Medical Center out of bankruptcy.\nSteward said it poured $100 million into equipment, maintenance, and other upgrades to try to make Quincy profitable before making the decision to shut it down.\nThe company\u2019s plans appear to violate an agreement with Attorney General Martha Coakley that allowed Steward to buy Quincy Medical Center. The agreement requires Steward to keep Quincy Medical Center open until at least 2017.\nCoakley\u2019s office is reviewing the situation and has not taken any action against Steward.\n\u201cOur office is listening to Steward\u2019s contentions, testing them, and considering our options,\u201d Coakley said in a letter to the Department of Public Health. \u201cWe will use the information obtained during this [hearing] process to inform our judgment of what further action may be appropriate.\u201d\nMayor Thomas P. Koch called the hospital closing a \u201ctraumatic\u201d experience for Quincy.\n\u201cWe\u2019re going to continue to hold Steward Health Care to the commitments they made back in 2011,\u201d when Steward bought the hospital, Koch said.\nThe shutdown will displace 545 employees, many of them affiliated with the Massachusetts Nurses Association or Service Employees International United, Local 1199. Steward said it is working to rehire Quincy employees in other positions across the Steward system. The company has signed agreements with the unions to provide job placement services and early retirement incentives to displaced workers. The employees also will receive several months of pay, severance, and a three-year health insurance option.\nThe looming loss of the hospital poses a challenge to many residents. \u201cWe\u2019re all upset here in Quincy,\u201d Josephine Aliberti, a lifelong Quincy resident, said in an interview.\n\u201cIt\u2019s a big city to lose a hospital,\u201d said Aliberti, whose four children were born at Quincy Medical Center. \u201cThey have fumbled this. There\u2019s definitely enough people here to support a hospital. Management hasn\u2019t done enough to get patients to go there.\u201d\nPriyanka Dayal McCluskey can be reached at priyanka.mccluskey@globe.com. Follow her on Twitter @priyanka_dayal.",
+  "https://www.patriotledger.com/story/business/2014/12/24/quincy-medical-center-to-close/35670919007": "# Quincy Medical Center to close Friday\nWhen Steward bought the hospital in Bankruptcy Court in 2011, the company signed an agreement approved by Attorney General Martha Coakley that said it would keep the hospital open for at least seven years and give at least six months\u2019 notice before closing.\n\nMayor Thomas Koch said the attorney general\u2019s office is the only agency that can enforce the agreement.\n\n\u201cOur legal team is still working with the attorney general\u2019s office to make the best out of a difficult situation,\u201d Koch said Tuesday. [...] Christopher Loh, a spokesman for Coakley, said the office was still in discussions with Steward about the 2011 agreement.\n\nThe closure of Quincy Medical Center will eliminate 545 jobs, though Steward has said some of those employees have been offered new jobs within the company.\n\nPatrick Ronan may be reached at pronan@ledger.com.",
+  "https://www.patriotledger.com/story/news/2014/11/18/concerns-about-quincy-medical-center/35673473007": "# Concerns about Quincy Medical Center closure aired at hearing\nOn Nov. 6, Steward, a for-profit company owned by New York-based private equity firm Cerberus Capital Management, announced it would close the hospital after years of patient decline and financial losses. The company said it plans to replace the hospital\u2019s outpatient services with an urgent-care center and an emergency department elsewhere in Quincy.\n\nThe closure will put 680 hospital employees out of work, though Steward has pledged to try to find them new jobs. [...] Socolar said city officials must keep pressure on Attorney General Martha Coakley\u2019s office, which is investigating whether Steward can legally close the hospital. When Steward bought the hospital through bankruptcy court in 2011, it agreed to stay open for at least seven years and to give the state six months\u2019 notice of a closure. [...] The city council approved a resolution Monday urging Coakley\u2019s office to hold Steward to the 2011 agreement. Mayor Thomas Koch and Quincy\u2019s State House delegation have also called on the AG to challenge the closure.\n\nSocolar said the city, as a last resort before Dec. 31, should seek an injunction from a judge to keep the hospital open."
+ },
+ "item": {
+  "id": "frames_758",
+  "question": "Who was the Mayor of Quincy, Massachusetts when the Quincy Medical Center opened and who was the Mayor when it closed?",
+  "gold": "Henry O. Fairbanks and Thomas P. Koch",
+  "reasoning_types": "Numerical reasoning | Tabular reasoning | Temporal reasoning",
+  "kind": "factual"
+ }
+}

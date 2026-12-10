@@ -1,0 +1,941 @@
+{
+ "objective": "As of August 5, 2024, what is the name of the federal law that was found to be violated by the company that Brian Bergstein is employed by?",
+ "kind": "factual",
+ "config": {
+  "filter": "judge_only",
+  "max_rounds": 3,
+  "max_fetches": 100,
+  "min_notes_per_subq": 2,
+  "stall_threshold": 2,
+  "min_subq": 3,
+  "max_subq": 5,
+  "search_results": 20,
+  "cosine_top_k": 6,
+  "passages_per_page": 3,
+  "chunk_chars": 1000,
+  "page_max_chars": 12000,
+  "judge_batch": 16,
+  "relevance_threshold": 1.0,
+  "max_passages_to_extractor": 8,
+  "answered_threshold": 0.7,
+  "covered_threshold": 0.5,
+  "concurrency": 8,
+  "exclude_url_substrings": [
+   "huggingface.co",
+   "frames-benchmark",
+   "google/frames",
+   "kaggle.com"
+  ]
+ },
+ "provider": "tavily",
+ "extractor": "parallel_extract",
+ "embedder": "local:BAAI/bge-small-en-v1.5",
+ "status": "budget_limited",
+ "rounds": 2,
+ "answer": "The evidence does not determine the answer. The notes identify Brian Bergstein as an employee of the Associated Press and The Boston Globe, but the legal violations described pertain to a different individual named David or \"Bergstein\" involved with Weston Capital Asset Management, not to either of Brian Bergstein's employers.",
+ "report": "# Federal Law Violation by Brian Bergstein's Employer\n**Answer:** The evidence does not determine the answer. The notes identify Brian Bergstein as an employee of the Associated Press and The Boston Globe, but the legal violations described pertain to a different individual named David or \"Bergstein\" involved with Weston Capital Asset Management, not to either of Brian Bergstein's employers.\n\n## Summary\nThe evidence notes contain information about two distinct subjects. First, they describe Brian Bergstein, a journalist who is the National Technology Editor for the Associated Press [1, 2, 3, 4, 5, 7] and, separately, the Deputy Managing Editor for the Ideas section at The Boston Globe [6, 8]. Second, the notes describe legal proceedings against an individual named \"Bergstein\" (first name David in one note [10]) for securities fraud related to Weston Capital Asset Management [9, 10, 11, 12, 13]. The federal laws found to be violated in those proceedings include Section 10(b) of the Securities Exchange Act of 1934 and Rules 10b-5 [9, 11], as well as aiding and abetting violations of the Investment Advisers Act of 1940 [9, 11]. However, these violations are not linked to the Associated Press or The Boston Globe, the companies that employ Brian Bergstein. Other notes discuss violations of the Rehabilitation Act by federal agencies [15, 16, 17, 18], but these are also unrelated to Brian Bergstein's employers. Therefore, the evidence does not identify a federal law violated by the company that employs Brian Bergstein.\n\n## Key findings\n*   **Brian Bergstein's Employment:** Brian Bergstein is employed as the National Technology Editor for the Associated Press [1, 2, 3, 4, 5, 7] and is also the Deputy Managing Editor for the Ideas section at The Boston Globe [6, 8].\n*   **Unrelated Legal Violations by \"Bergstein\":** An individual named Bergstein (identified as David Bergstein in one source [10]) was charged by the SEC with violations related to fraud at Weston Capital Asset Management [9, 10, 11]. The specific federal laws cited include Section 10(b) of the Securities Exchange Act of 1934 and Rules 10b-5 [9, 11], and the Investment Advisers Act of 1940 [9, 11].\n*   **Other Unrelated Violations:** Separate evidence notes document violations of Section 501 of the Rehabilitation Act of 1973 by federal government offices [15, 16, 17, 18], which are not connected to Brian Bergstein or his employers.\n\n## Gaps and caveats\n*   The evidence does not connect the individual charged with securities fraud (David/Bergstein) to Brian Bergstein the journalist or to Brian Bergstein's employers (Associated Press, The Boston Globe) [9, 10, 11, 12, 13].\n*   There is no evidence that the Associated Press or The Boston Globe violated any federal law as of August 5, 2024.\n*   The evidence about Rehabilitation Act violations pertains to federal agencies like the Office of Personnel Management and Citizenship and Immigration Services, not to private news organizations [16, 17].\n\n## Sources\n[1] Biography of Brian Bergstein - https://www.biographies.net/people/en/brian_bergstein\n[2] Brian Bergstein Biography: American journalist - https://peoplepill.com/i/brian-bergstein\n[3] Brian Bergstein - Wikipedia - https://en.wikipedia.org/wiki/Bergstein,_Brian\n[4] Brian Bergstein: official social media accounts \u2014 Verified Handles - https://verifiedhandles.org/14821464512\n[5] Brian Bergstein - Alchetron, The Free Social Encyclopedia - https://alchetron.com/Brian-Bergstein\n[6] Brian Bergstein \u2014 Grokipedia - https://grokipedia.com/page/brian_bergstein\n[7] \u0411\u0440\u0430\u0439\u0430\u043d \u0411\u0435\u0440\u0433\u0448\u0442\u0435\u0439\u043d - https://alphapedia.ru/w/Brian_Bergstein\n[8] Brian Bergstein Email & Phone Number - ContactOut - https://contactout.com/brian-bergstein-28035\n[9] Movie Producer Charged With Defrauding Hedge Fund Investors - https://www.newsfilecorp.com/release/23459/Movie-Producer-Charged-With-Defrauding-Hedge-Fund-Investors\n[10] SEC Charges Private Equity Executive For Using Investors' Funds To Buy Guns - https://www.familywealthreport.com/article.php/SEC-Charges-Private-Equity-Executive-For-Using-Investors'-Funds-To-Buy-Guns-\n[11] SEC vs DAVID R. BERGSTEIN - https://www.sec.gov/files/litigation/complaints/2016/comp-pr2016-235.pdf\n[12] Decision: U.S. v. Bergstein | Law.com - https://www.law.com/newyorklawjournal/almID/1527689363NY16cr746\n[13] Former Movie Producer Allegedly Defrauds Investors Out Of Millions | Miami Investment Fraud Lawyers - https://www.carlson-law.net/former-movie-producer-defrauds-investors-out-of-millions\n[15] EEOC Posting Notice - Rehab Act Violation August 2024 | U.S. Customs and Border Protection - http://www.cbp.gov/document/rulings/eeoc-posting-notice-rehab-act-violation-august-2024\n[16] Posting Order - https://www.opm.gov/healthcare-insurance/healthcare/eeoc-posting-notice-nov-12-2024.pdf\n[17] EEOC Posting Notice - https://www.uscis.gov/sites/default/files/document/legal-docs/EEO_NTC_to_Employees_FY23-Q3-1.pdf\n[18] Federal Laws Prohibiting Job Discrimination Questions And Answers | U.S. Equal Employment Opportunity Commission - https://www.eeoc.gov/fact-sheet/federal-laws-prohibiting-job-discrimination-questions-and-answers\n",
+ "sources": {
+  "1": {
+   "url": "https://www.biographies.net/people/en/brian_bergstein",
+   "title": "Biography of Brian Bergstein"
+  },
+  "2": {
+   "url": "https://peoplepill.com/i/brian-bergstein",
+   "title": "Brian Bergstein Biography: American journalist"
+  },
+  "3": {
+   "url": "https://en.wikipedia.org/wiki/Bergstein,_Brian",
+   "title": "Brian Bergstein - Wikipedia"
+  },
+  "4": {
+   "url": "https://verifiedhandles.org/14821464512",
+   "title": "Brian Bergstein: official social media accounts \u2014 Verified Handles"
+  },
+  "5": {
+   "url": "https://alchetron.com/Brian-Bergstein",
+   "title": "Brian Bergstein - Alchetron, The Free Social Encyclopedia"
+  },
+  "6": {
+   "url": "https://grokipedia.com/page/brian_bergstein",
+   "title": "Brian Bergstein \u2014 Grokipedia"
+  },
+  "7": {
+   "url": "https://alphapedia.ru/w/Brian_Bergstein",
+   "title": "\u0411\u0440\u0430\u0439\u0430\u043d \u0411\u0435\u0440\u0433\u0448\u0442\u0435\u0439\u043d"
+  },
+  "8": {
+   "url": "https://contactout.com/brian-bergstein-28035",
+   "title": "Brian Bergstein Email & Phone Number - ContactOut"
+  },
+  "9": {
+   "url": "https://www.newsfilecorp.com/release/23459/Movie-Producer-Charged-With-Defrauding-Hedge-Fund-Investors",
+   "title": "Movie Producer Charged With Defrauding Hedge Fund Investors"
+  },
+  "10": {
+   "url": "https://www.familywealthreport.com/article.php/SEC-Charges-Private-Equity-Executive-For-Using-Investors'-Funds-To-Buy-Guns-",
+   "title": "SEC Charges Private Equity Executive For Using Investors' Funds To Buy Guns"
+  },
+  "11": {
+   "url": "https://www.sec.gov/files/litigation/complaints/2016/comp-pr2016-235.pdf",
+   "title": "SEC vs DAVID R. BERGSTEIN"
+  },
+  "12": {
+   "url": "https://www.law.com/newyorklawjournal/almID/1527689363NY16cr746",
+   "title": "Decision: U.S. v. Bergstein | Law.com"
+  },
+  "13": {
+   "url": "https://www.carlson-law.net/former-movie-producer-defrauds-investors-out-of-millions",
+   "title": "Former Movie Producer Allegedly Defrauds Investors Out Of Millions | Miami Investment Fraud Lawyers"
+  },
+  "14": {
+   "url": "https://www.cms.gov/files/document/lawrence-rehabilitation-hospital.pdf",
+   "title": "Jenelle Onyenemezu Executive VP"
+  },
+  "15": {
+   "url": "http://www.cbp.gov/document/rulings/eeoc-posting-notice-rehab-act-violation-august-2024",
+   "title": "EEOC Posting Notice - Rehab Act Violation August 2024 | U.S. Customs and Border Protection"
+  },
+  "16": {
+   "url": "https://www.opm.gov/healthcare-insurance/healthcare/eeoc-posting-notice-nov-12-2024.pdf",
+   "title": "Posting Order"
+  },
+  "17": {
+   "url": "https://www.uscis.gov/sites/default/files/document/legal-docs/EEO_NTC_to_Employees_FY23-Q3-1.pdf",
+   "title": "EEOC Posting Notice"
+  },
+  "18": {
+   "url": "https://www.eeoc.gov/fact-sheet/federal-laws-prohibiting-job-discrimination-questions-and-answers",
+   "title": "Federal Laws Prohibiting Job Discrimination Questions And Answers | U.S. Equal Employment Opportunity Commission"
+  }
+ },
+ "notes": [
+  {
+   "fact": "Brian Bergstein is the National Technology Editor for the American Associated Press news agency.",
+   "url": "https://www.biographies.net/people/en/brian_bergstein",
+   "title": "Biography of Brian Bergstein",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Brian Bergstein is based in Boston, Massachusetts.",
+   "url": "https://www.biographies.net/people/en/brian_bergstein",
+   "title": "Biography of Brian Bergstein",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Brian Bergstein is an American journalist.",
+   "url": "https://peoplepill.com/i/brian-bergstein",
+   "title": "Brian Bergstein Biography: American journalist",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Brian Bergstein is the National Technology Editor for the American Associated Press news agency.",
+   "url": "https://peoplepill.com/i/brian-bergstein",
+   "title": "Brian Bergstein Biography: American journalist",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "He is based in Boston, Massachusetts.",
+   "url": "https://peoplepill.com/i/brian-bergstein",
+   "title": "Brian Bergstein Biography: American journalist",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "His work focuses mainly on the economic, legal, and social implications of upcoming technologies.",
+   "url": "https://peoplepill.com/i/brian-bergstein",
+   "title": "Brian Bergstein Biography: American journalist",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "He is also deputy editor of MIT Technology Review.",
+   "url": "https://peoplepill.com/i/brian-bergstein",
+   "title": "Brian Bergstein Biography: American journalist",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Brian Bergstein is the National Technology Editor for the American Associated Press news agency.",
+   "url": "https://en.wikipedia.org/wiki/Bergstein,_Brian",
+   "title": "Brian Bergstein - Wikipedia",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "He is based in Boston, Massachusetts.",
+   "url": "https://en.wikipedia.org/wiki/Bergstein,_Brian",
+   "title": "Brian Bergstein - Wikipedia",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "His work focuses mainly on the economic, legal, and social implications of upcoming technologies.",
+   "url": "https://en.wikipedia.org/wiki/Bergstein,_Brian",
+   "title": "Brian Bergstein - Wikipedia",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "He has been a technology journalist for 13 years.",
+   "url": "https://en.wikipedia.org/wiki/Bergstein,_Brian",
+   "title": "Brian Bergstein - Wikipedia",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Previously he was a technology writer for the Associated Press's New York bureau.",
+   "url": "https://en.wikipedia.org/wiki/Bergstein,_Brian",
+   "title": "Brian Bergstein - Wikipedia",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Brian Bergstein is the National Technology Editor for the American Associated Press news agency.",
+   "url": "https://verifiedhandles.org/14821464512",
+   "title": "Brian Bergstein: official social media accounts \u2014 Verified Handles",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Brian Bergstein is based in Boston, Massachusetts.",
+   "url": "https://verifiedhandles.org/14821464512",
+   "title": "Brian Bergstein: official social media accounts \u2014 Verified Handles",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "His work focuses mainly on the economic, legal, and social implications of upcoming technologies.",
+   "url": "https://verifiedhandles.org/14821464512",
+   "title": "Brian Bergstein: official social media accounts \u2014 Verified Handles",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Brian Bergstein is the National Technology Editor for the American Associated Press news agency.",
+   "url": "https://alchetron.com/Brian-Bergstein",
+   "title": "Brian Bergstein - Alchetron, The Free Social Encyclopedia",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Brian Bergstein is based in Boston, Massachusetts.",
+   "url": "https://alchetron.com/Brian-Bergstein",
+   "title": "Brian Bergstein - Alchetron, The Free Social Encyclopedia",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Bergstein has been a technology journalist for 13 years.",
+   "url": "https://alchetron.com/Brian-Bergstein",
+   "title": "Brian Bergstein - Alchetron, The Free Social Encyclopedia",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Previously a technology writer for the Associated Press's New York bureau, Bergstein was promoted to Technology Editor in mid-2008.",
+   "url": "https://alchetron.com/Brian-Bergstein",
+   "title": "Brian Bergstein - Alchetron, The Free Social Encyclopedia",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "He is also deputy editor of MIT Technology Review.",
+   "url": "https://alchetron.com/Brian-Bergstein",
+   "title": "Brian Bergstein - Alchetron, The Free Social Encyclopedia",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Brian Bergstein is an American technology journalist and editor.",
+   "url": "https://grokipedia.com/page/brian_bergstein",
+   "title": "Brian Bergstein \u2014 Grokipedia",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "He is based in Boston, Massachusetts.",
+   "url": "https://grokipedia.com/page/brian_bergstein",
+   "title": "Brian Bergstein \u2014 Grokipedia",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "He is the deputy managing editor for the Ideas section at The Boston Globe.",
+   "url": "https://grokipedia.com/page/brian_bergstein",
+   "title": "Brian Bergstein \u2014 Grokipedia",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "He joined The Boston Globe in his current role as deputy managing editor for the Ideas section.",
+   "url": "https://grokipedia.com/page/brian_bergstein",
+   "title": "Brian Bergstein \u2014 Grokipedia",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "He oversees opinion and ideas content at The Boston Globe.",
+   "url": "https://grokipedia.com/page/brian_bergstein",
+   "title": "Brian Bergstein \u2014 Grokipedia",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "\u0411\u0440\u0430\u0439\u0430\u043d \u0411\u0435\u0440\u0433\u0448\u0442\u0435\u0439\u043d - \u0440\u0435\u0434\u0430\u043a\u0442\u043e\u0440 National Technology \u0430\u043c\u0435\u0440\u0438\u043a\u0430\u043d\u0441\u043a\u043e\u0433\u043e \u0438\u043d\u0444\u043e\u0440\u043c\u0430\u0446\u0438\u043e\u043d\u043d\u043e\u0433\u043e \u0430\u0433\u0435\u043d\u0442\u0441\u0442\u0432\u0430 Associated Press.",
+   "url": "https://alphapedia.ru/w/Brian_Bergstein",
+   "title": "\u0411\u0440\u0430\u0439\u0430\u043d \u0411\u0435\u0440\u0433\u0448\u0442\u0435\u0439\u043d",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "\u041e\u043d \u0440\u0430\u0431\u043e\u0442\u0430\u0435\u0442 \u0432 Associated Press.",
+   "url": "https://alphapedia.ru/w/Brian_Bergstein",
+   "title": "\u0411\u0440\u0430\u0439\u0430\u043d \u0411\u0435\u0440\u0433\u0448\u0442\u0435\u0439\u043d",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Associated Press \u044f\u0432\u043b\u044f\u0435\u0442\u0441\u044f \u0430\u043c\u0435\u0440\u0438\u043a\u0430\u043d\u0441\u043a\u0438\u043c \u0438\u043d\u0444\u043e\u0440\u043c\u0430\u0446\u0438\u043e\u043d\u043d\u044b\u043c \u0430\u0433\u0435\u043d\u0442\u0441\u0442\u0432\u043e\u043c.",
+   "url": "https://alphapedia.ru/w/Brian_Bergstein",
+   "title": "\u0411\u0440\u0430\u0439\u0430\u043d \u0411\u0435\u0440\u0433\u0448\u0442\u0435\u0439\u043d",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "\u041e\u043d \u0431\u0430\u0437\u0438\u0440\u0443\u0435\u0442\u0441\u044f \u0432 \u0411\u043e\u0441\u0442\u043e\u043d\u0435, \u041c\u0430\u0441\u0441\u0430\u0447\u0443\u0441\u0435\u0442\u0441.",
+   "url": "https://alphapedia.ru/w/Brian_Bergstein",
+   "title": "\u0411\u0440\u0430\u0439\u0430\u043d \u0411\u0435\u0440\u0433\u0448\u0442\u0435\u0439\u043d",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "\u0415\u0433\u043e \u0440\u0430\u0431\u043e\u0442\u0430 \u0441\u043e\u0441\u0440\u0435\u0434\u043e\u0442\u043e\u0447\u0435\u043d\u0430 \u043d\u0430 \u044d\u043a\u043e\u043d\u043e\u043c\u0438\u0447\u0435\u0441\u043a\u0438\u0445, \u044e\u0440\u0438\u0434\u0438\u0447\u0435\u0441\u043a\u0438\u0445 \u0438 \u0441\u043e\u0446\u0438\u0430\u043b\u044c\u043d\u044b\u0445 \u043f\u043e\u0441\u043b\u0435\u0434\u0441\u0442\u0432\u0438\u044f\u0445 \u043f\u043e\u044f\u0432\u043b\u0435\u043d\u0438\u044f \u043d\u043e\u0432\u044b\u0445 \u0442\u0435\u0445\u043d\u043e\u043b\u043e\u0433\u0438\u0439.",
+   "url": "https://alphapedia.ru/w/Brian_Bergstein",
+   "title": "\u0411\u0440\u0430\u0439\u0430\u043d \u0411\u0435\u0440\u0433\u0448\u0442\u0435\u0439\u043d",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Brian Bergstein is Ideas Editor, Deputy Managing Editor at The Boston Globe.",
+   "url": "https://contactout.com/brian-bergstein-28035",
+   "title": "Brian Bergstein Email & Phone Number - ContactOut",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Brian Bergstein works for The Boston Globe.",
+   "url": "https://contactout.com/brian-bergstein-28035",
+   "title": "Brian Bergstein Email & Phone Number - ContactOut",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Brian Bergstein's role at The Boston Globe is Ideas Editor, Deputy Managing Editor.",
+   "url": "https://contactout.com/brian-bergstein-28035",
+   "title": "Brian Bergstein Email & Phone Number - ContactOut",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Brian Bergstein has been Ideas Editor, Deputy Managing Editor at The Boston Globe from September 2020 to Present.",
+   "url": "https://contactout.com/brian-bergstein-28035",
+   "title": "Brian Bergstein Email & Phone Number - ContactOut",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Brian Bergstein's email is brianbergstein@yahoo.com.",
+   "url": "https://contactout.com/brian-bergstein-28035",
+   "title": "Brian Bergstein Email & Phone Number - ContactOut",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "The SEC's complaint charges Bergstein with violating Section 10(b) of the Securities Exchange Act and Rules 10b-5(a) and (c).",
+   "url": "https://www.newsfilecorp.com/release/23459/Movie-Producer-Charged-With-Defrauding-Hedge-Fund-Investors",
+   "title": "Movie Producer Charged With Defrauding Hedge Fund Investors",
+   "subq_id": "sq2",
+   "root": "sq2"
+  },
+  {
+   "fact": "Bergstein is charged with aiding and abetting violations by Weston Capital Asset Management of Section 206 of the Investment Advisers Act of 1940 and Rule 206(4)-8.",
+   "url": "https://www.newsfilecorp.com/release/23459/Movie-Producer-Charged-With-Defrauding-Hedge-Fund-Investors",
+   "title": "Movie Producer Charged With Defrauding Hedge Fund Investors",
+   "subq_id": "sq2",
+   "root": "sq2"
+  },
+  {
+   "fact": "Bergstein misappropriated at least $2.3 million of money meant for investments in medical-billing businesses.",
+   "url": "https://www.newsfilecorp.com/release/23459/Movie-Producer-Charged-With-Defrauding-Hedge-Fund-Investors",
+   "title": "Movie Producer Charged With Defrauding Hedge Fund Investors",
+   "subq_id": "sq2",
+   "root": "sq2"
+  },
+  {
+   "fact": "Bergstein stole more than $3.5 million of funds also meant for investments in medical-billing businesses.",
+   "url": "https://www.newsfilecorp.com/release/23459/Movie-Producer-Charged-With-Defrauding-Hedge-Fund-Investors",
+   "title": "Movie Producer Charged With Defrauding Hedge Fund Investors",
+   "subq_id": "sq2",
+   "root": "sq2"
+  },
+  {
+   "fact": "The SEC charged Bergstein with defrauding investors in hedge funds and using the stolen money to support his extravagant lifestyle.",
+   "url": "https://www.newsfilecorp.com/release/23459/Movie-Producer-Charged-With-Defrauding-Hedge-Fund-Investors",
+   "title": "Movie Producer Charged With Defrauding Hedge Fund Investors",
+   "subq_id": "sq2",
+   "root": "sq2"
+  },
+  {
+   "fact": "The SEC has charged a former self-proclaimed private equity executive with defrauding investors in hedge funds and using stolen money to purchase firearms and support his extravagant lifestyle.",
+   "url": "https://www.familywealthreport.com/article.php/SEC-Charges-Private-Equity-Executive-For-Using-Investors'-Funds-To-Buy-Guns-",
+   "title": "SEC Charges Private Equity Executive For Using Investors' Funds To Buy Guns",
+   "subq_id": "sq2",
+   "root": "sq2"
+  },
+  {
+   "fact": "According to the US financial watchdog, David Bergstein stole millions of dollars from investors in 2011 and 2012 and used the money for purchases with a firearms dealer, an antique watch and jewellery retailer, and a bonsai tree nursery.",
+   "url": "https://www.familywealthreport.com/article.php/SEC-Charges-Private-Equity-Executive-For-Using-Investors'-Funds-To-Buy-Guns-",
+   "title": "SEC Charges Private Equity Executive For Using Investors' Funds To Buy Guns",
+   "subq_id": "sq2",
+   "root": "sq2"
+  },
+  {
+   "fact": "In one transaction, the SEC alleged that Bergstein misappropriated at least $2.3 million that was purportedly meant for investments in medical-billing businesses and helped Weston Capital Asset Management conceal the true nature of the transaction from investors.",
+   "url": "https://www.familywealthreport.com/article.php/SEC-Charges-Private-Equity-Executive-For-Using-Investors'-Funds-To-Buy-Guns-",
+   "title": "SEC Charges Private Equity Executive For Using Investors' Funds To Buy Guns",
+   "subq_id": "sq2",
+   "root": "sq2"
+  },
+  {
+   "fact": "In a second allegedly illicit transaction, he stole more than $3.5 million of funds also purportedly meant for investments in medical-billing businesses.",
+   "url": "https://www.familywealthreport.com/article.php/SEC-Charges-Private-Equity-Executive-For-Using-Investors'-Funds-To-Buy-Guns-",
+   "title": "SEC Charges Private Equity Executive For Using Investors' Funds To Buy Guns",
+   "subq_id": "sq2",
+   "root": "sq2"
+  },
+  {
+   "fact": "The SEC alleged that the scheme involved a series of \u201cintricate\u201d transactions by Weston Capital Asset Management, which serves private clients, their trusts, and pension funds, and two of its unregistered hedge funds, Weston Capital Partners Master Fund II and the Wimbledon Fund SPC Class TT Segregated Portfolio.",
+   "url": "https://www.familywealthreport.com/article.php/SEC-Charges-Private-Equity-Executive-For-Using-Investors'-Funds-To-Buy-Guns-",
+   "title": "SEC Charges Private Equity Executive For Using Investors' Funds To Buy Guns",
+   "subq_id": "sq2",
+   "root": "sq2"
+  },
+  {
+   "fact": "Bergstein violated Section 10(b) of the Exchange Act of 1934 and Rules 10b-5(a) and (c) thereunder.",
+   "url": "https://www.sec.gov/files/litigation/complaints/2016/comp-pr2016-235.pdf",
+   "title": "SEC vs DAVID R. BERGSTEIN",
+   "subq_id": "sq2",
+   "root": "sq2"
+  },
+  {
+   "fact": "Bergstein violated Section 209(f) of the Investment Advisers Act of 1940 by aiding and abetting Weston's violations of Sections 206(1), 206(2), and 206(4) of the Advisers Act and Rule 206(4)-8 thereunder.",
+   "url": "https://www.sec.gov/files/litigation/complaints/2016/comp-pr2016-235.pdf",
+   "title": "SEC vs DAVID R. BERGSTEIN",
+   "subq_id": "sq2",
+   "root": "sq2"
+  },
+  {
+   "fact": "Bergstein drafted a sham note that purported to make the lender to Arius Libra another Bergstein-controlled nominee, Swartz IP Services Group Inc.",
+   "url": "https://www.sec.gov/files/litigation/complaints/2016/comp-pr2016-235.pdf",
+   "title": "SEC vs DAVID R. BERGSTEIN",
+   "subq_id": "sq2",
+   "root": "sq2"
+  },
+  {
+   "fact": "Bergstein lied to an investor at an in-person meeting in Los Angeles in or about May 2012, telling the investor that the P2 Note's counterparty was Swartz IP.",
+   "url": "https://www.sec.gov/files/litigation/complaints/2016/comp-pr2016-235.pdf",
+   "title": "SEC vs DAVID R. BERGSTEIN",
+   "subq_id": "sq2",
+   "root": "sq2"
+  },
+  {
+   "fact": "Bergstein induced Hallac and Wellner to enter into a note by sending them a fraudulent balance sheet that falsely stated Swartz IP had more than $16 million in assets when in fact it had none.",
+   "url": "https://www.sec.gov/files/litigation/complaints/2016/comp-pr2016-235.pdf",
+   "title": "SEC vs DAVID R. BERGSTEIN",
+   "subq_id": "sq2",
+   "root": "sq2"
+  },
+  {
+   "fact": "A jury found Bergstein guilty of conspiracy and substantive counts of investment adviser fraud.",
+   "url": "https://www.law.com/newyorklawjournal/almID/1527689363NY16cr746",
+   "title": "Decision: U.S. v. Bergstein | Law.com",
+   "subq_id": "sq2",
+   "root": "sq2"
+  },
+  {
+   "fact": "A jury found Bergstein guilty of conspiracy and substantive counts of securities fraud.",
+   "url": "https://www.law.com/newyorklawjournal/almID/1527689363NY16cr746",
+   "title": "Decision: U.S. v. Bergstein | Law.com",
+   "subq_id": "sq2",
+   "root": "sq2"
+  },
+  {
+   "fact": "A jury found Bergstein guilty of conspiracy and substantive counts of wire fraud.",
+   "url": "https://www.law.com/newyorklawjournal/almID/1527689363NY16cr746",
+   "title": "Decision: U.S. v. Bergstein | Law.com",
+   "subq_id": "sq2",
+   "root": "sq2"
+  },
+  {
+   "fact": "The hedge fund operators engaged in unlawful practices.",
+   "url": "https://www.carlson-law.net/former-movie-producer-defrauds-investors-out-of-millions",
+   "title": "Former Movie Producer Allegedly Defrauds Investors Out Of Millions | Miami Investment Fraud Lawyers",
+   "subq_id": "sq2",
+   "root": "sq2"
+  },
+  {
+   "fact": "They breached the investment policy statement that they signed with their investors.",
+   "url": "https://www.carlson-law.net/former-movie-producer-defrauds-investors-out-of-millions",
+   "title": "Former Movie Producer Allegedly Defrauds Investors Out Of Millions | Miami Investment Fraud Lawyers",
+   "subq_id": "sq2",
+   "root": "sq2"
+  },
+  {
+   "fact": "Investing in Schwarz IP was a direct violation of the investment policy guidelines.",
+   "url": "https://www.carlson-law.net/former-movie-producer-defrauds-investors-out-of-millions",
+   "title": "Former Movie Producer Allegedly Defrauds Investors Out Of Millions | Miami Investment Fraud Lawyers",
+   "subq_id": "sq2",
+   "root": "sq2"
+  },
+  {
+   "fact": "The hedge fund managers received personal commission payments totaling more than $750,000 for investing with Bergstein.",
+   "url": "https://www.carlson-law.net/former-movie-producer-defrauds-investors-out-of-millions",
+   "title": "Former Movie Producer Allegedly Defrauds Investors Out Of Millions | Miami Investment Fraud Lawyers",
+   "subq_id": "sq2",
+   "root": "sq2"
+  },
+  {
+   "fact": "The financial advisers personally gained from their breach of investor trust.",
+   "url": "https://www.carlson-law.net/former-movie-producer-defrauds-investors-out-of-millions",
+   "title": "Former Movie Producer Allegedly Defrauds Investors Out Of Millions | Miami Investment Fraud Lawyers",
+   "subq_id": "sq2",
+   "root": "sq2"
+  },
+  {
+   "fact": "CMS\u2019 August 28, 2024, notice inadvertently referred to the facility as Saint Lawrence Rehabilitation Center instead of Lawrence Rehabilitation Hospital.",
+   "url": "https://www.cms.gov/files/document/lawrence-rehabilitation-hospital.pdf",
+   "title": "Jenelle Onyenemezu Executive VP",
+   "subq_id": "sq4",
+   "root": "sq4"
+  },
+  {
+   "fact": "This CMP is calculated from August 27, 2024 to and including February 24, 2025 the date of this notice.",
+   "url": "https://www.cms.gov/files/document/lawrence-rehabilitation-hospital.pdf",
+   "title": "Jenelle Onyenemezu Executive VP",
+   "subq_id": "sq4",
+   "root": "sq4"
+  },
+  {
+   "fact": "The page is titled 'EEOC Posting Notice - Rehab Act Violation August 2024'.",
+   "url": "http://www.cbp.gov/document/rulings/eeoc-posting-notice-rehab-act-violation-august-2024",
+   "title": "EEOC Posting Notice - Rehab Act Violation August 2024 | U.S. Customs and Border Protection",
+   "subq_id": "sq4",
+   "root": "sq4"
+  },
+  {
+   "fact": "The violation is of the Rehab Act.",
+   "url": "http://www.cbp.gov/document/rulings/eeoc-posting-notice-rehab-act-violation-august-2024",
+   "title": "EEOC Posting Notice - Rehab Act Violation August 2024 | U.S. Customs and Border Protection",
+   "subq_id": "sq4",
+   "root": "sq4"
+  },
+  {
+   "fact": "The posting notice is for August 2024.",
+   "url": "http://www.cbp.gov/document/rulings/eeoc-posting-notice-rehab-act-violation-august-2024",
+   "title": "EEOC Posting Notice - Rehab Act Violation August 2024 | U.S. Customs and Border Protection",
+   "subq_id": "sq4",
+   "root": "sq4"
+  },
+  {
+   "fact": "The notice is dated 12/18/2024.",
+   "url": "http://www.cbp.gov/document/rulings/eeoc-posting-notice-rehab-act-violation-august-2024",
+   "title": "EEOC Posting Notice - Rehab Act Violation August 2024 | U.S. Customs and Border Protection",
+   "subq_id": "sq4",
+   "root": "sq4"
+  },
+  {
+   "fact": "The CBP Publication Number is 3957-1224.",
+   "url": "http://www.cbp.gov/document/rulings/eeoc-posting-notice-rehab-act-violation-august-2024",
+   "title": "EEOC Posting Notice - Rehab Act Violation August 2024 | U.S. Customs and Border Protection",
+   "subq_id": "sq4",
+   "root": "sq4"
+  },
+  {
+   "fact": "The EEOC found a violation of Section 501 of the Rehabilitation Act of 1973, as amended, 29 U.S.C. \u00a7 791 et seq.",
+   "url": "https://www.opm.gov/healthcare-insurance/healthcare/eeoc-posting-notice-nov-12-2024.pdf",
+   "title": "Posting Order",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "The violation occurred at the Office of Personnel Management's Office of Health Care and Insurance.",
+   "url": "https://www.opm.gov/healthcare-insurance/healthcare/eeoc-posting-notice-nov-12-2024.pdf",
+   "title": "Posting Order",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "The EEOC order is dated 11/13/2024.",
+   "url": "https://www.opm.gov/healthcare-insurance/healthcare/eeoc-posting-notice-nov-12-2024.pdf",
+   "title": "Posting Order",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "The facility was found to have discriminated against complainants on the basis of disability.",
+   "url": "https://www.opm.gov/healthcare-insurance/healthcare/eeoc-posting-notice-nov-12-2024.pdf",
+   "title": "Posting Order",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "The Order involved the 2012 and 2013 plan years.",
+   "url": "https://www.opm.gov/healthcare-insurance/healthcare/eeoc-posting-notice-nov-12-2024.pdf",
+   "title": "Posting Order",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "The EEOC found that a violation of Section 501 of the Rehabilitation Act of 1973, as amended, 29 U.S.C. \u00a7 791 et seq. has occurred.",
+   "url": "https://www.uscis.gov/sites/default/files/document/legal-docs/EEO_NTC_to_Employees_FY23-Q3-1.pdf",
+   "title": "EEOC Posting Notice",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "The violation occurred at the Citizenship and Immigration Services\u2019 District 8 and Atlanta Field Offices.",
+   "url": "https://www.uscis.gov/sites/default/files/document/legal-docs/EEO_NTC_to_Employees_FY23-Q3-1.pdf",
+   "title": "EEOC Posting Notice",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "The EEOC order was dated April 13, 2023.",
+   "url": "https://www.uscis.gov/sites/default/files/document/legal-docs/EEO_NTC_to_Employees_FY23-Q3-1.pdf",
+   "title": "EEOC Posting Notice",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "The facilities were found to have failed to denied an employee reasonable accommodation for a disability, a violation of the Rehabilitation Act.",
+   "url": "https://www.uscis.gov/sites/default/files/document/legal-docs/EEO_NTC_to_Employees_FY23-Q3-1.pdf",
+   "title": "EEOC Posting Notice",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "The notice was posted by order of the Equal Employment Opportunity Commission.",
+   "url": "https://www.uscis.gov/sites/default/files/document/legal-docs/EEO_NTC_to_Employees_FY23-Q3-1.pdf",
+   "title": "EEOC Posting Notice",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "The page is titled 'EEOC Posting Notice - Rehab Act Violation August 2024'.",
+   "url": "http://www.cbp.gov/document/rulings/eeoc-posting-notice-rehab-act-violation-august-2024",
+   "title": "EEOC Posting Notice - Rehab Act Violation August 2024 | U.S. Customs and Border Protection",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "The notice is related to a 'Rehab Act Violation'.",
+   "url": "http://www.cbp.gov/document/rulings/eeoc-posting-notice-rehab-act-violation-august-2024",
+   "title": "EEOC Posting Notice - Rehab Act Violation August 2024 | U.S. Customs and Border Protection",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "The posting is for findings of discrimination from August 2024.",
+   "url": "http://www.cbp.gov/document/rulings/eeoc-posting-notice-rehab-act-violation-august-2024",
+   "title": "EEOC Posting Notice - Rehab Act Violation August 2024 | U.S. Customs and Border Protection",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "The notice is based on a final action from the EEOC.",
+   "url": "http://www.cbp.gov/document/rulings/eeoc-posting-notice-rehab-act-violation-august-2024",
+   "title": "EEOC Posting Notice - Rehab Act Violation August 2024 | U.S. Customs and Border Protection",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "The posting requirement comes from the Elijah E. Cummings Federal Employee Antidiscrimination Act of 2020.",
+   "url": "http://www.cbp.gov/document/rulings/eeoc-posting-notice-rehab-act-violation-august-2024",
+   "title": "EEOC Posting Notice - Rehab Act Violation August 2024 | U.S. Customs and Border Protection",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "Sections 501 and 505 of the Rehabilitation Act of 1973 prohibit discrimination against qualified individuals with disabilities who work in the federal government.",
+   "url": "https://www.eeoc.gov/fact-sheet/federal-laws-prohibiting-job-discrimination-questions-and-answers",
+   "title": "Federal Laws Prohibiting Job Discrimination Questions And Answers | U.S. Equal Employment Opportunity Commission",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  }
+ ],
+ "drafts": [
+  {
+   "round": 1,
+   "answer": "The evidence does not determine the answer. The notes identify Brian Bergstein as an employee of the Associated Press and The Boston Globe, but the legal violations described pertain to a different individual named David Bergstein or an unspecified Bergstein, not Brian Bergstein.",
+   "p_answered": 0.15,
+   "coverage": {
+    "sq1": 0.96,
+    "sq2": 0.5,
+    "sq3": 0.26,
+    "sq4": 0.37
+   },
+   "gaps": [
+    [
+     "sq3",
+     "What specific federal law was found to be violated by that company?  [only 0 supporting page(s), need 2; verifier coverage 0.26]"
+    ],
+    [
+     "sq4",
+     "When was the violation of that federal law determined (check for August 2024 timeframe)?  [verifier coverage 0.37]"
+    ]
+   ],
+   "gate_failed": [
+    "sq3"
+   ],
+   "verdict": "not_achieved",
+   "notes": 65,
+   "fetches_used": 80,
+   "round_wall_s": 78.68
+  },
+  {
+   "round": 2,
+   "answer": "The evidence does not determine the answer. The notes identify Brian Bergstein as an employee of the Associated Press and The Boston Globe, but the legal violations described pertain to a different individual named David or \"Bergstein\" involved with Weston Capital Asset Management, not to either of Brian Bergstein's employers.",
+   "p_answered": 0.19,
+   "coverage": {
+    "sq1": 0.95,
+    "sq2": 0.56,
+    "sq3": 0.85,
+    "sq4": 0.49
+   },
+   "gaps": [
+    [
+     "sq4",
+     "What is the exact determination date (in August 2024) for the Rehabilitation Act violation mentioned in the EEOC posting notice dated 12/18/2024?  [verifier coverage 0.49]"
+    ]
+   ],
+   "gate_failed": [],
+   "verdict": "not_achieved",
+   "notes": 81,
+   "fetches_used": 100,
+   "round_wall_s": 29.0
+  }
+ ],
+ "goal": {
+  "objective": "As of August 5, 2024, what is the name of the federal law that was found to be violated by the company that Brian Bergstein is employed by?",
+  "status": "budget_limited",
+  "phase": "executing",
+  "rounds": 2,
+  "stall_count": 1,
+  "sub_questions": [
+   {
+    "id": "sq1",
+    "root": "sq1",
+    "text": "Who is Brian Bergstein and what company does he work for?",
+    "round": 0
+   },
+   {
+    "id": "sq2",
+    "root": "sq2",
+    "text": "What legal violations has the company Brian Bergstein works for been involved in?",
+    "round": 0
+   },
+   {
+    "id": "sq3",
+    "root": "sq3",
+    "text": "What specific federal law was found to be violated by that company?",
+    "round": 0
+   },
+   {
+    "id": "sq4",
+    "root": "sq4",
+    "text": "When was the violation of that federal law determined (check for August 2024 timeframe)?",
+    "round": 0
+   },
+   {
+    "id": "sq3.r1",
+    "root": "sq3",
+    "text": "What specific federal law did the U.S. Equal Employment Opportunity Commission (EEOC) find was violated in the 'EEOC Posting Notice - Rehab Act Violation August 2024'?",
+    "round": 1
+   },
+   {
+    "id": "sq4.r1",
+    "root": "sq4",
+    "text": "What is the exact determination date (in August 2024) for the Rehabilitation Act violation mentioned in the EEOC posting notice dated 12/18/2024?",
+    "round": 1
+   }
+  ],
+  "history": [
+   {
+    "event": "goal_created",
+    "round": 0,
+    "objective": "As of August 5, 2024, what is the name of the federal law that was found to be violated by the company that Brian Bergstein is employed by?"
+   },
+   {
+    "event": "planned",
+    "round": 0,
+    "sub_questions": [
+     "Who is Brian Bergstein and what company does he work for?",
+     "What legal violations has the company Brian Bergstein works for been involved in?",
+     "What specific federal law was found to be violated by that company?",
+     "When was the violation of that federal law determined (check for August 2024 timeframe)?"
+    ]
+   },
+   {
+    "event": "round_started",
+    "round": 1,
+    "open": [
+     "sq1",
+     "sq2",
+     "sq3",
+     "sq4"
+    ]
+   },
+   {
+    "event": "verdict",
+    "round": 1,
+    "verdict": "not_achieved",
+    "p_answered": 0.15,
+    "gaps": [
+     "sq3",
+     "sq4"
+    ]
+   },
+   {
+    "event": "rewritten",
+    "round": 1,
+    "sub_questions": [
+     "What specific federal law did the U.S. Equal Employment Opportunity Commission (EEOC) find was violated in the 'EEOC Posting Notice - Rehab Act Violation August 2024'?",
+     "What is the exact determination date (in August 2024) for the Rehabilitation Act violation mentioned in the EEOC posting notice dated 12/18/2024?"
+    ]
+   },
+   {
+    "event": "round_started",
+    "round": 2,
+    "open": [
+     "sq3.r1",
+     "sq4.r1"
+    ]
+   },
+   {
+    "event": "verdict",
+    "round": 2,
+    "verdict": "not_achieved",
+    "p_answered": 0.19,
+    "gaps": [
+     "sq4"
+    ]
+   },
+   {
+    "event": "budget_limited",
+    "round": 2
+   }
+  ]
+ },
+ "metrics": {
+  "total_wall_s": 113.5,
+  "stage_busy_s": {
+   "plan": 2.54,
+   "search": 7.47,
+   "fetch": 126.03,
+   "judge_relevance": 1.31,
+   "extract": 21.93,
+   "synthesize": 27.27,
+   "verify": 0.22,
+   "rewrite": 3.29
+  },
+  "stage_calls": {
+   "plan": 1,
+   "search": 6,
+   "fetch": 6,
+   "judge_relevance": 6,
+   "extract": 6,
+   "synthesize": 2,
+   "verify": 2,
+   "rewrite": 1
+  },
+  "models": {
+   "deepseek/deepseek-v3.2": {
+    "calls": 27,
+    "prompt_tokens": 24164,
+    "completion_tokens": 4404,
+    "cost_usd": 0.008574680000000001,
+    "latency_s": 103.62802624702454
+   },
+   "jev:typesafe/jev-1.14-20261014": {
+    "calls": 59,
+    "prompt_tokens": 343563,
+    "completion_tokens": 13838,
+    "cost_usd": 0.014429646000000003,
+    "latency_s": 7.3850743770599365
+   }
+  },
+  "tokens_total": 385969,
+  "cost_usd": 0.023004,
+  "counters": {
+   "searches": 6,
+   "duplicate_urls_skipped": 1,
+   "pages_fetch_attempted": 100,
+   "fetch_method:parallel_extract": 84,
+   "pages_fetched_ok": 97,
+   "fetch_method:direct_html:trafilatura": 8,
+   "fetch_fail_reason:parallel_extract_empty": 12,
+   "judge_calls": 57,
+   "passages_judged": 874,
+   "fetch_method:excerpt": 3,
+   "pages_snippet_fallback": 3,
+   "fetch_fail_reason:http_502": 1,
+   "fetch_fail_reason:jina_too_short": 5,
+   "fetch_method:jina": 3,
+   "fetch_fail_reason:too_short": 1,
+   "fetch_fail_reason:binary": 1,
+   "fetch_fail_reason:http_429": 1,
+   "pages_kept": 19,
+   "fetch_fail_reason:http_403": 4,
+   "fetch_fail_reason:parallel_extract_error_readtimeout": 10,
+   "fetch_fail_reason:http_520": 1,
+   "fetch_method:direct_html:bs4": 2,
+   "fetch_fail_reason:jina_timeout": 1,
+   "illegal_citations_removed": 0,
+   "illegal_urls_removed": 0,
+   "rewrites": 1,
+   "page_cache_hits": 1,
+   "skipped_budget": 18
+  }
+ },
+ "page_text": {
+  "http://www.cbp.gov/document/rulings/eeoc-posting-notice-rehab-act-violation-august-2024": "An official website of the United States government\n\nHere\u2019s how you know\n\nHere\u2019s how you know\n\n**Official websites use .gov**  \nA **.gov** website belongs to an official government organization in the United States.\n\n**Secure .gov websites use HTTPS**  \nA **lock** ( ) or **https://** means you\u2019ve safely connected to the .gov website. Share sensitive information only on official, secure websites.\n\n1. [Home](http://www.cbp.gov/)\n2. [Newsroom](http://www.cbp.gov/newsroom)\n3. [Documents Library](http://www.cbp.gov/documents-library)\n4. EEOC Posting Notice - Rehab Act Violation August 2024\n\nSkip to body content\n\n* [Documents Library](http://www.cbp.gov/documents-library)\n  \n    + [Agenda](http://www.cbp.gov/documents-library/agenda)\n    + [Bulletins](http://www.cbp.gov/documents-library/bulletins)\n    + [Directives](http://www.cbp.gov/documents-library/directives)\n    + [Environmental Assessments](http://www.cbp.gov/documents-library/environmental-assessments)\n    + [FAQs](http://www.cbp.gov/documents-library/faqs)\n    + [Forms](http://www.cbp.gov/newsroom/publications/forms)\n        \n        - [Download Guidance for CBP Forms](http://www.cbp.gov/newsroom/publications/forms/download-guidance-cbp-forms)\n        - [Order Forms from the National Distribution Center (NDC)](http://www.cbp.gov/newsroom/publications/forms/order-forms-national-distribution-center)\n    + [FOIA Record](http://www.cbp.gov/documents-library/foia-record)\n    + [Fact Sheets](http://www.cbp.gov/documents-library/fact-sheets)\n        \n        - [General Aviation Airport Fact Sheets](http://www.cbp.gov/newsroom/publications/general-aviation-airport-fact-sheets)\n    + [Guidance](http://www.cbp.gov/documents-library/guidance)\n    + [Guides](http://www.cbp.gov/documents-library/guides)\n    + [History](http://www.cbp.gov/documents-library/history)\n    + [Presentations](http://www.cbp.gov/documents-library/presentations)\n    + [Publication](http://www.cbp.gov/documents-library/publications)\n    + [Report](http://www.cbp.gov/documents-library/report)\n        \n        - [Annual Report](http://www.cbp.gov/documents-library/annual-report)\n        - [Committee Report](http://www.cbp.gov/documents-library/committee-report)\n    + [Rulings](http://www.cbp.gov/documents-library/rulings)\n    + [Stats](http://www.cbp.gov/documents-library/stats)\n    + [Technical Documentation](http://www.cbp.gov/documents-library/technical-documentation)\n\n#### Documents Library\n\nSkip to body content\n\n* [Agenda](http://www.cbp.gov/documents-library/agenda)\n* [Bulletins](http://www.cbp.gov/documents-library/bulletins)\n* [Directives](http://www.cbp.gov/documents-library/directives)\n* [Environmental Assessments](http://www.cbp.gov/documents-library/environmental-assessments)\n* [FAQs](http://www.cbp.gov/documents-library/faqs)\n* [Forms](http://www.cbp.gov/newsroom/publications/forms)\n  \n    + [Download Guidance for CBP Forms](http://www.cbp.gov/newsroom/publications/forms/download-guidance-cbp-forms)\n    + [Order Forms from the National Distribution Center (NDC)](http://www.cbp.gov/newsroom/publications/forms/order-forms-national-distribution-center)\n* [FOIA Record](http://www.cbp.gov/documents-library/foia-record)\n* [Fact Sheets](http://www.cbp.gov/documents-library/fact-sheets)\n  \n    + [General Aviation Airport Fact Sheets](http://www.cbp.gov/newsroom/publications/general-aviation-airport-fact-sheets)\n* [Guidance](http://www.cbp.gov/documents-library/guidance)\n* [Guides](http://www.cbp.gov/documents-library/guides)\n* [History](http://www.cbp.gov/documents-library/history)\n* [Presentations](http://www.cbp.gov/documents-library/presentations)\n* [Publication](http://www.cbp.gov/documents-library/publications)\n* [Report](http://www.cbp.gov/documents-library/report)\n  \n    + [Annual Report](http://www.cbp.gov/documents-library/annual-report)\n    + [Committee Report](http://www.cbp.gov/documents-library/committee-report)\n* [Rulings](http://www.cbp.gov/documents-library/rulings)\n* [Stats](http://www.cbp.gov/documents-library/stats)\n* [Technical Documentation](http://www.cbp.gov/documents-library/technical-documentation)\n\n# EEOC Posting Notice - Rehab Act Violation August 2024\n\nThe Elijah E. Cummings Federal Employee Antidiscrimination Act of 2020 amended the No FEAR Act and requires Federal agencies to post findings of discrimination (including retaliation) from any final action of the DHS, the EEOC, or a court of jurisdiction, once all appeals are exhausted. Agencies must publish such notices for one year.\n\n|Attachment |Ext. |Size |Date |\n| --- | --- | --- | --- |\n|[Equal Employment Opportunity Commission August 2024 Posting of Rehab Act Findings of Discrimination](http://www.cbp.gov/sites/default/files/2024-12/eeoc_posting_notice_-_finding_of_discrimination_august_2024.pdf) |PDF |113\\.79 KB |12/18/2024 |\n\n## CBP Publication Number\n\n3957-1224\n\nTopics\n\n* EEO\n\nLast Modified: Dec 20, 2024",
+  "https://www.cms.gov/files/document/lawrence-rehabilitation-hospital.pdf": "# **Jenelle Onyenemezu Executive VP Lawrence Rehabilitation Hospital 1608 Route 88 STE 301 Brick, NJ 08724-3009**\n\n### THIS PAGE INTENTIONALLY LEFT BLANK\n\nDEPARTMENT OF HEALTH & HUMAN SERVICES\n\nCenters for Medicare & Medicaid Services 7500 Security Boulevard, Mailstop: C5-15-12 Baltimore, Maryland 21244-1850\n\nCenter for Medicare\n\n### February 24, 2025 Unique Case Number (UCN): 2025HPT005 Jenelle Onyenemezu Executive VP Lawrence Rehabilitation Hospital 1608 Route 88 STE 301 Brick, NJ 08724-3009\n\n### Reference Number: 55432024\n\n### Location: Lawrence Rehabilitation Hospital 2381 Lawrenceville Road Lawrenceville, NJ 08648-2025\n\n### **RE: Hospital Price Transparency Notice of Imposition of a Civil Monetary Penalty (CMP)**\n\n### Dear Jenelle Onyenemezu,\n\n### The Centers for Medicare & Medicaid Services (CMS) is imposing a civil monetary penalty (CMP) as described in 45 C.F.R. \u00a7180.90. CMS has determined that Lawrence Rehabilitation Hospital meets the definition of a hospital specified in 45 C.F.R. \u00a7180.20 and that as of the date of this notice, Lawrence Rehabilitation Hospital is noncompliant with the price transparency requirements under Section 2718(e) of the Public Health Service Act, 42 U.S.C. \u00a7300gg-18(e), and 45 C.F.R. Part 180 (https://www.govinfo.gov/content/pkg/FR-2019-11-27/pdf/2019- 24931.pdf). CMS has determined that your hospital has been noncompliant since at least August 27, 2024.\n\n### CMS initially completed a review of Lawrence Rehabilitation Hospital's website https://lawrencerehabhospital.com/ on August 27, 2024. Pursuant to 45 C.F.R. \u00a7 180.70(b), CMS\n\n### issued a Notice of Violation and Request for Corrective Action Plan (CAP) dated August 28,\n\n20240F \u00b9 notifying the hospital of the following material violations:\n\n### **Violations - Requirements for Hospital Standard Charges**\n\n### 1\\. Failure to ensure that the public website the hospital selected to host its machine-readable file establishes and maintains, in the form and manner specified by CMS a .txt file in the root folder as required by 45 C.F.R. 180.50(d)(6)(i).\n\n### 2\\. Failure to ensure that the public website the hospital selected to host its machine-readable file establishes and maintains a link in the footer on its website that is labeled \u201cPrice Transparency\u201d and links directly to the publicly available web page that hosts the link to the machine-readable file as required by 45 C.F.R. 180.50(d)(6)(ii)\n\n### 3\\. Failure to make public a machine-readable file containing a list of all standard charges for all items and services online as required at 45 C.F.R. \u00a7 180.40(a) and 45 C.F.R. \u00a7 180.50(a). Specifically, no online machine-readable file was found.\n\n### **Violations - Displaying Shoppable Services in a Consumer-Friendly Manner**\n\n### 1\\. Failure to make available a consumer-friendly list of standard charges for a limited set of shoppable services as provided in 45 C.F.R. \u00a7 180.60, as required at 45 C.F.R. \u00a7 180.40(b). Specifically, no consumer-friendly list of standard charges was found.\n\n### On September 6, 2024, Lawrence Rehabilitation Hospital submitted its CAP. On September 10, 2024, CMS notified Lawrence Rehabilitation Hospital that its CAP was not approved, and requested a revised CAP within 3 business days, however no CAP was received during the timeframe.\n\n### CMS completed a second review of Lawrence Rehabilitation Hospital\u2019s website https://lawrencerehabhospital.com/ on October 21, 2024. CMS issued an additional Notice of Violation and Request for Corrective Action Plan (CAP) dated October 22, 2024 notifying the hospital of the following material violations:\n\n### **Violations - Requirements for Hospital Standard Charges**\n\n### 1\\. Failure to ensure that the public website the hospital selected to host its machine-readable file establishes and maintains, in the form and manner specified by CMS a .txt file in the root folder as required by 45 C.F.R. 180.50(d)(6)(i).\n\n### 2\\. Failure to comply with 45 C.F.R. \u00a7 180.50(b)(2)(i)(A) requiring that the hospital name, license number, and location name(s) and address(es) under the single hospital license to which the list of standard charges applies be encoded in the machine-readable file.\n\n### On December 3, 2024, Lawrence Rehabilitation Hospital submitted its CAP. On December 4, 2024, CMS approved the hospital\u2019s CAP. CMS explained that its December 4, 2024 notice\n\n\u201cdoes not constitute a determination of compliance with respect to any of the material violation(s) cited in CMS' request for a CAP\u201d and that \u201c[a]fter the target date of CAP completion has expired,\n\n1 CMS\u2019 August 28, 2024, notice inadvertently referred to the facility as Saint Lawrence Rehabilitation Center instead of Lawrence Rehabilitation Hospital. We clarify that CMS\u2019 findings pertain to the same entity.\n\nCMS will conduct another review of your publicly available website to confirm that you have corrected the material violation(s).\u201d\n\n### CMS completed a third review of Lawrence Rehabilitation Hospital\u2019s website https://lawrencerehabhospital.com/ on January 23, 2025 and found the same material violations previously identified in the second review:\n\n### **Violations - Requirements for Hospital Standard Charges**\n\n### 1\\. Failure to ensure that the public website the hospital selected to host its machine-readable file establishes and maintains, in the form and manner specified by CMS a .txt file in the root folder as required by 45 C.F.R. 180.50(d)(6)(i).\n\n### 2\\. Failure to comply with 45 C.F.R. \u00a7 180.50(b)(2)(i)(A) requiring that the hospital name, license number, and location name(s) and address(es) under the single hospital license to which the list of standard charges applies be encoded in the machine-readable file.\n\n### Lawrence Rehabilitation Hospital continues to be out of compliance with 45 C.F.R. \u00a7\u00a7 180.40 - 180.60. Therefore, CMS is imposing the CMP set forth below.\n\n### **I. Amount of the CMP**\n\n### Based on the foregoing findings of noncompliance with requirements for standard hospital charges and displaying shoppable services in a consumer-friendly manner, CMS is imposing a total CMP of $120,120.00, pursuant to 45 C.F.R. \u00a7 180.90. The CMP is calculated as follows:\n\n### $11.00 per bed per day for hospitals with a bed count greater than 30 but not more than 550\n\n= $11.00 x (60 beds1F \u00b2 ) x (182 days) = $120,120.00 This CMP is calculated from August 27,\n\n### 2024 to and including February 24, 2025 the date of this notice.\n\n### CMS may issue subsequent notices imposing additional CMPs for continuing violation(s) as described at 45 C.F.R. \u00a7 180.90(b)(2)(iv), (f). **CMS may impose additional CMPs until CMS determines your hospital is in full compliance with 45 C.F.R. \u00a7\u00a7 180.40 - 180.60 as appropriate. Your hospital should notify CMS via email at HPTCompliance@cms.hhs.gov when it makes any necessary corrections to be compliant with the relevant sections of 45 C.F.R. \u00a7\u00a7 180.40 - 180.60, as indicated above.**\n\n### **II. Payment of CMP**\n\n### Pursuant to 45 C.F.R. \u00a7180.90(d), your hospital must pay the CMP in full within 60 calendar\n\ndays2F \u00b3 from the date of this notice of imposition of CMP.\n\n### If your hospital decides to request a hearing, and a final and binding decision upholds the CMP in whole or in part as described in 45 C.F.R. Part 180, Subpart D, then your hospital must pay the CMP amount that was upheld within 60 calendar days from the date of the final and binding decision, as specified in 45 C.F.R. \u00a7 180.90(d)(2). More information regarding Appeal Rights can be found in Section III.\n\n2 Pursuant to 45 C.F.R. \u00a7180.90(c)(2)(ii)(D)(1), CMS used the most recently available, finalized Medicare hospital cost report to determine the number of beds. 3 Pursuant to 45 C.F.R. \u00a7180.90(d)(3), if the 60th calendar day is a weekend or a Federal holiday, then the timeframe is extended until the end of the next business day.\n\n### The CMP may be paid by federal ACH wire transfer.\n\n### _To Pay via Federal ACH Wire Transfer_ Subtype/Type Code: 10 00\n\n### Amount: $120,120.00\n\n### Sending Bank Routing Number:\n\n### ABA Number of Receiving Institution:\n\n### Receiver Name: Treasury NYC\n\n### Receiving Institution Name: Federal Reserve Bank of New York\n\n### Receiving Institution Address: 33 Liberty Street, New York, NY 10045\n\n### Beneficiary Account Number:\n\n### Beneficiary Name: Centers for Medicare & Medicaid Services (CMS)\n\n### Beneficiary Physical Address: 7500 Security Blvd., Baltimore, MD 21244\n\n### CMS Tax ID Number:\n\n### Credit Gateway Customer Care Number\n\n### 1-877-815-1206\n\n### Re: Explanation of Payment Unique Case Number 2025HPT005 and Hospital Price Transparency CMP\n\n### **III. Appeal Rights**\n\n### Pursuant to 45 C.F.R. Part 180, Subpart D, your hospital may appeal CMS' CMP determination by requesting a hearing before an Administrative Law Judge (ALJ) of the U.S. Department of Health and Human Services' Departmental Appeals Board (DAB). To request a hearing, your\n\nhospital must submit its hearing request within 30 calendar days3F \u2074 of the issuance of the notice of\n\n### imposition of CMP in accordance with the procedures outlined in 45 C.F.R. \u00a7 150.401, _et. seq._ The request for a hearing must comply with the requirements described in 45 C.F.R. \u00a7 150.407.\n\n### The DAB no longer accepts requests for a hearing submitted by U.S. Mail or commercial carrier unless your hospital is unable to file electronically. Otherwise, the hospital must use the DAB\u2019s Electronic Filing System (\"DAB E-File\") located at https://dab.efile.hhs.gov within the time frame described above to electronically submit an appeal. Further instructions are located at https://dab.efile.hhs.gov/appeals/to\\_crd\\_instructions. The DAB\u2019s Civil Remedies Division (CRD) requires all hearing requests to be signed and accompanied by this notice letter from CMS that addresses the action taken and the respective appeal rights. Submitted documents are accepted in Portable Document Format (PDF), image, audio, or video files. All electronic documents must be formatted so that they will print on standard 8.5 x 11 inch paper. The ALJ will consider documents uploaded to the DAB E-File on any day on or before 11:59 p.m. Eastern Time, to have been received on that day. Your hospital must accept electronic service of any appeal-related documents filed by CMS or that the CRD issues on behalf of the ALJ via DAB E- File.\n\n### Please contact the CRD at (202) 565-9462 for questions regarding the DAB E-File. If your hospital experiences technical issues with the DAB E-File, please contact the E-File System Support at OSDABImmediateOffice@hhs.gov or at (202) 565-0146 before 4 p.m. Eastern Time.\n\n4 Pursuant to 45 C.F.R. \u00a7180.110(a), if the 30th calendar day is a weekend or a Federal holiday, then the timeframe is extended until the end of the next business day.\n\n### If your hospital is unable to file electronically, your hospital may request a waiver from e-filing by contacting the CRD at (202) 565-9462 and providing an explanation as to why your hospital cannot file electronically.\n\n### Should your hospital file an appeal, CMS requests that copies of the appeal documents be emailed to HPTCompliance@cms.hhs.gov and also mailed to the address listed below. Documents or first-class mail replies may be sent to:\n\n### Hospital Price Transparency ATTN: John Pilotte 7500 Security Blvd, Mail Stop C5-15-12 Baltimore, MD 21244-1850\n\n### Pursuant to 45 C.F.R. \u00a7 180.110, the hospital\u2019s failure to request a hearing in the manner and timeframe described above permits CMS to impose the CMP indicated in this notice and CMS may impose any subsequent penalties pursuant to continuing violations without right of appeal. The hospital has no right to appeal a penalty for which it has not requested a hearing in accordance with 45 C.F.R. \u00a7 150.405, unless the hospital can show good cause, as outlined in 45 C.F.R. \u00a7 150.405(b), for failing to timely exercise its right to a hearing. If the CMP is upheld, in part, by a final and binding decision as described in 45 C",
+  "https://www.newsfilecorp.com/release/23459/Movie-Producer-Charged-With-Defrauding-Hedge-Fund-Investors": "### Cookie Settings\n\nNecessary Analytics\n\nAccept All Accept Selection Reject All\n\n\u00d7\n\nSkip to main content\n\n[TMX Logo Newsfile](https://www.newsfilecorp.com/)\n\nSearch\n\nEnglish Fran\u00e7ais Deutsch Espa\u00f1ol Search\n\n\u00d7\n\n### Login\n\nUsername\n\n[](https://www.facebook.com/sharer/sharer.php?title=Movie+Producer+Charged+With+Defrauding+Hedge+Fund+Investors&u=https://www.newsfilecorp.com/release/23459/Movie-Producer-Charged-With-Defrauding-Hedge-Fund-Investors \"Share on Facebook\") [](https://twitter.com/intent/tweet?text=Movie+Producer+Charged+With+Defrauding+Hedge+Fund+Investors&url=https://www.newsfilecorp.com/release/23459/Movie-Producer-Charged-With-Defrauding-Hedge-Fund-Investors&hashtags= \"Share on X\") [](https://www.linkedin.com/shareArticle?mini=true&title=Movie+Producer+Charged+With+Defrauding+Hedge+Fund+Investors&url=https://www.newsfilecorp.com/release/23459/Movie-Producer-Charged-With-Defrauding-Hedge-Fund-Investors \"Share on LinkedIn\")\n\n# Movie Producer Charged With Defrauding Hedge Fund Investors\n\nNovember 09, 2016 3:05 PM EST | Source: [Newsfile SEC Press Digest](https://www.newsfilecorp.com/company/3546/Newsfile-SEC-Press-Digest)\n\nWashington D.C.--(Newsfile Corp. - November 9, 2016) - The Securities and Exchange Commission today charged a former movie producer and self-proclaimed private equity executive with defrauding investors in hedge funds and using the money he stole to support his extravagant lifestyle.\n\nAccording to the SEC\u2019s complaint, David R. Bergstein of Hidden Hills, California, stole millions from investors in 2011 and 2012 and used the money for purchases with a firearms dealer, an antique watch and jewelry retailer, and a bonsai tree nursery.  The SEC\u2019s complaint alleges that the scheme relied on a series of intricate transactions by Weston Capital Asset Management, then a registered investment adviser, with two of its unregistered hedge funds, Weston Capital Partners Master Fund II Ltd. and the Wimbledon Fund SPC Class TT Segregated Portfolio.\n\nIn one transaction, the SEC alleges that Bergstein misappropriated at least $2.3 million of money that was purportedly meant for investments in medical-billing businesses and helped Weston Capital Asset Management conceal the true nature of the transaction from Weston investors.  In a second allegedly fraudulent transaction, Bergstein stole more than $3.5 million of funds also purportedly meant, in part, for investments in medical-billing businesses.\n\n\u201cThe use of elaborate corporate transactions to mask old-fashioned theft of investor monies will not prevent the SEC from enforcing the federal securities laws and protecting investors,\u201d said Andrew M. Calamari, Director of the SEC\u2019s New York Regional Office.  \u201cViolators will be held to account no matter the artifice used to perpetrate their frauds.\u201d\n\nIn a parallel action, the U.S. Attorney\u2019s Office for the Southern District of New York today announced criminal charges against Bergstein and Keith D. Wellner, who was formerly Capital Asset Management\u2019s general counsel, chief compliance officer, and chief operating officer.  Wellner previously settled [SEC charges filed in federal district court](https://www.sec.gov/litigation/litreleases/2014/lr23026.htm) in Florida and has been [barred from working in the securities industry](https://www.sec.gov/litigation/admin/2014/ia-3887.pdf) .\n\nThe SEC\u2019s complaint charges Bergstein with violating Section 10(b) of the Securities Exchange Act and Rules 10b-5(a) and (c) and aiding and abetting violations by Weston Capital Asset Management of Section 206 of the Investment Advisers Act of 1940 and Rule 206(4)-8.  The SEC is seeking injunctions, the return of allegedly ill-gotten gains, and monetary penalties.\n\nThe SEC\u2019s investigation was conducted by Joseph P. Ceglio, John O. Enright, Christopher Ferrante, and Sheldon L. Pollock, and the case was supervised by Lara Shalov Mehraban of the New York office.  The litigation will be led by Kevin McGrath, Mr. Enright, and Mr. Ceglio.  The SEC appreciates the assistance of the U.S. Attorney\u2019s Office for the Southern District of New York, the Federal Bureau of Investigation, and the Internal Revenue Service.\n\ninfo\n\nSource: [Newsfile SEC Press Digest](https://www.newsfilecorp.com/company/3546/Newsfile-SEC-Press-Digest)\n\n[Newsfile SEC Press Digest](https://www.newsfilecorp.com/company/3546/Newsfile-SEC-Press-Digest) ### Get News by Email\n\nAnalyst, journalist, or company stakeholder? Sign up to receive news releases by email for Newsfile SEC Press Digest or all companies in the Banking / Financial Services industry.\n\n ### Recent News\n\n[SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants](https://www.newsfilecorp.com/release/328148/SEC-Proposes-Amendments-to-Modernize-Investment-Adviser-Recordkeeping-Rule-and-Address-OffChannel-Communications-by-Investment-Advisers-BrokerDealers-and-Other-Registrants)\n\n2026-12-10 10:14 AM EST\n\n[SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets](https://www.newsfilecorp.com/release/327745/SEC-Proposes-Amendments-to-BrokerDealer-Financial-Responsibility-Requirements-for-Crypto-Assets)\n\n2026-12-08 10:34 AM EST\n\n[SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets](https://www.newsfilecorp.com/release/327727/SEC-Charges-26-Individuals-and-8-Foreign-and-U.S.based-Entities-in-Ongoing-CrossBorder-Effort-to-Protect-American-Investors-and-Markets)\n\n2026-12-08 8:49 AM EST\n\n[Company Profile](https://www.newsfilecorp.com/company/3546/Newsfile-SEC-Press-Digest) [Aug 31, 2026 #### What News Leads Are Catching Before Corporate Press Releases Go Public WHY EXPERIENCED EDITORIAL REVIEW STILL MATTERS AS AI BECOMES MORE COMMON IN CORPORATE COMMUNICATIONS A press release can be grammatically correct and still contain a problem. An incorrect stock ticker may be spelled perfectly. An outdated date may look normal. A paragraph generated with AI may read smoothly while containing an inconsistent name, title or fact. Once distributed, these details matter because corporate information can move quickly across media outlets, financial platforms,...](https://blog.newsfilecorp.com/post/why-editorial-review-is-increasingly-important-for-corporate-press-releases) ### Subjects\n\nEconomy, Business and Finance ### Similar Stories\n\n[Banking / Financial Services](https://www.newsfilecorp.com/news/banking-financial-services)\n\n# Ready to Announce with Confidence?\n\nSend us a message and a member of our TMX Newsfile team will contact you to discuss your needs.\n\n[Contact Us](https://www.newsfilecorp.com/contact.php)\n\nTop\n\nTMX Group Limited and its affiliates do not endorse or recommend any companies or businesses (including but not limited to investment advisors/firms), or securities issued by any companies identified on, or linked through, this site. Please seek professional advice to evaluate specific securities or other content on this site. All content (including any links to third party sites) is provided for informational purposes only (and not for trading purposes), and is not intended to provide legal, accounting, tax, investment, financial or other advice and should not be relied upon for such advice. The views, opinions and advice of the individual authors and are not endorsed by TMX Group Limited or its affiliates. TMX Group Limited and its affiliates have not prepared, reviewed or updated the content of third parties on this site or the content of any third party sites, and assume no responsibility for your use of, or reliance on, such information.",
+  "https://www.familywealthreport.com/article.php/SEC-Charges-Private-Equity-Executive-For-Using-Investors'-Funds-To-Buy-Guns-": "[](https://www.familywealthreport.com//#) [](https://www.familywealthreport.com//# \"SEARCH\")\n\nCompliance\n\n# SEC Charges Private Equity Executive For Using Investors' Funds To Buy Guns\n\nJosh O'Neill Reporter November 10, 2016\n\n[Print (subject to copyright)](https://www.familywealthreport.com//printarticle.php?id=171803) [Request Reprint Rights](https://www.familywealthreport.com//page.php?p=contact)\n\nSEC Charges Private Equity Executive For Using Investors' Funds To Buy Guns \n\nThe US financial watchdog alleges that Bergstein fraudulently obtained more than $5 million from investors.\n\nThe [Securities and Exchange Commission](https://www.familywealthreport.com//section.php?keywords=Securities%20and%20Exchange%20Commission) has charged a former self-proclaimed\nprivate equity executive with defrauding investors in hedge funds\nand using stolen money to purchase firearms and support his\nextravagant lifestyle.\n\nAccording to the US financial watchdog, David Bergstein stole\nmillions of dollars from investors in 2011 and 2012 and used the\nmoney for purchases with a firearms dealer, an antique watch and\njewellery retailer, and a bonsai tree nursery.\n\nThe SEC alleged that the scheme involved a series of \u201cintricate\u201d\ntransactions by Weston Capital Asset Management, which serves\nprivate clients, their trusts, and pension funds, and two of its\nunregistered hedge funds, Weston Capital Partners Master Fund II\nand the Wimbledon Fund SPC Class TT Segregated Portfolio.\n\nIn one transaction, the SEC alleged that Bergstein\nmisappropriated at least $2.3 million that was purportedly meant\nfor investments in medical-billing businesses and helped Weston\nCapital Asset Management conceal the true nature of the\ntransaction from investors.\n\nIn a second allegedly illicit transaction, he stole more than\n$3.5 million of funds also purportedly meant for investments in\nmedical-billing businesses.\n\n\u201cThe use of elaborate corporate transactions to mask\nold-fashioned theft of investor monies will not prevent the SEC\nfrom enforcing the federal securities laws and protecting\ninvestors,\u201d said Andrew Calamari, director of the SEC\u2019s New York\nregional office.\n\nThe case continues.\n\n_Family Wealth Report_ will continue to monitor this case\nand will provide news updates accordingly.\n\n[Print (subject to copyright)](https://www.familywealthreport.com//printarticle.php?id=171803) [Request Reprint Rights](https://www.familywealthreport.com//page.php?p=contact)\n\n# Related Content\n\n[# US Corporate Transparency Act: Compliance Reinstated, Enhanced Enforcement \u2013 New Deadline](https://www.familywealthreport.com//article.php/US-Corporate-Transparency-Act%3A-Compliance-Reinstated%2C-Enhanced-Enforcement-%E2%80%93-New-Deadline-?id=203882) [# A New Cybersecurity, Resilience Regime With Global Impact \u2013 DORA](https://www.familywealthreport.com//article.php/A-New-Cybersecurity%2C-Resilience-Regime-With-Global-Impact-%E2%80%93-DORA?id=203422) [# EXCLUSIVE: Finding Compliance Nuggets Amid 24/7 News Torrent](https://www.familywealthreport.com//article.php/EXCLUSIVE%3A-Finding-Compliance-Nuggets-Amid-24%2F7-News-Torrent) [# Reviewing \"Center for Art Law Report on Anti-Money Laundering and Art\"](https://www.familywealthreport.com//article.php/Reviewing-%22Center-for-Art-Law-Report-on-Anti_dash_Money-Laundering-and-Art%22) [# The FTX Collapse: The Lessons](https://www.familywealthreport.com//article.php/The-FTX-Collapse%3A-The-Lessons) [# The Pandora Papers One Year On \u2013 Lessons, The Way Ahead](https://www.familywealthreport.com//article.php/The-Pandora-Papers-One-Year-On-%E2%80%93-Lessons%2C-The-Way-Ahead?id=195990)\n\n# Award Winners\n\n# [Register for Family Wealth Report today](https://www.familywealthreport.com/register.php)\n\nGain access to regular and exclusive research on the global wealth management sector along with the opportunity to attend industry events such as exclusive invites to Breakfast Briefings and Summits in the major wealth management centres and industry leading awards programmes\n\n[Register Here](https://www.familywealthreport.com/register.php)\n\n* [Overview](https://www.familywealthreport.com//page.php?p=overview)\n* [Contact](https://www.familywealthreport.com//page.php?p=contact)\n* [Advertise](https://www.wealthbriefing.com/html/page.php?p=contact)\n* [Editorial Board](https://www.familywealthreport.com//page.php?p=editorial)\n* [Terms & Conditions](https://www.familywealthreport.com//page.php?p=termsandconditions)\n* [Privacy Policy](http://clearviewpublishing.com/privacy-policy/)\n* [Disclaimer](https://www.familywealthreport.com//page.php?p=disclaimer)\n\nClearView Publishing\n\n[](https://twitter.com/WealthBriefing) [](https://www.linkedin.com/groups/3939910/)",
+  "https://www.carlson-law.net/former-movie-producer-defrauds-investors-out-of-millions": "Miami Investment Fraud Attorney\n\n[305\\.372.9700](tel:+13053729700)\n\n[305\\.372.9700](tel:+13053729700)\n\n2655 South Le Jeune Road  \nSuite 1108  \nCoral Gables, FL 33134\n\n# Former Movie Producer Allegedly Defrauds Investors Out of Millions\n\n[invfraud2](https://www.carlson-law.net/wp-content/uploads/2016/11/InvFraud2.jpg)\n\nThe Securities and Exchange Commission (SEC) has charged a former movie producer with investment fraud. According to the complaint from the agency, which was recently filed in Southern District of New York, David R. Bergstein bilked investors out of more than $5 million. The SEC alleges that $2.3 million was intentionally misappropriated and another $3.5 million was stolen outright. According to court documents, Bergstein used complex and sophisticated corporate structures and transactions to attempt to cover up the true nature of his fraudulent actions. Additionally, Bergstein had somewhat unwitting co-conspirators. Hedge fund managers negligently enabled Bergstein without realizing the full extent of his fraud.\n\n**Understanding the Fraud Scheme Perpetrated by Bergstein**\n\nThe SEC alleges that Bergstein actually ran two concurrent [investment fraud](https://www.carlson-law.net/practice-areas/investment-fraud/) schemes. Both schemes were highly complex and involved obtaining loans from [hedge funds](https://www.carlson-law.net/practice-areas/investment-fraud/hedge-funds/) . In one of the schemes, Bergstein convinced a hedge fund to lend heavily to a company he controlled called Schwartz IP. Bergstein provided documents to the operators of the hedge fund that showed that Schwartz IP controlled approximately $16 million in assets. In reality, the documents provided were fraudulent. Schwartz IP actually did not control any assets at all. Further, the hedge fund operators were told that the loan was being made to facilitate Schwartz\u2019s investment into several medical-billing businesses. The truth was that Bergstein was simply transferring funds around, often through other companies he controlled, while siphoning off large amounts of money in the process.\n\n**The Hedge Fund Managers Were Also Charged with Investment Fraud**\n\nThis fraud also led to the SEC taking legal action against the managers of the hedge fund in question. While the hedge fund operators were not aware of the extent of the fraud committed by Bergstein, they did engage in unlawful practices. Specifically, they [breached the investment policy statement](https://www.carlson-law.net/practice-areas/investment-fraud/breach-of-investment-policy-statement/) that they signed with their investors. When financial advisers obtain money from investors, they must always manage it in a way that is consistent with the guidelines of the investment policy statement. In this case, investing in Schwarz IP was a direct violation of the investment policy guidelines. Further, the hedge fund managers received personal commission payments totaling more than $750,000 for investing with Bergstein. Clearly, the financial advisers personally gained from their breach of investor trust. While they may not have realized the extent of the Bergstein\u2019s fraud, they put their investors at risk for their own gain. As a result, their investors suffered substantial financial harm. Due to his actions, Keith Wellner, the chief operating officer and chief compliance officer of the hedge fund, was permanently barred from working in the securities industry.\n\n**Contact Our Miami Office**\n\nAt [Carlson & Associates, P.A.](https://www.carlson-law.net/) , we have many years of experience helping investment fraud victims recover compensation for the full extent of their losses. We always give each case the personalized attention that it deserves. If you have been a victim of investment fraud in South Florida, please reach out to our team at 1-(305)-372-9700 to request your fully confidential case evaluation today.\n\nResource:\n\nsec.gov/litigation/complaints/2016/comp-pr2016-235.pdf\n\n[](https://social.milemarkmedia.com/?site=fb&u=https%3A%2F%2Fwww.carlson-law.net%2Fformer-movie-producer-defrauds-investors-out-of-millions%2F) [](https://social.milemarkmedia.com/?site=tw&u=https%3A%2F%2Fwww.carlson-law.net%2Fformer-movie-producer-defrauds-investors-out-of-millions%2F) [](https://social.milemarkmedia.com/?site=li&u=https%3A%2F%2Fwww.carlson-law.net%2Fformer-movie-producer-defrauds-investors-out-of-millions%2F)\n\nBy Staff | Posted on November 30, 2016 Tags: [Bergstein](https://www.carlson-law.net/tag/bergstein) , [Florida Investment Fraud Attorney](https://www.carlson-law.net/tag/florida-investment-fraud-attorney) , [Florida Investment Fraud Attorneys](https://www.carlson-law.net/tag/florida-investment-fraud-attorneys) , [Hedge Funds](https://www.carlson-law.net/tag/hedge-funds) , [Miami Investment Fraud Lawyer](https://www.carlson-law.net/tag/miami-investment-fraud-lawyer) , [Miami Investment Fraud Lawyers](https://www.carlson-law.net/tag/miami-investment-fraud-lawyers) , [Schwartz IP](https://www.carlson-law.net/tag/schwartz-ip) , [SEC](https://www.carlson-law.net/tag/sec)\n\nJay Peak\n\nLitigation [More Info](https://www.carlson-law.net/jay-peak-litigation/)\n\nPlay Featured Video\n\n## Quick Contact\n\nBy submitting this form I acknowledge that contacting Carlson & Associates, P.A. through this website does not create an attorney-client relationship, and any information I send is not protected by attorney-client privilege.\n\nprotected by reCAPTCHA [Privacy](https://www.google.com/intl/en/policies/privacy/) \\- [Terms](https://www.google.com/intl/en/policies/terms/)\n\nJay Peak\n\nLitigation Pleadings [More Info](https://www.carlson-law.net/jay-peak-litigation/jay-peak-litigation-pleadings/)\n\n## Recent Blog Posts\n\n* [Winter Park, Florida Man Arrested for Investment Fraud](https://www.carlson-law.net/winter-park-florida-man-arrested-for-investment-fraud/)\n* [FINRA Bars Florida Broker from Securities Industry](https://www.carlson-law.net/finra-bars-florida-broker-from-securities-industry/)\n* [SEC Charges Florida-Based Company Owner With Stock Fraud](https://www.carlson-law.net/sec-charges-florida-based-company-owner-with-stock-fraud/)\n* [Miami Broker Barred After Failing to Cooperate Into Investigation into Alleged Misappropriation of Funds](https://www.carlson-law.net/miami-broker-barred-after-failing-to-cooperate-into-investigation-into-alleged-misappropriation-of-funds/)\n* [FINRA Cites Florida Broker-Dealer for Supervisory Failures](https://www.carlson-law.net/finra-cites-florida-broker-dealer-for-supervisory-failures/)\n\n* \n* \n* \n* \n* \n* \n* \n* \n* \n* \n* \n* \n*\n\nMiami Investment Fraud\n\n*\n\n## Office  \nLocation\n\n2655 South Le Jeune Road  \nSuite 1108  \nCoral Gables , Florida 33134\n\nTelephone: [305-372-9700](tel:+13053729700)  \nFax: [305-372-8265](tel:+13053728265)\n\n## Connect  \nWith Us\n\n* [](https://www.facebook.com/pages/Carlson-Associates-PA/1474035619556262)\n* [](https://twitter.com/LawCarlson)\n* [](https://www.linkedin.com/pub/curtis-carlson/a/799/252)\n\nThe information on this website is for general information purposes only. Nothing on this site should be taken as legal advice for any individual case or situation. This information is not intended to create, and receipt or viewing does not constitute, an attorney-client relationship.\n\nNo content on this site may be reused in any fashion without written permission from www.Carlson-Law.net\n\n* [Home](https://www.carlson-law.net/)\n* [Contact Us](https://www.carlson-law.net/contact-us/)\n* [Site Map](https://www.carlson-law.net/site-map/)\n* [Disclaimer](https://www.carlson-law.net/disclaimer/)\n\nMileMark Media - Practice Growth Solutions\n\n*[November 30, 2016]: 2016-11-30T10:27:59-0800",
+  "https://www.law.com/newyorklawjournal/almID/1527689363NY16cr746": "Law.com Products & Resources\n\n[Law.com](https://www.law.com/) [Compass](https://www.law.com/compass/) [Radar](https://www.law.com/radar/) [VerdictSearch](https://www.law.com/verdictsearch/) [Scholar](https://www.law.com/scholar/) [China Law & Practice](https://www.chinalawandpractice.com/) [CLE Center](https://www.law.com/clecenter/)\n\n[Search](https://www.law.com/search/) [Ask a Question](https://www.law.com/ask/)\n\n[Law.com](https://www.law.com/)\n\nTools\n\nBack to menu\n\nTools\n\n[tools icons Law.com Compass](https://www.law.com/compass/) [tools icons Law.com Radar](https://www.law.com/radar/) [tools icons Verdict Search](https://www.law.com/verdictsearch/) [tools icons Scholar .](https://www.law.com/scholar/) [tools icons China Law & Practice](https://www.chinalawandpractice.com/)\n\nAccount\n\nClick to enter your existing username and password or create a new account. Click to purchase an individual user subscription with your credit card.\n\nRelated information Show\n\n# U.S. v. Bergstein\n\nJune 04, 2018 at 12:00 AM\n\nEmail\n\nShare\n\nFont Size\n\nPrint\n\nCase Digest Summary\n\nA jury found Bergstein guilty of conspiracy and substantive counts of investment adviser fraud, securities fraud, and wire fraud. The court reserved judgment on his oral and renewed motions for judgment\n\n### Exclusive Content\n\nThis article is part of the **Law.com NewsVault archive** , and access requires an additional subscription.\n\n#### Continue Reading with NewsVault\n\nSubscribe now for unlimited access to the legal industry\u2019s most powerful archive.\n\n* Find critical information fast with AI-enhanced search and summaries\n* Stay ahead with access to the complete searchable Law.com archive of legal news and analysis\n* Access precedents, track trends and collaborate seamlessly - all in one platform\n\n[Learn more](http://explore.law.com/contact)\n\nAlready a subscriber? [Log in here](https://store.law.com/Registration/login.aspx?promoCode=NV&source=https%3A%2F%2Fwww.law.com%2Fdecision%2FalmID%2F1527689363NY16cr746%2F&refDomain=store.law.com)\n\nQuestions? Call us at 1-877-256-2472 or email [support@alm.com](mailto:support@alm.com)\n\nFull Case Digest Text Footnotes\n\nEmail\n\nShare\n\nFont Size\n\nPrint\n\nLaw.com\n\nLaw.com is the leading source of strategic intelligence for the global legal industry, trusted by the world's top law firms and in-house legal teams. Standing at the core of the legal ecosystem, we enable legal professionals to anticipate and navigate change, and act with confidence when it matters most.\n\nRequest Subscription Quote\n\n[Centellic Logo](https://www.centellic.com/)\n\n[Terms & Conditions](https://www.law.com/terms-of-use/) [Privacy Policy](https://www.law.com/privacy-policy/) [Do Not Share or Sell My Personal Information](https://www.law.com/ccpa-verification-form/) [](https://www.linkedin.com/company/law-com/ \"LinkedIn\") [](https://www.facebook.com/LawdotcomALM/ \"Facebook\") [](https://x.com/lawdotcom/ \"Twitter\") [](https://feeds.feedblitz.com/law/legal-news/ \"RSS Feed\")",
+  "https://www.sec.gov/files/litigation/complaints/2016/comp-pr2016-235.pdf": "### **Andrew M. Calamari Lara S. Mehraban Sheldon L. Pollock John O. Enright Joseph P. Ceglio Attorneys for Plaintiff SECURITIES AND EXCHANGE COMMISSION New York Regional Office 200 Vesey Street, Suite 400 New York, New York 10281 (212) 336-5398 (Ceglio) Email: CeglioJ@sec.gov UNITED STATES DISTRICT COURT SOUTHERN DISTRICT OF NEW YORK ------------------------------------------------------------------------ : SECURITIES AND EXCHANGE COMMISSION, : 16 Civ. \\_\\_\\_\\_\\_\\_\\_\\_\\_ ( ) : Plaintiff, : ECF CASE : - against - : COMPLAINT : DAVID R. BERGSTEIN, : : JURY TRIAL Defendant. : DEMANDED : ------------------------------------------------------------------------ :**\n\n### Plaintiff Securities and Exchange Commission (\u201cCommission\u201d) for its Complaint against\n\n### Defendant David R. Bergstein (\u201cBergstein\u201d or the \u201cDefendant\u201d) alleges as follows:\n\n### **SUMMARY OF THE ALLEGATIONS**\n\n### 1\\. This case involves two fraudulent schemes orchestrated by Bergstein in 2011 and\n\n### 2012 to steal investors\u2019 monies in hedge funds advised by Weston Capital Asset Management\n\n### LLC (\u201cWeston\u201d), then a Commission-registered investment adviser. The first scheme involved\n\n### two Weston-advised hedge funds, the Weston Capital Partners Master Fund II Ltd. (\u201cP2 Fund\u201d)\n\n### and the Wimbledon Financing Master Fund Ltd. (\u201cWFF Fund\u201d). The second scheme involved a\n\n### third Weston-advised hedge fund, the Wimbledon Fund SPC Class TT Segregated Portfolio (\u201cTT\n\n### Fund\u201d). The schemes were highly profitable for Bergstein, who absconded with millions of\n\n### dollars in investor money that he used to support his extravagant lifestyle.\n\n### Case 1:16-cv-08701 Document 1 Filed 11/09/16 Page 1 of 27\n\n### 2\n\n### 2\\. The first scheme stems from a 2009 transaction between Weston and Gerova\n\n### Financial Group Ltd. (\u201cGerova\u201d), a former purported reinsurance company controlled by\n\n### securities fraud recidivist Jason Galanis. In that transaction, Weston transferred the WFF Fund\u2019s\n\n### interests in certain valuable but illiquid hedge funds to Gerova in exchange for stock in Gerova.\n\n### In early 2011, the New York Stock Exchange suspended trading in Gerova\u2019s stock after reports\n\n### in the press had suggested that the company was fraudulent. As a result, Gerova\u2019s stock\n\n### essentially became worthless, and Weston was anxious to recover its losses.\n\n### 3\\. In or about mid-2011, Bergstein approached Weston\u2019s president, Albert Hallac\n\n### (\u201cHallac\u201d), and Weston\u2019s general counsel, chief compliance officer, and chief operating officer,\n\n### Keith D. Wellner (\u201cWellner\u201d). Bergstein told Hallac and Wellner that he had lent money to\n\n### Gerova, that Gerova had never repaid him, and that he thought that he and Weston had been\n\n### wronged by Galanis in their business dealings with Gerova. Bergstein proposed a two-step\n\n### transaction that would get Bergstein\u2019s Gerova debts repaid, get the illiquid hedge fund interests\n\n### returned to the WFF Fund, and ostensibly allow Bergstein and Weston to make money by\n\n### investing in a new venture that would purportedly invest in medical-billing businesses.\n\n### 4\\. In the first step of the transaction, Bergstein arranged an \u201cunwind\u201d of the Weston-\n\n### Gerova transaction with Galanis whereby the illiquid hedge fund interests were returned to the\n\n### WFF Fund and Gerova\u2019s stock was returned to Gerova.\n\n### 5\\. In the second step of the transaction, Bergstein required Weston to provide money\n\n### for the purported purposes of paying off certain Gerova debts and investing in a new venture that\n\n### would invest in medical-billing businesses. Bergstein told Hallac and Wellner that he was\n\n### creating a new special purpose vehicle called Arius Libra Inc. (\u201cArius Libra\u201d) to invest in\n\n### medical-billing businesses. Bergstein proposed that Hallac and Wellner first contribute and\n\n### pledge the WFF Fund\u2019s illiquid hedge fund interests to Arius Libra in exchange for an equity\n\n### stake in that entity, and next use the P2 Fund\u2019s assets to make a loan to Arius Libra that would be\n\n### used to (i) pay off approximately $3 million worth of Gerova\u2019s debts, including purported debts\n\n### to Bergstein, and (ii) to invest in medical-billing businesses. Bergstein proposed that Arius Libra\n\n### Case 1:16-cv-08701 Document 1 Filed 11/09/16 Page 2 of 27\n\n### 3\n\n### use the illiquid hedge fund interests pledged by WFF to serve as collateral for the loan from the\n\n### P2 Fund.\n\n### 6\\. Hallac and Wellner agreed to Bergstein\u2019s proposal. On or about August 3, 2011,\n\n### Hallac and Wellner caused the WFF Fund to pledge its recently-returned illiquid hedge fund\n\n### interests to Arius Libra in exchange for an equity interest in Arius Libra, despite the fact that the\n\n### WFF Fund\u2019s investment mandate, as set out in its offering documents, did not permit that kind of\n\n### investment. On or about August 3, 2011, Bergstein caused Arius Libra to issue a note to the P2\n\n### Fund with a principal amount of $3.6 million that was later increased to $9 million. From on or\n\n### about August 4, 2011 through on or about November 18, 2011, Hallac and Wellner caused the\n\n### P2 Fund to lend more than $8.6 million to Arius Libra for the purported purposes of paying off\n\n### Gerova\u2019s debts and investing in medical-billing businesses. Hallac and Wellner caused the P2\n\n### Fund to enter into the note with Arius Libra and lend it $8.6 million thereunder, despite the fact\n\n### that the P2 Fund\u2019s investment mandate, as set out in its offering documents, did not permit that\n\n### kind of investment. And Hallac and Wellner agreed to allow Arius Libra to use the illiquid\n\n### hedge fund assets to serve as collateral for the loan from the P2 Fund, an arrangement that raised\n\n### a significant conflict of interest for Weston because it had transferred one hedge fund\u2019s (the WFF\n\n### Fund\u2019s) assets to a third party (Arius Libra) to collateralize a loan Arius Libra was receiving\n\n### from another one of its hedge funds (the P2 Fund).\n\n### 7\\. Bergstein then defrauded the P2 Fund by stealing at least $2.3 million of the\n\n### money Arius Libra borrowed under the P2 Note for the purported purpose of investing in\n\n### medical-billing businesses to pay for his and an associate\u2019s personal and unrelated business\n\n### expenses. Bergstein also aided and abetted Weston\u2019s fraud on both the WFF Fund investors and\n\n### the P2 Fund investors by helping Hallac and Wellner lie to them about these transactions and the\n\n### conflicts of interest they raised for Weston, and then try to cover them up.\n\n### 8\\. Hallac and Wellner did not contemporaneously disclose to WFF Fund or P2 Fund\n\n### investors any of the following three material facts concerning the transactions: (1) that they had\n\n### pledged the WFF Fund\u2019s illiquid hedge fund assets to Arius Libra in exchange for an equity\n\n### Case 1:16-cv-08701 Document 1 Filed 11/09/16 Page 3 of 27\n\n### 4\n\n### interest in Arius Libra; (2) that the P2 Fund had lent more than $8.6 million under the P2 Note to\n\n### Arius Libra; or (3) that Arius Libra was using the illiquid hedge fund assets to collateralize the\n\n### loan to the P2 Fund. On or about December 11, 2011, Bergstein, Hallac, and Wellner met with\n\n### certain WFF Fund investors and at least one P2 Fund investor and only then disclosed to them\n\n### the first fact: that the WFF Fund\u2019s illiquid hedge fund assets had been pledged to Arius Libra in\n\n### exchange for an equity interest in Arius Libra. As for the P2 Note and Arius Libra\u2019s use of the\n\n### illiquid hedge fund assets to serve as collateral under the note, Bergstein, Hallac, and Wellner\n\n### intentionally hid these facts from the investors, saying only that Arius Libra had borrowed $8\n\n### million but not saying from whom\u2014 _i.e._ , the P2 Fund.\n\n### 9\\. After that meeting until in or about May 2012, WFF Fund and P2 Fund investors\n\n### continued to ask Hallac and Wellner for additional details about these transactions and, most\n\n### important, the identity of the lender to Arius Libra. In response, Bergstein drafted, and Wellner\n\n### signed, a sham note that purported to make the lender to Arius Libra, not the P2 Fund, but rather\n\n### another Bergstein-controlled nominee, Swartz IP Services Group Inc. (\u201cSwartz IP\u201d). Wellner\n\n### then lied to investors, telling them that the counterparty to the P2 Note was Swartz IP. Bergstein\n\n### and Wellner lied to another investor at an in-person meeting in Los Angeles in or about May\n\n### 2012, where Bergstein told the investor that the P2 Note\u2019s counterparty was Swartz IP. This lie\n\n### was material to Weston\u2019s investors because it concealed a substantial conflict of interest by\n\n### Weston, and a significant credit risk exposure to Arius Libra and Bergstein.\n\n### 10\\. In the second scheme, Bergstein used Swartz IP to steal money from investors\n\n### invested in another Weston-advised hedge fund, the TT Fund. Similar to the P2 Note scheme,\n\n### Bergstein convinced Weston to invest money into Swartz IP pursuant to a note issued by Swartz\n\n### IP. The TT Fund\u2019s investment objective was limited to investing\u2014either directly or through an\n\n### over-the-counter option\u2014in one specific third-party hedge fund. Bergstein induced Hallac and\n\n### Wellner to enter into the note by sending them a fraudulent balance sheet that falsely stated\n\n### Swartz IP had more than $16 million in assets when in fact it had none. Bergstein also induced\n\n### Hallac and Wellner to enter into the note by telling them that the money borrowed under the note\n\n### Case 1:16-cv-08701 Document 1 Filed 11/09/16 Page 4 of 27\n\n### 5\n\n### would be used to invest in medical-billing businesses, when Bergstein knew that he intended to\n\n### misappropriate money under the note to pay for his own personal and unrelated business\n\n### expenses.\n\n### 11\\. On or about November 14, 2011, Bergstein arranged for Swartz IP to issue a $25\n\n### million note to the TT Fund (the \u201cTT Note\u201d). Swartz IP issued the TT Note for, among other\n\n### reasons, the purported purpose of raising capital to invest in medical-billing businesses.\n\n### 12\\. Between in or about November 14, 2011 and December 8, 2011, Bergstein\n\n### arranged for Weston to wire more than $17.7 million from the TT Fund to Swartz IP. Bergstein\n\n### in turn wired those investor monies to various third parties, including entities he controlled for\n\n### his personal benefit. In sum, Bergstein misappropriated more than $3.5 million received under\n\n### the TT Note to fund his personal expenses.\n\n### **VIOLATIONS**\n\n### 13\\. By virtue of the conduct alleged herein, the Defendant, directly or indirectly,\n\n### violated and is otherwise liable for violations of the federal securities laws as follows: Section\n\n### 10(b) of the Exchange Act of 1934 (\u201cExchange Act\u201d) [15 U.S.C. \u00a7 78j(b)], and Rules 10b-5(a)\n\n### and (c) thereunder [17 C.F.R. \u00a7\u00a7 240.10b-5(a) and (c)]; and Section 209(f) of the Investment\n\n### Advisers Act of 1940 (\u201cAdvisers Act\u201d) [15 U.S.C. \u00a7 80b-9(f)] by aiding and abetting Weston\u2019s\n\n### violations of Sections 206(1), 206(2), and 206(4) of the Advisers Act [15 U.S.C. \u00a7\u00a7 80b-6(1),\n\n### (2), and (4)], and Rule 206(4)-8 thereunder [17 C.F.R. \u00a7 275.206(4)-(8)].\n\n### **JURISDICTION AND VENUE**\n\n### 14\\. The Commission brings this action pursuant to the authority conferred upon it by\n\n### Sections 21(d)(1) and 21(d)(5) of the Exchange Act [15 U.S.C. \u00a7\u00a7 78u(d)(1) and 78u(d)(5)] and\n\n### Section 209(d) of the Advisers Act [15 U.S.C. \u00a7 80b-9(d)], seeking a final judgment: (a)\n\n### restraining and permanently enjoining the Defendant from engaging in the acts, practices, and\n\n### courses of business alleged against him herein; (b) ordering the Defendant to disgorge all ill-\n\n### gotten gains and to pay prejudgment interest on that amount; and (c) imposing civil money\n\n### Case 1:16-cv-08701 Document 1 Filed 11/09/16 Page 5 of 27\n\n### 6\n\n### penalties on the Defendant pursuant to Section 21(d)(3) of the Exchange Act [15 U.S.C. \u00a7\n\n### 78u(d)(3)] and Section 20",
+  "https://peoplepill.com/i/brian-bergstein": "[](https://peoplepill.com/cdn-cgi/content?id=iICly5gHnmlzIq5xUllp31oVwTW2SFNP83_nSwDzBs4-1779700457.6462884-1.0.1.1-2EqUuxMr3hl.mOKYrCbb2ZFZtGMB9g6SJ0ucX1ocETQ)\n\n* [People](https://peoplepill.com/people)\n* \n* [United States of America](https://peoplepill.com/countries/united-states-of-america)\n* \n* [Brian Bergstein](https://peoplepill.com/i/brian-bergstein)\n\npeoplepill id: brian-bergstein\n\nBB\n\n[](https://peoplepill.com/browser/country=united-states-of-america/page/1 \"People from United States of America\")\n\n2 views today\n\n2 views this week\n\nBrian Bergstein\n\nAmerican journalist\n\n# Brian Bergstein\n\n[## Biography](https://peoplepill.com/i/brian-bergstein \"Brian Bergstein biography\") [## Lists](https://peoplepill.com/i/brian-bergstein/lists \"Brian Bergstein lists\") [## Also Viewed](https://peoplepill.com/i/brian-bergstein/also-viewed \"Brian Bergstein also viewed\")\n\nThe basics\n\n## Quick Facts\n\nIntro\n\nAmerican journalist\n\nPlaces\n\n[United States of America](https://peoplepill.com/browser/country=united-states-of-america/page/1 \"People from United States of America\")\n\nis\n\n[Journalist](https://peoplepill.com/browser/occupation=journalist/page/1 \"People who are Journalist\")\n\nWork field\n\n[Journalism](https://peoplepill.com/browser/type=journalism/page/1 \"People who are Journalism\")\n\nGender\n\nMale\n\nThe details (from wikipedia)\n\n## Biography\n\nBy: Editorial Team\n\nBrian Bergstein is the National Technology Editor for the American Associated Press news agency, based in Boston, Massachusetts. His work focuses mainly on the economic, legal, and social implications of upcoming technologies.\n\n## Personal\n\nHe is a graduate of Northwestern University and lives in Brookline, Massachusetts. Bergstein was raised in Los Angeles, California. He, his wife, and two children currently live in Brookline, Massachusetts.\n\n## Awards and honors\n\nFrom 2004 to 2005, he held one of the Knight Science Journalism Fellowships.\n\n## Career\n\nBergstein has been a technology journalist for 13 years. He has worked on the Web, computing, telecom, and in the business of technology from Silicon Valley, New York, and Boston. Previously a technology writer for the Associated Press's New York bureau, Bergstein was promoted to Technology Editor in mid-2008 when the AP reorganised to cover stories by topic rather than geographical areas. He has worked as a journalism instructor at Boston University. He is also deputy editor of MIT Technology Review.\n\nThe contents of this page are sourced from [Wikipedia article](https://en.wikipedia.org/wiki/) . The contents are available under the [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) license.\n\nLists\n\nBrian Bergstein is in following lists\n\n## By field of work\n\n[### Notable American people in journalism Gender: Male](https://peoplepill.com/browser/country=united-states-of-america,type=journalism,gender=male,years=all \"people in list: Notable American people in journalism\")\n\n## By work and/or country\n\n[### Notable American Journalists Gender: Male](https://peoplepill.com/browser/country=united-states-of-america,occupation=journalist,gender=male,years=all \"people in list: Notable American Journalists\")\n\ncomments so far.\n\nComments\n\nFrom our partners\n\nSponsored\n\nBrian Bergstein\n\nTrending today in United States of America\n\n[All](https://peoplepill.com/i/brian-bergstein) [Film/TV](https://peoplepill.com/i/brian-bergstein?tc=film-tv) [Music](https://peoplepill.com/i/brian-bergstein?tc=music) [Politics](https://peoplepill.com/i/brian-bergstein?tc=politics) [Sports](https://peoplepill.com/i/brian-bergstein?tc=sports) [Business](https://peoplepill.com/i/brian-bergstein?tc=business) [Science](https://peoplepill.com/i/brian-bergstein?tc=science) [Academia](https://peoplepill.com/i/brian-bergstein?tc=academia)\n\n[## Hospital](https://peoplepill.com/i/hospital \"Hospital Biography, Life, Facts, Career, Wiki\") [## Jason Momoa Amerilan actor](https://peoplepill.com/i/jason-momoa \"Jason Momoa Biography, Life, Facts, Career, Wiki\") [## Pamela Roylance American actress](https://peoplepill.com/i/pamela-roylance \"Pamela Roylance Biography, Life, Facts, Career, Wiki\") [## William S. Dudley American naval historian](https://peoplepill.com/i/william-s-dudley \"William S. Dudley Biography, Life, Facts, Career, Wiki\") [## Cary Judd American singer-songwriter and composer](https://peoplepill.com/i/cary-judd \"Cary Judd Biography, Life, Facts, Career, Wiki\") [## J. Edward Lumbard United States federal judge](https://peoplepill.com/i/j-edward-lumbard \"J. Edward Lumbard Biography, Life, Facts, Career, Wiki\") [## George Schaefer (film producer) American film producer](https://peoplepill.com/i/george-schaefer \"George Schaefer (film producer) Biography, Life, Facts, Career, Wiki\") [## K. C. Porter American record producer](https://peoplepill.com/i/k-c-porter \"K. C. Porter Biography, Life, Facts, Career, Wiki\") [## Mark Consuelos American actor](https://peoplepill.com/i/mark-consuelos \"Mark Consuelos Biography, Life, Facts, Career, Wiki\") [## Keith Hufnagel American skateboarder and fashion designer](https://peoplepill.com/i/keith-hufnagel-1 \"Keith Hufnagel Biography, Life, Facts, Career, Wiki\") [## Gabby Williams French-American basketball player](https://peoplepill.com/i/gabby-williams \"Gabby Williams Biography, Life, Facts, Career, Wiki\") [## Thomas James Hurst American photographer](https://peoplepill.com/i/thomas-james-hurst \"Thomas James Hurst Biography, Life, Facts, Career, Wiki\") [## Tiny Osborne American baseball player](https://peoplepill.com/i/tiny-osborne \"Tiny Osborne Biography, Life, Facts, Career, Wiki\") [## Michael Michele American actress](https://peoplepill.com/i/michael-michele \"Michael Michele Biography, Life, Facts, Career, Wiki\") [## Ralph Waite American actor](https://peoplepill.com/i/ralph-waite \"Ralph Waite Biography, Life, Facts, Career, Wiki\")\n\n[See trending people in America](https://peoplepill.com/trending/united-states-of-america/) [See trending people worldwide](https://peoplepill.com/trending/)",
+  "https://en.wikipedia.org/wiki/Bergstein,_Brian": "(Redirected from [Bergstein, Brian](https://en.wikipedia.org/w/index.php?title=Bergstein,_Brian&redirect=no \"Bergstein, Brian\") )\n\n**Brian Bergstein** is the National [Technology](https://en.wikipedia.org/wiki/Technology \"Technology\") Editor for the American [Associated Press](https://en.wikipedia.org/wiki/Associated_Press \"Associated Press\") news agency, based in [Boston, Massachusetts](https://en.wikipedia.org/wiki/Boston,_Massachusetts \"Boston, Massachusetts\") . [[ 1 ]]() His work focuses mainly on the economic, legal, and social implications of upcoming technologies. [[ 2 ]]()\n\n## Personal\n\n[ [edit](https://en.wikipedia.org/w/index.php?title=Brian_Bergstein&action=edit&section=1 \"Edit section: Personal\") ]\n\nHe is a graduate of [Northwestern University](https://en.wikipedia.org/wiki/Northwestern_University \"Northwestern University\") . Bergstein was raised in [Los Angeles, California](https://en.wikipedia.org/wiki/Los_Angeles,_California \"Los Angeles, California\") . He, his wife, and two children currently live in [Brookline, Massachusetts](https://en.wikipedia.org/wiki/Brookline,_Massachusetts \"Brookline, Massachusetts\") . [[ 2 ]]()\n\n## Awards and honors\n\n[ [edit](https://en.wikipedia.org/w/index.php?title=Brian_Bergstein&action=edit&section=2 \"Edit section: Awards and honors\") ]\n\nFrom 2004 to 2005, he held one of the [Knight Science Journalism Fellowships](https://en.wikipedia.org/wiki/Knight_Science_Journalism_Fellowships \"Knight Science Journalism Fellowships\") . [[ 3 ]]()\n\n## Career\n\n[ [edit](https://en.wikipedia.org/w/index.php?title=Brian_Bergstein&action=edit&section=3 \"Edit section: Career\") ]\n\nBergstein has been a technology journalist for 13 years. He has worked on the Web, computing, telecom, and in the business of technology from Silicon Valley, [New York](https://en.wikipedia.org/wiki/New_York_\\(state\\) \"New York (state)\") , and [Boston](https://en.wikipedia.org/wiki/Boston \"Boston\") . [[ 4 ]]() Previously a technology writer for the Associated Press's New York bureau, [[ 1 ]]() Bergstein was promoted to Technology Editor in mid-2008 when the AP reorganised to cover stories by topic rather than geographical areas. [[ 5 ]]() He has worked as a journalism instructor at [Boston University](https://en.wikipedia.org/wiki/Boston_University \"Boston University\") . He is also deputy editor of MIT Technology Review. [[ 4 ]]()\n\n## References\n\n[ [edit](https://en.wikipedia.org/w/index.php?title=Brian_Bergstein&action=edit&section=4 \"Edit section: References\") ]\n\n1. 1 2 Morley, Tarrin (2008-07-04). [\"Media News\"](https://web.archive.org/web/20100713041949/http://www.prompt-communications.com/impromptu_weekly/04_July_08.html) . Archived from [the original](http://www.prompt-communications.com/impromptu_weekly/04_July_08.html) on 2010-07-13 . Retrieved 2010-02-05 .\n2. 1 2 [\"Brian Bergstein\"](http://events.eonetwork.org/emp/files/2011/05/Brian-Bergstein-bio-only-2011.pdf) (PDF) . Retrieved 10 May 2013 . `{{ [cite journal](https://en.wikipedia.org/wiki/Template:Cite_journal \"Template:Cite journal\") }}` : Cite journal requires `| journal=` ( [help](https://en.wikipedia.org/wiki/Help:CS1_errors \"Help:CS1 errors\") ) [ _[permanent dead link](https://en.wikipedia.org/wiki/Wikipedia:Link_rot \"Wikipedia:Link rot\")_ ]\n3. \u2191 [\"2004-05 Knight Fellows\"](http://web.mit.edu/knight-science/fellows/former/2004-05.html) . Massachusetts Institute of Technology . Retrieved 2007-08-11 .\n4. 1 2 [\"Brian Bergstein | MIT Technology Review\"](http://www.technologyreview.com/contributor/brian-bergstein/) . _Technology Review_ . Retrieved 10 May 2013 .\n5. \u2191 Austin, Kyle (2008-06-25). [\"RaceTalk(s) with Brian Bergstein, National Technology Editor at the Associated Press\"](http://racetalkblog.com/2008/06/25/racetalks-with-brian-bergstein-national-technology-editor-at-the-associated-press/) . Retrieved 2010-02-05 .\n\n|[Stub icon](https://en.wikipedia.org/wiki/File:Flag_of_the_United_States.svg) |This article about a United States journalist born in the 20th century is a [stub](https://en.wikipedia.org/wiki/Wikipedia:Stub \"Wikipedia:Stub\") . You can help Wikipedia by [adding missing information](https://en.wikipedia.org/w/index.php?title=Brian_Bergstein&action=edit) . |\n| --- | --- |\n\n* [v](https://en.wikipedia.org/wiki/Template:US-journalist-20thC-stub \"Template:US-journalist-20thC-stub\")\n* [t](https://en.wikipedia.org/wiki/Template_talk:US-journalist-20thC-stub \"Template talk:US-journalist-20thC-stub\")\n* [e](https://en.wikipedia.org/wiki/Special:EditPage/Template:US-journalist-20thC-stub \"Special:EditPage/Template:US-journalist-20thC-stub\")",
+  "https://www.biographies.net/people/en/brian_bergstein": "[](https://www.biographies.net/search-history \"Viewing history\")\n\nSTANDS4 Network\n\nBy First Name By Last Name\n\n[\\#](https://www.biographies.net/biographies/0) [A](https://www.biographies.net/biographies/A) [B](https://www.biographies.net/biographies/B) [C](https://www.biographies.net/biographies/C) [D](https://www.biographies.net/biographies/D) [E](https://www.biographies.net/biographies/E) [F](https://www.biographies.net/biographies/F) [G](https://www.biographies.net/biographies/G) [H](https://www.biographies.net/biographies/H) [I](https://www.biographies.net/biographies/I) [J](https://www.biographies.net/biographies/J) [K](https://www.biographies.net/biographies/K) [L](https://www.biographies.net/biographies/L) [M](https://www.biographies.net/biographies/M) [N](https://www.biographies.net/biographies/N) [O](https://www.biographies.net/biographies/O) [P](https://www.biographies.net/biographies/P) [Q](https://www.biographies.net/biographies/Q) [R](https://www.biographies.net/biographies/R) [S](https://www.biographies.net/biographies/S) [T](https://www.biographies.net/biographies/T) [U](https://www.biographies.net/biographies/U) [V](https://www.biographies.net/biographies/V) [W](https://www.biographies.net/biographies/W) [X](https://www.biographies.net/biographies/X) [Y](https://www.biographies.net/biographies/Y) [Z](https://www.biographies.net/biographies/Z) [Random](https://www.biographies.net/random.php) [New Bios](https://www.biographies.net/justadded)\n\nBiographies.net\n\nby First Name\n\nby Last Name\n\nBiographies.net\n\nThe biography\n\n110 views\n\n# Brian Bergstein\n\n## Male, Person\n\nPortrait unavailable for Brian Bergstein\n\nNationality\n    United States\n\n[Read life story](https://www.biographies.net/people/en/brian_bergstein) [Key facts](https://www.biographies.net/people/en/brian_bergstein) [Cite](https://www.biographies.net/people/en/brian_bergstein)\n\n[Edit biography](https://www.biographies.net/signup.php)\n\nThe life story\n\n## Who is Brian Bergstein?\n\nBrian Bergstein is the National Technology Editor for the American Associated Press news agency, based in Boston, Massachusetts. His work focuses mainly on the economic, legal, and social implications of upcoming technologies.\n\nAt a glance\n\n## Key facts\n\nNationality\n    * United States of America\n\nEducation\n    * Northwestern University\n\n[Improve this biography](https://www.biographies.net/signup.php)\n\nSubmitted  \non July 23, 2013\n\nShare a life worth knowing\n\n## Every life has a story.\n\nKnow someone whose story belongs here? Help readers discover them.\n\n[Add a biography](https://www.biographies.net/editbio.php)\n\nReference this life story\n\n## Cite this biography\n\nChoose a citation style, then copy it into your bibliography.\n\n**Style** MLA Chicago APA\n\nCopy citation\n\n\"Brian Bergstein.\" _Biographies.net._ STANDS4 LTD, 2026. Web. 10 Dec. 2026. < [https://www.biographies.net/people/en/brian\\_bergstein](https://www.biographies.net/people/en/brian_bergstein) >.\n\nPowered by [CITE.ME](https://www.cite.me/ \"Cite.Me\") [Cite.Me](https://www.cite.me/ \"Cite.Me\")\n\n#### Discuss this [Brian Bergstein biography](https://www.biographies.net/people/en/brian_bergstein) with the community:\n\nhttps://www.biographies.net/people/en/brian\\_bergstein\n\n##### 0 Comments\n\nEmail me new comments. Email updates\n\nPublish\n\n\u00d7 Close\n\n#### Report Comment\n\nWe're doing our best to make sure our content is useful, accurate and safe.  \nIf by any chance you spot an inappropriate comment while navigating through our website please use this form to let us know, and we'll take care of it shortly.\n\nCancel Report\n\n\u00d7 Close\n\n#### Attachment\n\nClose\n\n\u00d7\n\n#### You need to be logged in to favorite .\n\n* * *\n\nor fill the form below\n\n#### Create a new account\n\nYour name: \\* Required\n\nYour email address: \\* Required\n\nPick a user name: \\* Required\n\nJoin\n\n#### Log In\n\nUsername: \\* Required\n\nPassword: \\* Required\n\nForgot your password? Retrieve it\n\n  \n\u00d7 Close\n\n#### Image Credit\n\nClose\n\n* * *\n\n### The Web's Largest Resource for\n\n## Biographies & Memoirs\n\n* * *\n\n### A Member Of The STANDS4 Network\n\n[](https://www.poetry.com/contest)\n\n[](https://www.grammar.com/grammar-check)\n\n### Browse by letter\n\n[\\#](https://www.biographies.net/biographies/0) [A](https://www.biographies.net/biographies/A) [B](https://www.biographies.net/biographies/B) [C](https://www.biographies.net/biographies/C) [D](https://www.biographies.net/biographies/D) [E](https://www.biographies.net/biographies/E) [F](https://www.biographies.net/biographies/F) [G](https://www.biographies.net/biographies/G) [H](https://www.biographies.net/biographies/H) [I](https://www.biographies.net/biographies/I) [J](https://www.biographies.net/biographies/J) [K](https://www.biographies.net/biographies/K) [L](https://www.biographies.net/biographies/L) [M](https://www.biographies.net/biographies/M) [N](https://www.biographies.net/biographies/N) [O](https://www.biographies.net/biographies/O) [P](https://www.biographies.net/biographies/P) [Q](https://www.biographies.net/biographies/Q) [R](https://www.biographies.net/biographies/R) [S](https://www.biographies.net/biographies/S) [T](https://www.biographies.net/biographies/T) [U](https://www.biographies.net/biographies/U) [V](https://www.biographies.net/biographies/V) [W](https://www.biographies.net/biographies/W) [X](https://www.biographies.net/biographies/X) [Y](https://www.biographies.net/biographies/Y) [Z](https://www.biographies.net/biographies/Z) [Random](https://www.biographies.net/random.php) [New Bios](https://www.biographies.net/justadded)\n\n[](https://www.literature.com/)\n\n### Quiz\n\n#### Are you a biography pro? [\u00bb](https://www.biographies.net/biography-quiz)\n\n##### Who is regarded as the founder of the modern German army?\n\n**A** Otto von Bismarck\n\n**B** Albrecht von Roon\n\n**C** Erwin Rommel\n\n**D** Helmuth von Moltke the Elder\n\n[](https://www.symbols.com/flags-quiz)\n\nServices\n\n* [Tell a Friend](https://www.biographies.net/invite.php)\n* [Bookmark Us](https://www.biographies.net/#)\n* [Promote](https://www.biographies.net/promotion.php)\n\nLegal & Contact\n\n* [Terms of Use](https://www.biographies.net/terms.php)\n* [Privacy Policy](https://www.biographies.net/privacy.php)\n* [Contact Us](https://www.biographies.net/contact.php)\n* [Advertise](https://www.biographies.net/advertise.php)\n\nThe STANDS4 Network\n\nAll rights reserved.\n\n[](https://www.facebook.com/STANDS4 \"Facebook\") [](https://x.com/justadded \"Twitter\") [](https://www.linkedin.com/company/stands4/ \"LinkedIn\")",
+  "https://verifiedhandles.org/14821464512": "[](https://verifiedhandles.org/) Search Verified Handles\n\nSearch a name or handle Search `/`\n\nType to see suggestions. Use the up and down arrow keys to review them, then Enter to open a result or search.\n\n[Browse](https://verifiedhandles.org/browse) [News](https://verifiedhandles.org/news) [Guides](https://verifiedhandles.org/guides)\n\n[My account](https://verifiedhandles.org/my?from=%2F14821464512) [Console](https://verifiedhandles.org/console?from=%2F14821464512) Menu\n\n**Menu** \u00d7 Close menu\n\nPermanent link Copy link verifiedhandles.org/ 14821464512 VHID 14821464512\n\n \n\nSigning in takes you to **auth.jemedia.xyz** . It\u2019s JEMEDIA Accounts, run by the same company as Verified Handles. [About signing in](https://verifiedhandles.org/policies/privacy)\n\n[My account](https://verifiedhandles.org/my?from=%2F14821464512) [Your drafts](https://verifiedhandles.org/my/drafts?from=%2F14821464512) [Console](https://verifiedhandles.org/console?from=%2F14821464512) [Sign out](https://verifiedhandles.org/auth/logout)\n\nAppearance\n\nSystem Light Dark\n\nPreferences Copy handle only, not the full link Save my recent searches\n\n( [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) ) Public Domain, except text from Wikipedia ( [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) ) \u00b7 [JEMEDIA](https://jemedia.xyz/)\n\n1. [Browse](https://verifiedhandles.org/browse)\n2. [People](https://verifiedhandles.org/browse/type/person)\n3. Brian Bergstein\n\n# Brian Bergstein\n\n[Edit](https://verifiedhandles.org/14821464512/edit) [History](https://verifiedhandles.org/14821464512/history) [Claim](https://verifiedhandles.org/14821464512/claim \"Is this you? Claim this entry\") Share\n\nAmerican journalist\n\n## Brian Bergstein\u2019s social media accounts\n\n### Social\n\n* [X (Twitter) : @Brian Bergstein](https://x.com/BrianBergstein \"@BrianBergstein\")\n\n## About Brian Bergstein\n\nBrian Bergstein is the National Technology Editor for the American [Associated Press](https://verifiedhandles.org/77071662231) news agency, based in Boston, Massachusetts. His work focuses mainly on the economic, legal, and social implications of upcoming technologies.\n\nfrom [Wikipedia](https://en.wikipedia.org/wiki/Brian_Bergstein)\n\n## See also\n\n* [Associated Press American not-for-profit news agency](https://verifiedhandles.org/77071662231)\n* [Marianna Maksimovskaya Russian journalist and television presenter](https://verifiedhandles.org/14821654218)\n* [Marcelo Rezende Brazilian journalist (1951-2017)](https://verifiedhandles.org/14833448923)\n* [Marl\u00e8ne Thomas French journalist](https://verifiedhandles.org/14833678599)\n* [Earl Ofari Hutchinson American journalist](https://verifiedhandles.org/14843261538)\n* [Mark Abel American composer](https://verifiedhandles.org/14844685481)\n\n1 external identifier\n\n* [Wikidata : Q4963102](https://www.wikidata.org/wiki/Q4963102 \"Q4963102\")\n\nSomething wrong with this entry? [Report it](https://verifiedhandles.org/14821464512/report) [How corrections work](https://verifiedhandles.org/policies/corrections) Is this you? [Claim this entry](https://verifiedhandles.org/14821464512/claim)\n\nLast updated 8 October 2026 Handles last checked 7 December 2026 [How we check](https://verifiedhandles.org/methodology)\n\n[What the blue checkmark on X means](https://verifiedhandles.org/guides/x-blue-checkmark)\n\n( [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) ) Public Domain, except text from Wikipedia ( [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) ) \u00b7 [JEMEDIA](https://jemedia.xyz/)",
+  "https://alchetron.com/Brian-Bergstein": "Alchetron\n\n| |\n| --- |\n\nNisha Rathode (Editor)\n\n# Brian Bergstein\n\nUpdated on Feb 04, 2026\n\nEdit\n\nLike\n\nComment\n\n|Name Brian Bergstein | | |\n| --- | --- | --- |\n|Brian Bergstein bp1bloggercomiCMyNVPuIkRjecJE1IpHIAAAAAAAAA | | |\n| | | |\n|Education [Northwestern University](https://alchetron.com/Northwestern-University) | | |\n\n## Interview brian bergstein interviews mark little and ben peters at tedxbeaconstreet\n\n**Brian Bergstein** is the National [Technology](https://alchetron.com/Technology) Editor for the American [Associated Press](https://alchetron.com/Associated-Press) news agency, based in [Boston](https://alchetron.com/Boston) , Massachusetts. His work focuses mainly on the economic, legal, and social implications of upcoming technologies.\n\n## Contents\n\n* [Interview brian bergstein interviews mark little and ben peters at tedxbeaconstreet](https://alchetron.com/Brian-Bergstein)\n* [Personal](https://alchetron.com/Brian-Bergstein)\n* [Awards and honors](https://alchetron.com/Brian-Bergstein)\n* [Career](https://alchetron.com/Brian-Bergstein)\n* [References](https://alchetron.com/Brian-Bergstein)\n\n## Personal\n\nHe is a graduate of Northwestern University and lives in [Brookline, Massachusetts](https://alchetron.com/Brookline%2C-Massachusetts) . Bergstein was raised in Los Angeles, California. He, his wife, and two children currently live in Brookline, Massachusetts.\n\n## Awards and honors\n\nFrom 2004 to 2005, he held one of the Knight Science Journalism Fellowships.\n\n## Career\n\nBergstein has been a technology journalist for 13 years. He has worked on the Web, computing, telecom, and in the business of technology from Silicon Valley, New York, and Boston. Previously a technology writer for the Associated Press's New York bureau, Bergstein was promoted to Technology Editor in mid-2008 when the AP reorganised to cover stories by topic rather than geographical areas. He has worked as a journalism instructor at [Boston University](https://alchetron.com/Boston-University) . He is also deputy editor of MIT Technology Review.\n\n[More Alchetron Topics](https://alchetron.com/sitemap)\n\n## References\n\n[Brian Bergstein Wikipedia](https://en.wikipedia.org/wiki/Brian_Bergstein)\n\n(Text) CC BY-SA\n\n  \n  \nSimilar Topics\n\n\u00d7\n\nSimilar\n\n[_Its Always the Woman_](https://alchetron.com/Its-Always-the-Woman)\n\n[_Kent Butcher_](https://alchetron.com/Kent-Butcher) [_Clyde Christensen_](https://alchetron.com/Clyde-Christensen)\n\n[_Loujaya Toni_](https://alchetron.com/Loujaya-Toni) [](https://www.instagram.com/alchetron_com)\n\n[About Alchetron](https://alchetron.com/aboutUs) _|_ [Terms](https://alchetron.com/terms) _|_ [Privacy](https://alchetron.com/privacy-policy) _|_ [Contact](https://alchetron.com/contact) _|_ [Alchetron \u00a9](https://alchetron.com/)\n\n| | |L |\n| --- | --- | --- |",
+  "https://alphapedia.ru/w/Brian_Bergstein": "[](https://alphapedia.ru/ \"\u0410\u043b\u044c\u0444\u0430\u043f\u0435\u0434\u0438\u044f\")\n\n\u041f\u043e\u0438\u0441\u043a \u0441\u0442\u0430\u0442\u044c\u0438 \u043f\u043e \u043d\u0430\u0437\u0432\u0430\u043d\u0438\u044e\n\n\u041d\u0430\u0439\u0442\u0438 [](https://alphapedia.ru/online-services)\n\n# \u0411\u0440\u0430\u0439\u0430\u043d \u0411\u0435\u0440\u0433\u0448\u0442\u0435\u0439\u043d\n\n\u0440\u0435\u0434\u0430\u043a\u0442\u0438\u0440\u043e\u0432\u0430\u0442\u044c\n\n\u0411\u0440\u0430\u0439\u0430\u043d \u0411\u0435\u0440\u0433\u0448\u0442\u0435\u0439\u043d - \u0440\u0435\u0434\u0430\u043a\u0442\u043e\u0440 National [Technology](https://alphapedia.ru/w/Technology) \u0430\u043c\u0435\u0440\u0438\u043a\u0430\u043d\u0441\u043a\u043e\u0433\u043e \u0438\u043d\u0444\u043e\u0440\u043c\u0430\u0446\u0438\u043e\u043d\u043d\u043e\u0433\u043e \u0430\u0433\u0435\u043d\u0442\u0441\u0442\u0432\u0430 [Associated Press](https://alphapedia.ru/w/Associated_Press) , \u0431\u0430\u0437\u0438\u0440\u0443\u044e\u0449\u0435\u0433\u043e\u0441\u044f \u0432 [\u0411\u043e\u0441\u0442\u043e\u043d\u0435, \u041c\u0430\u0441\u0441\u0430\u0447\u0443\u0441\u0435\u0442\u0441](https://alphapedia.ru/w/Boston,_Massachusetts) . \u0415\u0433\u043e \u0440\u0430\u0431\u043e\u0442\u0430 \u0432 \u043e\u0441\u043d\u043e\u0432\u043d\u043e\u043c \u0441\u043e\u0441\u0440\u0435\u0434\u043e\u0442\u043e\u0447\u0435\u043d\u0430 \u043d\u0430 \u044d\u043a\u043e\u043d\u043e\u043c\u0438\u0447\u0435\u0441\u043a\u0438\u0445, \u044e\u0440\u0438\u0434\u0438\u0447\u0435\u0441\u043a\u0438\u0445 \u0438 \u0441\u043e\u0446\u0438\u0430\u043b\u044c\u043d\u044b\u0445 \u043f\u043e\u0441\u043b\u0435\u0434\u0441\u0442\u0432\u0438\u044f\u0445 \u043f\u043e\u044f\u0432\u043b\u0435\u043d\u0438\u044f \u043d\u043e\u0432\u044b\u0445 \u0442\u0435\u0445\u043d\u043e\u043b\u043e\u0433\u0438\u0439.\n\n## \u0421\u043e\u0434\u0435\u0440\u0436\u0430\u043d\u0438\u0435\n\n* 1 \u041b\u0438\u0447\u043d\u043e\u0435\n* 2 \u041d\u0430\u0433\u0440\u0430\u0434\u044b \u0438 \u043d\u0430\u0433\u0440\u0430\u0434\u044b\n* 3 \u041a\u0430\u0440\u044c\u0435\u0440\u0430\n* 4 \u0421\u0441\u044b\u043b\u043a\u0438\n\n## \u041b\u0438\u0447\u043d\u044b\u0435\n\n\u041e\u043d \u0432\u044b\u043f\u0443\u0441\u043a\u043d\u0438\u043a [\u0421\u0435\u0432\u0435\u0440\u043e-\u0417\u0430\u043f\u0430\u0434\u043d\u043e\u0433\u043e \u0443\u043d\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\u0430](https://alphapedia.ru/w/Northwestern_University) . \u0411\u0435\u0440\u0433\u0448\u0442\u0435\u0439\u043d \u0432\u044b\u0440\u043e\u0441 \u0432 [\u041b\u043e\u0441-\u0410\u043d\u0434\u0436\u0435\u043b\u0435\u0441\u0435, \u041a\u0430\u043b\u0438\u0444\u043e\u0440\u043d\u0438\u044f](https://alphapedia.ru/w/Los_Angeles,_California) . \u041e\u043d, \u0435\u0433\u043e \u0436\u0435\u043d\u0430 \u0438 \u0434\u0432\u043e\u0435 \u0434\u0435\u0442\u0435\u0439 \u0432 \u043d\u0430\u0441\u0442\u043e\u044f\u0449\u0435\u0435 \u0432\u0440\u0435\u043c\u044f \u0436\u0438\u0432\u0443\u0442 \u0432 [\u0411\u0440\u0443\u043a\u043b\u0438\u043d\u0435, \u041c\u0430\u0441\u0441\u0430\u0447\u0443\u0441\u0435\u0442\u0441](https://alphapedia.ru/w/Brookline,_Massachusetts) .\n\n## \u041d\u0430\u0433\u0440\u0430\u0434\u044b \u0438 \u043d\u0430\u0433\u0440\u0430\u0434\u044b\n\n\u0421 2004 \u043f\u043e 2005 \u0433\u043e\u0434 \u043e\u043d \u0437\u0430\u043d\u0438\u043c\u0430\u043b \u043e\u0434\u043d\u0443 \u0438\u0437 [\u0441\u0442\u0438\u043f\u0435\u043d\u0434\u0438\u0439 Knight Science Journalism Fellowships](https://alphapedia.ru/w/Knight_Science_Journalism_Fellowships) .\n\n## \u041a\u0430\u0440\u044c\u0435\u0440\u0430.\n\n\u0411\u0435\u0440\u0433\u0448\u0442\u0435\u0439\u043d \u0431\u044b\u043b \u0442\u0435\u0445\u043d\u0438\u0447\u0435\u0441\u043a\u0438\u043c \u0436\u0443\u0440\u043d\u0430\u043b\u0438\u0441\u0442\u043e\u043c 13 \u043b\u0435\u0442. \u041e\u043d \u0440\u0430\u0431\u043e\u0442\u0430\u043b \u0432 \u0418\u043d\u0442\u0435\u0440\u043d\u0435\u0442\u0435, \u0432\u044b\u0447\u0438\u0441\u043b\u0438\u0442\u0435\u043b\u044c\u043d\u043e\u0439 \u0442\u0435\u0445\u043d\u0438\u043a\u0435, \u0442\u0435\u043b\u0435\u043a\u043e\u043c\u043c\u0443\u043d\u0438\u043a\u0430\u0446\u0438\u044f\u0445 \u0438 \u0432 \u0441\u0444\u0435\u0440\u0435 \u0442\u0435\u0445\u043d\u043e\u043b\u043e\u0433\u0438\u0439 \u0432 \u0421\u0438\u043b\u0438\u043a\u043e\u043d\u043e\u0432\u043e\u0439 \u0434\u043e\u043b\u0438\u043d\u0435, [\u041d\u044c\u044e-\u0419\u043e\u0440\u043a](https://alphapedia.ru/w/New_York_\\(state\\)) \u0438 [\u0411\u043e\u0441\u0442\u043e\u043d](https://alphapedia.ru/w/Boston) . \u0420\u0430\u043d\u0435\u0435 \u0411\u0435\u0440\u0433\u0448\u0442\u0430\u0439\u043d \u0440\u0430\u0431\u043e\u0442\u0430\u043b \u0442\u0435\u0445\u043d\u0438\u0447\u0435\u0441\u043a\u0438\u043c \u043f\u0438\u0441\u0430\u0442\u0435\u043b\u0435\u043c \u0432 \u043d\u044c\u044e-\u0439\u043e\u0440\u043a\u0441\u043a\u043e\u043c \u0431\u044e\u0440\u043e Associated Press, \u0438 \u0432 \u0441\u0435\u0440\u0435\u0434\u0438\u043d\u0435 2008 \u0433\u043e\u0434\u0430 \u043e\u043d \u0431\u044b\u043b \u043d\u0430\u0437\u043d\u0430\u0447\u0435\u043d \u0440\u0435\u0434\u0430\u043a\u0442\u043e\u0440\u043e\u043c \u043f\u043e \u0442\u0435\u0445\u043d\u043e\u043b\u043e\u0433\u0438\u044f\u043c, \u043a\u043e\u0433\u0434\u0430 AP \u0440\u0435\u043e\u0440\u0433\u0430\u043d\u0438\u0437\u043e\u0432\u0430\u043b\u043e\u0441\u044c \u0434\u043b\u044f \u043e\u0441\u0432\u0435\u0449\u0435\u043d\u0438\u044f \u0441\u0442\u0430\u0442\u0435\u0439 \u043f\u043e \u0442\u0435\u043c\u0430\u043c, \u0430 \u043d\u0435 \u043f\u043e \u0433\u0435\u043e\u0433\u0440\u0430\u0444\u0438\u0447\u0435\u0441\u043a\u0438\u043c \u0440\u0435\u0433\u0438\u043e\u043d\u0430\u043c. \u041e\u043d \u0440\u0430\u0431\u043e\u0442\u0430\u043b \u043f\u0440\u0435\u043f\u043e\u0434\u0430\u0432\u0430\u0442\u0435\u043b\u0435\u043c \u0436\u0443\u0440\u043d\u0430\u043b\u0438\u0441\u0442\u0438\u043a\u0438 \u0432 [\u0411\u043e\u0441\u0442\u043e\u043d\u0441\u043a\u043e\u043c \u0443\u043d\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\u0435](https://alphapedia.ru/w/Boston_University) . \u041e\u043d \u0442\u0430\u043a\u0436\u0435 \u044f\u0432\u043b\u044f\u0435\u0442\u0441\u044f \u0437\u0430\u043c\u0435\u0441\u0442\u0438\u0442\u0435\u043b\u0435\u043c \u0440\u0435\u0434\u0430\u043a\u0442\u043e\u0440\u0430 MIT Technology Review.\n\n## \u0421\u0441\u044b\u043b\u043a\u0438\n\n.\n\n\u041f\u043e\u0441\u043b\u0435\u0434\u043d\u044f\u044f \u043f\u0440\u0430\u0432\u043a\u0430 \u0441\u0434\u0435\u043b\u0430\u043d\u0430 2021-05-13 11:18:57\n\n\u0421\u043e\u0434\u0435\u0440\u0436\u0430\u043d\u0438\u0435 \u0434\u043e\u0441\u0442\u0443\u043f\u043d\u043e \u043f\u043e \u043b\u0438\u0446\u0435\u043d\u0437\u0438\u0438 CC BY-SA 3.0 (\u0435\u0441\u043b\u0438 \u043d\u0435 \u0443\u043a\u0430\u0437\u0430\u043d\u043e \u0438\u043d\u043e\u0435).\n\n[\u0421\u043e\u0433\u043b\u0430\u0448\u0435\u043d\u0438\u0435](https://alphapedia.ru/terms.html) [\u041e \u043f\u0440\u043e\u0435\u043a\u0442\u0435](https://alphapedia.ru/about.html) [\u041e\u0431\u0440\u0430\u0442\u043d\u0430\u044f \u0441\u0432\u044f\u0437\u044c](mailto:mail@alphapedia.ru)\n\n2026, \u0410\u043b\u044c\u0444\u0430\u043f\u0435\u0434\u0438\u044f. \u0421\u043f\u0438\u0441\u043e\u043a \u043c\u0430\u0442\u0435\u0440\u0438\u0430\u043b\u043e\u0432:\n\n[1](https://alphapedia.ru/list/1/1)\n\n[2](https://alphapedia.ru/list/2/1)\n\n[3](https://alphapedia.ru/list/3/1)\n\n[4](https://alphapedia.ru/list/4/1)\n\n[5](https://alphapedia.ru/list/5/1)\n\n[6](https://alphapedia.ru/list/6/1)\n\n[7](https://alphapedia.ru/list/7/1)\n\n[8](https://alphapedia.ru/list/8/1)\n\n[9](https://alphapedia.ru/list/9/1)\n\n[10](https://alphapedia.ru/list/10/1)\n\n[11](https://alphapedia.ru/list/11/1)\n\n[12](https://alphapedia.ru/list/12/1)\n\n[13](https://alphapedia.ru/list/13/1)\n\n[14](https://alphapedia.ru/list/14/1)\n\n[15](https://alphapedia.ru/list/15/1)\n\n[16](https://alphapedia.ru/list/16/1)\n\n[17](https://alphapedia.ru/list/17/1)\n\n[18](https://alphapedia.ru/list/18/1)\n\n[19](https://alphapedia.ru/list/19/1)\n\n[20](https://alphapedia.ru/list/20/1)\n\n[21](https://alphapedia.ru/list/21/1)\n\n[22](https://alphapedia.ru/list/22/1)\n\n[23](https://alphapedia.ru/list/23/1)\n\n[24](https://alphapedia.ru/list/24/1)\n\n[25](https://alphapedia.ru/25.html)",
+  "https://contactout.com/brian-bergstein-28035": "Brian Bergstein Email & Phone Number\n\nBB\n\n# [Brian Bergstein](https://contactout.com/brian-bergstein-28035 \"Brian Bergstein Profile\")\n\nIdeas Editor, Deputy Managing Editor at The Boston Globe | Boston, Massachusetts, United States\n\n## View Brian Bergstein's Email & Phone Number\n\nBrian Bergstein Socials\n\nBrian Bergstein Work\n\n1 experience icon\n\nIdeas Editor, Deputy Managing Editor at [The Boston Globe](https://contactout.com/company/boston-globe-media-1034936) in September 2020 to Present\n\n2 experience icon\n\nDeputy Opinion Editor at [The Boston Globe](https://contactout.com/company/boston-globe-media-1034936) in January 2020 to September 2020\n\n3 experience icon\n\nScience and Technology Journalist at [Freelance (Self employed)](https://contactout.com/company/freelance-self-employed-5138) in September 2018 to January 2020\n\n4 experience icon\n\nEditor at Large at [NEO.LIFE](https://contactout.com/company/neo-life-8568) in September 2018 to January 2020\n\n5 experience icon\n\nEditorial Consultant at MIT Horizon in March 2019 to November 2019\n\n6 experience icon\n\nEditor at [NEO.LIFE](https://contactout.com/company/neo-life-8568) in February 2017 to September 2018\n\n7 experience icon\n\nEditor At Large at [MIT Technology Review](https://contactout.com/company/mit-technology-review-189025) in January 2017 to October 2017\n\n8 experience icon\n\nExecutive Editor at [MIT Technology Review](https://contactout.com/company/mit-technology-review-189025) in January 2015 to January 2017\n\n9 experience icon\n\nDeputy Editor at [MIT Technology Review](https://contactout.com/company/mit-technology-review-189025) in January 2010 to January 2015\n\n10 experience icon\n\nTechnology & Media Editor at [The Associated Press](https://contactout.com/company/the-associated-press-741784) in January 2008 to January 2010\n\n11 experience icon\n\nNational Tech Correspondent at [The Associated Press](https://contactout.com/company/the-associated-press-741784) in January 2005 to January 2008\n\n12 experience icon\n\nAdjunct Journalism Instructor at [Boston University](https://contactout.com/company/boston-university-1727370) in January 2006 to January 2007\n\n13 experience icon\n\nTelecom and Technology Reporter at [The Associated Press](https://contactout.com/company/the-associated-press-741784) in January 2002 to January 2004\n\n14 experience icon\n\nSilicon Valley Correspondent at [The Associated Press](https://contactout.com/company/the-associated-press-741784) in January 2000 to January 2002\n\n15 experience icon\n\nNational Editor at [The Associated Press](https://contactout.com/company/the-associated-press-741784) in January 1997 to January 2000\n\n16 experience icon\n\nNewsperson at [The Associated Press](https://contactout.com/company/the-associated-press-741784) in January 1995 to January 1997\n\n17 experience icon\n\nReporter at [Reuters News Agency](https://contactout.com/company/reuters-news-agency-5721971) in June 1994 to September 1994\n\n18 experience icon\n\nReporter at [Lexington Herald-Leader](https://contactout.com/company/lexington-herald-leader-6939622) in January 1994 to March 1994\n\nSee more\n\nBrian Bergstein Skills\n\nJournalism\n\nStorytelling\n\nNews Writing\n\nEditing\n\nFeature Articles\n\nEditorial\n\nBreaking News\n\nAP Style\n\nCopy Editing\n\nOnline Journalism\n\nNew Media\n\nPublishing\n\nProofreading\n\nWriting\n\nManagement\n\nCoaching\n\nNewspapers\n\nContent Management\n\nWeb Content\n\nHeadline Writing\n\nBlogging\n\nText Editing\n\nDepartment Budgeting\n\nMedia\n\nTeaching\n\nMagazines\n\nContent Strategy\n\nDigital Media\n\nSocial Media\n\nPublications\n\nContent Development\n\nAP Stylebook\n\nSee more\n\nAbout Brian Bergstein's Current Company\n\nThe Boston Globe [Discover more about The Boston Globe](https://contactout.com/company/boston-globe-media-1034936)\n\nFrequently Asked Questions about Brian Bergstein\n\n### What is Brian Bergstein email address?\n\nEmail Brian Bergstein at [brianbergstein@yahoo.com](mailto:brianbergstein@yahoo.com) . This email is the most updated Brian Bergstein's email found in 2025.\n\n### How to contact Brian Bergstein?\n\nTo contact Brian Bergstein send an email to [brianbergstein@yahoo.com](mailto:brianbergstein@yahoo.com) .\n\nWhat company does Brian Bergstein work for?\n\nBrian Bergstein works for The Boston Globe\n\nWhat is Brian Bergstein's role at The Boston Globe?\n\nBrian Bergstein is Ideas Editor, Deputy Managing Editor\n\n## What is Brian Bergstein's Phone Number?\n\nBrian Bergstein's phone (413) \\*\\*\\*-\\*214\n\nWhat industry does Brian Bergstein work in?\n\nBrian Bergstein works in the Writing & Editing industry.\n\n## Brian Bergstein Email Addresses\n\nEmail Brian Bergstein at [brianbergstein@yahoo.com](mailto:brianbergstein@yahoo.com) . This email is the most updated Brian Bergstein's email found in 2025.\n\n\\*\\*\\*@yahoo.com Personal Email\n\n## Brian Bergstein Phone Numbers\n\n(413) \\*\\*\\*-\\*214 Phone number\n\n## View Brian Bergstein's Email & Phone Number\n\nNot the Brian Bergstein you were  \n looking for?\n\nFind personal and work emails for over 250M professionals.\n\nSearch\n\nPeople like Brian Bergstein\n\nAmber Rambharose Profile Picture\n\nAR\n\n[Amber Rambharose](https://contactout.com/Amber-Rambharose-518932)\n\nFreelance Beauty & Lifestyle Writer\nat [Self-employed](https://contactout.com/company/SelfEmployed-12102)\n\nKim Watkinson Profile Picture\n\nKW\n\n[Kim Watkinson](https://contactout.com/Kim-Watkinson-102577)\n\nAssistant Social Media Campaign Manager\nat America-Traveling.com/ NinjaBaker.com\n\nAlly Reis Profile Picture\n\nAR\n\n[Ally Reis](https://contactout.com/Ally-Reis-170640)\n\nSupervisor, Client Engagement\nat [VMLY&R](https://contactout.com/company/vmlyr-7606890)\n\nJeannie Barber Profile Picture\n\nJB\n\n[Jeannie Barber](https://contactout.com/Jeannie-Faulkner-Barber-305434)\n\nMRS. RETIRED & LOVING IT\nat Free Time\n\nKatie Kohler Profile Picture\n\nKK\n\n[Katie Kohler](https://contactout.com/Katie-Kohler-342196)\n\nFreelance Content Writer\nat [Freelance Writer; self employed](https://contactout.com/company/freelance-writer-self-employed-7750)\n\nBrian Beckcom Profile Picture\n\nBB\n\n[Brian Beckcom](https://contactout.com/brian-beckcom-14476)\n\nOwner and Trial Lawyer\nat [VB Attorneys](https://contactout.com/company/VB-Attorneys-8891)\n\nMarc Deutsch Profile Picture\n\nMD\n\n[Marc Deutsch](https://contactout.com/marc-deutsch-78279)\n\nAssociate\nat [BlackArch Partners](https://contactout.com/company/BlackArch-Partners-5749)\n\nPaul Beachnau Profile Picture\n\nPB\n\n[Paul Beachnau](https://contactout.com/paul-beachnau-57409)\n\nExecutive Director\nat Gaylord Area Convention and Tourism Bureau\n\nSarah Slack Profile Picture\n\nSS\n\n[Sarah Slack](https://contactout.com/sarah-slack-36120)\n\nAssociate Broker\nat Colorado Homes Direct\n\nBrian Ashburn Profile Picture\n\nBA\n\n[Brian Ashburn](https://contactout.com/brian-ashburn-80509)\n\nSenior Writer\nat [Pocket FM](https://contactout.com/company/Pocket-FM-66210)\n\nKimberly Richard Profile Picture\n\nKR\n\n[Kimberly Richard](https://contactout.com/kimberly-richard-88606)\n\nProgram Director\nat [HNI Healthcare](https://contactout.com/company/hni-healthcare-5991606)\n\nBri Hammond Profile Picture\n\nBH\n\n[Bri Hammond](https://contactout.com/bri-hammond-93346)\n\nSenior Software Engineer\nat [Axon](https://contactout.com/company/Axon-48066)\n\nKatie Drummond Profile Picture\n\nKD\n\n[Katie Drummond](https://contactout.com/katie-drummond-95240)\n\nMaterials Director\nat [Gymshark](https://contactout.com/company/Gymshark-97052)\n\nTyson Eaton Profile Picture\n\nTE\n\n[Tyson Eaton](https://contactout.com/tyson-eaton-94130)\n\nCheckers\nat [Checkers & Rally\u2019s Drive-In Restaurants](https://contactout.com/company/checkers-rallys-drive-in-restaurants-15578138)\n\nCarson Holmes Profile Picture\n\nCH\n\n[Carson Holmes](https://contactout.com/Carson-Holmes-3218958)\n\nCo-Founder and VP, Services\nat Software-Development-Experts.com\n\nBlake Willenborg Profile Picture\n\nBW\n\n[Blake Willenborg](https://contactout.com/Blake-Willenborg-10822713)\n\nGeneral Manager\nat [H-E-B](https://contactout.com/company/HEB-74237)\n\nGustavo Salazar Profile Picture\n\nGS\n\n[Gustavo Salazar](https://contactout.com/Gustavo-Salazar-10824040)\n\nBusiness Partner\nat Fabian's Latin Flavors\n\nJeff Festa Profile Picture\n\nJF\n\n[Jeff Festa](https://contactout.com/Jeff-Festa-10832210)\n\nDirector Of Development\nat [Evolution Media](https://contactout.com/company/Evolution-Media-88157)\n\nTania Griffis Profile Picture\n\nTG\n\n[Tania Griffis](https://contactout.com/Tania-Griffis-2412463)\n\nBlogger + CEO\nat Run to Radiance\n\nMac Means Profile Picture\n\nMM\n\n[Mac Means](https://contactout.com/Mac-Means-10839813)\n\nVolunteer\nat Harlem Lacrosse and Leadership\n\nAidan Gould Profile Picture\n\nAG\n\n[Aidan Gould](https://contactout.com/Aidan-Gould-65550931)\n\nSenior Manager, Learning Systems Product Management\nat [San Francisco Unified School District](https://contactout.com/company/san-francisco-unified-school-district-12560967)\n\nHarvey Moscot Profile Picture\n\nHM\n\n[Harvey Moscot](https://contactout.com/Harvey-Moscot-82789054)\n\nCEO\nat MOSCOT Eyewear and Eyecare\n\nAjit Mathews Profile Picture\n\nAM\n\n[Ajit Mathews](https://contactout.com/Ajit-Mathews-85007988)\n\nDirector Of Engineering - AI/ML\nat [Facebook AI](https://contactout.com/company/facebook-ai-8230603)\n\nCarroll Thompson Profile Picture\n\nCT\n\n[Carroll Thompson](https://contactout.com/Carroll-Thompson-10851014)\n\nFounder\nat Thompson Brothers BBQ\n\nEngage candidates 10x faster\n\nEnjoy unlimited access\nand discover candidates outside of LinkedIn\n\nLearn more\n\nTrusted by 1.4M users from 76% of\nFortune 500 companies\n\nMicrosoft Tenstorrent Merck Rackspace WarnerMedia Societe Generale Yelp Google\n\nThe most accurate data ever\n\nCCPA Compliant\n\nGDPR Compliant\n\n150M Personal Emails\n\n200M Work Emails\n\n100M Direct Dials\n\n250M Professional Profiles\n\n40M Company Profiles\n\nFind anyone, anywhere  \nwith ContactOut today\n\nMaking remote or global hires? Connecting  \nwith key decision-makers? We can help.\n\n* 40 emails / month\n* 3 phone numbers / month\n* Works on standard LinkedIn only\n* Work emails, personal emails,  \n  mobile numbers\n\n\\* 1 user per company limit\n\nNo credit card required\n\nTry ContactOut for Free\n\nContactOut\n\n[](https://www.linkedin.com/company/contactout/) [](https://www.youtube.com/@contactoutofficial/)\n\nDirectory\n\n[Top 200 Famous People Directory](https://contactout.com/top-200-famous-people-directory) [Top Companies in IT](https://contactout.com/company-directory/industries/information-technology&-services) [Company Search by Industry](https://contactout.com/company-directory/industries) [Free Tools](https://contactout.com/free-tools) [Celebrity Directory](https://contactout.com/celebrity-directory)\n\nProduct\n\nOur Data Clients Pricing\n\nUse Cases\n\nSales Recruiters\n\nUse Cases\n\nSales Recruiters\n\nFeatures\n\nChrome Extension Search Portal API Email Campaigns Integrations Data Enrichment ContactSheets\n\nCompany\n\nAbout Us Careers Contact Us\n\nLegal\n\nTerms of Use Privacy Privacy Policy Do Not Sell My Info\n\nResources\n\nHow to use ContactOut Knowledge Base How to Start a Startup Recruitment Mastery Hub Cold Email Mastery Hub Sales Mastery Hub Founder's Blog Best Email Finder Tools in 2025\n\nLegal\n\nTerms of Use Privacy Privacy Policy Do Not Sell My Info",
+  "https://grokipedia.com/page/brian_bergstein": "Brian Bergstein is an American technology journalist and editor based in Boston, Massachusetts, best known for his leadership roles in science and technology media, including as deputy managing editor for the Ideas section at The Boston Globe and executive editor of MIT Technology Review. He graduated from Northwestern University's Medill School of Journalism.[1][2] Bergstein's career has centered on exploring the intersections of technology, innovation, and society, with a focus on topics such as artificial intelligence, biotechnology, and emerging scientific breakthroughs.[3] He joined The Boston Globe in his current role as deputy managing editor for the Ideas section, where he oversees opinion and ideas content, contributing to editorial discussions on policy, culture, and future-oriented issues.[2] Prior to the Globe, Bergstein served as an editor at MIT Technology Review from 2013 to 2017, including as executive editor from approximately 2015 to 2017, during which he directed major editorial initiatives like the annual \"10 Breakthrough Technologies\" and \"35 Innovators Under 35\" packages, as well as the \"50 Smartest Companies\" list; under his tenure, the magazine earned two National Magazine Award nominations for general excellence.[1] He also conceived and edited a landmark 2017 special issue on artificial intelligence, examining its societal implications.[1] From 2017 to 2018, he founded and edited neo.life (later rebranded as proto.life), a publication dedicated to how technology is transforming biology and medicine, and in 2019, he co-edited the anthology NEO.LIFE: 25 Visions for the Future of Our Species.[1][4] Earlier, Bergstein spent over a decade at the Associated Press, rising to technology and media editor after starting as a general-assignment reporter in Chicago and later covering telecommunications, Silicon Valley, and national news.[1] His professional development included a 2004\u20132005 Knight Science Journalism Fellowship at MIT, which honed his expertise in science reporting.[1] As a freelancer, he has written for outlets including OneZero, Elemental, and Protocol, with notable pieces on AI's limitations\u2014such as \"The Great AI Paradox\" (2017)\u2014and causal reasoning in machine learning.[1][5]\nEarly Life and Education\nEarly Life\nPublic details on Brian Bergstein's early life and family background are limited. He attended Northwestern University for his formal education.\nEducation\nBrian Bergstein earned a bachelor's degree in journalism from Northwestern University's Medill School of Journalism.[2][6] In 2004\u20132005, Bergstein participated in the Knight Science Journalism Fellowship at the Massachusetts Institute of Technology (MIT), a prestigious sabbatical program designed to deepen journalists' expertise in science and technology reporting.[7][2] The fellowship, hosted by MIT's Program on Science, Technology, and Society, provided fellows with an academic year on campus to take classes, attend seminars, and conduct interviews focused on advancing the craft of science journalism.[7] Selected from working journalists, Bergstein joined nine others in the 22nd class, bringing his experience covering electronic technology for the Associated Press to the program.[7] While specific projects undertaken by Bergstein during the fellowship are not publicly detailed, the program's emphasis on rigorous study of scientific topics equipped him with skills that directly informed his subsequent reporting on complex technological issues.[7] This training bridged seamlessly to his early career advancements at the Associated Press, where he expanded into science and tech coverage.[2]\nCareer\nEarly Career\nBrian Bergstein launched his journalism career through reporting internships at the Lexington Herald-Leader in Kentucky and the Reuters bureau in Jerusalem in 1994, where he gained foundational experience in news gathering and international reporting. These early opportunities exposed him to diverse journalistic environments, from local U.S. stories to Middle Eastern affairs, sharpening his ability to adapt to varying beats and deadlines.[1] After graduating from Northwestern University's Medill School of Journalism, Bergstein joined the Associated Press (AP) as a general-assignment reporter based in Chicago and Springfield, Illinois. In this entry-level role, he covered a broad range of topics including local government, crime, and community issues, which helped him develop core skills in fact-checking, interviewing, and concise writing under pressure. His work emphasized accuracy and timeliness, essential for wire service journalism.[2][1] Bergstein soon advanced to national news editor at the AP, managing coverage of significant U.S. events and coordinating with reporters nationwide. This position involved editing stories for clarity and impact, overseeing assignments, and ensuring balanced reporting, which strengthened his editorial judgment and understanding of national media dynamics. During his AP tenure, he completed a 2004\u20132005 Knight Science Journalism Fellowship at MIT, which honed his expertise in science and technology reporting. These initial beats in general assignment and national news editing provided the versatile skill set that later informed his pivot toward technology and media reporting, emphasizing rigorous sourcing and narrative clarity in complex topics.[1][2]\nAssociated Press Roles\nBergstein joined the Associated Press (AP) in the mid-1990s and progressively advanced into specialized technology journalism roles, marking his shift from general reporting to focused coverage of the tech sector. After serving as national news editor, he became the Silicon Valley correspondent, where he reported on key developments in the technology industry, including innovations in computing and startups from the heart of the tech hub.[1][2] In the New York bureau, Bergstein took on positions as a telecom and technology beat writer and national technology correspondent, covering telecommunications advancements and emerging digital technologies, followed by a role as technology and media editor overseeing related coverage. His reporting during this period included stories on the business aspects of technology, such as surveillance laws intersecting with tech policy and accessibility innovations for the disabled.[1][8][9][10] In 2008, Bergstein was promoted to National Technology Editor, a position based in Boston, where he directed AP's nationwide technology reporting team of nine reporters across beats like chips, PCs, wireless, and software. In this role, he emphasized the economic, legal, and social implications of emerging technologies, including the World Wide Web, computing, and telecommunications, while coordinating coverage from various locations such as Silicon Valley, New York, and Boston\u2014exemplified by articles on teen-oriented computing devices and the integration of high-tech solutions in everyday business. Following his tenure at the AP, Bergstein transitioned to a deputy editor position at MIT Technology Review.[11][12][2]\nMIT Technology Review and Editorial Leadership\nBrian Bergstein joined MIT Technology Review in 2010 and served until 2017, advancing to executive editor around 2013, where he led the magazine's editorial coverage of science and technology topics. During his tenure, he guided the publication's direction on emerging innovations, emphasizing rigorous reporting on their societal implications.[1][2][3] Under Bergstein's oversight, MIT Technology Review produced influential annual editorial packages, including the \"10 Breakthrough Technologies,\" which highlighted transformative advancements like CRISPR gene editing and self-driving cars; the \"35 Innovators Under 35,\" recognizing young leaders in fields such as biotechnology and AI; and the \"50 Smartest Companies,\" profiling businesses driving technological progress, such as those pioneering renewable energy solutions. These initiatives established the magazine as a key authority on innovation trends, drawing millions of readers annually and shaping public discourse on technology's role in society.[1][2] In 2017, Bergstein conceived and edited a landmark special issue on artificial intelligence, exploring its early-stage potential, ethical challenges, and paradoxes\u2014such as how relatively basic AI systems already exacerbate biases and economic disparities, even as fears of superintelligent machines dominate headlines. The issue featured in-depth articles on AI's applications in healthcare and autonomous systems, underscoring the need for focused policy responses to its immediate impacts rather than speculative doomsday scenarios. Its themes influenced subsequent coverage of AI governance worldwide.[13][1][14][2] Bergstein's leadership contributed to MIT Technology Review's two nominations for the National Magazine Award in general excellence, in 2016 and 2017, recognizing the publication's high-quality journalism and innovative storytelling.[1][2]\nRecent Positions and Freelance Work\nAfter leaving his role as executive editor at MIT Technology Review in 2017, Bergstein served as the founding editor of neo.life (later rebranded as proto.life) from 2017 to 2018, a publication launched by Wired co-founder Kevin Kelly to explore the intersection of technology and biology.[1][2] In 2019, he co-edited with Jane Metcalfe the anthology Neo.Life: 25 Visions for the Future of Our Species, a collection of essays, interviews, fiction, and art that examined emerging biotechnologies and their implications for humanity, featuring contributions from scientists, ethicists, and artists.[2][4] Building on his expertise from MIT Technology Review leadership, Bergstein joined The Boston Globe's opinion desk in January 2020 as editor of the Ideas section, where he oversees long-form essays on science, technology, policy, and culture; he also serves as deputy managing editor for opinion and as a member of the editorial board.[1][2][6] In addition to his Globe role, Bergstein has pursued freelance writing, contributing articles on technology, AI, and biotechnology to outlets including OneZero (Medium), Elemental (Medium), Bostonia (Boston University magazine), and Protocol since 2018.[1]\nNotable Works and Contributions\nKey Articles and Features\nBrian Bergstein's journalism often delves into the intersections of technology, science, and society, blending investigative reporting with accessible explanations to illuminate complex challenges and breakthroughs. His articles, published primarily in outlets like MIT Technology Review, OneZero, and the Boston Globe, have highlighted limitations in emerging technologies while exploring human-centered implications, frequently sparking broader conversations on ethics, innovation, and policy.[1] One of his seminal pieces, \"The Great AI Paradox,\" published in MIT Technology Review in 2017, examines the tension between AI's rapid progress in narrow tasks and its persistent failures in general intelligence, arguing that overhyping capabilities distracts from addressing real-world shortcomings like bias and reliability. This article contributed to ongoing debates on AI ethics by underscoring how exaggerated expectations hinder responsible development.[14] Similarly, in \"What AI Still Can't Do\" for MIT Technology Review in 2020, Bergstein explores causal reasoning as a critical gap in AI systems, drawing on expert insights to explain why machines struggle with understanding cause and effect, a limitation that affects applications from healthcare to autonomous vehicles. The piece has been referenced in discussions on trustworthy AI, emphasizing the need for more robust research paradigms. Bergstein has also tackled biotechnology and neuroscience with depth, as in \"The Brain Is as Dark as Ever,\" published on OneZero in 2019, which critiques the hype around brain-computer interfaces and mapping projects like those from Neuralink, revealing persistent mysteries in neural function despite adv",
+  "https://www.uscis.gov/sites/default/files/document/legal-docs/EEO_NTC_to_Employees_FY23-Q3-1.pdf": "U.S. EQUAL EMPLOYMENT OPPORTUNITY COMMISSION\nWashington, D.C. 20507\n\nNOTICE TO EMPLOYEES\nPOSTED BY ORDER OF THE\nEQUAL EMPLOYMENT OPPORTUNITY COMMISSION\nAn Agency of the United States Government\n\nThis Notice is posted pursuant to an order by the United States Equal Employment\nOpportunity Commission dated April 13, 2023 which found that a violation\nof Section 501 of the Rehabilitation Act of 1973, as amended, 29 U.S.C. \u00a7 791 et seq. has\noccurred at the Citizenship and Immigration Services\u2019 District 8 and Atlanta Field Offices\n(hereinafter these facilities).\n\nFederal law requires that there be no discrimination against any employee or applicant for\nemployment because of the person's RACE, COLOR, RELIGION, SEX, NATIONAL ORIGIN,\nAGE, or DISABILITY with respect to hiring, firing, promotion, compensation, or other terms,\nconditions or privileges of employment.\n\nThese facilities were found to have failed to denied an employee reasonable accommodation for\na disability, a violation of the Rehabilitation Act. These facilities were ordered to pay the\nemployee for all leave taken as a result of denial of accommodation, determine whether the\nemployee is owed compensatory damages, and provide training to, and consider taking\ndisciplinary action against, the responsible management officials. These facilities will ensure that\nofficials responsible for personnel decisions and terms and conditions of employment will abide\nby the requirements of all federal equal employment opportunity laws and will not\nretaliate against employees who file EEO complaints.\n\nThese facilities will comply with federal law and will not in any manner restrain,\ninterfere, coerce, or retaliate against any individual who exercises his or her right to oppose\npractices made unlawful by, or who participates in proceedings pursuant to, federal\nequal employment opportunity law.\n\nDigitally signed b\nDENISE M DENISE M FRAZIER\n. . F RAZI E R Dake: 2023.04.18\nDuly Authorized Agency Representative: 15:37:10 -04'00\n\nDate Posted: April 19, 2023\n\nPosting Expires: June 19, 2023\n\n29 C.F.R. Part 1614",
+  "https://www.opm.gov/healthcare-insurance/healthcare/eeoc-posting-notice-nov-12-2024.pdf": "### **U.S. EQUAL EMPLOYMENT OPPORTUNITY COMMISSION**\n\n### **Washington, D.C. 20507**\n\n## **NOTICE TO EMPLOYEES** POSTED BY ORDER OF THE EQUAL EMPLOYMENT OPPORTUNITY COMMISSION\n\n## An Agency of the United States Government\n\n### This Notice is posted pursuant to an order by the United States Equal Employment Opportunity Commission dated **11/13/2024** which found that a violation of Section 501 of the Rehabilitation Act of 1973, as amended, 29 U.S.C. \u00a7 791 et seq. has occurred at the Office of Personnel Management's Office of Health Care and Insurance (hereinafter this facility). This Order involved the 2012 and 2013 plan years.\n\n### Federal law requires that there be no discrimination against any employee or applicant for employment because of the person's Race, Color, Religion, Sex, National Origin, Age, or Disablility with respect to hiring, firing, promotion, compensation, or other terms, conditions or privileges of employment.\n\n### This facility was found to have discriminated against complainants on the basis of disability. The facility was ordered to take appropriate corrective actions. This facility will ensure that officials responsible for personnel decisions and terms and conditions of employment will abide by the requirements of all federal equal employment opportunity laws and will not retaliate against employees who file EEO complaints.\n\n### This facility will comply with federal law and will not in any manner restrain, interfere, coerce, or retaliate against any individual who exercises his or her right to oppose practices made unlawful by, or who participates in proceedings pursuant to, federal equal employment opportunity law.\n\n### Duly Authorized Agency Representative:\n\n### Date Posted: **11/13/2024**\n\n### Posting Expires: **1/12/2025**\n\n### 29 C.F.R. Part 1614",
+  "https://www.eeoc.gov/fact-sheet/federal-laws-prohibiting-job-discrimination-questions-and-answers": "U.S. flag\n\nAn official website of the United States government\n\nHere\u2019s how you know\n\nHere\u2019s how you know\n\n[EEOC Logo _U.S. Equal Employment Opportunity Commission_](https://www.eeoc.gov/ \"Home\")\n\nsearch Menu\n\nToggle Search Form\n\nclose\n\n* About EEOC\n* Employees & Job Applicants\n* Employers / Small Business\n* Federal Sector\n* Contact Us\n\n1. [Home](https://www.eeoc.gov/)\n2. fact sheet\n3. Federal Laws Prohibiting Job Discrimination Questions And Answers\n\n# Federal Laws Prohibiting Job Discrimination Questions And Answers\n\n## Federal Equal Employment Opportunity (EEO) Laws\n\n### I. What Are the Federal Laws Prohibiting Job Discrimination?\n\n* Title VII of the Civil Rights Act of 1964 (Title VII), which prohibits employment discrimination based on race, color, religion, sex, or national origin;\n* the Equal Pay Act of 1963 (EPA), which protects men and women who perform substantially equal work in the same establishment from sex-based wage discrimination;\n* the Age Discrimination in Employment Act of 1967 (ADEA), which protects individuals who are 40 years of age or older;\n* Title I and Title V of the Americans with Disabilities Act of 1990, as amended (ADA), which prohibit employment discrimination against qualified individuals with disabilities in the private sector, and in state and local governments;\n* Sections 501 and 505 of the Rehabilitation Act of 1973, which prohibit discrimination against qualified individuals with disabilities who work in the federal government;\n* Title II of the Genetic Information Nondiscrimination Act of 2008 (GINA), which prohibits employment discrimination based on genetic information about an applicant, employee, or former employee; and\n* the Civil Rights Act of 1991, which, among other things, provides monetary damages in cases of intentional employment discrimination.\n\nThe U.S. Equal Employment Opportunity Commission (EEOC) enforces all of these laws. EEOC also provides oversight and coordination of all federal equal employment opportunity regulations, practices, and policies.\n\nOther federal laws, not enforced by EEOC, also prohibit discrimination and reprisal against federal employees and applicants. The Civil Service Reform Act of 1978 (CSRA) contains a number of prohibitions, known as prohibited personnel practices, which are designed to promote overall fairness in federal personnel actions. 5 U.S.C. 2302. The CSRA prohibits any employee who has authority to take certain personnel actions from discriminating for or against employees or applicants for employment on the bases of race, color, national origin, religion, sex, age or disability. It also provides that certain personnel actions can not be based on attributes or conduct that do not adversely affect employee performance, such as marital status and political affiliation. The CSRA also prohibits reprisal against federal employees or applicants for whistle-blowing, or for exercising an appeal, complaint, or grievance right. The CSRA is enforced by both the Office of Special Counsel (OSC) and the Merit Systems Protection Board (MSPB).\n\n_Additional information about the enforcement of the CSRA may be obtained from OSC at (202) 653-7188 or at http://www.osc.gov/; and from MSPB at (202) 653-6772 or at_ [_http://www.mspb.gov/_](http://www.mspb.gov/) .\n\n## Discriminatory Practices\n\n### II. What Discriminatory Practices Are Prohibited by These Laws? Under Title VII, the ADA, GINA, and the ADEA, it is illegal to discriminate in any aspect of employment, including:\n\n* hiring and firing;\n* compensation, assignment, or classification of employees;\n* transfer, promotion, layoff, or recall;\n* job advertisements;\n* recruitment;\n* testing;\n* use of company facilities;\n* training and apprenticeship programs;\n* fringe benefits;\n* pay, retirement plans, and disability leave; or\n* other terms and conditions of employment.\n\nDiscriminatory practices under these laws also include:\n\n* harassment on the basis of race, color, religion, sex, national origin, disability, genetic information, or age;\n* retaliation against an individual for filing a charge of discrimination, participating in an investigation, or opposing discriminatory practices;\n* employment decisions based on stereotypes or assumptions about the abilities, traits, or performance of individuals of a certain sex, race, age, religion, or ethnic group, or individuals with disabilities, or based on myths or assumptions about an individual's genetic information; and\n* denying employment opportunities to a person because of marriage to, or association with, an individual of a particular race, religion, national origin, or an individual with a disability. Title VII also prohibits discrimination because of participation in schools or places of worship associated with a particular racial, ethnic, or religious group.\n\nEmployers are required to post notices to all employees advising them of their rights under the laws EEOC enforces and their right to be free from retaliation. Such notices must be accessible, as needed, to persons with visual or other disabilities that affect reading.\n\n_Note: Many states and municipalities also have enacted protections against discrimination and harassment based on sexual orientation, status as a parent, marital status and political affiliation. For information, please contact the EEOC District Office nearest you._\n\n### III. What Other Practices Are Discriminatory Under These Laws?\n\n**Title VII**\n\nTitle VII prohibits not only intentional discrimination, but also practices that have the effect of discriminating against individuals because of their race, color, national origin, religion, or sex.\n\n**National Origin Discrimination**\n\n* It is illegal to discriminate against an individual because of birthplace, ancestry, culture, or linguistic characteristics common to a specific ethnic group.\n* A rule requiring that employees speak only English on the job may violate Title VII unless an employer shows that the requirement is necessary for conducting business. If the employer believes such a rule is necessary, employees must be informed when English is required and the consequences for violating the rule.\n\nThe Immigration Reform and Control Act (IRCA) of 1986 requires employers to assure that employees hired are legally authorized to work in the U.S. However, an employer who requests employment verification only for individuals of a particular national origin, or individuals who appear to be or sound foreign, may violate both Title VII and IRCA; verification must be obtained from all applicants and employees. Employers who impose citizenship requirements or give preferences to U.S. citizens in hiring or employment opportunities also may violate IRCA.\n\n_Additional information about IRCA may be obtained from the Office of Special Counsel for Immigration-Related Unfair Employment Practices at 1-800-255-7688 (voice), 1-800-237-2515 (TTY for employees/applicants) or 1-800-362-2735 (TTY for employers) or at_ [_http://www.usdoj.gov/crt/osc_](http://www.usdoj.gov/crt/osc) _._\n\n**Religious Accommodation**\n\n* An employer is required to reasonably accommodate the religious belief of an employee or prospective employee, unless doing so would impose an undue hardship.\n\n**Sex Discrimination**\n\nTitle VII's broad prohibitions against sex discrimination specifically cover:\n\n* Sexual Harassment - This includes practices ranging from direct requests for sexual favors to workplace conditions that create a hostile environment for persons of either gender, including same sex harassment. (The \"hostile environment\" standard also applies to harassment on the bases of race, color, national origin, religion, age, and disability.)\n* Pregnancy Based Discrimination - Pregnancy, childbirth, and related medical conditions must be treated in the same way as other temporary illnesses or conditions.\n* Discrimination because of sexual orientation or transgender status.\n\n_Additional rights are available to parents and others under the Family and Medical Leave Act (FMLA), which is enforced by the U.S. Department of Labor. For information on the FMLA, or to file an FMLA complaint, individuals should contact the nearest office of the Wage and Hour Division, Employment Standards Administration, U.S. Department of Labor. The Wage and Hour Division is listed in most telephone directories under U.S. Government, Department of Labor or at_ [_https://www.dol.gov/agencies/whd_](https://www.dol.gov/agencies/whd) .\n\n**Age Discrimination in Employment Act**\n\nThe ADEA's broad ban against age discrimination also specifically prohibits:\n\n* statements or specifications in job notices or advertisements of age preference and limitations. An age limit may only be specified in the rare circumstance where age has been proven to be a bona fide occupational qualification (BFOQ);\n* discrimination on the basis of age by apprenticeship programs, including joint labor-management apprenticeship programs; and\n* denial of benefits to older employees. An employer may reduce benefits based on age only if the cost of providing the reduced benefits to older workers is the same as the cost of providing benefits to younger workers.\n\n**Equal Pay Act**\n\nThe EPA prohibits discrimination on the basis of sex in the payment of wages or benefits, where men and women perform work of similar skill, effort, and responsibility for the same employer under similar working conditions.\n\nNote that:\n\n* Employers may not reduce wages of either sex to equalize pay between men and women.\n* A violation of the EPA may occur where a different wage was/is paid to a person who worked in the same job before or after an employee of the opposite sex.\n* A violation may also occur where a labor union causes the employer to violate the law.\n\n**Titles I and V of the Americans with Disabilities Act, as amended**\n\nThe ADA prohibits discrimination on the basis of disability in all employment practices. It is necessary to understand several important ADA definitions to know who is protected by the law and what constitutes illegal discrimination:\n\nIndividual with a Disability\n\nAn individual with a disability under the ADA is a person who has a physical or mental impairment that substantially limits one or more major life activities, has a record of such impairment, or is regarded as having a disability. An entity subject to the ADA regards someone as having a disability when it takes an action prohibited by the ADA based on an actual or perceived impairment, except if the impairment is both transitory (lasting or expected to last six months or less) and minor. Major life activities are basic activities that most people in the general population can perform with little or no difficulty such as walking, breathing, seeing, hearing, speaking, learning, thinking, and eating. Major life activities also include the operation of a major bodily function, such as functions of the immune system normal cell growth, brain, neurological, and endocrine functions.\n\n\"Qualified\"\n\nAn individual with a disability is \"qualified\" if he or she satisfies skill, experience, education, and other job-related requirements of the position held or desired, and who, with or without reasonable accommodation, can perform the essential functions of that position.\n\nReasonable Accommodation\n\nReasonable accommodation may include, but is not limited to, making existing facilities used by employees readily accessible to and usable by persons with disabilities; job restructuring; modification of work schedules; providing additional unpaid leave; reassignment to a vacant position; acquiring or modifying equipment or devices; adjusting or modifying examinations, training materials, or policies; and providing qualified readers or interpreters. Reasonable accommodation may be necessary to apply for a job, to perform job functions, or to enjoy the benefits and privileges of employment that are enjoyed by people without disabilities. An employer is not required to lower production stand"
+ },
+ "item": {
+  "id": "frames_142",
+  "question": "As of August 5, 2024, what is the name of the federal law that was found to be violated by the company that Brian Bergstein is employed by?",
+  "gold": "The Sherman Antitrust Act",
+  "reasoning_types": "Multiple constraints",
+  "kind": "factual"
+ }
+}

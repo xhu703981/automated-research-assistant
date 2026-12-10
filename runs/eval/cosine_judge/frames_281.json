@@ -1,0 +1,747 @@
+{
+ "objective": "I am the narrator character in the final novel written by the recipient of the 1963 Hugo Award for Best Novel. Who am I?",
+ "kind": "factual",
+ "config": {
+  "filter": "cosine+judge",
+  "max_rounds": 3,
+  "max_fetches": 100,
+  "min_notes_per_subq": 2,
+  "stall_threshold": 2,
+  "min_subq": 3,
+  "max_subq": 5,
+  "search_results": 20,
+  "cosine_top_k": 6,
+  "passages_per_page": 3,
+  "chunk_chars": 1000,
+  "page_max_chars": 12000,
+  "judge_batch": 16,
+  "relevance_threshold": 1.0,
+  "max_passages_to_extractor": 8,
+  "answered_threshold": 0.7,
+  "covered_threshold": 0.5,
+  "concurrency": 8,
+  "exclude_url_substrings": [
+   "huggingface.co",
+   "frames-benchmark",
+   "google/frames",
+   "kaggle.com"
+  ]
+ },
+ "provider": "tavily",
+ "extractor": "parallel_extract",
+ "embedder": "local:BAAI/bge-small-en-v1.5",
+ "status": "complete",
+ "rounds": 2,
+ "answer": "I am Angel Archer, the first-person narrator of *The Transmigration of Timothy Archer*, which is the final novel written by Philip K. Dick, the recipient of the 1963 Hugo Award for Best Novel.",
+ "report": "# Narrator of Philip K. Dick's Final Novel\n**Answer:** I am Angel Archer, the first-person narrator of *The Transmigration of Timothy Archer*, which is the final novel written by Philip K. Dick, the recipient of the 1963 Hugo Award for Best Novel [7, 10].\n\n## Summary\nThe recipient of the 1963 Hugo Award for Best Novel is Philip K. Dick, for his novel *The Man in the High Castle* [1, 2, 3, 4, 5, 6]. Philip K. Dick's final completed novel is *The Transmigration of Timothy Archer*, published in 1982 shortly after his death [7, 8, 9, 10, 11, 12]. This novel is narrated in the first person by a character named Angel Archer [7, 14, 15]. Therefore, the narrator character in the final novel by the 1963 Hugo Award winner is Angel Archer.\n\n## Key findings\n*   **1963 Hugo Award Winner:**\n    *   The 1963 Hugo Award for Best Novel was won by *The Man in the High Castle* [1, 2, 3, 4, 5, 6].\n    *   The author of the winning novel is Philip K. Dick [1, 2, 3, 4, 6].\n*   **Philip K. Dick's Final Novel:**\n    *   Philip K. Dick's final novel is *The Transmigration of Timothy Archer*, published in 1982 [7, 8, 9, 10, 11].\n    *   It is the last book in his VALIS trilogy [7, 11, 12].\n*   **Narrator of the Final Novel:**\n    *   *The Transmigration of Timothy Archer* is narrated by Angel Archer [7, 14, 15].\n    *   Angel Archer is the daughter-in-law of the title character, Bishop Timothy Archer [7, 14, 15].\n    *   She is a young woman reflecting on grief, faith, and her relationships with Timothy Archer, his son (her husband Jeff), and her friend Kirsten [7, 13, 14].\n\n## Gaps and caveats\n*   The evidence notes do not specify the exact date *The Transmigration of Timothy Archer* was completed versus published, only that it was written in 1981 and published in 1982 [8, 9].\n*   While the notes confirm Angel Archer is the narrator, they do not provide a full character biography or detailed plot summary of the novel [7, 13, 14, 15].\n*   The notes reference a 2014 edition of the novel, but this is a re-publication date, not the original publication date [12].\n\n## Sources\n[1] The Man in the High Castle \u2014 1963 Hugo Award, Best Novel - New ... - https://newspaceeconomy.ca/on-this-day-in-space-history/event/hist-deep-b698ee35b357f4c7a4f9/the-man-in-the-high-castle-1963-hugo-award-best-novel\n[2] Hugo Award (Best Novel) 1963 Winner & Shortlist | ShelfEvident - https://shelfevident.com/awards/hugo-award-best-novel/1963\n[3] Literary Award Winners 1963: Books, Authors and Prizes - https://literarylaureates.com/winners/1963\n[4] 1963 Hugo Award Winners | FictionDB - https://www.fictiondb.com/awards/1963~hugo-award~116.htm\n[5] Hugo Award \u00b7 1963 - https://www.award-winning-books.com/awards/hugo/years/1963\n[6] Hugo Award for Best Novel 1963 - https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1963.htm\n[7] Facebook - https://www.facebook.com/fb-answers/philip-k-dick-final-novel-narrator-character?locale=fi_FI\n[8] The transmigration of Timothy Archer - Paperjale.eus - https://paperjale.eus/book/81872/s/the-transmigration-of-timothy-archer\n[9] The Transmigration of Timothy Archer - Wikiwand - https://www.wikiwand.com/en/articles/The_Transmigration_of_Timothy_Archer\n[10] The Transmigration of Timothy Archer (Novel) - https://fixquotes.com/works/the-transmigration-of-timothy-archer\n[11] Philip K. Dick - The Transmigration of Timothy Archer - https://2013philipkdick.philipdick.com/works_novels_transmigration.html\n[12] Amazon.com: The Transmigration of Timothy Archer eBook : Dick, Philip K: Kindle Store - https://www.amazon.com/Transmigration-Timothy-Archer-Philip-Dick-ebook/dp/B00M88TM10\n[13] The Transmigration of Timothy Archer \u2013 BESTqUEST - https://phillipkay.wordpress.com/2009/06/28/the-transmigration-of-timothy-archer\n[14] Novel Review - The Transmigration of Timothy Archer | WWEnd - https://www.worldswithoutend.com/novel_review.asp?ID=8686\n[15] The Transmigration of Timothy Archer by Philip K. Dick | Goodreads - https://www.goodreads.com/en/book/show/106585.The_Transmigration_of_Timothy_Archer\n",
+ "sources": {
+  "1": {
+   "url": "https://newspaceeconomy.ca/on-this-day-in-space-history/event/hist-deep-b698ee35b357f4c7a4f9/the-man-in-the-high-castle-1963-hugo-award-best-novel",
+   "title": "The Man in the High Castle \u2014 1963 Hugo Award, Best Novel - New ..."
+  },
+  "2": {
+   "url": "https://shelfevident.com/awards/hugo-award-best-novel/1963",
+   "title": "Hugo Award (Best Novel) 1963 Winner & Shortlist | ShelfEvident"
+  },
+  "3": {
+   "url": "https://literarylaureates.com/winners/1963",
+   "title": "Literary Award Winners 1963: Books, Authors and Prizes"
+  },
+  "4": {
+   "url": "https://www.fictiondb.com/awards/1963~hugo-award~116.htm",
+   "title": "1963 Hugo Award Winners | FictionDB"
+  },
+  "5": {
+   "url": "https://www.award-winning-books.com/awards/hugo/years/1963",
+   "title": "Hugo Award \u00b7 1963"
+  },
+  "6": {
+   "url": "https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1963.htm",
+   "title": "Hugo Award for Best Novel 1963"
+  },
+  "7": {
+   "url": "https://www.facebook.com/fb-answers/philip-k-dick-final-novel-narrator-character?locale=fi_FI",
+   "title": "Facebook"
+  },
+  "8": {
+   "url": "https://paperjale.eus/book/81872/s/the-transmigration-of-timothy-archer",
+   "title": "The transmigration of Timothy Archer - Paperjale.eus"
+  },
+  "9": {
+   "url": "https://www.wikiwand.com/en/articles/The_Transmigration_of_Timothy_Archer",
+   "title": "The Transmigration of Timothy Archer - Wikiwand"
+  },
+  "10": {
+   "url": "https://fixquotes.com/works/the-transmigration-of-timothy-archer",
+   "title": "The Transmigration of Timothy Archer (Novel)"
+  },
+  "11": {
+   "url": "https://2013philipkdick.philipdick.com/works_novels_transmigration.html",
+   "title": "Philip K. Dick - The Transmigration of Timothy Archer"
+  },
+  "12": {
+   "url": "https://www.amazon.com/Transmigration-Timothy-Archer-Philip-Dick-ebook/dp/B00M88TM10",
+   "title": "Amazon.com: The Transmigration of Timothy Archer eBook : Dick, Philip K: Kindle Store"
+  },
+  "13": {
+   "url": "https://phillipkay.wordpress.com/2009/06/28/the-transmigration-of-timothy-archer",
+   "title": "The Transmigration of Timothy Archer \u2013 BESTqUEST"
+  },
+  "14": {
+   "url": "https://www.worldswithoutend.com/novel_review.asp?ID=8686",
+   "title": "Novel Review - The Transmigration of Timothy Archer | WWEnd"
+  },
+  "15": {
+   "url": "https://www.goodreads.com/en/book/show/106585.The_Transmigration_of_Timothy_Archer",
+   "title": "The Transmigration of Timothy Archer by Philip K. Dick | Goodreads"
+  }
+ },
+ "notes": [
+  {
+   "fact": "The Man in the High Castle won the Hugo Award for Best Novel in 1963.",
+   "url": "https://newspaceeconomy.ca/on-this-day-in-space-history/event/hist-deep-b698ee35b357f4c7a4f9/the-man-in-the-high-castle-1963-hugo-award-best-novel",
+   "title": "The Man in the High Castle \u2014 1963 Hugo Award, Best Novel - New ...",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "The Man in the High Castle was created by Philip K. Dick.",
+   "url": "https://newspaceeconomy.ca/on-this-day-in-space-history/event/hist-deep-b698ee35b357f4c7a4f9/the-man-in-the-high-castle-1963-hugo-award-best-novel",
+   "title": "The Man in the High Castle \u2014 1963 Hugo Award, Best Novel - New ...",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "The Man in the High Castle by Philip K. Dick is the winner of the Hugo Award (Best Novel) in 1963.",
+   "url": "https://shelfevident.com/awards/hugo-award-best-novel/1963",
+   "title": "Hugo Award (Best Novel) 1963 Winner & Shortlist | ShelfEvident",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Philip K. Dick is the author of the winning novel.",
+   "url": "https://shelfevident.com/awards/hugo-award-best-novel/1963",
+   "title": "Hugo Award (Best Novel) 1963 Winner & Shortlist | ShelfEvident",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "The announcement date for the award was January 1, 1963.",
+   "url": "https://shelfevident.com/awards/hugo-award-best-novel/1963",
+   "title": "Hugo Award (Best Novel) 1963 Winner & Shortlist | ShelfEvident",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "The award is the Hugo Award (Best Novel).",
+   "url": "https://shelfevident.com/awards/hugo-award-best-novel/1963",
+   "title": "Hugo Award (Best Novel) 1963 Winner & Shortlist | ShelfEvident",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "The awarding body is the World Science Fiction Society.",
+   "url": "https://shelfevident.com/awards/hugo-award-best-novel/1963",
+   "title": "Hugo Award (Best Novel) 1963 Winner & Shortlist | ShelfEvident",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "The Man in the High Castle won the Hugo Award for Best Novel in 1963.",
+   "url": "https://literarylaureates.com/winners/1963",
+   "title": "Literary Award Winners 1963: Books, Authors and Prizes",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Philip K. Dick is the author of The Man in the High Castle.",
+   "url": "https://literarylaureates.com/winners/1963",
+   "title": "Literary Award Winners 1963: Books, Authors and Prizes",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Winner: The Man in the High Castle",
+   "url": "https://www.fictiondb.com/awards/1963~hugo-award~116.htm",
+   "title": "1963 Hugo Award Winners | FictionDB",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Dick, Philip K.",
+   "url": "https://www.fictiondb.com/awards/1963~hugo-award~116.htm",
+   "title": "1963 Hugo Award Winners | FictionDB",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Jan-1962 1963 Hugo Award winner",
+   "url": "https://www.fictiondb.com/awards/1963~hugo-award~116.htm",
+   "title": "1963 Hugo Award Winners | FictionDB",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "The Man in the High Castle won the Hugo Award for Best Novel in 1963.",
+   "url": "https://www.award-winning-books.com/awards/hugo/years/1963",
+   "title": "Hugo Award \u00b7 1963",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "The winner of the 1963 Hugo Award for Best Novel is Philip K. Dick for The Man in the High Castle.",
+   "url": "https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1963.htm",
+   "title": "Hugo Award for Best Novel 1963",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Philip K. Dick's final novel is *The Transmigration of Timothy Archer* (1982).",
+   "url": "https://www.facebook.com/fb-answers/philip-k-dick-final-novel-narrator-character?locale=fi_FI",
+   "title": "Facebook",
+   "subq_id": "sq3",
+   "root": "sq3"
+  },
+  {
+   "fact": "*The Transmigration of Timothy Archer* uses Angel Archer as the first-person narrator.",
+   "url": "https://www.facebook.com/fb-answers/philip-k-dick-final-novel-narrator-character?locale=fi_FI",
+   "title": "Facebook",
+   "subq_id": "sq3",
+   "root": "sq3"
+  },
+  {
+   "fact": "Angel Archer is the daughter-in-law of the title character Timothy Archer.",
+   "url": "https://www.facebook.com/fb-answers/philip-k-dick-final-novel-narrator-character?locale=fi_FI",
+   "title": "Facebook",
+   "subq_id": "sq3",
+   "root": "sq3"
+  },
+  {
+   "fact": "Angel Archer is a young woman navigating grief, faith, and reality after Timothy Archer's suicide.",
+   "url": "https://www.facebook.com/fb-answers/philip-k-dick-final-novel-narrator-character?locale=fi_FI",
+   "title": "Facebook",
+   "subq_id": "sq3",
+   "root": "sq3"
+  },
+  {
+   "fact": "The book is the last part of Dick's VALIS trilogy.",
+   "url": "https://www.facebook.com/fb-answers/philip-k-dick-final-novel-narrator-character?locale=fi_FI",
+   "title": "Facebook",
+   "subq_id": "sq3",
+   "root": "sq3"
+  },
+  {
+   "fact": "The Transmigration of Timothy Archer is a 1982 novel by American writer Philip K. Dick.",
+   "url": "https://paperjale.eus/book/81872/s/the-transmigration-of-timothy-archer",
+   "title": "The transmigration of Timothy Archer - Paperjale.eus",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "It was published shortly after his death in March 1982.",
+   "url": "https://paperjale.eus/book/81872/s/the-transmigration-of-timothy-archer",
+   "title": "The transmigration of Timothy Archer - Paperjale.eus",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "The novel was written the previous year.",
+   "url": "https://paperjale.eus/book/81872/s/the-transmigration-of-timothy-archer",
+   "title": "The transmigration of Timothy Archer - Paperjale.eus",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "It was nominated for the Nebula Award for Best Novel in 1982.",
+   "url": "https://paperjale.eus/book/81872/s/the-transmigration-of-timothy-archer",
+   "title": "The transmigration of Timothy Archer - Paperjale.eus",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "An edition was published Jan. 4, 1983 by Panther.",
+   "url": "https://paperjale.eus/book/81872/s/the-transmigration-of-timothy-archer",
+   "title": "The transmigration of Timothy Archer - Paperjale.eus",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "The Transmigration of Timothy Archer is a 1982 novel by American writer Philip K. Dick.",
+   "url": "https://www.wikiwand.com/en/articles/The_Transmigration_of_Timothy_Archer",
+   "title": "The Transmigration of Timothy Archer - Wikiwand",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "As his final work, the book was published shortly after his death in March 1982.",
+   "url": "https://www.wikiwand.com/en/articles/The_Transmigration_of_Timothy_Archer",
+   "title": "The Transmigration of Timothy Archer - Wikiwand",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "It was written the previous year.",
+   "url": "https://www.wikiwand.com/en/articles/The_Transmigration_of_Timothy_Archer",
+   "title": "The Transmigration of Timothy Archer - Wikiwand",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "The book was originally titled Bishop Timothy Archer.",
+   "url": "https://www.wikiwand.com/en/articles/The_Transmigration_of_Timothy_Archer",
+   "title": "The Transmigration of Timothy Archer - Wikiwand",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "The novel was nominated for the Nebula Award for Best Novel in 1982.",
+   "url": "https://www.wikiwand.com/en/articles/The_Transmigration_of_Timothy_Archer",
+   "title": "The Transmigration of Timothy Archer - Wikiwand",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "\"The Transmigration of Timothy Archer\" is Philip K. Dick's final novel.",
+   "url": "https://fixquotes.com/works/the-transmigration-of-timothy-archer",
+   "title": "The Transmigration of Timothy Archer (Novel)",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "The novel was published in 1982.",
+   "url": "https://fixquotes.com/works/the-transmigration-of-timothy-archer",
+   "title": "The Transmigration of Timothy Archer (Novel)",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "The novel follows Bishop Timothy Archer, an Episcopal cleric.",
+   "url": "https://fixquotes.com/works/the-transmigration-of-timothy-archer",
+   "title": "The Transmigration of Timothy Archer (Novel)",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "The novel moves into a more realistic, reflective mode.",
+   "url": "https://fixquotes.com/works/the-transmigration-of-timothy-archer",
+   "title": "The Transmigration of Timothy Archer (Novel)",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "The novel explores belief as a lived struggle.",
+   "url": "https://fixquotes.com/works/the-transmigration-of-timothy-archer",
+   "title": "The Transmigration of Timothy Archer (Novel)",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "The Transmigration of Timothy Archer was originally published in 1982.",
+   "url": "https://2013philipkdick.philipdick.com/works_novels_transmigration.html",
+   "title": "Philip K. Dick - The Transmigration of Timothy Archer",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "The Transmigration of Timothy Archer is the final novel in the trilogy that also includes VALIS and The Divine Invasion.",
+   "url": "https://2013philipkdick.philipdick.com/works_novels_transmigration.html",
+   "title": "Philip K. Dick - The Transmigration of Timothy Archer",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "The Transmigration of Timothy Archer is by Philip K. Dick.",
+   "url": "https://2013philipkdick.philipdick.com/works_novels_transmigration.html",
+   "title": "Philip K. Dick - The Transmigration of Timothy Archer",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "The Transmigration of Timothy Archer is an anguished, learned, and very moving investigation of the paradoxes of belief.",
+   "url": "https://2013philipkdick.philipdick.com/works_novels_transmigration.html",
+   "title": "Philip K. Dick - The Transmigration of Timothy Archer",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "The Transmigration of Timothy Archer is the story of Timothy Archer, an urbane Episcopal bishop.",
+   "url": "https://2013philipkdick.philipdick.com/works_novels_transmigration.html",
+   "title": "Philip K. Dick - The Transmigration of Timothy Archer",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "THE TRANSMIGRATION OF TIMOTHY ARCHER is Philip K Dick's last completed novel.",
+   "url": "https://www.amazon.com/Transmigration-Timothy-Archer-Philip-Dick-ebook/dp/B00M88TM10",
+   "title": "Amazon.com: The Transmigration of Timothy Archer eBook : Dick, Philip K: Kindle Store",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "Publication date is August 28, 2014.",
+   "url": "https://www.amazon.com/Transmigration-Timothy-Archer-Philip-Dick-ebook/dp/B00M88TM10",
+   "title": "Amazon.com: The Transmigration of Timothy Archer eBook : Dick, Philip K: Kindle Store",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "ISBN-13 is 978-1473206694.",
+   "url": "https://www.amazon.com/Transmigration-Timothy-Archer-Philip-Dick-ebook/dp/B00M88TM10",
+   "title": "Amazon.com: The Transmigration of Timothy Archer eBook : Dick, Philip K: Kindle Store",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "Publisher is Gateway.",
+   "url": "https://www.amazon.com/Transmigration-Timothy-Archer-Philip-Dick-ebook/dp/B00M88TM10",
+   "title": "Amazon.com: The Transmigration of Timothy Archer eBook : Dick, Philip K: Kindle Store",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "It is Book 3 of 3 in the VALIS Trilogy.",
+   "url": "https://www.amazon.com/Transmigration-Timothy-Archer-Philip-Dick-ebook/dp/B00M88TM10",
+   "title": "Amazon.com: The Transmigration of Timothy Archer eBook : Dick, Philip K: Kindle Store",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "Angel Archer is in distress because the three people she has loved the most in the world are all dead: her husband Jeff, her father-in-law Timothy, her best friend Kirsten.",
+   "url": "https://phillipkay.wordpress.com/2009/06/28/the-transmigration-of-timothy-archer",
+   "title": "The Transmigration of Timothy Archer \u2013 BESTqUEST",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "Angel has always taken drugs.",
+   "url": "https://phillipkay.wordpress.com/2009/06/28/the-transmigration-of-timothy-archer",
+   "title": "The Transmigration of Timothy Archer \u2013 BESTqUEST",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "Angel graduated from Cal and lived in Berkeley.",
+   "url": "https://phillipkay.wordpress.com/2009/06/28/the-transmigration-of-timothy-archer",
+   "title": "The Transmigration of Timothy Archer \u2013 BESTqUEST",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "Angel reflects at a lecture: \"I think I know why we are on this earth; it's to find out that what you love the most will be taken away from you.\"",
+   "url": "https://phillipkay.wordpress.com/2009/06/28/the-transmigration-of-timothy-archer",
+   "title": "The Transmigration of Timothy Archer \u2013 BESTqUEST",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "Angel is disillusioned by her education and by concepts.",
+   "url": "https://phillipkay.wordpress.com/2009/06/28/the-transmigration-of-timothy-archer",
+   "title": "The Transmigration of Timothy Archer \u2013 BESTqUEST",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "The main character is Angel Archer, Dick's first female lead.",
+   "url": "https://www.worldswithoutend.com/novel_review.asp?ID=8686",
+   "title": "Novel Review - The Transmigration of Timothy Archer | WWEnd",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "She narrates the story of her friendship with Bishop Timothy Archer.",
+   "url": "https://www.worldswithoutend.com/novel_review.asp?ID=8686",
+   "title": "Novel Review - The Transmigration of Timothy Archer | WWEnd",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "Angel reminisces about her relationships with Bishop Archer and his son Jeff, who we learn is Angel's husband.",
+   "url": "https://www.worldswithoutend.com/novel_review.asp?ID=8686",
+   "title": "Novel Review - The Transmigration of Timothy Archer | WWEnd",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "Angel is the last living person who knew the Bishop Timothy Archer of the Diocese of California, his mistress, his son my husband.",
+   "url": "https://www.worldswithoutend.com/novel_review.asp?ID=8686",
+   "title": "Novel Review - The Transmigration of Timothy Archer | WWEnd",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "The novel has a contemporary setting, (1980 at the time of its composition).",
+   "url": "https://www.worldswithoutend.com/novel_review.asp?ID=8686",
+   "title": "Novel Review - The Transmigration of Timothy Archer | WWEnd",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "The narration is by Angel Archer.",
+   "url": "https://www.goodreads.com/en/book/show/106585.The_Transmigration_of_Timothy_Archer",
+   "title": "The Transmigration of Timothy Archer by Philip K. Dick | Goodreads",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "Angel Archer is the daughter in law of Bishop Timothy Archer.",
+   "url": "https://www.goodreads.com/en/book/show/106585.The_Transmigration_of_Timothy_Archer",
+   "title": "The Transmigration of Timothy Archer by Philip K. Dick | Goodreads",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "Angel Archer is a third party observer.",
+   "url": "https://www.goodreads.com/en/book/show/106585.The_Transmigration_of_Timothy_Archer",
+   "title": "The Transmigration of Timothy Archer by Philip K. Dick | Goodreads",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "The story is told by his daughter in law Angel.",
+   "url": "https://www.goodreads.com/en/book/show/106585.The_Transmigration_of_Timothy_Archer",
+   "title": "The Transmigration of Timothy Archer by Philip K. Dick | Goodreads",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "Angel Archer becomes the Mallory to Dick\u2019s Kurtz.",
+   "url": "https://www.goodreads.com/en/book/show/106585.The_Transmigration_of_Timothy_Archer",
+   "title": "The Transmigration of Timothy Archer by Philip K. Dick | Goodreads",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  }
+ ],
+ "drafts": [
+  {
+   "round": 1,
+   "answer": "I am Angel Archer, the first-person narrator of *The Transmigration of Timothy Archer*, which is the final novel written by Philip K. Dick, the recipient of the 1963 Hugo Award for Best Novel for *The Man in the High Castle*.",
+   "p_answered": 0.96,
+   "coverage": {
+    "sq1": 0.99,
+    "sq2": 0.98,
+    "sq3": 0.98
+   },
+   "gaps": [
+    [
+     "sq2",
+     "What was the final novel written by this author?  [only 0 supporting page(s), need 2]"
+    ],
+    [
+     "sq3",
+     "Who is the narrator character in this final novel?  [only 1 supporting page(s), need 2]"
+    ]
+   ],
+   "gate_failed": [
+    "sq2",
+    "sq3"
+   ],
+   "verdict": "not_achieved",
+   "notes": 19,
+   "fetches_used": 18,
+   "round_wall_s": 46.41
+  },
+  {
+   "round": 2,
+   "answer": "I am Angel Archer, the first-person narrator of *The Transmigration of Timothy Archer*, which is the final novel written by Philip K. Dick, the recipient of the 1963 Hugo Award for Best Novel.",
+   "p_answered": 0.97,
+   "coverage": {
+    "sq1": 0.99,
+    "sq2": 0.92,
+    "sq3": 0.84
+   },
+   "gaps": [],
+   "gate_failed": [],
+   "verdict": "achieved",
+   "notes": 59,
+   "fetches_used": 30,
+   "round_wall_s": 40.28
+  }
+ ],
+ "goal": {
+  "objective": "I am the narrator character in the final novel written by the recipient of the 1963 Hugo Award for Best Novel. Who am I?",
+  "status": "complete",
+  "phase": "executing",
+  "rounds": 2,
+  "stall_count": 1,
+  "sub_questions": [
+   {
+    "id": "sq1",
+    "root": "sq1",
+    "text": "Who won the Hugo Award for Best Novel in 1963?",
+    "round": 0
+   },
+   {
+    "id": "sq2",
+    "root": "sq2",
+    "text": "What was the final novel written by this author?",
+    "round": 0
+   },
+   {
+    "id": "sq3",
+    "root": "sq3",
+    "text": "Who is the narrator character in this final novel?",
+    "round": 0
+   },
+   {
+    "id": "sq2.r1",
+    "root": "sq2",
+    "text": "Philip K. Dick final novel \"The Transmigration of Timothy Archer\" publication year and details",
+    "round": 1
+   },
+   {
+    "id": "sq3.r1",
+    "root": "sq3",
+    "text": "\"The Transmigration of Timothy Archer\" narrator Angel Archer character analysis",
+    "round": 1
+   }
+  ],
+  "history": [
+   {
+    "event": "goal_created",
+    "round": 0,
+    "objective": "I am the narrator character in the final novel written by the recipient of the 1963 Hugo Award for Best Novel. Who am I?"
+   },
+   {
+    "event": "planned",
+    "round": 0,
+    "sub_questions": [
+     "Who won the Hugo Award for Best Novel in 1963?",
+     "What was the final novel written by this author?",
+     "Who is the narrator character in this final novel?"
+    ]
+   },
+   {
+    "event": "round_started",
+    "round": 1,
+    "open": [
+     "sq1",
+     "sq2",
+     "sq3"
+    ]
+   },
+   {
+    "event": "verdict",
+    "round": 1,
+    "verdict": "not_achieved",
+    "p_answered": 0.96,
+    "gaps": [
+     "sq2",
+     "sq3"
+    ]
+   },
+   {
+    "event": "rewritten",
+    "round": 1,
+    "sub_questions": [
+     "Philip K. Dick final novel \"The Transmigration of Timothy Archer\" publication year and details",
+     "\"The Transmigration of Timothy Archer\" narrator Angel Archer character analysis"
+    ]
+   },
+   {
+    "event": "round_started",
+    "round": 2,
+    "open": [
+     "sq2.r1",
+     "sq3.r1"
+    ]
+   },
+   {
+    "event": "verdict",
+    "round": 2,
+    "verdict": "achieved",
+    "p_answered": 0.97,
+    "gaps": []
+   }
+  ]
+ },
+ "metrics": {
+  "total_wall_s": 93.85,
+  "stage_busy_s": {
+   "plan": 3.59,
+   "search": 5.78,
+   "embed_snippets": 13.58,
+   "fetch": 59.3,
+   "embed_chunks": 37.75,
+   "judge_relevance": 0.71,
+   "extract": 19.31,
+   "synthesize": 26.17,
+   "verify": 0.26,
+   "rewrite": 3.56
+  },
+  "stage_calls": {
+   "plan": 1,
+   "search": 5,
+   "embed_snippets": 5,
+   "fetch": 5,
+   "embed_chunks": 29,
+   "judge_relevance": 5,
+   "extract": 4,
+   "synthesize": 2,
+   "verify": 2,
+   "rewrite": 1
+  },
+  "models": {
+   "deepseek/deepseek-v3.2": {
+    "calls": 20,
+    "prompt_tokens": 15700,
+    "completion_tokens": 2900,
+    "cost_usd": 0.005466092,
+    "latency_s": 85.41538548469543
+   },
+   "jev:typesafe/jev-1.14-20261014": {
+    "calls": 10,
+    "prompt_tokens": 35616,
+    "completion_tokens": 1422,
+    "cost_usd": 0.001495872,
+    "latency_s": 1.2340514659881592
+   }
+  },
+  "tokens_total": 55638,
+  "cost_usd": 0.006962,
+  "counters": {
+   "searches": 5,
+   "duplicate_urls_skipped": 1,
+   "snippets_embedded": 99,
+   "pages_fetch_attempted": 30,
+   "fetch_method:parallel_extract": 29,
+   "pages_fetched_ok": 29,
+   "chunks_embedded": 269,
+   "judge_calls": 8,
+   "passages_judged": 81,
+   "fetch_method:excerpt": 1,
+   "pages_snippet_fallback": 1,
+   "fetch_fail_reason:parallel_extract_empty": 2,
+   "fetch_fail_reason:http_403": 1,
+   "fetch_fail_reason:jina_too_short": 1,
+   "pages_kept": 15,
+   "illegal_citations_removed": 0,
+   "illegal_urls_removed": 0,
+   "rewrites": 1,
+   "embedding_cache_hits": 1
+  }
+ },
+ "page_text": {
+  "https://www.award-winning-books.com/awards/hugo/years/1963": "# Hugo Award \u00b7 1963\n\n1 book\n\n* [Capa do livro The Man in the High Castle](https://www.award-winning-books.com/books/the-man-in-the-high-castle/)\n  \n  \u00cdcone de premiado\n  \n  [Hugo](https://www.award-winning-books.com/awards/hugo/)\n  \n  1963 \u00b7 [Best Novel](https://www.award-winning-books.com/awards/hugo/categories/best-novel/)\n\nLogotipo do Livros Premiados\n\n* ## Categories\n  \n  [](https://www.award-winning-books.com/categories//) [Non-Fiction](https://www.award-winning-books.com/categories/non-fiction/) [Children](https://www.award-winning-books.com/categories/children/) [View all](https://www.award-winning-books.com/categories/)\n* ## Awards\n  \n  [Nobel](https://www.award-winning-books.com/awards/nobel) [Pulitzer](https://www.award-winning-books.com/awards/pulitzer) [Hugo](https://www.award-winning-books.com/awards/hugo) [View all](https://www.award-winning-books.com/awards/)\n* ## Editions\n  \n  [Flag of the United States English](https://www.award-winning-books.com/) [Flag of Brazil Portuguese](https://www.livrospremiados.com/)\n* ## More\n  \n  [Send your feedback](https://docs.google.com/forms/d/e/1FAIpQLScjs2WWtLhPBri25wff50foOTBhXYLzf6K1bnH-33oWY1LJXg/viewform) [Privacy Policy](https://www.award-winning-books.com/privacy-policy)\n\nAs an Amazon Associate, this website earns a small commission from qualifying purchases.",
+  "https://newspaceeconomy.ca/on-this-day-in-space-history/event/hist-deep-b698ee35b357f4c7a4f9/the-man-in-the-high-castle-1963-hugo-award-best-novel": "* [Home](https://newspaceeconomy.ca/)\n* [Subscribe](https://newspaceeconomy.ca/newsletter/)\n* [Browse by Topics](https://newspaceeconomy.ca/browse-by-categories/)\n* [Space Events](https://newspaceeconomy.ca/events/)\n* [News](https://newspaceeconomy.ca/category/current-news/)\n* [About](https://newspaceeconomy.ca/2024/08/19/why-should-you-read-the-new-space-economy-website/)\n  \n    + [New Space Economy](https://newspaceeconomy.ca/2024/08/19/why-should-you-read-the-new-space-economy-website/)\n    + [NSE in the Media](https://newspaceeconomy.ca/2026/05/27/nse-in-the-media/)\n    + [Contact Us](https://newspaceeconomy.ca/contact-us/)\n    + [Privacy Policy](https://newspaceeconomy.ca/privacy-policy/)\n    + [Subscribe to Weekly Newsletter](https://newspaceeconomy.ca/newsletter/)\n\n1963\n\n## The Man in the High Castle \u2014 1963 Hugo Award, Best Novel\n\nYear only \u00b7 Date of announcement \u00b7 Date as reported\n\nAward year 1963; dated by presentation, not publication. Ceremony day not established in this research; anniversary disabled.\n\nCategory\n    [Science Fiction](https://newspaceeconomy.ca/on-this-day-in-space-history/search/?tx_cat=science_fiction)\nType\n    [Award win](https://newspaceeconomy.ca/on-this-day-in-space-history/search/?tx_cat=science_fiction&tx_type=award_win)\nSubjects\n    [Science fiction](https://newspaceeconomy.ca/on-this-day-in-space-history/search/?tx_subject=science_fiction) , [Science fiction literature](https://newspaceeconomy.ca/on-this-day-in-space-history/search/?tx_subject=sf_literature)\nWork\n    The Man in the High Castle\nMedium\n    [Novel](https://newspaceeconomy.ca/on-this-day-in-space-history/search/?tx_medium=novel)\nCreated by\n    Philip K. Dick\nAward\n    Hugo Award \u2014 Best Novel\nRole\n    [Science fiction writer](https://newspaceeconomy.ca/on-this-day-in-space-history/search/?tx_role=sf_writer)\n\n### Sources and attribution\n\n* [The Hugo Awards (opens in a new tab)](https://www.thehugoawards.org/hugo-history/1963-hugo-awards/) \u2014 Factual summary based on The Hugo Awards. Original source retains its rights.\n\n### Related events\n\n* 1962 [The Man in the High Castle: publication](https://newspaceeconomy.ca/on-this-day-in-space-history/event/hist-deep-1f9208724eca36331183/the-man-in-the-high-castle-publication/) Same work: The Man in the High Castle\n* 1964 [Here Gather the Stars (alt: Way Station) \u2014 1964 Hugo Award, Best Novel](https://newspaceeconomy.ca/on-this-day-in-space-history/event/hist-deep-679ca690e1b9072511dc/here-gather-the-stars-alt-way-station-1964-hugo-award-best-novel/) Same award: Hugo Award \u2014 Best Novel\n* 1962 [Stranger in a Strange Land \u2014 1962 Hugo Award, Best Novel](https://newspaceeconomy.ca/on-this-day-in-space-history/event/hist-deep-c883a58c922f7975feb2/stranger-in-a-strange-land-1962-hugo-award-best-novel/) Same award: Hugo Award \u2014 Best Novel\n* 1965 [The Wanderer \u2014 1965 Hugo Award, Best Novel](https://newspaceeconomy.ca/on-this-day-in-space-history/event/hist-deep-b3448f77e515a6638600/the-wanderer-1965-hugo-award-best-novel/) Same award: Hugo Award \u2014 Best Novel\n* 1966-03-11 [Dune \u2014 Nebula Award, Best Novel](https://newspaceeconomy.ca/on-this-day-in-space-history/event/hist-research-28a52777a38827c86f4d/dune-nebula-award-best-novel/) Same type of event: Award win\n* 1966-03-11 [The Saliva Tree \u2014 Nebula Award, Best Novella](https://newspaceeconomy.ca/on-this-day-in-space-history/event/hist-research-77c1890b1c37a8990bc8/the-saliva-tree-nebula-award-best-novella/) Same type of event: Award win\n\n[More from 1963](https://newspaceeconomy.ca/on-this-day-in-space-history/year/1963/)\n\n#### About New Space Economy\n\nNSE is a comprehensive resource covering all aspects of the Space Economy. Since 2021, we have published over 10228 articles. New articles are published daily.\n\n\u00d7",
+  "https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1963.htm": "[Ads by](https://clickio.com/?utm_source=www.fantasticfiction.com&utm_medium=banner_ad&utm_campaign=hor_sticky_desktop \"Clickio\")\n\n[Home](https://www.fantasticfiction.com/) >  1963 Hugo Award for Best Novel\n\n / \n\n[Fantastic Fiction](https://www.fantasticfiction.com/)\n\nSearch for Author Book Series\n\n* [Mystery](https://www.fantasticfiction.com/genres/?gp=M)\n* [Thriller](https://www.fantasticfiction.com/genres/?gp=T)\n* [Romance](https://www.fantasticfiction.com/genres/?gp=R)\n* [Fantasy](https://www.fantasticfiction.com/genres/?gp=F)\n* [Science Fiction](https://www.fantasticfiction.com/genres/?gp=S)\n* All Genres >\n\n[<< Previous year](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1962.htm) [Next year >>](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1964.htm)\n\n# Hugo Award for Best Novel  \n1963\n\n  \n  \n**winner**  \n  \n[thumb](https://www.fantasticfiction.com/d/philip-k-dick/man-in-high-castle.htm)  \n[The Man in the High Castle](https://www.fantasticfiction.com/d/philip-k-dick/man-in-high-castle.htm)  \nby  \n[Philip K Dick](https://www.fantasticfiction.com/d/philip-k-dick/)\n\n**nominee**  \n  \n[thumb](https://www.fantasticfiction.com/p/h-beam-piper/little-fuzzy.htm)  \n[Little Fuzzy](https://www.fantasticfiction.com/p/h-beam-piper/little-fuzzy.htm)  \nby  \n[H Beam Piper](https://www.fantasticfiction.com/p/h-beam-piper/)\n\n**nominee**  \n  \n[thumb](https://www.fantasticfiction.com/b/marion-zimmer-bradley/sword-of-aldones.htm)  \n[The Sword of Aldones](https://www.fantasticfiction.com/b/marion-zimmer-bradley/sword-of-aldones.htm)  \nby  \n[Marion Zimmer Bradley](https://www.fantasticfiction.com/b/marion-zimmer-bradley/)\n\n**nominee**  \n  \n[no image available](https://www.fantasticfiction.com/v/vercors/sylva.htm)  \n[Sylva](https://www.fantasticfiction.com/v/vercors/sylva.htm)  \nby  \n[Vercors](https://www.fantasticfiction.com/v/vercors/)\n\n**nominee**  \n  \n[thumb](https://www.fantasticfiction.com/c/arthur-c-clarke/fall-of-moondust.htm)  \n[A Fall of Moondust](https://www.fantasticfiction.com/c/arthur-c-clarke/fall-of-moondust.htm)  \nby  \n[Arthur C Clarke](https://www.fantasticfiction.com/c/arthur-c-clarke/)\n\n  \nAbout the Hugo Awards\n\nThe Hugo Awards are given annually by the World Science Fiction Society, to acknowledge excellence in science fiction writing. [Website](https://www.thehugoawards.org/)\n\n  \nYears when the Hugo Award for Best Novel was given\n\n[1953](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1953.htm) [1955](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1955.htm) [1956](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1956.htm) [1958](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1958.htm) [1959](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1959.htm) [1960](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1960.htm) [1961](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1961.htm) [1962](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1962.htm) 1963 [1964](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1964.htm) [1965](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1965.htm) [1966](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1966.htm) [1967](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1967.htm) [1968](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1968.htm) [1969](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1969.htm) [1970](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1970.htm) [1971](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1971.htm) [1972](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1972.htm) [1973](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1973.htm) [1974](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1974.htm) [1975](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1975.htm) [1976](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1976.htm) [1977](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1977.htm) [1978](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1978.htm) [1979](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1979.htm) [1980](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1980.htm) [1981](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1981.htm) [1982](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1982.htm) [1983](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1983.htm) [1984](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1984.htm) [1985](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1985.htm) [1986](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1986.htm) [1987](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1987.htm) [1988](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1988.htm) [1989](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1989.htm) [1990](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1990.htm) [1991](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1991.htm) [1992](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1992.htm) [1993](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1993.htm) [1994](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1994.htm) [1995](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1995.htm) [1996](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1996.htm) [1997](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1997.htm) [1998](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1998.htm) [1999](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1999.htm) [2000](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/2000.htm) [2001](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/2001.htm) [2002](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/2002.htm) [2003](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/2003.htm) [2004](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/2004.htm) [2005](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/2005.htm) [2006](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/2006.htm) [2007](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/2007.htm) [2008](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/2008.htm) [2009](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/2009.htm) [2010](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/2010.htm) [2011](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/2011.htm) [2012](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/2012.htm) [2013](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/2013.htm) [2014](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/2014.htm) [2015](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/2015.htm) [2016](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/2016.htm) [2017](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/2017.htm) [2018](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/2018.htm) [2019](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/2019.htm) [2020](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/2020.htm) [2021](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/2021.htm) [2022](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/2022.htm) [2023](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/2023.htm) [2024](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/2024.htm) [2025](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/2025.htm) [2026](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/2026.htm)  \n  \nOther Hugo Awards given in 1963\n\n[Hugo Award for Best Short Story](https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-short-story/1963.htm)\n\nGenre Pages\n\n|[Science Fiction](https://www.fantasticfiction.com/genres/?gp=S) [Fantasy](https://www.fantasticfiction.com/genres/?gp=F) [Horror](https://www.fantasticfiction.com/genres/?gp=H) [Urban Fantasy](https://www.fantasticfiction.com/genres/?gp=UF) [GameLit](https://www.fantasticfiction.com/genres/?gp=GL) [HaremLit](https://www.fantasticfiction.com/genres/?gp=HL) [Paranormal Romance](https://www.fantasticfiction.com/genres/?gp=PR) [Young Adult Fantasy](https://www.fantasticfiction.com/genres/?gp=YF) |[Mystery](https://www.fantasticfiction.com/genres/?gp=M) [Thriller](https://www.fantasticfiction.com/genres/?gp=T) [Historical](https://www.fantasticfiction.com/genres/?gp=O) [Historical Mystery](https://www.fantasticfiction.com/genres/?gp=HM) [Cozy Mystery](https://www.fantasticfiction.com/genres/?gp=CM) [Western](https://www.fantasticfiction.com/genres/?gp=W) |[Romance](https://www.fantasticfiction.com/genres/?gp=R) [Historical Romance](https://www.fantasticfiction.com/genres/?gp=HR) [Romantic Suspense](https://www.fantasticfiction.com/genres/?gp=RS) [Sagas](https://www.fantasticfiction.com/genres/?gp=A) [New Adult Romance](https://www.fantasticfiction.com/genres/?gp=NR) [Gay Romance](https://www.fantasticfiction.com/genres/?gp=GR) [Young Adult Romance](https://www.fantasticfiction.com/genres/?gp=YR) |[General Fiction](https://www.fantasticfiction.com/genres/?gp=G) [Literary Fiction](https://www.fantasticfiction.com/genres/?gp=L) [Urban Fiction](https://www.fantasticfiction.com/genres/?gp=U) [Inspirational](https://www.fantasticfiction.com/genres/?gp=I) [Young Adult Fiction](https://www.fantasticfiction.com/genres/?gp=Y) [Children's Fiction](https://www.fantasticfiction.com/genres/?gp=K) |\n| --- | --- | --- | --- |\n\n  \nSearch for Author Book Series\n\n[About Fantastic Fiction](https://www.fantasticfiction.com/about.htm) [Information for Authors](https://www.fantasticfiction.com/information-for-authors.htm)  \n[Privacy Policy](https://www.fantasticfiction.com/privacy.htm) [Cookie Policy](https://www.fantasticfiction.com/cookie-policy.htm) [Terms](https://www.fantasticfiction.com/terms.htm) [Affiliate disclosure](https://www.fantasticfiction.com/affiliate-disclosure.htm) [Preferences](https://www.fantasticfiction.com/preferences.htm)  \nQuestions? Comments? Corrections? Please email [webmaster@fantasticfiction.com](mailto:webmaster@fantasticfiction.com)  \n\nClose",
+  "https://shelfevident.com/awards/hugo-award-best-novel/1963": "[ShelfEvident](https://shelfevident.com/)\n\n[Awards](https://shelfevident.com/awards/) [Authors](https://shelfevident.com/authors/) [Explore](https://shelfevident.com/explore/) [Calendar](https://shelfevident.com/calendar/) [News](https://shelfevident.com/news/) [Newsletter](https://shelfevident.com/newsletter/)\n\nSearch books, authors, awards\u2026 `\u2318K`\n\n[ShelfEvident](https://shelfevident.com/)\n\nSearch `\u2318 K`\n\n[Awards](https://shelfevident.com/awards/) [Authors](https://shelfevident.com/authors/) [Explore](https://shelfevident.com/explore/) [Calendar](https://shelfevident.com/calendar/) [News](https://shelfevident.com/news/) [Newsletter](https://shelfevident.com/newsletter/)\n\nSearch books, authors, awards\u2026\n\n1. [Home](https://shelfevident.com/)\n2. \u203a [Awards](https://shelfevident.com/awards/)\n3. \u203a [Hugo Award (Best Novel)](https://shelfevident.com/awards/hugo-award-best-novel/)\n4. \u203a 1963\n\n[1962](https://shelfevident.com/awards/hugo-award-best-novel/1962/) | 1963 | [1964](https://shelfevident.com/awards/hugo-award-best-novel/1964/)\n\n# Hugo Award (Best Novel)1963\n\n## Winner\n\n[The Man in the High Castle by Philip K. Dick \u2014 book cover](https://shelfevident.com/books/the-man-in-the-high-castle-dick/)\n\n[### The Man in the High Castle](https://shelfevident.com/books/the-man-in-the-high-castle-dick/)\n\n[Philip K. Dick](https://shelfevident.com/authors/philip-k-dick/)\n\nHugo Award \u00b7 1963 \u00b7 Winner\n\n[\ud83d\udcda Bookshop.org](https://bookshop.org/search?keywords=%22The%20Man%20in%20the%20High%20Castle%22%20Philip%20K.%20Dick&affiliate=121741) [\ud83d\uded2 Amazon](https://www.amazon.com/s?k=%22The%20Man%20in%20the%20High%20Castle%22%20Philip%20K.%20Dick&i=stripbooks&tag=shelfeviden05-20) [\ud83c\udfa7 Audible](https://www.audible.com/search?keywords=%22The%20Man%20in%20the%20High%20Castle%22%20Philip%20K.%20Dick&tag=shelfeviden05-20) [\ud83c\udfb5 Libro.fm](https://libro.fm/search?utf8=%E2%9C%93&q=%22The%20Man%20in%20the%20High%20Castle%22%20Philip%20K.%20Dick)\n\n### Event Details\n\nAnnouncement Date\n    January 1, 1963\n\n## About the Award\n\nAward\n    [Hugo Award (Best Novel)](https://shelfevident.com/awards/hugo-award-best-novel/)\n\nAwarding Body\n    World Science Fiction Society\n\nCountry\n    INTL\n\n[\u2190 All Hugo Award (Best Novel) years](https://shelfevident.com/awards/hugo-award-best-novel/) [Complete winners list \u2192](https://shelfevident.com/awards/hugo-award-best-novel/winners/)\n\n## Browse Awards\n\n* [Literary Fiction](https://shelfevident.com/genre/literary-fiction/)\n* [Mystery & Crime](https://shelfevident.com/genre/mystery-crime/)\n* [Children's & YA](https://shelfevident.com/genre/childrens-ya/)\n* [Nonfiction](https://shelfevident.com/genre/nonfiction/)\n* [Poetry](https://shelfevident.com/genre/poetry/)\n* [International](https://shelfevident.com/genre/international/)\n\n## Site\n\n* [About](https://shelfevident.com/about/)\n* [Calendar](https://shelfevident.com/calendar/)\n* [News](https://shelfevident.com/news/)\n* [Explore](https://shelfevident.com/explore/)\n\n[](https://pinterest.com/shelfevident) [](https://www.instagram.com/shelf_evident/)\n\n## Stay Updated\n\nNew winners, longlist announcements, and reading guides \u2014 straight to your inbox.\n\nEmail address Subscribe\n\n[Affiliate Disclosure](https://shelfevident.com/affiliate-disclosure/) [Privacy Policy](https://shelfevident.com/privacy-policy/)",
+  "https://literarylaureates.com/winners/1963": "Translate this page: Fran\u00e7ais\n\n[Home](https://literarylaureates.com/) / Literary Award Winners 1963\n\n# Literary Award Winners 1963\n\n14 winning results across 13 literary prizes in the catalogue for 1963. Years follow each prize\u2019s official award cycle: the NBCC uses the books\u2019 eligibility year, while its ceremony takes place the following year. Author prizes are labelled separately.\n\nPrizes represented: Randolph Caldecott Medal; Edgar Award for Best Novel; Hugo Award for Best Novel; James Tait Black Memorial Prize; National Book Award for Fiction; John Newbery Medal; Nobel Prize in Literature; Premio Nadal; Premio Planeta; Premio Strega; Prix Goncourt; Pulitzer Prize for Fiction; Pulitzer Prize for General Nonfiction. Joint winners and historical format categories are shown separately. This list reflects available records; it does not imply that every literary prize has been announced or included.\n\n|Year |Book / recipient |Award |\n| --- | --- | --- |\n|[1963](https://literarylaureates.com/winners/1963) |[The Snowy Day](https://en.wikipedia.org/wiki/Caldecott_Medal) [Ezra Jack Keats](https://literarylaureates.com/authors/ezra-jack-keats) [Source](https://en.wikipedia.org/wiki/Caldecott_Medal) |[Randolph Caldecott Medal](https://literarylaureates.com/awards/caldecott-medal) |\n|[1963](https://literarylaureates.com/winners/1963) |[Death and the Joyful Woman](https://en.wikipedia.org/wiki/Edgar_Award_for_Best_Novel) [Ellis Peters](https://literarylaureates.com/authors/ellis-peters) [Source](https://en.wikipedia.org/wiki/Edgar_Award_for_Best_Novel) |[Edgar Award for Best Novel](https://literarylaureates.com/awards/edgar-novel) |\n|[1963](https://literarylaureates.com/winners/1963) |[The Man in the High Castle](https://en.wikipedia.org/wiki/Hugo_Award_for_Best_Novel) [Philip K. Dick](https://literarylaureates.com/authors/philip-k-dick) [Source](https://en.wikipedia.org/wiki/Hugo_Award_for_Best_Novel) |[Hugo Award for Best Novel](https://literarylaureates.com/awards/hugo-novel) |\n|[1963](https://literarylaureates.com/winners/1963) |[John Keble: A Study in Limitations](https://en.wikipedia.org/wiki/James_Tait_Black_Memorial_Prize) [Georgina Battiscombe](https://literarylaureates.com/authors/georgina-battiscombe) [Source](https://en.wikipedia.org/wiki/James_Tait_Black_Memorial_Prize) |[James Tait Black Memorial Prize](https://literarylaureates.com/awards/james-tait-black) Biography |\n|[1963](https://literarylaureates.com/winners/1963) |[A Slanting Light](https://en.wikipedia.org/wiki/James_Tait_Black_Memorial_Prize) [Gerda Charles](https://literarylaureates.com/authors/gerda-charles) [Source](https://en.wikipedia.org/wiki/James_Tait_Black_Memorial_Prize) |[James Tait Black Memorial Prize](https://literarylaureates.com/awards/james-tait-black) Fiction |\n|[1963](https://literarylaureates.com/winners/1963) |[Morte d'Urban](https://en.wikipedia.org/wiki/National_Book_Award_for_Fiction) [J. F. Powers](https://literarylaureates.com/authors/j-f-powers) [Source](https://en.wikipedia.org/wiki/National_Book_Award_for_Fiction) |[National Book Award for Fiction](https://literarylaureates.com/awards/national-book-award-fiction) |\n|[1963](https://literarylaureates.com/winners/1963) |[A Wrinkle in Time](https://en.wikipedia.org/wiki/Newbery_Medal) [Madeleine L'Engle](https://literarylaureates.com/authors/madeleine-l-engle) [Source](https://en.wikipedia.org/wiki/Newbery_Medal) |[John Newbery Medal](https://literarylaureates.com/awards/newbery-medal) |\n|[1963](https://literarylaureates.com/winners/1963) |[Giorgos Seferis](https://literarylaureates.com/authors/giorgos-seferis) Award for the author\u2019s body of work [Source](https://www.nobelprize.org/prizes/literature/1963/summary/) |[Nobel Prize in Literature](https://literarylaureates.com/awards/nobel-literature) |\n|[1963](https://literarylaureates.com/winners/1963) |[El d\u00eda se\u00f1alado](https://es.wikipedia.org/wiki/Premio_Nadal) [Manuel Mej\u00eda Vallejo](https://literarylaureates.com/authors/manuel-mejia-vallejo) [Source](https://es.wikipedia.org/wiki/Premio_Nadal) |[Premio Nadal](https://literarylaureates.com/awards/premio-nadal) |\n|[1963](https://literarylaureates.com/winners/1963) |[El cacique](https://es.wikipedia.org/wiki/Premio_Planeta_de_Novela) [Luis Romero](https://literarylaureates.com/authors/luis-romero) [Source](https://es.wikipedia.org/wiki/Premio_Planeta_de_Novela) |[Premio Planeta](https://literarylaureates.com/awards/premio-planeta) |\n|[1963](https://literarylaureates.com/winners/1963) |[Lessico famigliare](https://it.wikipedia.org/wiki/Premio_Strega) [Natalia Ginzburg](https://literarylaureates.com/authors/natalia-ginzburg) [Source](https://it.wikipedia.org/wiki/Premio_Strega) |[Premio Strega](https://literarylaureates.com/awards/premio-strega) |\n|[1963](https://literarylaureates.com/winners/1963) |[Quand la mer se retire](https://fr.wikipedia.org/wiki/Prix_Goncourt) [Armand Lanoux](https://literarylaureates.com/authors/armand-lanoux) [Source](https://fr.wikipedia.org/wiki/Prix_Goncourt) |[Prix Goncourt](https://literarylaureates.com/awards/prix-goncourt) |\n|[1963](https://literarylaureates.com/winners/1963) |[The Reivers](https://en.wikipedia.org/wiki/Pulitzer_Prize_for_Fiction) [William Faulkner](https://literarylaureates.com/authors/william-faulkner) [Source](https://en.wikipedia.org/wiki/Pulitzer_Prize_for_Fiction) |[Pulitzer Prize for Fiction](https://literarylaureates.com/awards/pulitzer-fiction) |\n|[1963](https://literarylaureates.com/winners/1963) |[The Guns of August](https://en.wikipedia.org/wiki/Pulitzer_Prize_for_General_Nonfiction) [Barbara W. Tuchman](https://literarylaureates.com/authors/barbara-w-tuchman) [Source](https://en.wikipedia.org/wiki/Pulitzer_Prize_for_General_Nonfiction) |[Pulitzer Prize for General Nonfiction](https://literarylaureates.com/awards/pulitzer-nonfiction) |\n\n[1962 winners](https://literarylaureates.com/winners/1962) [1964 winners](https://literarylaureates.com/winners/1964)\n\n[Browse awards](https://literarylaureates.com/awards) [Browse winners](https://literarylaureates.com/winners) [Multiple award winners](https://literarylaureates.com/collections/multiple-award-winning-books) [Shorter award winners](https://literarylaureates.com/collections/award-winning-books-under-300-pages)\n\n* [UK](https://literarylaureates.com/)\n* [EU](https://literarylaureates.com/)\n* [US](https://literarylaureates.com/)\n* [Asia](https://literarylaureates.com/)\n\nLanguage English Espa\u00f1ol Fran\u00e7ais\n\n566 books \u00b7 48 prizes \u00b7 6,806 recorded results \u00b7 data last checked November 28, 2026",
+  "https://www.fictiondb.com/awards/1963~hugo-award~116.htm": "[FictionDB \u2013 Book Series in Order FictionDB](https://www.fictiondb.com/)\n\n[Series](https://www.fictiondb.com/series/) [Authors](https://www.fictiondb.com/authors/) [New Releases](https://www.fictiondb.com/new-releases/) [Genres](https://www.fictiondb.com/genres/)\n\n[Search](https://www.fictiondb.com/search/) Sign In\n\nSearch FictionDB\n\nBrowse\n\n[Series](https://www.fictiondb.com/series/) [Authors](https://www.fictiondb.com/authors/) [New Releases](https://www.fictiondb.com/new-releases/) [Genres](https://www.fictiondb.com/genres/)\n\nAccount\n\n**Sign In** Track authors, series, and books\n\nHelp\n\n[Help Center](https://www.fictiondb.com/help/) [Contact Support](https://www.fictiondb.com/helpdesk/) [Newsletter](https://www.fictiondb.com/newsletter.htm)\n\n[Home](https://www.fictiondb.com/) / [Awards](https://www.fictiondb.com/awards/) / [Hugo Award](https://www.fictiondb.com/awards/hugo-award~116.htm) / 1963 Winners\n\nAward year\n\n# 1963 Hugo Award Winners\n\nBrowse the 1963 Hugo Award winners and nominees\nby category. Each category starts with the winner,\nfollowed by nominees and other recognized titles.\n\nHugo Award Awarded by World Science Fiction Society 2 categories shown\n\nNovel Short Story Browse more\n\n## Novel\n\nWinner and nominees for the\n1963 Hugo Award Novel category.\n\n[View category archive](https://www.fictiondb.com/awards/hugo-award~116~novel~627.htm)\n\n[The Man in the High Castle cover](https://www.fictiondb.com/book/the-man-in-the-high-castle~philip-k-dick~115773.htm)\n\nWinner\n\n### [The Man in the High Castle](https://www.fictiondb.com/book/the-man-in-the-high-castle~philip-k-dick~115773.htm)\n\n[Dick, Philip K.](https://www.fictiondb.com/author/philip-k-dick~32838.htm)\n\nStandalone\n\u00b7\nScience Fiction\n\nJan-1962 1963 Hugo Award winner\n\n## Short Story\n\nWinner and nominees for the\n1963 Hugo Award Short Story category.\n\n[View category archive](https://www.fictiondb.com/awards/hugo-award~116~short-story~631.htm)\n\n[The Dragon Masters cover](https://www.fictiondb.com/book/the-dragon-masters~jack-vance~119245.htm)\n\nWinner\n\n### [The Dragon Masters](https://www.fictiondb.com/book/the-dragon-masters~jack-vance~119245.htm)\n\n[Vance, Jack](https://www.fictiondb.com/author/jack-vance~24153.htm)\n\nStandalone\n\u00b7\nScience Fiction\n\n1962 1963 Hugo Award winner\n\n## Browse Award Categories\n\n[**Novel** Archive](https://www.fictiondb.com/awards/hugo-award~116~novel~627.htm) [**Novella** Archive](https://www.fictiondb.com/awards/hugo-award~116~novella~629.htm) [**Novelette** Archive](https://www.fictiondb.com/awards/hugo-award~116~novelette~628.htm) [**Short Story** Archive](https://www.fictiondb.com/awards/hugo-award~116~short-story~631.htm) [**Graphic Story** Archive](https://www.fictiondb.com/awards/hugo-award~116~graphic-story~2091.htm) [**Young Adult** Archive](https://www.fictiondb.com/awards/hugo-award~116~young-adult~2300.htm) [**Related Book** Archive](https://www.fictiondb.com/awards/hugo-award~116~related-book~630.htm) [**Dramatic Presentation** Archive](https://www.fictiondb.com/awards/hugo-award~116~dramatic-presentation~625.htm) [**Nonfiction** Archive](https://www.fictiondb.com/awards/hugo-award~116~nonfiction~626.htm)\n\n## Browse Award Years\n\n[**2026** Full results](https://www.fictiondb.com/awards/2026~hugo-award~116.htm) [**2025** Full results](https://www.fictiondb.com/awards/2025~hugo-award~116.htm) [**2024** Full results](https://www.fictiondb.com/awards/2024~hugo-award~116.htm) [**2023** Full results](https://www.fictiondb.com/awards/2023~hugo-award~116.htm) [**2022** Full results](https://www.fictiondb.com/awards/2022~hugo-award~116.htm) [**2021** Full results](https://www.fictiondb.com/awards/2021~hugo-award~116.htm) [**View all** Historical archive](https://www.fictiondb.com/awards/hugo-award~116.htm)\n\n## Year Overview\n\nAward\n\nHugo Award\n\nYear\n\n1963\n\nAwarded by\n\nWorld Science Fiction Society\n\nBrowse next\n\nOlder years or one category archive\n\n[FictionDB](https://www.fictiondb.com/)\n\nFictionDB helps readers find books in order, discover authors,\nbrowse new releases, and explore fiction series by genre.\n\n## Popular Features\n\n[Advanced Search](https://www.fictiondb.com/search/) [Genre List](https://www.fictiondb.com/genres/) [Track Authors & Series](https://www.fictiondb.com/members/login-register.htm) [Compare Member Features](https://www.fictiondb.com/membership/) [Get the Ad-Free Experience](https://www.fictiondb.com/membership/premium.htm)\n\n## Browse\n\n[Series](https://www.fictiondb.com/series/) [Authors](https://www.fictiondb.com/authors/) [New Releases](https://www.fictiondb.com/new-releases/) [Genres](https://www.fictiondb.com/genres/) [Awards](https://www.fictiondb.com/awards/)\n\n## Help & Support\n\n[Contact Us](https://www.fictiondb.com/helpdesk/) [Help Center](https://www.fictiondb.com/help/) [Member Login](https://www.fictiondb.com/members/login-register.htm) [Become a Member](https://www.fictiondb.com/membership/premium.htm) [News & Articles](https://www.fictiondb.com/news/)\n\n## Keep in Touch\n\nFind us on social media\n\n[f](https://www.facebook.com/FictionDB) [\ud835\udd4f](https://twitter.com/fictiondb) [\u25ce](https://www.instagram.com/fictiondb/) [p](https://pinterest.com/fictiondb/)\n\n[Get Our Newsletter](https://www.fictiondb.com/newsletter.htm)\n\nThis page may contain affiliate links and advertising.\nAs an Amazon Associate we earn from qualifying purchases.\nSee the [full disclosure](https://www.fictiondb.com/useragreement.htm) .\n\nPrivacy Manager [Terms & Conditions](https://www.fictiondb.com/useragreement.htm) \u2022 [Privacy](https://www.fictiondb.com/useragreement.htm)",
+  "https://www.facebook.com/fb-answers/philip-k-dick-final-novel-narrator-character?locale=fi_FI": "[Kirjaudu sis\u00e4\u00e4n](https://www.facebook.com/login/device-based/regular/login/?login_attempt=1&next=%2Ffb-answers%2Fphilip-k-dick-final-novel-narrator-character%3Flocale%3Dfi_FI)\n\nKirjaudu sis\u00e4\u00e4n\n\n[Unohditko tilisi?](https://www.facebook.com/recover/initiate?ars=royal_blue_bar)\n\n## Philip K Dick Final Novel Narrator Character\n\nSummarized by Meta AI\n\n27 people talking about this\n\nPhilip K. Dick's final novel is \\*The Transmigration of Timothy Archer\\* (1982), and it's narrated by Angel Archer, the daughter-in-law of the title character Timothy Archer. The book is the last part of Dick's VALIS trilogy and draws heavily from his own mystical experiences.\n\nThe Transmigration of Timothy Archer as Dick's final novel\n\nPublished shortly after Dick's death in March 1982, \\*The Transmigration of Timothy Archer\\* was his last completed novel. It wraps up the VALIS trilogy that began with \\*VALIS\\* (1981) and includes \\*The Divine Invasion\\*. The story follows Bishop Timothy Archer, a real-life inspired figure based on Episcopal Bishop James Pike, and is told from the perspective of his daughter-in-law Angel Archer.\n\n[Julkaisumediasis\u00e4ll\u00f6n esikatselu **Samuel Long** Following years of drug abuse and a series of mystical experiences in 1974, Dick's work engaged more explicitly with issues of theology, metaphysics, and the nature of reality, as in novels A Scanner Darkly (1977), VALIS (1981), and The Transmigration of Timothy Archer (1982). 27 4](https://www.facebook.com/IAmSamLongSamIAm/posts/december-16-1928philip-kindred-dick-and-his-twin-sister-jane-charlotte-dick-were/10226408051045739/?locale=fi_FI&ref=fb_answers)\n\n[Julkaisumediasis\u00e4ll\u00f6n esikatselu **AsAbove SoBelow** Page 13 - The Transmigration of Timothy Archer (1982) 321 20](https://www.facebook.com/petersbelownabove/posts/-philip-k-dick-the-trouble-with-being-educated-is-that-it-takes-a-long-time-it-u/1588395599957593/?locale=fi_FI&ref=fb_answers)\n\n[Julkaisumediasis\u00e4ll\u00f6n esikatselu **Toni Kief - Author** He died in 1982 in Santa Ana, California, at the age of 53, due to complications from a stroke.[10] 1 2](https://www.facebook.com/100085068654576/posts/december-16-philip-kindred-dick-december-16-1928-march-2-1982-often-referred-to-/332921602886792/?locale=fi_FI&ref=fb_answers)\n\nAngel Archer as the narrator and character\n\nUnlike many of Dick's earlier novels with male protagonists, \\*The Transmigration of Timothy Archer\\* uses Angel Archer as the first-person narrator. She's a young woman navigating grief, faith, and reality after Timothy Archer's suicide. Dick often used semi-autobiographical elements and unreliable narrators, and Angel serves that role here as she pieces together Timothy's spiritual journey and her own understanding of God and death.\n\n[Julkaisumediasis\u00e4ll\u00f6n esikatselu **Philosophy Love** His stories often become surreal fantasies, as the main characters slowly discover that their everyday world is actually an illusion assembled by powerful external entities, such as the suspended animation in Ubik, vast political conspiracies or the vicissitudes of an unreliable narrator. 594 18](https://www.facebook.com/philosophylove/posts/philip-kindred-dick-december-16-1928-march-2-1982-often-referred-to-by-his-initi/122148199754290594/?locale=fi_FI&ref=fb_answers)\n\n[**AsAbove SoBelow** Kommentoitu \"That quote comes from Philip K. Dick\u2019s novel VALIS, one of his most introspective and metaphysical works. In context, it reflects the narrator\u2019s existential bewilderment and the broader theme of shared delusion and isolation. 18](https://www.facebook.com/petersbelownabove/posts/pfbid0q8RRxrtpk5fmhEs4irtTcN6PqMjWu3U9umQiZsoVSC7Ed2cmgE5phkbcq2rBxWRVl?comment_id=754799923711457&ref=fb_answers)\n\n[Julkaisumediasis\u00e4ll\u00f6n esikatselu **AsAbove SoBelow** His fiction explored varied philosophical and social questions such as the nature of reality, perception, human nature, and identity, and commonly featured characters struggling against elements such as alternate realities, illusory environments, monopolistic corporations, drug abuse, authoritarian governments, and altered states of consciousness. 913 46](https://www.facebook.com/petersbelownabove/posts/-philip-k-dick-philip-kindred-dick-was-an-american-science-fiction-writer-he-wro/352219150241917/?locale=fi_FI&ref=fb_answers)\n\nHow Dick's final work connects to his themes\n\n\\*The Transmigration of Timothy Archer\\* reflects Dick's late-career focus on theology, metaphysics, and the nature of reality after his 1974 mystical experiences. The novel deals with Gnosticism, the death of God, and whether reality itself is an illusion \u2014 themes that run through his entire bibliography. Dick's protagonists often question what's real, and Angel's narration continues that pattern as she doubts both her own perceptions and the official story of Timothy's death.\n\n[Julkaisumediasis\u00e4ll\u00f6n esikatselu **Philosophy Love** \"All of his work starts with the basic assumption that there cannot be one, single, objective reality\", writes science fiction author Charles Platt. \"Everything is a matter of perception. The ground is liable to shift under your feet. 594 18](https://www.facebook.com/philosophylove/posts/philip-kindred-dick-december-16-1928-march-2-1982-often-referred-to-by-his-initi/122148199754290594/?locale=fi_FI&ref=fb_answers)\n\n[Julkaisumediasis\u00e4ll\u00f6n esikatselu **Think Deep** \u201cWe do not have an ideal world, such as we would like, where morality is easy because cognition is easy. Where one can do right with no effort because he can detect the obvious.\u201d 6](https://www.facebook.com/groups/1190146406517872/posts/1368016692064175/?locale=fi_FI&ref=fb_answers)\n\n[Julkaisumediasis\u00e4ll\u00f6n esikatselu **Philosophy Love** Reality denied comes back to haunt. 1815 47](https://www.facebook.com/philosophylove/posts/philip-k-dick-reality-denied-comes-back-to-hauntphilip-kindred-dick-often-referr/122212894130290594/?locale=fi_FI&ref=fb_answers)\n\n[Julkaisumediasis\u00e4ll\u00f6n esikatselu **AsAbove SoBelow** Each of us assumes everyone else knows what he is doing. They all assume we know what we are doing. We don\u2019t. 1929 86](https://www.facebook.com/petersbelownabove/posts/-philip-k-dick-each-of-us-assumes-everyone-else-knows-what-he-is-doing-they-all-/1306520021478487/?locale=fi_FI&ref=fb_answers)\n\nLis\u00e4\u00e4 samankaltaisia\n\n[Character development in science fiction](https://www.facebook.com/fb-answers/character-development-in-science-fiction/) [Dystopian themes in literature](https://www.facebook.com/fb-answers/dystopian-themes-in-literature/)",
+  "https://2013philipkdick.philipdick.com/works_novels_transmigration.html": "|### Transmigration of Timothy Archer | |about pkd | |body of work | |films | |media | |content | |links |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n\n| |\n| --- |\n\n|transmigration timothy archer |\n| --- |\n\n| |\n| --- |\n\n|pkd graphic |\n| --- |\n\n| |\n| --- |\n\n|Deus Irae | |**The Transmigration of Timothy Archer** By Philip K. Dick _Originally published in 1982 Trade paperback published by Vintage Currently available _ |\n| --- | --- | --- |\n| |**Plot Summary:** The Transmigration of Timothy Archer, the final novel in the trilogy that also includes VALIS and The Divine Invasion, is an anguished, learned, and very moving investigation of the paradoxes of belief. It is the story of Timothy Archer, an urbane Episcopal bishop haunted by the suicides of his son and mistress -- and driven by them into a bizarre quest for the identity of Christ. |\n\n| |\n| --- |\n\n| |\n| --- |\n\n| |\n| --- |\n\n**Reviews**  \n|Reviews of The Transmigration of Timothy Archer will be coming soon... |\n| --- |\n  \n  \n**The Transmigration of Timothy Archer Cover Art Gallery**  \n  \n|[The Transmigration of Timothy Archer](https://2013philipkdick.philipdick.com/covers/transmig.jpg) [The Transmigration of Timothy Archer 2](https://2013philipkdick.philipdick.com/covers/archer-psm.jpg) [The Transmigration of Timothy Archer 3](https://2013philipkdick.philipdick.com/covers/trans1.JPG) [The Transmigration of Timothy Archer 4](https://2013philipkdick.philipdick.com/covers/tb-archer.jpg) [The Transmigration of Timothy Archer 5 (Japanese)](https://2013philipkdick.philipdick.com/covers/trans-jap.jpg) [The Transmigration of Timothy Archer 6 (Finnish)](https://2013philipkdick.philipdick.com/covers/transmigration-finnish.jpg) [The Transmigration of Timothy Archer 7 (German)](https://2013philipkdick.philipdick.com/covers/timarcher-german.jpg) [The Transmigration of Timothy Archer 8 (Italian)](https://2013philipkdick.philipdick.com/covers/transmigration-ita.jpg) [The Transmigration of Timothy Archer 9](https://2013philipkdick.philipdick.com/covers/transmigration9.jpg) [The Transmigration of Timothy Archer 10 (Portugese)](https://2013philipkdick.philipdick.com/covers/timothyarcher-pt.jpg) |\n| --- |\n\n| |\n| --- |\n\n| |\n| --- |\n\n| |\n| --- |\n\n|[Return to list of all PKD novels](https://2013philipkdick.philipdick.com/works_novels.html) | [See list of all PKD short stories](https://2013philipkdick.philipdick.com/works_novels.html) |\n| --- |\n\n| |\n| --- |\n\n|pkd graphic |\n| --- |\n\n| |\n| --- |\n\n[Home](https://2013philipkdick.philipdick.com/index.html) | [About the Author](https://2013philipkdick.philipdick.com/aa_intro.html) | [Novels](https://2013philipkdick.philipdick.com/works_novels.html) | [Stories](https://2013philipkdick.philipdick.com/works_stories.html) | [Essays and Other Works](https://2013philipkdick.philipdick.com/works_other.html) | [Films](https://2013philipkdick.philipdick.com/films_intro.html)  \n[In the Media](https://2013philipkdick.philipdick.com/media_intro.html) | [Exclusive Content](https://2013philipkdick.philipdick.com/new_intro.html) | [Contacts](https://2013philipkdick.philipdick.com/links_contact.html) | [Fan Site](http://www.philipkdickfans.com/index.html) | [Site Map](https://2013philipkdick.philipdick.com/links_sitemap.html)\n\n| |\n| --- |\n\n| |\n| --- |\n\n| |\n| --- |",
+  "https://www.wikiwand.com/en/articles/The_Transmigration_of_Timothy_Archer": "[](https://www.wikiwand.com/) Wikiwand AI [](https://www.wikiwand.com/signin)\n\nWikiwand AI\n\n[](https://www.wikiwand.com/)\n\n# The Transmigration of Timothy Archer\n\n1982 novel by Philip K. Dick From Wikipedia, the free encyclopedia\n\n_**The Transmigration of Timothy Archer**_ is a 1982 novel by American writer [Philip K. Dick](https://www.wikiwand.com/en/Philip_K._Dick \"Philip K. Dick\") . As his final work, the book was published shortly after his death in March 1982, although it was written the previous year.\n\nAuthor [Philip K. Dick](https://www.wikiwand.com/en/Philip_K._Dick \"Philip K. Dick\")\n\nLanguage English\n\nGenre [Postmodern](https://www.wikiwand.com/en/Postmodern_novel \"Postmodern novel\") , [philosophical](https://www.wikiwand.com/en/Philosophical_novel \"Philosophical novel\")\n\nPublisher [Timescape Books](https://www.wikiwand.com/en/Timescape_Books \"Timescape Books\") / [Simon & Schuster](https://www.wikiwand.com/en/Simon_&_Schuster \"Simon & Schuster\")\n\n**Quick facts** Author, Language ...\n\n| Cover of first edition (hardcover) | |\n| --- | --- |\n|Author |[Philip K. Dick](https://www.wikiwand.com/en/Philip_K._Dick \"Philip K. Dick\") |\n|Language |English |\n|Genre |[Postmodern](https://www.wikiwand.com/en/Postmodern_novel \"Postmodern novel\") , [philosophical](https://www.wikiwand.com/en/Philosophical_novel \"Philosophical novel\") |\n|Publisher |[Timescape Books](https://www.wikiwand.com/en/Timescape_Books \"Timescape Books\") / [Simon & Schuster](https://www.wikiwand.com/en/Simon_&_Schuster \"Simon & Schuster\") |\n|Publication date |1982 |\n|Publication place |United States |\n|Media type |Print ( [Hardcover](https://www.wikiwand.com/en/Hardcover \"Hardcover\") & [Paperback](https://www.wikiwand.com/en/Paperback \"Paperback\") ) |\n|Pages |255 |\n|[ISBN](https://www.wikiwand.com/en/ISBN_\\(identifier\\) \"ISBN (identifier)\") |[0-671-44066-7](https://www.wikiwand.com/en/Special:BookSources/0-671-44066-7 \"Special:BookSources/0-671-44066-7\") |\n|[OCLC](https://www.wikiwand.com/en/OCLC_\\(identifier\\) \"OCLC (identifier)\") |[8051839](https://www.worldcat.org/oclc/8051839) |\n|[Dewey Decimal](https://www.wikiwand.com/en/Dewey_Decimal_Classification \"Dewey Decimal Classification\") |813/.54 19 |\n|[LC Class](https://www.wikiwand.com/en/LCC_\\(identifier\\) \"LCC (identifier)\") |PS3554.I3 T7 1982 |\n\nClose\n\nThe novel draws on autobiographical details of Dick's friendship with the controversial [Episcopal](https://www.wikiwand.com/en/Anglicanism \"Anglicanism\") bishop [James Pike](https://www.wikiwand.com/en/James_Pike \"James Pike\") , on whom the title character is loosely based. It continues Dick's investigation into the religious and philosophical themes of _[VALIS](https://www.wikiwand.com/en/VALIS \"VALIS\")_ .\n\nThe novel was nominated for the [Nebula Award](https://www.wikiwand.com/en/Nebula_Award \"Nebula Award\") for [Best Novel](https://www.wikiwand.com/en/Nebula_Award_for_Best_Novel \"Nebula Award for Best Novel\") in 1982. [[ 1 ]](https://www.wikiwand.com/en/The_Transmigration_of_Timothy_Archer)\n\n## Plot\n\nSummarize Timeline Fact Check\n\nSet in the late 1960s and 1970s, the story describes the efforts of [Episcopal](https://www.wikiwand.com/en/Episcopal_Church_in_the_United_States_of_America \"Episcopal Church in the United States of America\") bishop Timothy Archer, who must cope with the [theological](https://www.wikiwand.com/en/Theology \"Theology\") and [philosophical](https://www.wikiwand.com/en/Philosophy \"Philosophy\") implications of the newly discovered [Gnostic](https://www.wikiwand.com/en/Gnosticism \"Gnosticism\") [Zadokite](https://www.wikiwand.com/en/Zadokite \"Zadokite\") scroll fragments. The character of Bishop Archer is loosely based on the controversial, iconoclastic Episcopal bishop [James Pike](https://www.wikiwand.com/en/James_Pike \"James Pike\") , who in 1969 died of exposure while exploring the [Judean Desert](https://www.wikiwand.com/en/Judean_Desert \"Judean Desert\") near the [Dead Sea](https://www.wikiwand.com/en/Dead_Sea \"Dead Sea\") in the [West Bank](https://www.wikiwand.com/en/West_Bank \"West Bank\") .\n\nAs the novel opens, it is 1980. On the day that [John Lennon](https://www.wikiwand.com/en/John_Lennon \"John Lennon\") is shot and killed, Angel Archer visits the [houseboat](https://www.wikiwand.com/en/Houseboat \"Houseboat\") of Edgar Barefoot, (a [guru](https://www.wikiwand.com/en/Guru \"Guru\") based on [Alan Watts](https://www.wikiwand.com/en/Alan_Watts \"Alan Watts\") ), and reflects on the lives of her deceased relatives. During the sixties, she was married to Jeff Archer, son of the [Episcopal](https://www.wikiwand.com/en/Episcopal_Church_\\(United_States\\) \"Episcopal Church (United States)\") Bishop of California Timothy Archer. She introduced Kirsten Lundborg, a friend, to her father-in law, and the two began an affair. Kirsten has a son, Bill, from a previous relationship, who has [schizophrenia](https://www.wikiwand.com/en/Schizophrenia \"Schizophrenia\") , although he is knowledgeable as an [automobile](https://www.wikiwand.com/en/Automobile \"Automobile\") [mechanic](https://www.wikiwand.com/en/Mechanic \"Mechanic\") . Tim is already being investigated for his allegedly [heretical](https://www.wikiwand.com/en/Heresy \"Heresy\") views about the [Holy Ghost](https://www.wikiwand.com/en/Holy_Ghost \"Holy Ghost\") .\n\nJeff commits [suicide](https://www.wikiwand.com/en/Suicide \"Suicide\") due to his romantic obsession with Kirsten. However, after [poltergeist](https://www.wikiwand.com/en/Poltergeist \"Poltergeist\") activity, he manifests to Tim and Kirsten at a [seance](https://www.wikiwand.com/en/Seance \"Seance\") , also attended by Angel. Angel is skeptical about the efficacy of [astrology](https://www.wikiwand.com/en/Astrology \"Astrology\") , and believes that the unfolding [existential](https://www.wikiwand.com/en/Existentialism \"Existentialism\") situation of Tim and Kirsten is akin to [Friedrich Schiller](https://www.wikiwand.com/en/Friedrich_Schiller \"Friedrich Schiller\") 's [German](https://www.wikiwand.com/en/Germany \"Germany\") [Romanticism](https://www.wikiwand.com/en/Romanticism \"Romanticism\") era masterpiece, the [Wallenstein trilogy](https://www.wikiwand.com/en/Wallenstein_\\(play\\) \"Wallenstein (play)\") (insofar as their credulity reflects the loss of rational belief in contemporary consensual reality).\n\nThe three are told that Kirsten and Tim will die. As predicted, Kirsten loses her [remission](https://www.wikiwand.com/en/Remission_\\(medicine\\) \"Remission (medicine)\") from [cancer](https://www.wikiwand.com/en/Cancer \"Cancer\") , and also commits suicide after a [barbiturate](https://www.wikiwand.com/en/Barbiturate \"Barbiturate\") overdose. Tim travels to [Israel](https://www.wikiwand.com/en/Israel \"Israel\") to investigate whether or not a [psychotropic](https://www.wikiwand.com/en/Psychotropic \"Psychotropic\") [mushroom](https://www.wikiwand.com/en/Mushroom \"Mushroom\") was associated with the [resurrection](https://www.wikiwand.com/en/Resurrection \"Resurrection\") , but his car stalls, he becomes disoriented, falls from a cliff, and dies in the [desert](https://www.wikiwand.com/en/Desert \"Desert\") .\n\nOn the houseboat, Angel is reunited with Bill, Kirsten's son who has [schizophrenia](https://www.wikiwand.com/en/Schizophrenia \"Schizophrenia\") . He claims to have Tim's reincarnated spirit within him, but is soon institutionalized. Angel agrees to care for Bill, in return for a rare record ( _Koto Music_ by [Kimio Eto](https://www.wikiwand.com/en/Kimio_Eto \"Kimio Eto\") ) that Edgar offers her.\n\n_The Transmigration of Timothy Archer_ is one of Dick's most overtly philosophical and intellectual works. While Dick's novels usually employ [multiple narrators](https://www.wikiwand.com/en/Multiperspectivity \"Multiperspectivity\") or an omniscient perspective, this story is told in the [first person](https://www.wikiwand.com/en/First_person_narrative \"First person narrative\") by a single narrator: Angel Archer, Bishop Archer's daughter-in-law.\n\n## Characters\n\n* Angel Archer: Narrator, manager of a Berkeley record store, widow of Jeff Archer.\n* Timothy Archer: Bishop of California; father of the late Jeff Archer and father-in-law of Angel. Dies in Israel, searching for psychotropic mushroom connected with Zadokite sect. Based on [James Albert Pike](https://www.wikiwand.com/en/James_Albert_Pike \"James Albert Pike\") , Dick's personal friend, who was an American Episcopalian bishop. [[ 2 ]](https://www.wikiwand.com/en/The_Transmigration_of_Timothy_Archer)\n* Kirsten Lundborg: Timothy Archer's secretary and lover. Dies from barbiturate overdose after loss of remission from cancer.\n* Bill Lundborg: Kirsten's son who has [schizophrenia](https://www.wikiwand.com/en/Schizophrenia \"Schizophrenia\") , and who is obsessed with cars.\n* Edgar Barefoot: Houseboat guru, radio personality, lecturer. Based on [Alan Watts](https://www.wikiwand.com/en/Alan_Watts \"Alan Watts\") .\n* Jeff Archer: Son of Timothy Archer, and deceased husband of Angel. A [professional student](https://www.wikiwand.com/en/Professional_student \"Professional student\") who was romantically obsessed with Kirsten.\n\n## Other works\n\n_The Transmigration of Timothy Archer_ is thematically related to Dick's unfinished [VALIS trilogy](https://www.wikiwand.com/en/VALIS_trilogy \"VALIS trilogy\") of novels:\n\n* _[VALIS](https://www.wikiwand.com/en/VALIS \"VALIS\")_ (1981)\n* _[The Divine Invasion](https://www.wikiwand.com/en/The_Divine_Invasion \"The Divine Invasion\")_ (1981)\n\nThe novel has been included in several omnibus editions of the trilogy as a stand-in for the unwritten final volume. _The Transmigration of Timothy Archer_ was not intended by Dick to be part of the trilogy; however, the book fits with the two finished volumes and Dick himself called the three novels a trilogy, saying \"the three do form a trilogy constellating around a basic theme.\" [[ 3 ]](https://www.wikiwand.com/en/The_Transmigration_of_Timothy_Archer)\n\nThe book was originally titled _Bishop Timothy Archer_ .\n\n## Criticism\n\n* Frasca, Gabriele, \u201cCome rimanere rimasti: _La trasmigrazione di Timothy Archer_ \u201d, _Trasmigrazioni: I mondi di Philip K. Dick_ , eds. De Angelis and Rossi, Firenze, Le Monnier, 2006, pp. 237\u201360.\n* Zaleski, Philip (August 10, 1982). [\"Getting metaphysical: The transcendental world of Philip Kendred Dick\"](https://archive.org/details/sim_boston-phoenix_1982-08-10_11_32/page/n64/mode/1up) . _The Boston Phoenix_ . Retrieved September 13, 2024 .\n\n## See also\n\n* icon [Novels portal](https://www.wikiwand.com/en/Portal:Novels \"Portal:Novels\")\n\n* _[Radio Free Albemuth](https://www.wikiwand.com/en/Radio_Free_Albemuth \"Radio Free Albemuth\")_\n\n## References\n\n## External links\n\n## Related Articles ~\n\n### Timelines\n\n### Top Qs\n\n### Fact Checks\n\n[](https://www.wikiwand.com/signin) Wikiwand AI\n\n\ud83d\udc4b\n\n[Upgrade Now](https://www.wikiwand.com/pricing)",
+  "https://www.amazon.com/Transmigration-Timothy-Archer-Philip-Dick-ebook/dp/B00M88TM10": "## Skip to\n\n* Main content\n* About this item\n* About this item\n* About this item\n* Buying options\n* Compare with similar items\n* Videos\n* Reviews\n\n* * *\n\n## Keyboard shortcuts\n\n* Search alt \\+ /\n* Cart shift \\+ alt \\+ C\n* Home shift \\+ alt \\+ H\n* Orders shift \\+ alt \\+ O\n* Add to cart\n  \n  shift \\+ alt \\+ K\n* Product summary\n  \n  shift \\+ alt \\+ D\n* Show/Hide shortcuts\n  \n  shift \\+ alt \\+ Z\n\nTo move between items, use your keyboard's up or down arrows.\n\n[.us](https://www.amazon.com/ref=nav_logo)\n\nDelivering to Newark 07101 Update location\n\nKindle Store\n\nAll Departments Alexa Skills Amazon Autos Amazon Devices Amazon Fresh Amazon Global Store Amazon Haul Amazon One Medical Amazon Pharmacy Amazon Resale Appliances Apps & Games Arts, Crafts & Sewing Audible Books & Originals Automotive Parts & Accessories Baby Beauty & Personal Care Books CDs & Vinyl Cell Phones & Accessories Clothing, Shoes & Jewelry Women's Clothing, Shoes & Jewelry Men's Clothing, Shoes & Jewelry Girl's Clothing, Shoes & Jewelry Boy's Clothing, Shoes & Jewelry Baby Clothing, Shoes & Jewelry Collectibles & Fine Art Computers Credit and Payment Cards Digital Music Electronics Garden & Outdoor Gift Cards Grocery & Gourmet Food Handmade Health, Household & Baby Care Home & Business Services Home & Kitchen Industrial & Scientific Just for Prime Kindle Store Luggage & Travel Gear Luxury Stores Magazine Subscriptions Movies & TV Musical Instruments Office Products Pet Supplies Premium Beauty Prime Video Same-Day Store Smart Home Software Sports & Outdoors Subscribe & Save Subscription Boxes Tools & Home Improvement Toys & Games Under $10 Video Games Whole Foods Market\n\n[EN](https://www.amazon.com/customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=topnav_lang)\n\n[Hello, sign in Account & Lists](https://www.amazon.com/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.com%2Fdp%2FB00M88TM10%2F%3F_encoding%3DUTF8%26channelId%3D500%26lv%3Dshuf%26plpRedirect%3DmhFallback%26ref_%3Dnav_ya_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=usflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0)\n\n[Returns & Orders](https://www.amazon.com/gp/css/order-history?ref_=nav_orders_first) [0 Cart](https://www.amazon.com/gp/cart/view.html?ref_=nav_cart)\n\nMemberships\n\n* * *\n\n[One subscription with millions of stories to read or listen to, instantly, on any device. Books, audiobooks, magazines, comics. No per-title cost.](https://www.amazon.com/kindle-dbs/hz/subscribe/ku?storeType=ebooks&pageType=STOREFRONT&ref=ebooks_dsk_sn_kindle-plus-db69d)\n\n[Access over 700,000 audiobooks and listen across any device. Prime members new to Audible get 2 free audiobooks with trial.](https://www.amazon.com/hz/audible/mlp?ref=ebooks_dsk_sn_audible-descr-dc86b)\n\n[Explore over 45,000 comics, graphic novels, and manga from top publishers including Marvel, DC, Kodansha, Dark Horse, Image, and Yen Press.](https://www.amazon.com/kindle-dbs/cu/signup?ref=ebooks_dsk_sn_comixology-un-e5e7f)\n\n[Prime members can access a curated catalog of eBooks, audiobooks, magazines, comics, and more, that offer a taste of the Kindle+ library.](https://www.amazon.com/kindle-dbs/hz/bookshelf/prime?storeType=ebooks&pageType=STOREFRONT&ref=ebooks_dsk_sn_prime-readin-b79e9)\n\n[Amazon Kids+ provides unlimited access to ad-free, age-appropriate books, including classic chapter books as well as graphic novel favorites.](https://www.amazon.com/ftu/home?ref=ebooks_dsk_sn_amazon-kids-d-c4491)\n\n[Shop Portland Gear](https://www.amazon.com/stores/PortlandGear/page/2CBD922D-66F0-4ADC-A405-C1E61478A285&ref=sbm_ilm_bs/?_encoding=UTF8&pd_rd_w=i1f1X&content-id=amzn1.sym.98b97219-77d9-4bdc-8d48-d41c503155f9&pf_rd_p=98b97219-77d9-4bdc-8d48-d41c503155f9&pf_rd_r=J50PF2TT2S2Q0D57H9ZP&pd_rd_wg=4Rca3&pd_rd_r=aa20f968-3396-45cb-af7e-915e2cac897b)\n\n* [Kindle Store](https://www.amazon.com/Kindle-Store/b/ref=dp_bc_1?ie=UTF8&node=133140011)\n* \u203a\n* [Kindle eBooks](https://www.amazon.com/Kindle-eBooks/b/ref=dp_bc_2?ie=UTF8&node=154606011)\n* \u203a\n* [Science Fiction & Fantasy](https://www.amazon.com/Science-Fiction-Fantasy-Kindle-eBooks/b/ref=dp_bc_3?ie=UTF8&node=668010011)\n* \u203a\n* [Science Fiction](https://www.amazon.com/Science-Fiction-eBooks/b/ref=dp_bc_4?ie=UTF8&node=158591011)\n* \u203a\n* [Adventure](https://www.amazon.com/Adventure-Science-Fiction-eBooks-Kindle/b/ref=dp_bc_5?ie=UTF8&node=158592011)\n\n[Kindle $8.99 Available instantly](https://www.amazon.com/Transmigration-Timothy-Archer-VALIS-Trilogy-ebook/dp/B005LVR6P0/ref=tmm_kin_swatch_0)\n\n[Audiobook $0.99 with membership](https://www.amazon.com/Transmigration-Timothy-Archer-VALIS-Trilogy/dp/B0FBTKJ5TT/ref=tmm_aud_swatch_0)\n\n[Hardcover $120.00](https://www.amazon.com/Transmigration-Timothy-Archer-Philip-Dick/dp/0575032200/ref=tmm_hrd_swatch_0)\n\n[Paperback $13.59](https://www.amazon.com/Transmigration-Timothy-Archer-Valis-Trilogy/dp/0547572603/ref=tmm_pap_swatch_0)\n\nThis edition of this title is not available for purchase in your country. Choose an available edition from the options above\n\nYou've subscribed to ! We will preorder your items within 24 hours of when they become available. When new books are released, we'll charge your default payment method for the lowest price available during the pre-order period.\n\nUpdate your device or payment method, cancel individual pre-orders or your subscription at  \n[Your Memberships & Subscriptions](https://www.amazon.com/yourmembershipsandsubscriptions)\n\nThere was an error. We were unable to process your subscription due to an error. Please refresh and try again.\n\n[Add to List](https://www.amazon.com/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.com%2Fgp%2Faw%2Fd%2FB00M88TM10&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=usflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0& \"Add to List\")\n\nAdded to\n\n[](https://www.amazon.com/gp/registry/wishlist/)\n\nUnable to add item to List. Please try again.\n\n### Sorry, there was a problem.\n\nThere was an error retrieving your Wish Lists. Please try again.\n\n### Sorry, there was a problem.\n\nList unavailable.\n\nKindle app logo image\n\nDownload the free Kindle app and start reading Kindle books instantly on your smartphone, tablet, or computer - **no Kindle device required** . Read instantly on your browser with Kindle for Web.\n\n* * *\n\nUsing your mobile phone camera - scan the code below and download the Kindle app.\n\nQR code to download the Kindle App\n\n* \n* \n* #### Image Unavailable\n  \n  Image not available for  \n  Color:\n\n* The Transmigration of Timothy Archer\n\n* VIDEOS\n* 360\u00b0 VIEW\n* IMAGES\n\nRead sample\n\nPlay Audible sample\n\n* * *\n\n# Follow the authors\n\nFollow authors for new release and deal updates, plus improved recommendations. [See updates from all followed authors in Your Books.](https://www.amazon.com/your-books/?_encoding=UTF8&tabView=following&ref_=aufs_dp_fta_dsk_yb_yf)\n\n[Philip K. Dick](https://www.amazon.com/Philip-K-Dick/e/B00BRTKOEA/ref=aufs_dp_fta_ai_dsk)\n\n[Philip K. Dick](https://www.amazon.com/Philip-K-Dick/e/B00BRTKOEA/ref=aufs_dp_fta_an_dsk)\n\nFollow\n\n[Alyssa Bresnahan](https://www.amazon.com/Alyssa-Bresnahan/e/B0HDFZVHN5/ref=aufs_dp_fta_ai_dsk)\n\n[Alyssa Bresnahan](https://www.amazon.com/Alyssa-Bresnahan/e/B0HDFZVHN5/ref=aufs_dp_fta_an_dsk)\n\nFollow\n\nSomething went wrong. Please try your request again later.\n\nOK\n\n# The Transmigration of Timothy Archer\n\nby [Philip K Dick](https://www.amazon.com/Philip-K-Dick/e/B00BRTKOEA/ref=dp_byline_cont_ebooks_1) (Author) Format: Kindle Edition\n\n|4\\.5 _4\\.5 out of 5 stars_ (393) |\n| --- |\n\n[Book 3 of 3: VALIS Trilogy](https://www.amazon.com/dp/B0749QSCGB?binding=kindle_edition&ref=dbs_dp_rwt_sb_pc_tkin)\n\nSorry, there was a problem loading this page. Try again.\n\nSee all formats and editions\n\n* * *\n\nEpiscopal bishop Timothy Archer is haunted by the suicides of his son and mistress and must cope with the implications of the discovery of a religious artefact. These events drive him into a quest for the identity of Christ.\n\nTHE TRANSMIGRATION OF TIMOTHY ARCHER is Philip K Dick's last completed novel and a learned, moving investigation of the paradoxes of belief.\n\nRead more\n\nReport an issue with this product or seller\n\n* * *\n\n_Previous slide of product details_\n\n1. ISBN-13\n   \n   978-1473206694\n2. Publisher\n   \n   Gateway\n3. Accessibility\n   \n   Learn more\n4. Publication date\n   \n   August 28, 2014\n5. Book 3 of 3\n   \n   [VALIS Trilogy](https://www.amazon.com/dp/B0749QSCGB?binding=kindle_edition&ref=dbs_dp_sirpi)\n6. Language\n   \n   English\n7. File size\n   \n   798 KB\n\n_Next slide of product details_\n\nSee all details\n\n* * *\n\nThis title is available on the latest Kindle software on select devices and the latest Kindle app. Please refer to the supported device list before purchase. Available on these devices\n\n## See all supported devices\n\n### Kindle E-Readers\n\n* Kindle (11th Generation, 2022 Release)\n* Kindle Paperwhite (6th Generation)\n* Kindle Paperwhite (12th Generation)\n* Kindle (11th Generation, 2024 Release)\n* Kindle Oasis (8th Generation)\n* Kindle Scribe (1st Generation, 2022 Release)\n* Kindle (7th Generation)\n* Kindle Paperwhite (7th Generation)\n* Kindle (10th Generation)\n* Kindle Scribe (2024 Release)\n* Kindle Oasis (10th Generation)\n* Kindle Scribe (3rd Generation)\n* Kindle Voyage (7th Generation)\n* Kindle Oasis (9th Generation)\n* Kindle Scribe Colorsoft (1st Generation)\n* Kindle Paperwhite (10th Generation)\n* Kindle (8th Generation)\n* Kindle Paperwhite (11th Generation)\n* Kindle Colorsoft (1st Generation)\n\n### Fire Tablets\n\n* Fire HD 8 (12th Generation)\n* Fire HD 8 (8th Generation)\n* Fire HD 8 (10th Generation)\n* Fire 7 (12th Generation)\n* Fire HD 10 (9th Generation)\n* Fire HD 10 (11th Generation)\n* Fire HD 8 (12th Generation)\n* Fire Max 11 (13th Generation)\n* Fire HD 8 (12th Generation)\n* Fire 10 HD (13th Gen)\n* Fire 7 (9th Generation)\n* Fire HD 10 Plus\n\n### Free Kindle Reading Apps\n\n* Kindle for Android Tablets\n* Kindle for Android Phones\n* Kindle for PC\n* Kindle for iPhone\n* Kindle for iPad\n* Kindle for Web\n* Kindle for Mac\n\n### Alexa Tablets & Amazon Kids Tablets\n\n* Alexa Tablet 11 (8GB) & Amazon Kids Tablet 11 (8GB)\n* Alexa Tablet 12 Pro (8GB)\n* Alexa Tablet 12 Pro (16GB)\n* Alexa Tablet 8 (8GB)\n* Alexa Tablet 8 (4GB) & Amazon Kids Tablet 8 (4GB)\n\n* * *\n\n[](https://www.amazon.com/b/ref=adbl_hqp_26gifting?_encoding=UTF8&node=23767564011&pf_rd_p=53d2b5b5-66bc-4bc7-9da1-0842c97fd00c&pf_rd_r=J50PF2TT2S2Q0D57H9ZP)\n\nGift an audiobook they'll love\n\nGifts for busy lives and curious minds. [Gift Audible now](https://www.amazon.com/b/ref=adbl_hqp_26gifting?_encoding=UTF8&node=23767564011&pf_rd_p=53d2b5b5-66bc-4bc7-9da1-0842c97fd00c&pf_rd_r=J50PF2TT2S2Q0D57H9ZP \"Gift Audible now\")\n\n* * *\n\n## Shop this series\n\n[See full series](https://www.amazon.com/dp/B0749QSCGB?binding=kindle_edition&ref_=saga_dp_bnx_dsk_sdp)\n\nThere are 3 books in this series.\n\n* All 3\n  \n  $21.97\n\nThis option includes 3 books.\n\nSee included items\n\n* [Valis: A Metaphysical Science Fiction Journey Through Madness, Revelation, and the Hidden Nature of Reality (VALIS Trilogy Book 1) Book 1](https://www.amazon.com/Valis-Metaphysical-Science-Fiction-Revelation-ebook/dp/B005LVQZ98?ref_=saga_dp_bnx_dsk_dp \"Valis: A Metaphysical Science Fiction Journey Through Madness, Revelation, and the Hidden Nature of Reality (VALIS Trilogy Book 1)\")\n* [The Divine Invasion (VALIS Trilogy Book 2) Book 2](https://www.amazon.com/Divine-Invasion-VALIS-Trilogy-Book-ebook/dp/B005LVQZS4?ref_=saga_dp_bnx_dsk_dp \"The Divine Invasion (VALIS Trilogy Book 2)\")\n* [The Transmigration of Timothy Archer (VALIS Trilogy Book 3) Book 3](https://www.amazon.com/Transmigration-Timothy-Archer-VALIS-Trilogy-ebook/dp/B005LVR6P0?ref_=saga_dp_bnx_dsk_dp \"The Transmigration of",
+  "https://fixquotes.com/works/the-transmigration-of-timothy-archer": "---\ndescription: Philip K. Dick's The Transmigration of Timothy Archer follows an Episcopal cleric's grief, scholarship, and search for spiritual truth in a reflective\ntitle: The Transmigration of Timothy Archer (Novel)\n---\n\n[Skip to main content](#Main)\n\n# Novel: The Transmigration of Timothy Archer\n\n## Overview\n\n\"The Transmigration of Timothy Archer\" is Philip K. Dick's final novel, published in 1982, and it stands apart from his earlier science fiction by moving into a more realistic, reflective mode. The story follows Bishop Timothy Archer, an Episcopal cleric whose life becomes shaped by grief, scholarship, and a restless search for spiritual truth. Rather than focusing on futuristic technology or overt speculative machinery, the novel explores belief as a lived struggle, tracing how conviction can become entangled with loss, obsession, and uncertainty.\n\nThe narrative is framed through Angel Archer, the bishop's daughter-in-law, whose voice gives the book its intimate, skeptical, and deeply personal quality. After the death of her husband Jeff and the suicide of Angel's own mother, both connected to Bishop Archer, she looks back on the bishop's unusual final years. Timothy Archer is a compassionate but increasingly consumed man, driven by questions about Christian history and the possibility of alternative revelations. His interest turns toward the Dead Sea Scrolls and a mysterious set of ancient texts that might challenge orthodox ideas about Jesus, Judas, and the nature of salvation.\n\nAs Archer pursues these studies, his emotional life grows more fragile. He is haunted by the deaths around him and by his own need to find meaning in suffering. Angel, who is often sharper and more earthbound than the bishop, serves as both witness and counterpoint. Her perspective keeps the novel grounded even as the bishop's quest moves toward more mystical and speculative territory. The tension between Angel's skepticism and Archer's faith gives the book much of its force, turning theological inquiry into a human drama about how people endure the incomprehensible.\n\nThe novel's emotional center lies in grief. Death appears not as a single event but as a force that rearranges the lives of the living, pushing them toward reinvention or collapse. Bishop Archer's search for truth becomes inseparable from his inability to escape the memory of those he has lost. The book suggests that spiritual longing may arise less from certainty than from bereavement, and that religious speculation can be a way of coping with the unbearable fact of mortality. At the same time, Dick leaves open the possibility that these searches may not be merely psychological, and that some deeper pattern of existence might lie behind them.\n\n\"Transmigration\" also reflects Dick's fascination with survival, reincarnation, and the persistence of consciousness after death. The title itself points to a movement beyond ordinary life, and the novel gradually builds toward a metaphysical horizon in which the boundary between death and continuation seems less fixed than it first appears. Yet the book avoids easy answers. Its power comes from the way it balances the possibility of revelation against the uncertainty of human interpretation. Faith, in this sense, is not presented as a solved doctrine but as a risky act of trust in the face of ambiguity.\n\nLyrical, melancholy, and intellectually searching, the novel is often read as one of Dick's most personal works. It transforms theological debate into a meditation on loss, love, and the hope that something of the self might endure beyond death.\n\nCite this Page\n\nCitation Formats\n\n**APA Style (7th ed.)**  \n*The transmigration of timothy archer*. (2026, August 14). FixQuotes. https://fixquotes.com/works/the-transmigration-of-timothy-archer/\n\n**Chicago Style**  \n\"The Transmigration of Timothy Archer.\" *FixQuotes*. August 14, 2026. https://fixquotes.com/works/the-transmigration-of-timothy-archer/.\n\n**MLA Style (9th ed.)**  \n\"The Transmigration of Timothy Archer.\" *FixQuotes*, 14 Aug. 2026, https://fixquotes.com/works/the-transmigration-of-timothy-archer/. Accessed 26 Nov. 2026.\n\n### The Transmigration of Timothy Archer\n\nA realist, introspective late novel centered on an Episcopal bishop whose spiritual and scholarly obsessions lead toward tragedy and metaphysical speculation. Loosely inspired by real figures in Dick's life, it examines faith, grief, and survival.\n\n- Published**1982**\n- Type**Novel**\n- Genre [Philosophical Fiction](https://fixquotes.com/works/genre/philosophical-fiction/), [Literary Fiction](https://fixquotes.com/works/genre/literary-fiction/)\n- Language**en**\n- CharactersTimothy Archer, Angel Archer, Bill Lundborg, Kirsten Lundborg\n- References & Further Reading\n  - [Wikipedia: The Transmigration of Timothy Archer](https://en.wikipedia.org/wiki/The_Transmigration_of_Timothy_Archer)\n  - [GoodReads: The Transmigration of Timothy Archer](https://www.goodreads.com/book/show/106585.The_Transmigration_of_Timothy_Archer)\n  - [Open Library: The Transmigration of Timothy Archer](https://openlibrary.org/works/OL2172490W/The_Transmigration_of_Timothy_Archer)\n  - [WorldCat: The transmigration of Timothy Archer](https://search.worldcat.org/title/The-transmigration-of-Timothy-Archer/oclc/12533849)\n\n[View on Amazon](https://www.amazon.com/s?i=stripbooks&rh=p_27%3APhilip+K%2E+Dick%2Cp_n_availability%3A2661601011&s=relevanceexprank)\n\n### About the Author\n\n#### [Philip K. Dick](https://fixquotes.com/authors/philip-k-dick/)\n\nComprehensive author biography of Philip K Dick covering his life, major works, themes, the Exegesis, adaptations, and legacy.\n\n[View Profile](https://fixquotes.com/authors/philip-k-dick/)\n\n- Occupation [Writer](https://fixquotes.com/type/writer/)\n- From [USA](https://fixquotes.com/quotes/nationality/american/)\n- Other Works\n  - [The Variable Man](https://fixquotes.com/works/the-variable-man/) (1953)\n  - [The Golden Man](https://fixquotes.com/works/the-golden-man/) (1954)\n  - [The World Jones Made](https://fixquotes.com/works/the-world-jones-made/) (1956)\n  - [The Man Who Japed](https://fixquotes.com/works/the-man-who-japed/) (1956)\n  - [Time Out of Joint](https://fixquotes.com/works/time-out-of-joint/) (1959)\n  - [The Man in the High Castle](https://fixquotes.com/works/the-man-in-the-high-castle/) (1962)\n  - [Martian Time-Slip](https://fixquotes.com/works/martian-time-slip/) (1964)\n  - [The Penultimate Truth](https://fixquotes.com/works/the-penultimate-truth/) (1964)\n  - [The Simulacra](https://fixquotes.com/works/the-simulacra/) (1964)\n  - [Dr. Bloodmoney, or How We Got Along After the Bomb](https://fixquotes.com/works/dr-bloodmoney-or-how-we-got-along-after-the-bomb/) (1965)\n  - [The Three Stigmata of Palmer Eldritch](https://fixquotes.com/works/the-three-stigmata-of-palmer-eldritch/) (1965)\n  - [Do Androids Dream of Electric Sheep?](https://fixquotes.com/works/do-androids-dream-of-electric-sheep/) (1968)\n  - [Ubik](https://fixquotes.com/works/ubik/) (1969)\n  - [Our Friends from Frolix 8](https://fixquotes.com/works/our-friends-from-frolix-8/) (1970)\n  - [Flow My Tears, the Policeman Said](https://fixquotes.com/works/flow-my-tears-the-policeman-said/) (1974)\n  - [Deus Irae](https://fixquotes.com/works/deus-irae/) (1976)\n  - [A Scanner Darkly](https://fixquotes.com/works/a-scanner-darkly/) (1977)\n  - [The Philip K. Dick Reader](https://fixquotes.com/works/the-philip-k-dick-reader/) (1978)\n  - [The Divine Invasion](https://fixquotes.com/works/the-divine-invasion/) (1981)\n  - [VALIS](https://fixquotes.com/works/valis/) (1981)\n\n```json\n{\"@context\":\"https://schema.org\",\"@type\":\"Book\",\"@id\":\"https://fixquotes.com/works/the-transmigration-of-timothy-archer/#work\",\"identifier\":\"work-14962\",\"name\":\"The Transmigration of Timothy Archer\",\"inLanguage\":\"en\",\"genre\":[\"Philosophical Fiction\",\"Literary Fiction\"],\"dateCreated\":\"1982\",\"datePublished\":\"1982\",\"description\":\"A realist, introspective late novel centered on an Episcopal bishop whose spiritual and scholarly obsessions lead toward tragedy and metaphysical speculation. Loosely inspired by real figures in Dick's life, it examines faith, grief, and survival.\",\"url\":\"https://fixquotes.com/works/the-transmigration-of-timothy-archer/\",\"author\":{\"@type\":\"Person\",\"@id\":\"https://fixquotes.com/authors/philip-k-dick/#person\",\"name\":\"Philip K. Dick\",\"alternateName\":\"Philip Kindred Dick\",\"url\":\"https://fixquotes.com/authors/philip-k-dick/\",\"sameAs\":[\"https://en.wikipedia.org/wiki/Philip_K._Dick\",\"https://www.britannica.com/biography/Philip-K-Dick\"]},\"keywords\":[\"the transmigration of timothy archer\",\"timothy archer\",\"philip k. dick\",\"phillip k dick\",\"philip dick\",\"pkd\",\"novel\",\"quotes\"],\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://fixquotes.com/works/the-transmigration-of-timothy-archer/\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"FixQuotes\",\"url\":\"https://fixquotes.com\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://fixquotes.com/s/android-chrome-512x512.png\"}}}}\n{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://fixquotes.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"People\",\"item\":\"https://fixquotes.com/people/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Authors\",\"item\":\"https://fixquotes.com/authors/\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Philip K. Dick\",\"item\":\"https://fixquotes.com/authors/philip-k-dick/\"},{\"@type\":\"ListItem\",\"position\":5,\"name\":\"The Transmigration of Timothy Archer\",\"item\":\"https://fixquotes.com/works/the-transmigration-of-timothy-archer/\"}]}\n```",
+  "https://paperjale.eus/book/81872/s/the-transmigration-of-timothy-archer": "[Paperjale.eus home page](https://paperjale.eus/) Search\n\nScan Barcode\n\n## Scan Barcode\n\nCancel\n\n**Notifications**\n\nUsername:\n\nPassword:\n\n[Forgot your password?](https://paperjale.eus/password-reset)\n\n# The transmigration of Timothy Archer\n\nby [Philip K. Dick](https://paperjale.eus/author/1321/s/philip-k-dick)\n\nClick to enlarge\n\n252 pages\n\nEnglish language\n\nPublished Jan. 4, 1983 by Panther.\n\n[View on OpenLibrary](https://openlibrary.org/books/OL15082429M)\n\nNo rating (0 reviews)\n\nThe Transmigration of Timothy Archer is a 1982 novel by American writer Philip K. Dick. As his final work, the book was published shortly after his death in March 1982, although it was written the previous year. The novel draws on autobiographical details of Dick's friendship with the controversial Episcopal bishop James Pike, on whom the title character is loosely based. It continues Dick's investigation into the religious and philosophical themes of VALIS.\nThe novel was nominated for the Nebula Award for Best Novel in 1982.\n\n[19 editions](https://paperjale.eus/book/81853/editions)\n\nPrevious Next\n\n## Lists\n\n* [PKD: Summer, 2025](https://paperjale.eus/list/128/s/pkd-summer-2025)\n\nSuccessfully posted status\n\nError posting status\n\n[About Paperjale.eus](https://paperjale.eus/about)\n\n[Contact site admin](mailto:paperjale@sindominio.net)\n\n[Documentation](https://docs.joinbookwyrm.com/)\n\n[Code of Conduct](https://paperjale.eus/conduct)\n\n[Privacy Policy](https://paperjale.eus/privacy)\n\nSupport Paperjale.eus on [Babestu Abaraska](https://erabili.liberaforms.org/babestuabaraska)\n\nBookWyrm's source code is freely available. You can contribute or report issues on [GitHub](https://github.com/bookwyrm-social/bookwyrm) .",
+  "https://www.worldswithoutend.com/novel_review.asp?ID=8686": "# The Transmigration of Timothy Archer\n\n[Philip K. Dick](https://www.worldswithoutend.com/author.asp?ID=10)\n\n[The Transmigration of Timothy Archer Cover](https://www.worldswithoutend.com/novel.asp?ID=224)\n\n## The Transmigration of Timothy Archer\n\n[](https://www.worldswithoutend.com/profile.asp?id=4302) [**Grayman14**](https://www.worldswithoutend.com/profile.asp?id=4302)  \n6/18/2016  \n[Email](https://www.worldswithoutend.com/mbbs22/send-private-message.asp?uid=4302)\n\n_\"The fixed idea of madness is fascinating, if you are inclined toward viewing with interest something that is palpably impossible yet nonetheless exists.\" (p.97)_\n\n_The Transmigration of Timothy Archer_ is the final novel Philip K. Dick completed before his untimely death in March 1982. Often listed as the third part of the VALIS Trilogy, it bears little relation to the first two VALIS books. (Dick's intended third part of the trilogy, _The Owl in Daylight_ , never progressed beyond a rough outline.) It is classed as being both a postmodern and philosophical novel which Dick was quoted as saying _\"is in no way science fiction.\"_ Interestingly, his agent had a different interpretation of the book:\n\n_\"in your science fiction they drive things called flobbles and quibbles, and in this one they drive Hondas -- but it's still essentially a science fiction novel. Although I can't explain exactly how.\"_\n\nThese quotes are taken from an interview the author gave to _Twilight Zone_ magazine at the beginning of 1982. At that time the interviewer remarked that Dick _\"was in excellent spirits and was looking forward to the premiere of Blade Runner [...] with considerable excitement\"_ . It is sad that he didn't live to see it.\n\n_Timothy Archer_ is a different kind of book to both _VALIS_ and _The Divine Invasion_ . While it still features heavy doses of philosophy and religion, for a Dick novel it is pretty mainstream. It has a contemporary setting, (1980 at the time of its composition), and references to actual events of the time including the death of John Lennon and the lectures given by Alan Watts, (Edgar Barefoot in the book).\n\nThe main character is Angel Archer, Dick's first female lead (!). She narrates the story of her friendship with Bishop Timothy Archer, a thinly veiled literary representation of Dick's friend Jim Pike.\n\n_\"I am the last living person who knew the Bishop Timothy Archer of the Diocese of California, his mistress, his son my husband [...]\"_\n\nIn a series of flashbacks, Angel reminisces about her relationships with Bishop Archer and his son Jeff, who we learn is Angel's husband. We also meet the Bishop's mistress Kirsten and her schizophrenic son Bill. They are a fascinating group of characters that Dick has written. I quickly found myself caught up in their world, enjoying their quirks as well as their intelligence. To me, they felt more rounded than Dick's typical characters that people his pulpier works.\n\nIf you are a fan of Dick's science fiction, this book might surprise you with its picture of late 1970s California life and a plot involving religion, the occult, death, the afterlife and the possible origins of Jesus' teachings. (Phew, take a breath.) Not to mention mind-altering mushrooms! I enjoyed it and found it refreshing after the convoluted strangeness of _The Divine Invasion_ as well as the exegetical dryness of _VALIS_ . This may have been aided by it being the fifth book of twelve in my yearlong PKD + Exegesis group read-a-long.\n\nI've commented in earlier reviews about how much I've missed PKD's more mind-bending atypical sci-fi tales such as _Ubik_ and _Do Androids Dream of Electric Sheep_ . Well, this story was something different again, something unexpected. And the good news is there are more books to come! Next up is _The 3 Stigmata of Palmer Eldritch_ .\n\nDefinitely recommended, if only to experience the wonderful Angel Archer.\n\n<https://biginjapangrayman.wordpress.com/2016/06/19/the-transmigration-of-timothy-archer-1982-by-phil>",
+  "https://phillipkay.wordpress.com/2009/06/28/the-transmigration-of-timothy-archer": "# [BESTqUEST](https://phillipkay.wordpress.com/)\n\n## history, myth, ideas, books, film, music\u2026\n\nMenu\n\n* [Welcome](https://phillipkay.wordpress.com/index/)\n* [Featured](https://phillipkay.wordpress.com/featured/)\n* [Comments](https://phillipkay.wordpress.com/comments/)\n* [Index](https://phillipkay.wordpress.com/index-2/)\n* [The writer](https://phillipkay.wordpress.com/about/)\n* [Translations 1](https://phillipkay.wordpress.com/translations/)\n* [Books](https://phillipkay.wordpress.com/books/)\n\n### The Transmigration of Timothy Archer\n\nPosted on [Sunday, 28 June, 2009 Monday, 5 November, 2018](https://phillipkay.wordpress.com/2009/06/28/the-transmigration-of-timothy-archer/) by [phillipkay](https://phillipkay.wordpress.com/author/phillipkay/)\n\nPhilip K Dick 1 Angel Archer is in distress. The three people she has loved the most in the world are all dead: her husband Jeff, her father-in-law Timothy, her best friend Kirsten. At a lecture given by Edgar Barefoot (a character based on that of Alan Watts) she reflects:\u201dIt costs a hundred dollars to find out why we are on this earth. You also get a sandwich, but I wasn\u2019t hungry that day. John Lennon had just been killed and I think I know why we are on this earth; it\u2019s to find out that what you love the most will be taken away from you..\u201d Barefoot later tells her that the point is to eat the sandwich, the rest doesn\u2019t really matter. Philip K Dick\u2019s book is the story of how Angel comes to the point where she can eat that sandwich.\n\nAngel is disillusioned by many things. By her education (\u201cI graduated from Cal. I lived in Berkeley. I read The Remembrance of Things Past and I remember nothing.\u201d) By concepts (\u201cLike the medieval realists, Tim believed that words were actual things. If you could put it into words, it was de facto true. This is what cost him his life.\u201d)\n\nTimothy is the opposite. He knows things. He knows the Holy Ghost is the Hebrew ruah, the female spirit or breath of Yahweh. He knows \u2018If I have all the eloquence of men or angels but speak without love I am just a gong sounding or a cymbal clashing\u2019. He knows he can hold heretical beliefs and take a mistress and get away with both. The charismatic bishop gives life to all the people around him. But as the newly discovered Zadokite documents are published and translated, the cornerstone to his assurance, his faith, is lost. He believes that if the sayings of Jesus are merely quotations from the sayings of another teacher who lived 200 years earlier, then Jesus cannot be the son of god, the gospels cannot be inspired literature and the Christan church cannot be the one true faith. His faith is built on concepts: once one falls, the rest fall too, like a house of cards. Desperately, Timothy seeks another faith to fill the gap. For a while he becomes a spiritualist, believing he has been contacted by his dead son Jeff. Then he believes that if he can find the anokhi, the process whereby the early Christians partook of the Eucharist and became one with Christ, he will find answers which will resolve his doubts. The Zadokite Documents imply that anokhi was a real substance, which believers consumed, a kind of magic mushroom. If Timothy can find and take that mushroom he will be saved. He flies to Israel, drives ill-equipped into the desert, and dies.\n\nAngel has always taken drugs. Now, in her grief, she has come to earth. To help her she has Bill, who can\u2019t follow concepts but who can give her affection. And Barefoot, who knows that death and life are two parts of one whole, and that focusing on being in each moment granted us is the closest we can reach to purity in this life. Pondering on the life and death of Timothy, Angel begins to find meaning in each, comes to understand that it was necessary for him to die and her to suffer so she can find some form of resolution, and with it, some form of wisdom.\n\nThe Transmigration of Timothy Archer (published 1982) was Philip K Dick\u2019s last published work, and one of his best written and well-organised (Dick\u2019s 12 \u2018mainstream\u2019 novels are much more carefully written than his SF stories). Dick\u2019s book comes with a bibliography and references to Aeschylus, Plato, Dante, Donne and Yeats among others.\n\nPhilip K Dick is best known for his novels The Man in the High Castle (published in 1962, awarded the SF Hugo award 1963) and Do Androids Dream of Electric Sheep (published 1968, the basis for the 1982 film Blade Runner). It is generally accepted that Dick is a great science fiction writer. Stanislaw Lem says in his essays Microworlds (1984) that there are only three science fiction writers: H G Wells, Dick and the Strugatsky brothers. The rest are adventure story writers. It is possible to turn this assertion on its head and say that these three writers are not science fiction writers at all. This fussing about labels is not as trivialising as it sounds. How we classify a writer, for instance, controls what preconceptions we bring to their work, and whom we compare them to, what context we see them in. Dick\u2019s work does not fit easily into the science fiction mould, nor into that of the \u2018novel\u2019: romantic, experimental or post-structuralist. He belongs to a tradition that includes Aristophanes, Lucian of Samosata, Grimmelshausen, Swift, Gogol, Kafka, Orwell, Hasek, Samuel Becket, Nabokov, Simenon, Borges. These are all \u2018respectable\u2019 authors, but are they novelists? Or science fiction writers? Dick will be appreciated best, and given his true stature, if seen as part of this stream of fiction.\n\nAll these writers, including Dick, express unease, self-doubt, even paranoia as a response to the society in which they live. They satirise, express cynicism, look for some more \u2018eternal\u2019 structure where ideals and values are more stable.\n\nIt is these concerns that unify Dick\u2019s work. \u201cSecond Variety\u201d (1953) shows automated mechanisms taking over the conduct of a war for their own, non-human, purposes; in Mary and the Giant (1955, 1987) the titular character enters the alien world of adulthood and becomes an alien herself in order to survive; in Eye in the Sky (1957) a number of characters impose their own radically different \u2018reality\u2019 on others (what is real?); in Confessions of a Crap Artist (1959, 1975) characters\u2019 fantasies become realities to others; in The Man in the High Castle (1962) an alternative reality in which the Axis powers won WWII gives birth to a banned work of fiction in which the Allies were victorious \u2013 which is real?: more germane, conquest and control are shown as unreal and destructive values; in The Simulacra (1964) the President of the United States is one: is this fantasy or reality?; in The Penultimate Truth (1964) peace is declared, but not for the majority of the world\u2019s population, who are spurred on to greater efforts by a televised simulation of war; in \u201cWe can remember it for you wholesale\u201d (1966) memories are implanted, we cease to be what we remember; in Do Androids Dream of Electric Sheep (1968) machines become more human than humans, and have the same existential problems (what is human?); in A Scanner Darkly (1977) reality is distorted by a drug, and the drug is called death, which we all have to take; in Valis (1981) god searches for man just as man searches for god and one of these is a science fiction writer called Philip K Dick: the question asked is, is this real or is it science fiction?; in The Divine Invasion (1981) god forgets who he is and is healed by his feminine part so he can heal the world.\n\nThe progression from distrust of political manipulation, fear of alienation caused by mechanical and electronic substitutes for the senses, paranoia and \u2018reality fluctuations\u2019 caused by drugs taken to deal with these fears, doubts caused by unrestrained metaphysical speculation ending in a powerful need for a healing resolution fuel the works Dick wrote between 1956 and 1982.\n\nMore important than what form of fiction Dick wrote is the realisation that he was a gnostic, one who sought for (and found) hidden knowledge. But he was a very strange kind of gnostic, one who expressed his wisdom in pulp fiction.\n\n### Share this:\n\n* [Pinterest](https://phillipkay.wordpress.com/2009/06/28/the-transmigration-of-timothy-archer/?share=pinterest)\n* [Reddit](https://phillipkay.wordpress.com/2009/06/28/the-transmigration-of-timothy-archer/?share=reddit)\n* [LinkedIn](https://phillipkay.wordpress.com/2009/06/28/the-transmigration-of-timothy-archer/?share=linkedin)\n* [Facebook](https://phillipkay.wordpress.com/2009/06/28/the-transmigration-of-timothy-archer/?share=facebook)\n* [Tumblr](https://phillipkay.wordpress.com/2009/06/28/the-transmigration-of-timothy-archer/?share=tumblr)\n* [X](https://phillipkay.wordpress.com/2009/06/28/the-transmigration-of-timothy-archer/?share=twitter)\n* [Email](mailto:?subject=%5BShared%20Post%5D%20The%20Transmigration%20of%20Timothy%20Archer&body=https%3A%2F%2Fphillipkay.wordpress.com%2F2009%2F06%2F28%2Fthe-transmigration-of-timothy-archer%2F&share=email)\n* [Print](https://phillipkay.wordpress.com/2009/06/28/the-transmigration-of-timothy-archer/?share=print)\n*\n\nLike Loading...\n\n### _Related_\n\n[](https://phillipkay.wordpress.com/2009/06/28/the-transmigration-of-timothy-archer/) Posted in [books](https://phillipkay.wordpress.com/category/books/) , [writers](https://phillipkay.wordpress.com/category/writers/) Tagged [philip k dick](https://phillipkay.wordpress.com/tag/philip-k-dick/)\n\n## Post navigation\n\n[How I write](https://phillipkay.wordpress.com/2009/06/28/how-i-write/)\n\n[The transmigration of Philip K Dick](https://phillipkay.wordpress.com/2009/06/29/the-transmigration-of-philip-k-dick/)\n\n* * *\n\n## 3 thoughts on \u201c The Transmigration of Timothy Archer \u201d\n\n1. Tessa Dick's avatar **[Tessa Dick](http://tessadick.blogspot.com/)** says:\n   \n   [Tuesday, 30 June, 2009 at 1:13 am](https://phillipkay.wordpress.com/2009/06/28/the-transmigration-of-timothy-archer/)\n   \n   I\u2019m thankful that readers do appreciate Phil\u2019s work.  \n   ~~~\n   \n   [Reply](https://phillipkay.wordpress.com/2009/06/28/the-transmigration-of-timothy-archer/?replytocom=7#respond)\n2. Tessa Dick's avatar **[Tessa Dick](http://tessadick.blogspot.com/)** says:\n   \n   [Monday, 29 June, 2009 at 7:55 am](https://phillipkay.wordpress.com/2009/06/28/the-transmigration-of-timothy-archer/)\n   \n   Thanx for this post. It means a lot to me that readers are keeping Phil\u2019s work alive.\n   \n   Actually, Phil wrote Transmigration years before his final works. It was the original VALIS, but he had trouble getting it published. The movie Bladerunner changed everything.  \n   ~~ Tessa Dick  \n   ~~~\n   \n   [Reply](https://phillipkay.wordpress.com/2009/06/28/the-transmigration-of-timothy-archer/?replytocom=4#respond)\n   \n    1. phillipkay's avatar **phillipkay** says:\n          \n          [Monday, 29 June, 2009 at 4:23 pm](https://phillipkay.wordpress.com/2009/06/28/the-transmigration-of-timothy-archer/#comment-5)\n          \n          Thanks for your info on Transmigration, it gives me a new perspective on the book. Actually, PKD\u2019s fan base is very strong, but I hope you don\u2019t mind me saying I think SF has been both a blessing and a curse for him. I\u2019d like to see his books read by those who \u2018don\u2019t read science fiction\u2019. He\u2019s a great writer about Smallsville, pity the publishers couldn\u2019t see it. And a very great story writer. As for Hollywood, a tad too late, but great for the rest of us, though they haven\u2019t always given due credit. Phillip\n          \n          [Reply](https://phillipkay.wordpress.com/2009/06/28/the-transmigration-of-timothy-archer/?replytocom=5#respond)\n\n### Leave a Reply [Cancel reply](https://phillipkay.wordpress.com/2009/06/28/the-transmigration-of-timothy-archer/)\n\nName\n\nEmail\n\nWebsite\n\nSearch for:\n\n# Top Posts & Pages\n\n[British Comedians](https://phillipkay.wordpress.com/2013/10/17/british-comedians/ \"British Comedians\")\n\n[Harappa](https://phillipkay.wordpress.com/2014/05/13/harappa/ \"Harappa\")\n\n[Five pictures of ancient Egypt](https://phillip",
+  "https://www.goodreads.com/en/book/show/106585.The_Transmigration_of_Timothy_Archer": "Want to Read\n\nShop this series\n\nRate this book\n\n### [VALIS Trilogy #3](https://www.goodreads.com/series/54576-valis-trilogy)\n\n# The Transmigration of Timothy Archer\n\n### [Philip K. Dick](https://www.goodreads.com/author/show/4764.Philip_K_Dick)\n\n3\\.89 8,895 ratings 534 reviews\n\nWant to Read\n\nShop this series\n\nRate this book\n\n_The Transmigration of Timothy Archer_ , the final novel in the trilogy that also includes _Valis_ and _The Divine Invasion_ , is an anguished, learned, and very moving investigation of the paradoxes of belief. It is the story of Timothy Archer, an urbane Episcopal bishop haunted by the suicides of his son and mistress \u2014 and driven by them into a bizarre quest for the identity of Christ.\n\nGenres [Science Fiction](https://www.goodreads.com/genres/science-fiction) [Fiction](https://www.goodreads.com/genres/fiction) [Philosophy](https://www.goodreads.com/genres/philosophy) [Religion](https://www.goodreads.com/genres/religion) [Novels](https://www.goodreads.com/genres/novels) [Science Fiction Fantasy](https://www.goodreads.com/genres/science-fiction-fantasy) [Speculative Fiction](https://www.goodreads.com/genres/speculative-fiction)\n\n...more\n\n255 pages, Paperback\n\nFirst published May 1, 1982\n\nBook details & editions\n\n* * *\n\n* * *\n\n### About the author\n\n[Profile Image for Philip K. Dick.](https://www.goodreads.com/author/show/4764.Philip_K_Dick)\n\n#### [Philip K. Dick](https://www.goodreads.com/author/show/4764.Philip_K_Dick)\n\n1,962 books 23\\.5k followers\n\nFollow Follow\n\nPhilip Kindred Dick was a prolific American science fiction author whose work has had a lasting impact on literature, cinema, and popular culture. Known for his imaginative narratives and profound philosophical themes, Dick explored the nature of reality, the boundaries of human identity, and the impact of technology and authoritarianism on society. His stories often blurred the line between the real and the artificial, challenging readers to question their perceptions and beliefs.  \n  \nRaised in California, Dick began writing professionally in the early 1950s, publishing short stories in various science fiction magazines. He quickly developed a distinctive voice within the genre, marked by a fusion of science fiction concepts with deep existential and psychological inquiry. Over his career, he authored 44 novels and more than 100 short stories, many of which have become classics in the field.  \n  \nRecurring themes in Dick's work include alternate realities, simulations, corporate and government control, mental illness, and the nature of consciousness. His protagonists are frequently everyday individuals\u2014often paranoid, uncertain, or troubled\u2014caught in surreal and often dangerous circumstances that force them to question their environment and themselves. Works such as _Ubik_ , _The Three Stigmata of Palmer Eldritch_ , and _A Scanner Darkly_ reflect his fascination with perception and altered states of consciousness, often drawing from his own experiences with mental health struggles and drug use.  \n  \nOne of Dick's most influential novels is _Do Androids Dream of Electric Sheep?_ , which served as the basis for [Ridley Scott](https://www.goodreads.com/author/show/31205._Ridley_Scott \" Ridley Scott\") 's iconic film _Blade Runner_ . The novel deals with the distinction between humans and artificial beings and asks profound questions about empathy, identity, and what it means to be alive. Other adaptations of his work include _Total Recall_ , _Minority Report_ , _A Scanner Darkly_ , and _The Man in the High Castle_ , each reflecting key elements of his storytelling\u2014uncertain realities, oppressive systems, and the search for truth. These adaptations have introduced his complex ideas to audiences well beyond the traditional readership of science fiction.  \n  \nIn the 1970s, Dick underwent a series of visionary and mystical experiences that had a significant influence on his later writings. He described receiving profound knowledge from an external, possibly divine, source and documented these events extensively in what became known as _The Exegesis_ , a massive and often fragmented journal. These experiences inspired his later novels, most notably the VALIS trilogy, which mixes autobiography, theology, and metaphysics in a narrative that defies conventional structure and genre boundaries.  \n  \nThroughout his life, Dick faced financial instability, health issues, and periods of personal turmoil, yet he remained a dedicated and relentless writer. Despite limited commercial success during his lifetime, his reputation grew steadily, and he came to be regarded as one of the most original voices in speculative fiction. His work has been celebrated for its ability to fuse philosophical depth with gripping storytelling and has influenced not only science fiction writers but also philosophers, filmmakers, and futurists.  \n  \nDick's legacy continues to thrive in both literary and cinematic spheres. The themes he explored remain urgently relevant in the modern world, particularly as technology increasingly intersects with human identity and governance. The Philip K. Dick Award, named in his honor, is presented annually to distinguished works of science fiction published in paperback original form in the United States. His writings have also inspired television series, academic studies, and countless homages across media.  \n  \nThrough his vivid imagination and unflinching inquiry into the nature of existence, Philip K. Dick redefined what science fiction could achieve. His wor\n\n* * *\n\n## Ratings & Reviews\n\nWhat do _you_ think?\n\nRate this book\n\nWrite a Review\n\n* * *\n\n### Friends & Following\n\n[Create a free account](https://www.goodreads.com/user/sign_in?return_url=) to discover what your friends think of this book!\n\n### Community Reviews\n\n3\\.89\n\n8,895 ratings 534 reviews\n\n5 stars\n\n2,553 (28%)\n\n4 stars\n\n3,527 (39%)\n\n3 stars\n\n2,198 (24%)\n\n2 stars\n\n506 (5%)\n\n1 star\n\n111 (1%)\n\nSearch review text\n\nFilters\n\nDisplaying 1 - 30 of 530 reviews\n\n[Profile Image for Lyn.](https://www.goodreads.com/user/show/5253785-lyn)\n\n[Lyn](https://www.goodreads.com/user/show/5253785-lyn) 2,056 reviews 18k followers\n\nFollow Follow\n\n[January 7, 2013](https://www.goodreads.com/review/show/499303822)\n\nMy first thoughts about The Transmigration of Timothy Archer was what a terrible shame, what a great loss that Philip K. Dick died so young.  \n  \nHis voice had matured in the 80s but his imagination and his speculative genius was still very much intact and vibrant as in the 50s. My second thought was (and I have wondered this same thought after reading other books by him) why in the world was he not more popular in his own time.  \n  \nHe was ahead of his time, way ahead of his time. Dan Brown\u2019s [The Da Vinci Code](https://goodreads.com/book/show/968.The_Da_Vinci_Code__Robert_Langdon___2_ \"The Da Vinci Code (Robert Langdon, #2) by Dan Brown\") was published in 2003, but more than twenty years earlier, Philip K. Dick had asked many of the same questions and had arrived at far more insightful and artistic conclusions. Of course, sadly, while Brown has basked in comet-like literary and financial success, Dick died after years in poverty just as the world at large was becoming ready for him, just as another visionary genius was about to raise the curtain on the world Phil had made.  \n  \nThis is not so much pure science fiction as the more nebulous, but more quantitatively accurate term for PKDs work \u2013 speculative fiction.  \n  \nIn some respects, this was one of his greatest work, rivaling [Ubik](https://goodreads.com/book/show/22590.Ubik \"Ubik by Philip K. Dick\") in its theological scope and determinism, while departing from Ubik\u2019s fluid symbolism.  \n  \nThis has all the great themes of his canon: imagination, speculation, theology, mythology, mysticism, psychology, philosophy, references to classical music and art, German enlightenment, mental illness, drug use and yes, even an appliance repairman.  \n  \nDick fills this narrative with as much irony and paradox as his creative mind could muster. The narration by Angel Archer and the dialogue between Angel and Tim becomes a vehicle whereby Philip can explore the tangents where his world and our world intersect.  \n  \nThis is the introspective journey of Bishop Timothy Archer, and told by his daughter in law Angel (in a way vaguely reminiscent of Bergman\u2019s Wild Strawberries) for truth, in his beliefs and in himself. This is about life and death and beyond.  \n  \n\\*\\*\\* 2023 reread -  \n  \nI must again comment on the tragic loss of one of our most important writers. Philip K. Dick died in 1982, aged 53 (same age I am now). Let\u2019s say he had continued to write to age 60, not at all unreasonable, we could expect from such a alternate history that we could have had at least a few more books. And if his focus was the same as his writing in this, what a great run of books that would have been.  \n  \nThis time I thought about how this excellent work, one of his best, compared to other works and other writers.  \n  \nTimothy Archer is like the absent minded scientist in Vonnegut\u2019s Cats Cradle (1963) and so Philip K Dick\u2019s ice nine is the radical speculative interpretation of Christianity espoused by Timothy Archer. As has been noted elsewhere, Dick was no Bible thumping Christian, but rather a dangerous, first century scholar who exhaustively researched his subject and then funneled his narrative through his great imagination.  \n  \nLikewise, we can see a love triangle like in Sartre\u2019s No Exit. Here we find the survivors left behind by multiple suicides who share complicated love for one another, but whose existential crises connect them in strange ways.  \n  \nAlso, like Robert Silverberg\u2018s Dying Inside and Neil Peart\u2019s Losing It, Dick creates a somber tone to explore a transition to something new, something else that is both a loss and a painful, confusing new reality.  \n  \nFinally, like Hermann Hesse\u2019s 1922 novel Siddhartha, we get to travel along a spiritual journey towards enlightenment. Like Hesse, Dick examines the pain and uncertainty in finding and seeking a new reality, this one entrenched in gnostic findings since before Jesus.  \n  \nI also was amazed at Dick\u2019s ability to convey a complicated and multifaceted characterization, something fans will note that he kept getting better and better at. While Timothy Archer was a fascinating character (who I imagined being portrayed by actor Bruce Gray) I was most intrigued by Angel Archer. Dick\u2019s own struggles with addiction and mental health issues, made a part of several characters, were dissected by his third party observer Angel, who becomes the Mallory to Dick\u2019s Kurtz, and as he did in his greatest novel A Scanner Darkly, we see a group of characters who interact with each other, each at a different level of addiction and or mental health disorder.  \n  \nA MUST read for PKD fans and an excellent work for speculative fiction fans who are looking for a mature examination of early Christianity and of comparative theology.  \n  \ndescription\n\n137 likes\n\n15 comments\n\nLike\n\nComment\n\n* * *\n\n[Profile Image for Warwick.](https://www.goodreads.com/user/show/53165-warwick)\n\n[Warwick](https://www.goodreads.com/user/show/53165-warwick) Author 1 book 15\\.7k followers\n\nFollow Follow\n\n[March 1, 2019](https://www.goodreads.com/review/show/2728911183)\n\nIn early September 1969, the Rt Rev. James A Pike, fifth Bishop of California, got lost in the middle of the Judaean Desert, fell into a canyon, and died of exposure. It was a dramatic end to a dramatic life: Pike had been one of the first celebrity bishops, and had led calls for female ordination, spoken up for LGBT acceptance, and marched to Selma with Martin Luther King. After the suicide of his son, he had become immersed in spiritualist enthusiasm, visiting mediums, holding a televised s\u00e9ance, and publishing a rather embarrassing book on the subject ( [The Other Side](https://goodreads.com/book/show/4104147.The_Other_Side \"The Oth"
+ },
+ "item": {
+  "id": "frames_281",
+  "question": "I am the narrator character in the final novel written by the recipient of the 1963 Hugo Award for Best Novel. Who am I?",
+  "gold": "Angel Archer.",
+  "reasoning_types": "Tabular reasoning | Multiple constraints",
+  "kind": "factual"
+ }
+}
