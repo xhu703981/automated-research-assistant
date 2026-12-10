@@ -1,0 +1,1022 @@
+{
+ "objective": "The US Naval ship that sunk in Havana Harbor on February 15, 1898, is named for a state that was admitted to the Union while what woman was serving as First Lady?",
+ "kind": "factual",
+ "config": {
+  "filter": "cosine+judge",
+  "max_rounds": 3,
+  "max_fetches": 100,
+  "min_notes_per_subq": 2,
+  "stall_threshold": 2,
+  "min_subq": 3,
+  "max_subq": 5,
+  "search_results": 20,
+  "cosine_top_k": 6,
+  "passages_per_page": 3,
+  "chunk_chars": 1000,
+  "page_max_chars": 12000,
+  "judge_batch": 16,
+  "relevance_threshold": 1.0,
+  "max_passages_to_extractor": 8,
+  "answered_threshold": 0.7,
+  "covered_threshold": 0.5,
+  "concurrency": 8,
+  "exclude_url_substrings": [
+   "huggingface.co",
+   "frames-benchmark",
+   "google/frames",
+   "kaggle.com"
+  ]
+ },
+ "provider": "tavily",
+ "extractor": "chained",
+ "embedder": "local:BAAI/bge-small-en-v1.5",
+ "status": "complete",
+ "rounds": 3,
+ "answer": "The US Naval ship that sunk in Havana Harbor on February 15, 1898, is named for the state of Maine, which was admitted to the Union while Elizabeth Jane Monroe was serving as First Lady.",
+ "report": "# USS Maine and Statehood First Lady\n\n**Answer:** The US Naval ship that sunk in Havana Harbor on February 15, 1898, is named for the state of Maine, which was admitted to the Union while Elizabeth Jane Monroe was serving as First Lady.\n\n## Summary\nThe US Naval ship that sank in Havana Harbor on February 15, 1898, was the USS Maine [1, 2, 3, 4, 5]. This ship was named after the state of Maine [6, 7, 8, 9, 10]. Maine was admitted to the Union on March 15, 1820 [14, 15, 16, 17, 18, 21, 22, 23]. During this period, Elizabeth Jane Monroe was serving as the First Lady of the United States from 1817 to 1825 [20].\n\n## Key findings\n*   The USS Maine sank in Havana Harbor on February 15, 1898, due to an explosion of unknown origin [1, 2, 3, 4, 5].\n*   The USS Maine was the first United States Navy ship to be named after the state of Maine [6, 7, 8, 9].\n*   Maine officially entered the Union as the 23rd state on March 15, 1820 [14, 15, 16, 17, 18, 21, 22, 23].\n*   Elizabeth Jane Monroe served as the First Lady of the United States from 1817 to 1825 [20].\n\n## Gaps and caveats\nThe provided evidence notes do not contain information about any other US Naval ships named USS Maine, nor do they detail the specific circumstances of Caroline Harrison's tenure as First Lady in relation to any state admissions. The evidence focuses solely on the USS Maine that sank in 1898 and the admission of the state of Maine.\n\n## Sources\n[1] Destruction of the USS Maine| U.S. Naval History, USS Maine, Spanish-American War, Cuban War of Independence, Yellow Journalism, & History | Britannica - https://www.britannica.com/event/destruction-of-the-Maine\n[2] USS Maine was a United States Navy ship that sank in Havana Harbor ... - https://www.reddit.com/r/wikipedia/comments/1oxcwxn/uss_maine_was_a_united_states_navy_ship_that_sank\n[3] Today in History - February 15 - https://www.loc.gov/item/today-in-history/february-15\n[4] The Sinking of the Maine - https://www.historytoday.com/archive/sinking-maine\n[5] February 15, 1898 \u2013 Explosion of the U.S. Battleship Maine in Havana - https://legallegacy.wordpress.com/2014/02/15/february-15-1898-explosion-of-the-u-s-battleship-maine-in-havana\n[6] U.S.S. Maine | Nautical History Gallery & Museum - http://www.nhgallery.org/uss-maine\n[7] USS Maine - https://en.wikipedia.org/wiki/USS_Maine\n[8] On November 18, 1889, the battleship USS Maine (ACR 1) is launched at the New York Navy Yard. She was commissioned in 1895, and was the first US Navy warship to be named after the state of Maine. She gains national attention when she exploded suddenly on February 15, 1898 while in Havana Harbor, Cuba. The Hampton Roads Naval Museum contains a detailed model of the USS Maine in their gallery. Behind the model is the Naval Jack from the Maine. Divers investigating the explosion on the battleship recovered the jack from the Maine. On the reverse, it reads \u201cUnion No. 3 Navy Yard New York 1892.\u201d Th Stock Photo - Alamy - https://www.alamy.com/on-november-18-1889-the-battleship-uss-maine-acr-1-is-launched-at-the-new-york-navy-yard-she-was-commissioned-in-1895-and-was-the-first-us-navy-warship-to-be-named-after-the-state-of-maine-she-gains-national-attention-when-she-exploded-suddenly-on-february-15-1898-while-in-havana-harbor-cuba-the-hampton-roads-naval-museum-contains-a-detailed-model-of-the-uss-maine-in-their-gallery-behind-the-model-is-the-naval-jack-from-the-maine-divers-investigating-the-explosion-on-the-battleship-recovered-the-jack-from-the-maine-on-the-reverse-it-reads-union-no-3-navy-yard-new-york-1892-th-image225517242.html\n[9] The Battleship Maine | The Maine at Sea Oil on canvas Image \u2026 | Flickr - https://www.flickr.com/photos/adavey/29840799035\n[10] USS Maine (BB-10) - https://en-academic.com/dic.nsf/enwiki/126325\n[14] Maine State Archives on Facebook: \"On this date in 1820, Maine officially entered the Union and became the 23rd state of America. \u201cAn A\u2026\" - https://www.facebook.com/MaineStateArchives/posts/on-this-date-in-1820-maine-officially-entered-the-union-and-became-the-23rd-stat/1397762169048662\n[15] Maine Admitted as the 23rd State \u2014 Historical Events | ONL - https://onl.li/tools/historical-events-448/united-states/maine-admitted-as-the-23rd-state-15-march-1820\n[16] Governor Highlights Maine Statehood Day - https://content.govdelivery.com/accounts/MEGOV/bulletins/712131\n[17] On This Day, March 15: 1820 Maine Admitted as 23rd State \u2013 Headcount Coffee - https://www.headcountcoffee.com/blogs/on-this-day/on-this-day-march-15-1820-maine-admitted-as-23rd-state\n[18] Maine State Archives on Instagram: \"On this date in 1820, Maine officially entered the Union and became the 23rd state of America. \u201cAn A\u2026\" - https://www.instagram.com/p/DV5xKvRGNRE\n[20] Betty Briner Davidson on Facebook: \"April 2, 2020 U.S. History The White House Historical Association The First Ladies (Elizabeth Monroe\u2026\" - https://www.facebook.com/groups/234039950342068/posts/873694966376560\n[21] LearningPlunge on Instagram: \"On March 15, 1820, after voting to separate from Massachusetts, Maine became the 23rd state as part \u2026\" - https://www.instagram.com/p/C4iE8TULT1f\n[22] When Did Maine Become a State? The Missouri Compromise and March 15, 1820 - StatesLaws - https://stateslaws.com/when-did-maine-become-a-state-the-missouri-compromise-and-march-15-1820\n[23] Early Statehood | Bicentennial_2 | Openaccess - https://digitalarchives.maine.gov/bicentennial_2\n",
+ "sources": {
+  "1": {
+   "url": "https://www.britannica.com/event/destruction-of-the-Maine",
+   "title": "Destruction of the USS Maine| U.S. Naval History, USS Maine, Spanish-American War, Cuban War of Independence, Yellow Journalism, & History | Britannica"
+  },
+  "2": {
+   "url": "https://www.reddit.com/r/wikipedia/comments/1oxcwxn/uss_maine_was_a_united_states_navy_ship_that_sank",
+   "title": "USS Maine was a United States Navy ship that sank in Havana Harbor ..."
+  },
+  "3": {
+   "url": "https://www.loc.gov/item/today-in-history/february-15",
+   "title": "Today in History - February 15"
+  },
+  "4": {
+   "url": "https://www.historytoday.com/archive/sinking-maine",
+   "title": "The Sinking of the Maine"
+  },
+  "5": {
+   "url": "https://legallegacy.wordpress.com/2014/02/15/february-15-1898-explosion-of-the-u-s-battleship-maine-in-havana",
+   "title": "February 15, 1898 \u2013 Explosion of the U.S. Battleship Maine in Havana"
+  },
+  "6": {
+   "url": "http://www.nhgallery.org/uss-maine",
+   "title": "U.S.S. Maine | Nautical History Gallery & Museum"
+  },
+  "7": {
+   "url": "https://en.wikipedia.org/wiki/USS_Maine",
+   "title": "USS Maine"
+  },
+  "8": {
+   "url": "https://www.alamy.com/on-november-18-1889-the-battleship-uss-maine-acr-1-is-launched-at-the-new-york-navy-yard-she-was-commissioned-in-1895-and-was-the-first-us-navy-warship-to-be-named-after-the-state-of-maine-she-gains-national-attention-when-she-exploded-suddenly-on-february-15-1898-while-in-havana-harbor-cuba-the-hampton-roads-naval-museum-contains-a-detailed-model-of-the-uss-maine-in-their-gallery-behind-the-model-is-the-naval-jack-from-the-maine-divers-investigating-the-explosion-on-the-battleship-recovered-the-jack-from-the-maine-on-the-reverse-it-reads-union-no-3-navy-yard-new-york-1892-th-image225517242.html",
+   "title": "On November 18, 1889, the battleship USS Maine (ACR 1) is launched at the New York Navy Yard. She was commissioned in 1895, and was the first US Navy warship to be named after the state of Maine. She gains national attention when she exploded suddenly on February 15, 1898 while in Havana Harbor, Cuba. The Hampton Roads Naval Museum contains a detailed model of the USS Maine in their gallery. Behind the model is the Naval Jack from the Maine. Divers investigating the explosion on the battleship recovered the jack from the Maine. On the reverse, it reads \u201cUnion No. 3 Navy Yard New York 1892.\u201d Th Stock Photo - Alamy"
+  },
+  "9": {
+   "url": "https://www.flickr.com/photos/adavey/29840799035",
+   "title": "The Battleship Maine | The Maine at Sea Oil on canvas Image \u2026 | Flickr"
+  },
+  "10": {
+   "url": "https://en-academic.com/dic.nsf/enwiki/126325",
+   "title": "USS Maine (BB-10)"
+  },
+  "11": {
+   "url": "https://www.newscentermaine.com/article/news/local/uss-maine-comes-to-maine-sub-sailors-connect-to-its-namesake-state-military-history/97-22f6161f-8e9e-44ad-a0cb-86076ce18f50",
+   "title": "USS Maine comes to Maine: Sub sailors connect to namesake state | newscentermaine.com"
+  },
+  "12": {
+   "url": "https://www.answers.com/travel-destinations/What_are_the_dates_that_each_state_was_admitted_into_the_union",
+   "title": "What are the dates that each state was admitted into the union? - Answers"
+  },
+  "13": {
+   "url": "https://www.facebook.com/firstladiesman/posts/nov-11-1889-washington-was-admitted-as-the-42nd-state-of-the-usa-caroline-harris/4565311743739679",
+   "title": "Washington was admitted as the 42nd state of the USA. Caroline ..."
+  },
+  "14": {
+   "url": "https://www.facebook.com/MaineStateArchives/posts/on-this-date-in-1820-maine-officially-entered-the-union-and-became-the-23rd-stat/1397762169048662",
+   "title": "Maine State Archives on Facebook: \"On this date in 1820, Maine officially entered the Union and became the 23rd state of America. \u201cAn A\u2026\""
+  },
+  "15": {
+   "url": "https://onl.li/tools/historical-events-448/united-states/maine-admitted-as-the-23rd-state-15-march-1820",
+   "title": "Maine Admitted as the 23rd State \u2014 Historical Events | ONL"
+  },
+  "16": {
+   "url": "https://content.govdelivery.com/accounts/MEGOV/bulletins/712131",
+   "title": "Governor Highlights Maine Statehood Day"
+  },
+  "17": {
+   "url": "https://www.headcountcoffee.com/blogs/on-this-day/on-this-day-march-15-1820-maine-admitted-as-23rd-state",
+   "title": "On This Day, March 15: 1820 Maine Admitted as 23rd State \u2013 Headcount Coffee"
+  },
+  "18": {
+   "url": "https://www.instagram.com/p/DV5xKvRGNRE",
+   "title": "Maine State Archives on Instagram: \"On this date in 1820, Maine officially entered the Union and became the 23rd state of America. \u201cAn A\u2026\""
+  },
+  "19": {
+   "url": "https://www.facebook.com/groups/232264111587505/posts/1437751437705427",
+   "title": "Jackson Eggers on Facebook: \"Maine was admitted as a free state in March of 1820 under President James Monroe as part of the Miss\u2026\""
+  },
+  "20": {
+   "url": "https://www.facebook.com/groups/234039950342068/posts/873694966376560",
+   "title": "Betty Briner Davidson on Facebook: \"April 2, 2020 U.S. History The White House Historical Association The First Ladies (Elizabeth Monroe\u2026\""
+  },
+  "21": {
+   "url": "https://www.instagram.com/p/C4iE8TULT1f",
+   "title": "LearningPlunge on Instagram: \"On March 15, 1820, after voting to separate from Massachusetts, Maine became the 23rd state as part \u2026\""
+  },
+  "22": {
+   "url": "https://stateslaws.com/when-did-maine-become-a-state-the-missouri-compromise-and-march-15-1820",
+   "title": "When Did Maine Become a State? The Missouri Compromise and March 15, 1820 - StatesLaws"
+  },
+  "23": {
+   "url": "https://digitalarchives.maine.gov/bicentennial_2",
+   "title": "Early Statehood | Bicentennial_2 | Openaccess"
+  }
+ },
+ "notes": [
+  {
+   "fact": "The destruction of the Maine was an incident in which a mysterious explosion sank the U.S. battleship Maine in the harbor of Havana.",
+   "url": "https://www.britannica.com/event/destruction-of-the-Maine",
+   "title": "Destruction of the USS Maine| U.S. Naval History, USS Maine, Spanish-American War, Cuban War of Independence, Yellow Journalism, & History | Britannica",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "On February 15, 1898, an explosion sank the ship Maine.",
+   "url": "https://www.britannica.com/event/destruction-of-the-Maine",
+   "title": "Destruction of the USS Maine| U.S. Naval History, USS Maine, Spanish-American War, Cuban War of Independence, Yellow Journalism, & History | Britannica",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "The USS Maine was in the Havana Harbor, 1898.",
+   "url": "https://www.britannica.com/event/destruction-of-the-Maine",
+   "title": "Destruction of the USS Maine| U.S. Naval History, USS Maine, Spanish-American War, Cuban War of Independence, Yellow Journalism, & History | Britannica",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "The incident involved the U.S. battleship Maine in the harbor of Havana.",
+   "url": "https://www.britannica.com/event/destruction-of-the-Maine",
+   "title": "Destruction of the USS Maine| U.S. Naval History, USS Maine, Spanish-American War, Cuban War of Independence, Yellow Journalism, & History | Britannica",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "The destruction of the Maine occurred on February 15, 1898.",
+   "url": "https://www.britannica.com/event/destruction-of-the-Maine",
+   "title": "Destruction of the USS Maine| U.S. Naval History, USS Maine, Spanish-American War, Cuban War of Independence, Yellow Journalism, & History | Britannica",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "An explosion sinks the battleship, USS Maine, in Cuba's Havana harbor.",
+   "url": "https://www.reddit.com/r/wikipedia/comments/1oxcwxn/uss_maine_was_a_united_states_navy_ship_that_sank",
+   "title": "USS Maine was a United States Navy ship that sank in Havana Harbor ...",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "The explosion occurred on February 15, 1898.",
+   "url": "https://www.reddit.com/r/wikipedia/comments/1oxcwxn/uss_maine_was_a_united_states_navy_ship_that_sank",
+   "title": "USS Maine was a United States Navy ship that sank in Havana Harbor ...",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "On February 15, 1898, an explosion of unknown origin sank the battleship U.S.S. Maine in the Havana, Cuba harbor.",
+   "url": "https://www.loc.gov/item/today-in-history/february-15",
+   "title": "Today in History - February 15",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "The sinking of the Maine incited United States\u2019 passions against Spain.",
+   "url": "https://www.loc.gov/item/today-in-history/february-15",
+   "title": "Today in History - February 15",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "The Maine had been sent to Cuba to protect the interests of Americans there after riots broke out in Havana in January.",
+   "url": "https://www.loc.gov/item/today-in-history/february-15",
+   "title": "Today in History - February 15",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "An official U.S. Naval Court of Inquiry reported on March 28 that the ship had been blown up by a mine.",
+   "url": "https://www.loc.gov/item/today-in-history/february-15",
+   "title": "Today in History - February 15",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "The ship was one of the first American battleships and built at a cost of more than two million dollars.",
+   "url": "https://www.loc.gov/item/today-in-history/february-15",
+   "title": "Today in History - February 15",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "The United States battleship Maine was blown up in Havana harbour on 15 February 1898.",
+   "url": "https://www.historytoday.com/archive/sinking-maine",
+   "title": "The Sinking of the Maine",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "The Maine sank in Havana harbour on 15 February 1898.",
+   "url": "https://www.historytoday.com/archive/sinking-maine",
+   "title": "The Sinking of the Maine",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "The explosion killed 260 officers and men on board the Maine.",
+   "url": "https://www.historytoday.com/archive/sinking-maine",
+   "title": "The Sinking of the Maine",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "The Maine had been showing the flag in Cuba.",
+   "url": "https://www.historytoday.com/archive/sinking-maine",
+   "title": "The Sinking of the Maine",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "The Maine was a United States battleship.",
+   "url": "https://www.historytoday.com/archive/sinking-maine",
+   "title": "The Sinking of the Maine",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "The U.S. battleship Maine blew up in Havana Harbor on February 15, 1898.",
+   "url": "https://legallegacy.wordpress.com/2014/02/15/february-15-1898-explosion-of-the-u-s-battleship-maine-in-havana",
+   "title": "February 15, 1898 \u2013 Explosion of the U.S. Battleship Maine in Havana",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "The explosion killed 260 crew members.",
+   "url": "https://legallegacy.wordpress.com/2014/02/15/february-15-1898-explosion-of-the-u-s-battleship-maine-in-havana",
+   "title": "February 15, 1898 \u2013 Explosion of the U.S. Battleship Maine in Havana",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "USS Maine entered Havana harbor on January 25, 1898.",
+   "url": "https://legallegacy.wordpress.com/2014/02/15/february-15-1898-explosion-of-the-u-s-battleship-maine-in-havana",
+   "title": "February 15, 1898 \u2013 Explosion of the U.S. Battleship Maine in Havana",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "USS Maine (ACR-1), commissioned in 1895, was the first United States Navy ship to be named after the state of Maine.",
+   "url": "http://www.nhgallery.org/uss-maine",
+   "title": "U.S.S. Maine | Nautical History Gallery & Museum",
+   "subq_id": "sq2",
+   "root": "sq2"
+  },
+  {
+   "fact": "USS Maine (ACR-1), commissioned in 1895, was the first United States Navy ship to be named after the state of Maine.",
+   "url": "http://www.nhgallery.org/uss-maine",
+   "title": "U.S.S. Maine | Nautical History Gallery & Museum",
+   "subq_id": "sq2",
+   "root": "sq2"
+  },
+  {
+   "fact": "Four ships of the United States Navy have borne the name USS Maine, named for the 23rd state.",
+   "url": "https://en.wikipedia.org/wiki/USS_Maine",
+   "title": "USS Maine",
+   "subq_id": "sq2",
+   "root": "sq2"
+  },
+  {
+   "fact": "the first US Navy warship to be named after the state of Maine.",
+   "url": "https://www.alamy.com/on-november-18-1889-the-battleship-uss-maine-acr-1-is-launched-at-the-new-york-navy-yard-she-was-commissioned-in-1895-and-was-the-first-us-navy-warship-to-be-named-after-the-state-of-maine-she-gains-national-attention-when-she-exploded-suddenly-on-february-15-1898-while-in-havana-harbor-cuba-the-hampton-roads-naval-museum-contains-a-detailed-model-of-the-uss-maine-in-their-gallery-behind-the-model-is-the-naval-jack-from-the-maine-divers-investigating-the-explosion-on-the-battleship-recovered-the-jack-from-the-maine-on-the-reverse-it-reads-union-no-3-navy-yard-new-york-1892-th-image225517242.html",
+   "title": "On November 18, 1889, the battleship USS Maine (ACR 1) is launched at the New York Navy Yard. She was commissioned in 1895, and was the first US Navy warship to be named after the state of Maine. She gains national attention when she exploded suddenly on February 15, 1898 while in Havana Harbor, Cuba. The Hampton Roads Naval Museum contains a detailed model of the USS Maine in their gallery. Behind the model is the Naval Jack from the Maine. Divers investigating the explosion on the battleship recovered the jack from the Maine. On the reverse, it reads \u201cUnion No. 3 Navy Yard New York 1892.\u201d Th Stock Photo - Alamy",
+   "subq_id": "sq2",
+   "root": "sq2"
+  },
+  {
+   "fact": "USS Maine (ACR-1) was the first United States Navy ship to be named after the state of Maine.",
+   "url": "https://www.flickr.com/photos/adavey/29840799035",
+   "title": "The Battleship Maine | The Maine at Sea Oil on canvas Image \u2026 | Flickr",
+   "subq_id": "sq2",
+   "root": "sq2"
+  },
+  {
+   "fact": "USS Maine (BB-10) was the second ship of the United States Navy to be named in honor of the 23rd state.",
+   "url": "https://en-academic.com/dic.nsf/enwiki/126325",
+   "title": "USS Maine (BB-10)",
+   "subq_id": "sq2",
+   "root": "sq2"
+  },
+  {
+   "fact": "The ballistic missile submarine, the USS Maine, usually prowls the Pacific ocean.",
+   "url": "https://www.newscentermaine.com/article/news/local/uss-maine-comes-to-maine-sub-sailors-connect-to-its-namesake-state-military-history/97-22f6161f-8e9e-44ad-a0cb-86076ce18f50",
+   "title": "USS Maine comes to Maine: Sub sailors connect to namesake state | newscentermaine.com",
+   "subq_id": "sq2",
+   "root": "sq2"
+  },
+  {
+   "fact": "The USS Maine has only made a single visit to the state she is named for.",
+   "url": "https://www.newscentermaine.com/article/news/local/uss-maine-comes-to-maine-sub-sailors-connect-to-its-namesake-state-military-history/97-22f6161f-8e9e-44ad-a0cb-86076ce18f50",
+   "title": "USS Maine comes to Maine: Sub sailors connect to namesake state | newscentermaine.com",
+   "subq_id": "sq2",
+   "root": "sq2"
+  },
+  {
+   "fact": "Crew members of the USS Maine visit the state their submarine was named after.",
+   "url": "https://www.newscentermaine.com/article/news/local/uss-maine-comes-to-maine-sub-sailors-connect-to-its-namesake-state-military-history/97-22f6161f-8e9e-44ad-a0cb-86076ce18f50",
+   "title": "USS Maine comes to Maine: Sub sailors connect to namesake state | newscentermaine.com",
+   "subq_id": "sq2",
+   "root": "sq2"
+  },
+  {
+   "fact": "Louisiana was admitted on April 30, 1812.",
+   "url": "https://www.answers.com/travel-destinations/What_are_the_dates_that_each_state_was_admitted_into_the_union",
+   "title": "What are the dates that each state was admitted into the union? - Answers",
+   "subq_id": "sq3",
+   "root": "sq3"
+  },
+  {
+   "fact": "Indiana was admitted on December 11, 1816.",
+   "url": "https://www.answers.com/travel-destinations/What_are_the_dates_that_each_state_was_admitted_into_the_union",
+   "title": "What are the dates that each state was admitted into the union? - Answers",
+   "subq_id": "sq3",
+   "root": "sq3"
+  },
+  {
+   "fact": "Mississippi was admitted on December 10, 1817.",
+   "url": "https://www.answers.com/travel-destinations/What_are_the_dates_that_each_state_was_admitted_into_the_union",
+   "title": "What are the dates that each state was admitted into the union? - Answers",
+   "subq_id": "sq3",
+   "root": "sq3"
+  },
+  {
+   "fact": "Illinois was admitted on December 3, 1818.",
+   "url": "https://www.answers.com/travel-destinations/What_are_the_dates_that_each_state_was_admitted_into_the_union",
+   "title": "What are the dates that each state was admitted into the union? - Answers",
+   "subq_id": "sq3",
+   "root": "sq3"
+  },
+  {
+   "fact": "Alabama was admitted on December 14, 1819.",
+   "url": "https://www.answers.com/travel-destinations/What_are_the_dates_that_each_state_was_admitted_into_the_union",
+   "title": "What are the dates that each state was admitted into the union? - Answers",
+   "subq_id": "sq3",
+   "root": "sq3"
+  },
+  {
+   "fact": "Nov 11, 1889 - Washington was admitted as the 42nd state of the USA.",
+   "url": "https://www.facebook.com/firstladiesman/posts/nov-11-1889-washington-was-admitted-as-the-42nd-state-of-the-usa-caroline-harris/4565311743739679",
+   "title": "Washington was admitted as the 42nd state of the USA. Caroline ...",
+   "subq_id": "sq4",
+   "root": "sq4"
+  },
+  {
+   "fact": "Caroline Harrison was First Lady at the time.",
+   "url": "https://www.facebook.com/firstladiesman/posts/nov-11-1889-washington-was-admitted-as-the-42nd-state-of-the-usa-caroline-harris/4565311743739679",
+   "title": "Washington was admitted as the 42nd state of the USA. Caroline ...",
+   "subq_id": "sq4",
+   "root": "sq4"
+  },
+  {
+   "fact": "Maine officially entered the Union on March 15, 1820.",
+   "url": "https://www.facebook.com/MaineStateArchives/posts/on-this-date-in-1820-maine-officially-entered-the-union-and-became-the-23rd-stat/1397762169048662",
+   "title": "Maine State Archives on Facebook: \"On this date in 1820, Maine officially entered the Union and became the 23rd state of America. \u201cAn A\u2026\"",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "\"An Act For The Admission Of The State of Maine Into The Union\" was signed into law March 3rd by President James Monroe, with the intent that the law take effect on the 15th of March.",
+   "url": "https://www.facebook.com/MaineStateArchives/posts/on-this-date-in-1820-maine-officially-entered-the-union-and-became-the-23rd-stat/1397762169048662",
+   "title": "Maine State Archives on Facebook: \"On this date in 1820, Maine officially entered the Union and became the 23rd state of America. \u201cAn A\u2026\"",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "On March 15, 1820, Maine officially entered the United States as the 23rd state.",
+   "url": "https://onl.li/tools/historical-events-448/united-states/maine-admitted-as-the-23rd-state-15-march-1820",
+   "title": "Maine Admitted as the 23rd State \u2014 Historical Events | ONL",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "Congress approved Maine's admission act on March 3, 1820, with statehood taking effect March 15.",
+   "url": "https://onl.li/tools/historical-events-448/united-states/maine-admitted-as-the-23rd-state-15-march-1820",
+   "title": "Maine Admitted as the 23rd State \u2014 Historical Events | ONL",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "Maine legally became the 23rd state on March 15, 1820.",
+   "url": "https://onl.li/tools/historical-events-448/united-states/maine-admitted-as-the-23rd-state-15-march-1820",
+   "title": "Maine Admitted as the 23rd State \u2014 Historical Events | ONL",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "Maine was admitted to the Union on March 15, 1820.",
+   "url": "https://content.govdelivery.com/accounts/MEGOV/bulletins/712131",
+   "title": "Governor Highlights Maine Statehood Day",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "Maine became the twenty-third state.",
+   "url": "https://content.govdelivery.com/accounts/MEGOV/bulletins/712131",
+   "title": "Governor Highlights Maine Statehood Day",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "Maine entered the Union as a 'free state' on March 15, 1820 through the Missouri Compromise.",
+   "url": "https://content.govdelivery.com/accounts/MEGOV/bulletins/712131",
+   "title": "Governor Highlights Maine Statehood Day",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "On March 15, 1820, Congress admitted Maine to the United States as the 23rd state.",
+   "url": "https://www.headcountcoffee.com/blogs/on-this-day/on-this-day-march-15-1820-maine-admitted-as-23rd-state",
+   "title": "On This Day, March 15: 1820 Maine Admitted as 23rd State \u2013 Headcount Coffee",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "President James Monroe signed the enabling act after both chambers approved Maine\u2019s separation from Massachusetts.",
+   "url": "https://www.headcountcoffee.com/blogs/on-this-day/on-this-day-march-15-1820-maine-admitted-as-23rd-state",
+   "title": "On This Day, March 15: 1820 Maine Admitted as 23rd State \u2013 Headcount Coffee",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "On this date in 1820, Maine officially entered the Union.",
+   "url": "https://www.instagram.com/p/DV5xKvRGNRE",
+   "title": "Maine State Archives on Instagram: \"On this date in 1820, Maine officially entered the Union and became the 23rd state of America. \u201cAn A\u2026\"",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "Maine officially entered the Union and became the 23rd state of America.",
+   "url": "https://www.instagram.com/p/DV5xKvRGNRE",
+   "title": "Maine State Archives on Instagram: \"On this date in 1820, Maine officially entered the Union and became the 23rd state of America. \u201cAn A\u2026\"",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "Maine officially entered the Union and became the 23rd state of America on this date in 1820.",
+   "url": "https://www.instagram.com/p/DV5xKvRGNRE",
+   "title": "Maine State Archives on Instagram: \"On this date in 1820, Maine officially entered the Union and became the 23rd state of America. \u201cAn A\u2026\"",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "An Act For The Admission Of The State of Maine Into The Union was signed into law March 3rd by President James Monroe.",
+   "url": "https://www.instagram.com/p/DV5xKvRGNRE",
+   "title": "Maine State Archives on Instagram: \"On this date in 1820, Maine officially entered the Union and became the 23rd state of America. \u201cAn A\u2026\"",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "The graphic shows a copy of the Act For The Admission Of The State of Maine Into The Union with the text at the bottom saying March 15 1820 Maine Statehood.",
+   "url": "https://www.instagram.com/p/DV5xKvRGNRE",
+   "title": "Maine State Archives on Instagram: \"On this date in 1820, Maine officially entered the Union and became the 23rd state of America. \u201cAn A\u2026\"",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "Maine officially entered the Union in 1820.",
+   "url": "https://www.facebook.com/MaineStateArchives/posts/on-this-date-in-1820-maine-officially-entered-the-union-and-became-the-23rd-stat/1397762169048662",
+   "title": "Maine State Archives on Facebook: \"On this date in 1820, Maine officially entered the Union and became the 23rd state of America. \u201cAn A\u2026\"",
+   "subq_id": "sq4.r1",
+   "root": "sq4"
+  },
+  {
+   "fact": "Maine became the 23rd state of America.",
+   "url": "https://www.facebook.com/MaineStateArchives/posts/on-this-date-in-1820-maine-officially-entered-the-union-and-became-the-23rd-stat/1397762169048662",
+   "title": "Maine State Archives on Facebook: \"On this date in 1820, Maine officially entered the Union and became the 23rd state of America. \u201cAn A\u2026\"",
+   "subq_id": "sq4.r1",
+   "root": "sq4"
+  },
+  {
+   "fact": "\"An Act For The Admission Of The State of Maine Into The Union\" was signed into law March 3rd by President James Monroe.",
+   "url": "https://www.facebook.com/MaineStateArchives/posts/on-this-date-in-1820-maine-officially-entered-the-union-and-became-the-23rd-stat/1397762169048662",
+   "title": "Maine State Archives on Facebook: \"On this date in 1820, Maine officially entered the Union and became the 23rd state of America. \u201cAn A\u2026\"",
+   "subq_id": "sq4.r1",
+   "root": "sq4"
+  },
+  {
+   "fact": "The law was intended to take effect on the 15th of March.",
+   "url": "https://www.facebook.com/MaineStateArchives/posts/on-this-date-in-1820-maine-officially-entered-the-union-and-became-the-23rd-stat/1397762169048662",
+   "title": "Maine State Archives on Facebook: \"On this date in 1820, Maine officially entered the Union and became the 23rd state of America. \u201cAn A\u2026\"",
+   "subq_id": "sq4.r1",
+   "root": "sq4"
+  },
+  {
+   "fact": "The original letter, signed by James Monroe, is at the Archives.",
+   "url": "https://www.facebook.com/MaineStateArchives/posts/on-this-date-in-1820-maine-officially-entered-the-union-and-became-the-23rd-stat/1397762169048662",
+   "title": "Maine State Archives on Facebook: \"On this date in 1820, Maine officially entered the Union and became the 23rd state of America. \u201cAn A\u2026\"",
+   "subq_id": "sq4.r1",
+   "root": "sq4"
+  },
+  {
+   "fact": "Maine was admitted as a free state in March of 1820 under President James Monroe.",
+   "url": "https://www.facebook.com/groups/232264111587505/posts/1437751437705427",
+   "title": "Jackson Eggers on Facebook: \"Maine was admitted as a free state in March of 1820 under President James Monroe as part of the Miss\u2026\"",
+   "subq_id": "sq4.r1",
+   "root": "sq4"
+  },
+  {
+   "fact": "Maine officially entered the Union and became the 23rd state of America in 1820.",
+   "url": "https://www.instagram.com/p/DV5xKvRGNRE",
+   "title": "Maine State Archives on Instagram: \"On this date in 1820, Maine officially entered the Union and became the 23rd state of America. \u201cAn A\u2026\"",
+   "subq_id": "sq4.r1",
+   "root": "sq4"
+  },
+  {
+   "fact": "\"An Act For The Admission Of The State of Maine Into The Union\" was signed into law March 3rd by President James Monroe.",
+   "url": "https://www.instagram.com/p/DV5xKvRGNRE",
+   "title": "Maine State Archives on Instagram: \"On this date in 1820, Maine officially entered the Union and became the 23rd state of America. \u201cAn A\u2026\"",
+   "subq_id": "sq4.r1",
+   "root": "sq4"
+  },
+  {
+   "fact": "The act was intended to take effect on the 15th of March, 1820.",
+   "url": "https://www.instagram.com/p/DV5xKvRGNRE",
+   "title": "Maine State Archives on Instagram: \"On this date in 1820, Maine officially entered the Union and became the 23rd state of America. \u201cAn A\u2026\"",
+   "subq_id": "sq4.r1",
+   "root": "sq4"
+  },
+  {
+   "fact": "Elizabeth Jane Monroe was the First Lady of the United States from 1817 to 1825.",
+   "url": "https://www.facebook.com/groups/234039950342068/posts/873694966376560",
+   "title": "Betty Briner Davidson on Facebook: \"April 2, 2020 U.S. History The White House Historical Association The First Ladies (Elizabeth Monroe\u2026\"",
+   "subq_id": "sq4.r2",
+   "root": "sq4"
+  },
+  {
+   "fact": "Her husband was re-elected to a second term in office in 1820.",
+   "url": "https://www.facebook.com/groups/234039950342068/posts/873694966376560",
+   "title": "Betty Briner Davidson on Facebook: \"April 2, 2020 U.S. History The White House Historical Association The First Ladies (Elizabeth Monroe\u2026\"",
+   "subq_id": "sq4.r2",
+   "root": "sq4"
+  },
+  {
+   "fact": "She remained in her role of First Lady until March 4, 1825.",
+   "url": "https://www.facebook.com/groups/234039950342068/posts/873694966376560",
+   "title": "Betty Briner Davidson on Facebook: \"April 2, 2020 U.S. History The White House Historical Association The First Ladies (Elizabeth Monroe\u2026\"",
+   "subq_id": "sq4.r2",
+   "root": "sq4"
+  },
+  {
+   "fact": "Maine became the 23rd state on March 15, 1820.",
+   "url": "https://www.instagram.com/p/C4iE8TULT1f",
+   "title": "LearningPlunge on Instagram: \"On March 15, 1820, after voting to separate from Massachusetts, Maine became the 23rd state as part \u2026\"",
+   "subq_id": "sq4.r2",
+   "root": "sq4"
+  },
+  {
+   "fact": "Maine became a state as part of a compromise under President Monroe.",
+   "url": "https://www.instagram.com/p/C4iE8TULT1f",
+   "title": "LearningPlunge on Instagram: \"On March 15, 1820, after voting to separate from Massachusetts, Maine became the 23rd state as part \u2026\"",
+   "subq_id": "sq4.r2",
+   "root": "sq4"
+  },
+  {
+   "fact": "President Monroe signed the Missouri Compromise into law and Maine became the 23rd state on March 15, 1820.",
+   "url": "https://www.instagram.com/p/C4iE8TULT1f",
+   "title": "LearningPlunge on Instagram: \"On March 15, 1820, after voting to separate from Massachusetts, Maine became the 23rd state as part \u2026\"",
+   "subq_id": "sq4.r2",
+   "root": "sq4"
+  },
+  {
+   "fact": "Maine became a state on March 15, 1820.",
+   "url": "https://stateslaws.com/when-did-maine-become-a-state-the-missouri-compromise-and-march-15-1820",
+   "title": "When Did Maine Become a State? The Missouri Compromise and March 15, 1820 - StatesLaws",
+   "subq_id": "sq4.r2",
+   "root": "sq4"
+  },
+  {
+   "fact": "Maine entered the Union as the 23rd state.",
+   "url": "https://stateslaws.com/when-did-maine-become-a-state-the-missouri-compromise-and-march-15-1820",
+   "title": "When Did Maine Become a State? The Missouri Compromise and March 15, 1820 - StatesLaws",
+   "subq_id": "sq4.r2",
+   "root": "sq4"
+  },
+  {
+   "fact": "President James Monroe signed the Missouri Compromise on March 6, 1820.",
+   "url": "https://stateslaws.com/when-did-maine-become-a-state-the-missouri-compromise-and-march-15-1820",
+   "title": "When Did Maine Become a State? The Missouri Compromise and March 15, 1820 - StatesLaws",
+   "subq_id": "sq4.r2",
+   "root": "sq4"
+  },
+  {
+   "fact": "Maine was officially admitted to the Union on March 15, 1820.",
+   "url": "https://stateslaws.com/when-did-maine-become-a-state-the-missouri-compromise-and-march-15-1820",
+   "title": "When Did Maine Become a State? The Missouri Compromise and March 15, 1820 - StatesLaws",
+   "subq_id": "sq4.r2",
+   "root": "sq4"
+  },
+  {
+   "fact": "On March 15, 1820, Congress admitted Maine to the United States as the 23rd state.",
+   "url": "https://www.headcountcoffee.com/blogs/on-this-day/on-this-day-march-15-1820-maine-admitted-as-23rd-state",
+   "title": "On This Day, March 15: 1820 Maine Admitted as 23rd State \u2013 Headcount Coffee",
+   "subq_id": "sq4.r2",
+   "root": "sq4"
+  },
+  {
+   "fact": "President James Monroe signed the enabling act.",
+   "url": "https://www.headcountcoffee.com/blogs/on-this-day/on-this-day-march-15-1820-maine-admitted-as-23rd-state",
+   "title": "On This Day, March 15: 1820 Maine Admitted as 23rd State \u2013 Headcount Coffee",
+   "subq_id": "sq4.r2",
+   "root": "sq4"
+  },
+  {
+   "fact": "Maine entered the Union as a free state.",
+   "url": "https://www.headcountcoffee.com/blogs/on-this-day/on-this-day-march-15-1820-maine-admitted-as-23rd-state",
+   "title": "On This Day, March 15: 1820 Maine Admitted as 23rd State \u2013 Headcount Coffee",
+   "subq_id": "sq4.r2",
+   "root": "sq4"
+  },
+  {
+   "fact": "Maine's admission was part of the Missouri Compromise legislation.",
+   "url": "https://www.headcountcoffee.com/blogs/on-this-day/on-this-day-march-15-1820-maine-admitted-as-23rd-state",
+   "title": "On This Day, March 15: 1820 Maine Admitted as 23rd State \u2013 Headcount Coffee",
+   "subq_id": "sq4.r2",
+   "root": "sq4"
+  },
+  {
+   "fact": "Maine's statehood was linked to Missouri's simultaneous application.",
+   "url": "https://www.headcountcoffee.com/blogs/on-this-day/on-this-day-march-15-1820-maine-admitted-as-23rd-state",
+   "title": "On This Day, March 15: 1820 Maine Admitted as 23rd State \u2013 Headcount Coffee",
+   "subq_id": "sq4.r2",
+   "root": "sq4"
+  },
+  {
+   "fact": "Maine officially entered the Union as the 23rd state on March 15, 1820.",
+   "url": "https://onl.li/tools/historical-events-448/united-states/maine-admitted-as-the-23rd-state-15-march-1820",
+   "title": "Maine Admitted as the 23rd State \u2014 Historical Events | ONL",
+   "subq_id": "sq4.r2",
+   "root": "sq4"
+  },
+  {
+   "fact": "Congress approved Maine's admission act on March 3, 1820.",
+   "url": "https://onl.li/tools/historical-events-448/united-states/maine-admitted-as-the-23rd-state-15-march-1820",
+   "title": "Maine Admitted as the 23rd State \u2014 Historical Events | ONL",
+   "subq_id": "sq4.r2",
+   "root": "sq4"
+  },
+  {
+   "fact": "Maine's admission was part of the broader Missouri Compromise settlement.",
+   "url": "https://onl.li/tools/historical-events-448/united-states/maine-admitted-as-the-23rd-state-15-march-1820",
+   "title": "Maine Admitted as the 23rd State \u2014 Historical Events | ONL",
+   "subq_id": "sq4.r2",
+   "root": "sq4"
+  },
+  {
+   "fact": "President James Monroe approved An Act for the admission of the state of Maine into the Union on March 3, 1820.",
+   "url": "https://onl.li/tools/historical-events-448/united-states/maine-admitted-as-the-23rd-state-15-march-1820",
+   "title": "Maine Admitted as the 23rd State \u2014 Historical Events | ONL",
+   "subq_id": "sq4.r2",
+   "root": "sq4"
+  },
+  {
+   "fact": "Maine legally became the 23rd state on March 15, 1820.",
+   "url": "https://onl.li/tools/historical-events-448/united-states/maine-admitted-as-the-23rd-state-15-march-1820",
+   "title": "Maine Admitted as the 23rd State \u2014 Historical Events | ONL",
+   "subq_id": "sq4.r2",
+   "root": "sq4"
+  },
+  {
+   "fact": "On March 15, 1820, the District of Maine officially became a state.",
+   "url": "https://digitalarchives.maine.gov/bicentennial_2",
+   "title": "Early Statehood | Bicentennial_2 | Openaccess",
+   "subq_id": "sq4.r2",
+   "root": "sq4"
+  },
+  {
+   "fact": "The Act of Separation was signed by President James Monroe.",
+   "url": "https://digitalarchives.maine.gov/bicentennial_2",
+   "title": "Early Statehood | Bicentennial_2 | Openaccess",
+   "subq_id": "sq4.r2",
+   "root": "sq4"
+  }
+ ],
+ "drafts": [
+  {
+   "round": 1,
+   "answer": "The US Naval ship that sunk in Havana Harbor on February 15, 1898, is named for the state of Maine, which was admitted to the Union while Caroline Harrison was serving as First Lady.",
+   "p_answered": 0.05,
+   "coverage": {
+    "sq1": 0.99,
+    "sq2": 0.97,
+    "sq3": 0.11,
+    "sq4": 0.09
+   },
+   "gaps": [
+    [
+     "sq3",
+     "When was that state admitted to the Union?  [only 1 supporting page(s), need 2; verifier coverage 0.11]"
+    ],
+    [
+     "sq4",
+     "Who was the First Lady of the United States when that state was admitted?  [only 1 supporting page(s), need 2; verifier coverage 0.09]"
+    ]
+   ],
+   "gate_failed": [
+    "sq3",
+    "sq4"
+   ],
+   "verdict": "not_achieved",
+   "notes": 36,
+   "fetches_used": 24,
+   "round_wall_s": 34.63
+  },
+  {
+   "round": 2,
+   "answer": "The US Naval ship that sunk in Havana Harbor on February 15, 1898, is named for the state of Maine, which was admitted to the Union while James Monroe was serving as President, not while a woman was serving as First Lady.",
+   "p_answered": 0.12,
+   "coverage": {
+    "sq1": 0.99,
+    "sq2": 0.98,
+    "sq3": 0.94,
+    "sq4": 0.24
+   },
+   "gaps": [
+    [
+     "sq4",
+     "First Lady Elizabeth Monroe 1820 when Maine became a state  [verifier coverage 0.24]"
+    ]
+   ],
+   "gate_failed": [],
+   "verdict": "not_achieved",
+   "notes": 60,
+   "fetches_used": 29,
+   "round_wall_s": 23.74
+  },
+  {
+   "round": 3,
+   "answer": "The US Naval ship that sunk in Havana Harbor on February 15, 1898, is named for the state of Maine, which was admitted to the Union while Elizabeth Jane Monroe was serving as First Lady.",
+   "p_answered": 0.9,
+   "coverage": {
+    "sq1": 0.99,
+    "sq2": 0.98,
+    "sq3": 0.95,
+    "sq4": 0.95
+   },
+   "gaps": [],
+   "gate_failed": [],
+   "verdict": "achieved",
+   "notes": 82,
+   "fetches_used": 32,
+   "round_wall_s": 264.7
+  }
+ ],
+ "goal": {
+  "objective": "The US Naval ship that sunk in Havana Harbor on February 15, 1898, is named for a state that was admitted to the Union while what woman was serving as First Lady?",
+  "status": "complete",
+  "phase": "executing",
+  "rounds": 3,
+  "stall_count": 1,
+  "sub_questions": [
+   {
+    "id": "sq1",
+    "root": "sq1",
+    "text": "What US Naval ship sank in Havana Harbor on February 15, 1898?",
+    "round": 0
+   },
+   {
+    "id": "sq2",
+    "root": "sq2",
+    "text": "For which US state is the USS Maine named?",
+    "round": 0
+   },
+   {
+    "id": "sq3",
+    "root": "sq3",
+    "text": "When was that state admitted to the Union?",
+    "round": 0
+   },
+   {
+    "id": "sq4",
+    "root": "sq4",
+    "text": "Who was the First Lady of the United States when that state was admitted?",
+    "round": 0
+   },
+   {
+    "id": "sq3.r1",
+    "root": "sq3",
+    "text": "Maine statehood date December 3 1820 admission to Union",
+    "round": 1
+   },
+   {
+    "id": "sq4.r1",
+    "root": "sq4",
+    "text": "First Lady Elizabeth Monroe 1820 when Maine became a state",
+    "round": 1
+   },
+   {
+    "id": "sq4.r2",
+    "root": "sq4",
+    "text": "First Lady Elizabeth Monroe 1820 when Maine became a state",
+    "round": 2
+   }
+  ],
+  "history": [
+   {
+    "event": "goal_created",
+    "round": 0,
+    "objective": "The US Naval ship that sunk in Havana Harbor on February 15, 1898, is named for a state that was admitted to the Union while what woman was serving as First Lady?"
+   },
+   {
+    "event": "planned",
+    "round": 0,
+    "sub_questions": [
+     "What US Naval ship sank in Havana Harbor on February 15, 1898?",
+     "For which US state is the USS Maine named?",
+     "When was that state admitted to the Union?",
+     "Who was the First Lady of the United States when that state was admitted?"
+    ]
+   },
+   {
+    "event": "round_started",
+    "round": 1,
+    "open": [
+     "sq1",
+     "sq2",
+     "sq3",
+     "sq4"
+    ]
+   },
+   {
+    "event": "verdict",
+    "round": 1,
+    "verdict": "not_achieved",
+    "p_answered": 0.05,
+    "gaps": [
+     "sq3",
+     "sq4"
+    ]
+   },
+   {
+    "event": "rewritten",
+    "round": 1,
+    "sub_questions": [
+     "Maine statehood date December 3 1820 admission to Union",
+     "First Lady Elizabeth Monroe 1820 when Maine became a state"
+    ]
+   },
+   {
+    "event": "round_started",
+    "round": 2,
+    "open": [
+     "sq3.r1",
+     "sq4.r1"
+    ]
+   },
+   {
+    "event": "verdict",
+    "round": 2,
+    "verdict": "not_achieved",
+    "p_answered": 0.12,
+    "gaps": [
+     "sq4"
+    ]
+   },
+   {
+    "event": "rewritten",
+    "round": 2,
+    "sub_questions": [
+     "First Lady Elizabeth Monroe 1820 when Maine became a state"
+    ]
+   },
+   {
+    "event": "round_started",
+    "round": 3,
+    "open": [
+     "sq4.r2"
+    ]
+   },
+   {
+    "event": "verdict",
+    "round": 3,
+    "verdict": "achieved",
+    "p_answered": 0.9,
+    "gaps": []
+   }
+  ]
+ },
+ "metrics": {
+  "total_wall_s": 329.66,
+  "stage_busy_s": {
+   "plan": 2.07,
+   "search": 9.47,
+   "embed_snippets": 4.25,
+   "embed_chunks": 256.78,
+   "fetch": 335.15,
+   "judge_relevance": 0.73,
+   "extract": 23.53,
+   "synthesize": 9.9,
+   "verify": 0.29,
+   "rewrite": 4.51
+  },
+  "stage_calls": {
+   "plan": 1,
+   "search": 7,
+   "embed_snippets": 7,
+   "embed_chunks": 45,
+   "fetch": 7,
+   "judge_relevance": 7,
+   "extract": 7,
+   "synthesize": 3,
+   "verify": 3,
+   "rewrite": 2
+  },
+  "models": {
+   "deepseek/deepseek-v3.2": {
+    "calls": 36,
+    "prompt_tokens": 28219,
+    "completion_tokens": 3251,
+    "cost_usd": 0.008835771999999999,
+    "latency_s": 92.84473013877869
+   },
+   "jev:typesafe/jev-1.14-20261014": {
+    "calls": 19,
+    "prompt_tokens": 56274,
+    "completion_tokens": 2063,
+    "cost_usd": 0.002363508,
+    "latency_s": 1.7907912731170654
+   },
+   "google/gemini-2.5-flash-lite": {
+    "calls": 3,
+    "prompt_tokens": 5091,
+    "completion_tokens": 1342,
+    "cost_usd": 0.0010459,
+    "latency_s": 9.900936126708984
+   }
+  },
+  "tokens_total": 96240,
+  "cost_usd": 0.012245,
+  "counters": {
+   "searches": 7,
+   "duplicate_urls_skipped": 7,
+   "snippets_embedded": 133,
+   "fetch_method:tavily_extract": 27,
+   "pages_fetch_attempted": 32,
+   "pages_fetched_ok": 29,
+   "chunks_embedded": 329,
+   "judge_calls": 16,
+   "passages_judged": 114,
+   "fetch_method:parallel_extract": 8,
+   "pages_kept": 27,
+   "fetch_method:excerpt": 3,
+   "pages_snippet_fallback": 3,
+   "fetch_fail_reason:tavily_extract_empty": 4,
+   "fetch_fail_reason:parallel_extract_empty": 1,
+   "fetch_fail_reason:http_404": 1,
+   "fetch_fail_reason:jina_too_short": 3,
+   "fetch_fail_reason:empty_extract": 2,
+   "fetch_method:direct_html:trafilatura": 1,
+   "illegal_citations_removed": 0,
+   "illegal_urls_removed": 0,
+   "rewrites": 2,
+   "disk_cache_hits": 7,
+   "page_cache_hits": 3,
+   "embedding_cache_hits": 4
+  }
+ },
+ "page_text": {
+  "http://www.nhgallery.org/uss-maine": "619-366-2469 (AHOY) [nauticalhistorygallery@gmail.com](mailto:nauticalhistorygallery@gmail.com)\n\n* [Facebook](https://www.facebook.com/Nautical-History-Gallery-170959883298712/)\n* [Google](#)\n* [RSS](http://www.nhgallery.org/feed/)\n\n* [Facebook](https://www.facebook.com/Nautical-History-Gallery-170959883298712/)\n* [Google](#)\n* [RSS](http://www.nhgallery.org/feed/)\n\n[![Nautical History Gallery & Museum](http://www.nhgallery.org/wp-content/uploads/2023/01/LogoColor-.png)](http://www.nhgallery.org/)\n\nSelect Page\n\n# U.S.S. MAINE\n\n![](http://www.nhgallery.org/wp-content/uploads/2016/04/maine.jpg)\n\nPersonal build, A commemorative model for the sailors that lost their lives onboard. Wood and metal, piano wire, jewelry findings\n\n[![](http://www.nhgallery.org/wp-content/uploads/2016/05/maine05.jpg)](http://www.nhgallery.org/wp-content/uploads/2016/05/maine05.jpg)\n\n[![](http://www.nhgallery.org/wp-content/uploads/2016/05/bridge.jpg)](http://www.nhgallery.org/wp-content/uploads/2016/05/bridge.jpg)\n\n[![](http://www.nhgallery.org/wp-content/uploads/2016/04/deck.jpg)](http://www.nhgallery.org/wp-content/uploads/2016/04/deck.jpg)\n\n[![](http://www.nhgallery.org/wp-content/uploads/2016/05/boatlaunch.jpg)](http://www.nhgallery.org/wp-content/uploads/2016/05/boatlaunch.jpg)\n\nUSS Maine (ACR-1), commissioned in 1895, was the first United States Navy ship to be named after the state of Maine.\n\n[Construction started](https://www.google.com/search?client=safari&rls=en&q=uss+maine+construction+started&stick=H4sIAAAAAAAAAOPgE-LUz9U3MLSsTCvUUs5OttJPyk8sKdYvzsgssErOzysuKSpNLsnMz1MoLkksKklNAQCSZAgaMgAAAA&sa=X&ved=0ahUKEwi66qq2oYLMAhUilYMKHTgPC_8Q6BMImwEoADAT):\u00a0October 17, 1888\n\n[Launched](https://www.google.com/search?client=safari&rls=en&q=uss+maine+launched&stick=H4sIAAAAAAAAAOPgE-LUz9U3MLSsTCvUEs9OttJPyk8sKdYvzsgssMpJLM1LzkhNAQACey2aJgAAAA&sa=X&ved=0ahUKEwi66qq2oYLMAhUilYMKHTgPC_8Q6BMIngEoADAU):\u00a0November 18, 1889\n\n[Length](https://www.google.com/search?client=safari&rls=en&q=uss+maine+length&stick=H4sIAAAAAAAAAOPgE-LUz9U3MLSsTCvUEs1OttJPyk8sKdYvzsgssMpJzUsvyQAAARxDKSQAAAA&sa=X&ved=0ahUKEwi66qq2oYLMAhUilYMKHTgPC_8Q6BMIoQEoADAV):\u00a0324\u2032\n\n[Beam](https://www.google.com/search?client=safari&rls=en&q=uss+maine+beam&stick=H4sIAAAAAAAAAOPgE-LUz9U3MLSsTCvUEs5OttJPyk8sKdYvzsgssEpKTcwFAK3aeAwiAAAA&sa=X&ved=0ahUKEwi66qq2oYLMAhUilYMKHTgPC_8Q6BMIpAEoADAW):\u00a057\u2032\n\n[Builder](https://www.google.com/search?client=safari&rls=en&q=uss+maine+builder&stick=H4sIAAAAAAAAAOPgE-LUz9U3MLSsTCvUks5OttJPyk8sKdYvzsgssAIRCkmlmTkpqUUAXeC71CoAAAA&sa=X&ved=0ahUKEwi66qq2oYLMAhUilYMKHTgPC_8Q6BMIpwEoADAX):\u00a0[Brooklyn Navy Yard](https://www.google.com/search?client=safari&rls=en&q=Brooklyn+Navy+Yard&stick=H4sIAAAAAAAAAOPgE-LUz9U3MLSsTCtU4gIxjUyLyoqLtaSzk630k_ITS4r1izMyC6xAhEJSaWZOSmoRAA5XQBQ2AAAA&sa=X&ved=0ahUKEwi66qq2oYLMAhUilYMKHTgPC_8QmxMIqAEoATAX)\n\n![](http://www.nhgallery.org/wp-content/uploads/2016/04/maineincuba.jpg)\n\nA massive explosion of unknown origin sinks the battleship USS\u00a0*Maine*\u00a0in Cuba\u2019s Havana harbor, killing 260 of the fewer than 400 American crew members aboard.\n\nOne of the first American battleships, the\u00a0*Maine*\u00a0weighed more than 6,000 tons and was built at a cost of more than $2 million. Ostensibly on a friendly visit, the\u00a0*Maine*\u00a0had been sent to Cuba to protect the interests of Americans there after a rebellion against Spanish rule broke out in Havana in January.\n\nAn official U.S. Naval Court of Inquiry ruled in March that the ship was blown up by a mine, without directly placing the blame on Spain. Much of Congress and a majority of the American public expressed little doubt that Spain was responsible and called for a declaration of war.\n\nSubsequent diplomatic failures to resolve the\u00a0*Maine*\u00a0matter, coupled with United States indignation over Spain\u2019s brutal suppression of the Cuban rebellion and continued losses to American investment, led to the outbreak of the Spanish-American War in April 1898.\n\nWithin three months, the United States had decisively defeated Spanish forces on land and sea, and in August an armistice halted the fighting. On December 12, 1898, the Treaty of Paris was signed between the United States and Spain, officially ending the Spanish-American War and granting the United States its first overseas empire with the ceding of such former Spanish possessions as Puerto Rico, Guam, and the Philippines.\n\nIn 1976, a team of American naval investigators concluded that the\u00a0*Maine*explosion was likely caused by a fire that ignited its ammunition stocks, not by a Spanish mine or act of sabotage.\n\n#### Project\u00a0Details\n\n**Client**Client Name  \n **Date**Date of Completion  \n **Skills\u00a0Model**\u00a0Design\n\nUSS\u00a0*Maine*\u00a0(ACR-1), commissioned in 1895, was the first\u00a0[United States Navy](http://www.wikiwand.com/en/United_States_Navy)\u00a0ship to be named after the state of\u00a0[Maine](http://www.wikiwand.com/en/Maine).[[a]](http://www.wikiwand.com/en/USS_Maine_(ACR-1)#citenotecommissioning1)[[1]](http://www.wikiwand.com/en/USS_Maine_(ACR-1)#citenoteFOOTNOTEReilly26Scheina352)\u00a0Originally classified as an\u00a0[armored cruiser](http://www.wikiwand.com/en/Armored_cruiser \"Armored cruiser\"), she was built in response to the\u00a0[Brazilian battleship\u00a0*Riachuelo*](http://www.wikiwand.com/en/Brazilian_battleship_Riachuelo)\u00a0and the increase of naval forces in Latin America.\u00a0*Maine*\u00a0and her near-sister ship\u00a0[*Texas*](http://www.wikiwand.com/en/USS_Texas_(1892) \"USS Texas (1892)\")reflected the latest European naval developments, with the layout of her main armament resembling that of the British\u00a0[ironclad](http://www.wikiwand.com/en/Ironclad_warship \"Ironclad warship\")\u00a0[*Inflexible*](http://www.wikiwand.com/en/HMS_Inflexible_(1876))\u00a0and comparable Italian ships. Her two\u00a0[gun turrets](http://www.wikiwand.com/en/Gun_turret)\u00a0were staggered\u00a0*en \u00e9chelon*, rather than on the centerline, with the fore gun\u00a0[sponsoned](http://www.wikiwand.com/en/Sponson \"Sponson\")\u00a0out on the\u00a0[starboard](http://www.wikiwand.com/en/Port_and_starboard \"Port and starboard\")\u00a0side of the ship and the aft gun on the port side,[[2]](http://www.wikiwand.com/en/USS_Maine_(ACR-1)#citenotehazegray3)\u00a0with cutaways in the superstructure to allow both to fire ahead, astern or across her deck. She dispensed with full masts thanks to the increased reliability of\u00a0[steam engines](http://www.wikiwand.com/en/Steam_engine)\u00a0by the time of her construction.\n\nDespite these advances,\u00a0*Maine*\u00a0was out of date by the time she entered service, due to her protracted construction period and changes in the role of ships of her type, naval tactics and technology.[[2]](http://www.wikiwand.com/en/USS_Maine_(ACR-1)#citenotehazegray3)\u00a0The general use of steel in warship construction precluded the use of ramming without danger to the attacking vessel. The potential for blast damage from firing end on or cross-deck discouraged\u00a0*en \u00e9chelon*\u00a0gun placement. The changing role of the armored cruiser from a small, heavily armored substitute for the battleship to a fast, lightly armored commerce raider also hastened her obsolescence. Despite these disadvantages,\u00a0*Maine*\u00a0was seen as an advance in American warship design.\n\n*Maine*\u00a0is best known for her loss in\u00a0[Havana Harbor](http://www.wikiwand.com/en/Havana_Harbor \"Havana Harbor\")\u00a0on the evening of 15 February 1898. Sent to protect U.S. interests during the\u00a0[Cuban revolt against Spain](http://www.wikiwand.com/en/Cuban_War_of_Independence), she exploded suddenly, without warning, and sank quickly, killing nearly three quarters of her crew. The cause and responsibility for her sinking remained unclear after a board of inquiry investigated. Nevertheless, popular opinion in the U.S., fanned by inflammatory articles printed in the \u201c[Yellow Press](http://www.wikiwand.com/en/Yellow_journalism)\u201d by\u00a0[William Randolph Hearst](http://www.wikiwand.com/en/William_Randolph_Hearst \"William Randolph Hearst\")and\u00a0[Joseph Pulitzer](http://www.wikiwand.com/en/Joseph_Pulitzer \"Joseph Pulitzer\"), blamed Spain. The phrase, \u201cremember the\u00a0*Maine*, to Hell with Spain\u201d, became a rallying cry for action, which came with the\u00a0[Spanish\u2013American War](http://www.wikiwand.com/en/Spanish%E2%80%93American_War \"Spanish\u2013American War\")\u00a0later that year. While the sinking of\u00a0*Maine*was not a direct cause for action, it served as a catalyst, accelerating the approach to a diplomatic impasse between the U.S. and Spain.\n\nThe cause of\u00a0*Maine*\u2018s sinking remains a subject of speculation. In 1898, an investigation of the explosion was carried out by a naval board appointed under the McKinley Administration. The consensus of the board was that\u00a0*Maine*\u00a0was destroyed by an external explosion from a mine. However, the validity of this investigation has been challenged. George W. Melville, a chief engineer in the Navy proposed that a more likely cause for the sinking was from a magazine explosion within the vessel. The Navy\u2019s leading ordnance expert, Philip R. Alger took this theory further by suggesting that the magazines were ignited by a spontaneous fire in a coal bunker.[[3]](http://www.wikiwand.com/en/USS_Maine_(ACR-1)#citenote4)\u00a0The coal used in\u00a0*Maine*\u00a0was bituminous coal, which is known for releasing\u00a0[firedamp](http://www.wikiwand.com/en/Firedamp), a gas that is prone to spontaneous explosions.[[4]](http://www.wikiwand.com/en/USS_Maine_(ACR-1)#citenote5)\u00a0There is stronger evidence that the explosion of\u00a0*Maine*\u00a0was caused by an internal coal fire which ignited the magazines. This was a likely cause of the explosion, rather than the initial hypothesis of a mine.\n\n[![](http://www.nhgallery.org/wp-content/uploads/2016/04/mainedeckplan.png)](http://www.nhgallery.org/wp-content/uploads/2016/04/mainedeckplan.png)\n\n[![](http://www.nhgallery.org/wp-content/uploads/2016/04/crewofmaine.png)](http://www.nhgallery.org/wp-content/uploads/2016/04/crewofmaine.png)\n\n[![](http://www.nhgallery.org/wp-content/uploads/2016/04/mainesinking.jpg)](http://www.nhgallery.org/wp-content/uploads/2016/04/mainesinking.jpg)\n\n## Background\n\n![The Brazilian battleship Riachuelo, which prompted the building of Maine](http://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Riachuelo_1885.jpg/440px-Riachuelo_1885.jpg)\n\nThe Brazilian battleship\u00a0*Riachuelo*, which prompted the building of\u00a0*Maine*\n\nThe delivery of the\u00a0[Brazilian battleship\u00a0*Riachuelo*](http://www.wikiwand.com/en/Brazilian_battleship_Riachuelo \"Brazilian battleship Riachuelo\")\u00a0in 1883 and the acquisition of other modern armored warships from Europe by Brazil, Argentina and\u00a0[Chile](http://www.wikiwand.com/en/Chile \"Chile\")\u00a0shortly afterwards, alarmed the United States government, as the\u00a0[Brazilian Navy](http://www.wikiwand.com/en/Brazilian_Navy \"Brazilian Navy\")was now the most powerful in the Americas.[[5]](http://www.wikiwand.com/en/USS_Maine_(ACR-1)#citenoteFOOTNOTEMiller1586)\u00a0The chairman of the House Naval Affairs Committee,\u00a0[Hilary A. Herbert](http://www.wikiwand.com/en/Hilary_A._Herbert \"Hilary A. Herbert\"), stated to congress: \u201cif all this old navy of ours were drawn up in battle array in mid-ocean and confronted by\u00a0*Riachuelo*it is doubtful whether a single vessel bearing the American flag would get into port.\u201d[[6]](http://www.wikiwand.com/en/USS_Maine_(ACR-1)#citenoteFOOTNOTEReilly26Scheina217)\u00a0These developments helped bring to a head a series of discussions that had been taking place at the Naval Advisory Board since 1881. The board knew at that time that the U.S. Navy could not challenge any major European fleet; at best, it could wear down an opponent\u2019s merchant fleet and hope to make some progress through general attrition there. Moreover, projecting naval force abroad through the use of battleships ran counter to the government policy of\u00a0[isolationism](http://www.wikiwand.com/en/Isolationism \"Isolationism\"). While some on the board supported a strict policy of commerce raiding, others argued it would be ineffective against the potential threat of enemy battleships stationed near the American coast. The two sides remained essentially deadlocked until\u00a0*Riachuelo*\u00a0manifes",
+  "https://www.britannica.com/event/destruction-of-the-Maine": "Date:\n\nFebruary 15, 1898\n\nParticipants:\n\n[Spain](https://www.britannica.com/place/Spain)\n\n[United States](https://www.britannica.com/place/United-States)\n\n**Preferred Source**tells Google you trust our content, so our articles show up more often in your Google Search, Discover feed, and AI Overviews.\n\n*verified*Cite\n\n![The USS Maine in the Havana Harbor, 1898.](https://cdn.britannica.com/72/2272-050-4F2B948D/battleship-harbour-USS-Maine-Havana-1900.jpg?w=400&h=300&c=crop)\n\n[The USS](https://cdn.britannica.com/72/2272-050-4F2B948D/battleship-harbour-USS-Maine-Havana-1900.jpg)A photograph from the Library of Congress of the USS\n\n*Maine*in the Havana Harbor, 1898.\n\n*Maine*half-submerged in the Havana harbor.\n\n# destruction of the Maine\n\n### What was the USS *Maine* incident?\n\n*Maine*incident?\n\n### What role did yellow journalism play in the *Maine* incident?\n\n*Maine*incident?\n\n### What was the initial conclusion about the cause of the *Maine*\u2019s destruction?\n\n*Maine*\u2019s destruction?\n\n### What did the 1976 investigation reveal about the *Maine* explosion?\n\n*Maine*explosion?\n\n![Explore the ruins of the battleship USS Maine in Havana harbor, Cuba](https://cdn.britannica.com/20/99820-138-BD9737D3/Wreck-battleship-USS-Maine-Havana-Cuba-harbour.jpg?w=800&h=450&c=crop)\n\n*Maine*in Havana harbor, CubaWreck of the battleship USS Maine in Havana harbor, Cuba.\n\n[See all videos for this article](https://www.britannica.com/event/destruction-of-the-Maine/images-videos)\n\n**destruction of the Maine**, (February 15, 1898), an incident preceding the [Spanish-American War](https://www.britannica.com/event/Spanish-American-War) in which a mysterious explosion sank the U.S. [battleship](https://www.britannica.com/technology/battleship-naval-ship) *Maine* in the harbor of [Havana](https://www.britannica.com/place/Havana). The destruction of the *Maine* was one of a series of incidents that [precipitated](https://www.britannica.com/dictionary/precipitated) the [United States\u2019](https://www.britannica.com/place/United-States) intervention in the [Cuban struggle for independence](https://www.britannica.com/event/Cuban-Independence-Movement) from [Spain](https://www.britannica.com/place/Spain), which had begun in 1895.\n\n![USS Maine](https://cdn.britannica.com/63/200263-050-8B46A0A0/USS-Maine.jpg?w=300)\n\n[USS Maine](https://cdn.britannica.com/63/200263-050-8B46A0A0/USS-Maine.jpg)The USS Maine before its destruction in 1898.\n\nIn January 1898 the *Maine* had been sent to Havana partly as a conciliatory gesture to Spanish authorities and partly to safeguard U.S. citizens and property following unrest in the city. Then, on February 15, an explosion sank the [ship](https://www.britannica.com/technology/ship), carrying 260 Navy crewmen and officers to their deaths. Shortly following the explosion, a U.S. Naval Court of Inquiry concluded that the *Maine* had been destroyed by an underwater mine, and suspicion quickly fell on Spain. [Certain U.S. newspapers](https://www.britannica.com/topic/yellow-journalism) seized upon the incident and coined the popular slogan, \u201cRemember the \u2018Maine,\u2019 to hell with Spain!\u201d in an effort to whip up public [sentiment](https://www.merriam-webster.com/dictionary/sentiment) in favor of armed intervention, which followed in April.\n\nIn 1976 a subsequent U.S. naval investigation determined that the explosion most likely resulted from an internal fire that ignited the ship\u2019s ammunition, rather than from a Spanish mine or deliberate sabotage.\n\n[Britannica Quiz Disasters of Historic Proportion](https://www.britannica.com/quiz/disasters-of-historic-proportion)\n\n![Warm water fuels Hurricane Katrina. This image depicts a 3-day average of actual dea surface temperatures for the Caribbean Sea and Atlantic Ocean, from August 25-27, 2005.](https://cdn.britannica.com/49/93649-131-FB06761E/Satellite-image-sea-surface-temperatures-display-Hurricane-Aug-27-2005.jpg)\n\n[The Editors of Encyclopaedia Britannica](https://www.britannica.com/editor/The-Editors-of-Encyclopaedia-Britannica/4419)This article was most recently revised and updated by\n\n[Katie Angell](https://www.britannica.com/editor/katie-angell/13084906).",
+  "https://www.answers.com/travel-destinations/What_are_the_dates_that_each_state_was_admitted_into_the_union": "[Subjects](https://www.answers.com/subjects)>[Travel & Places](https://www.answers.com/travel-and-places)>[Travel Destinations](https://www.answers.com/travel-destinations)\n\n# [What are the dates that each state was admitted into the union?](https://www.answers.com/travel-destinations/What_are_the_dates_that_each_state_was_admitted_into_the_union)\n\n[Anonymous](#) \u2219 17y ago\n\nUpdated: 9/2/2023\n\nState Ratification or Admission\n\nDelaware December 7, 1787\n\nPennsylvania December 12, 1787\n\nNew Jersey December 18, 1787\n\nGeorgia January 2, 1788\n\nConnecticut January 9, 1788\n\nMassachusetts February 6, 1788\n\nMaryland April 28, 1788\n\n[South Carolina](https://www.answers.com/t/south-carolina) May 23, 1788\n\n[New Hampshire](https://www.answers.com/t/new-hampshire) June 21, 1788\n\nVirginia June 25, 1788\n\nNew York July 26, 1788\n\n[North Carolina](https://www.answers.com/t/north-carolina) November 21, 1789\n\nRhode Island May 29, 1790\n\nVermont March 4, 1791\n\nKentucky June 1, 1792\n\nTennessee June 1, 1796\n\nOhio March 1, 1803\n\nLouisiana April 30, 1812\n\nIndiana December 11, 1816\n\nMississippi December 10, 1817\n\nIllinois December 3, 1818\n\nAlabama December 14, 1819\n\nMaine March 15, 1820\n\nMissouri August 10, 1821\n\nArkansas June 15, 1836\n\nMichigan January 26, 1837\n\nFlorida March 3, 1845\n\nTexas December 29, 1845\n\nIowa December 28, 1846\n\nWisconsin May 29, 1848\n\nCalifornia September 9, 1850\n\nMinnesota May 11, 1858\n\nOregon February 14, 1859\n\nKansas January 29, 1861\n\nWest Virginia June 20, 1863\n\nNevada October 31, 1864\n\nNebraska March 1, 1867\n\nColorado August 1, 1876\n\nNorth Dakota November 2, 1889\n\nSouth Dakota November 2, 1889\n\nMontana November 8, 1889\n\nWashington November 11, 1889\n\nIdaho July 3, 1890\n\nWyoming July 10, 1890\n\nUtah January 4, 1896\n\nOklahoma November 16, 1907\n\nNew Mexico January 6, 1912\n\nArizona February 14, 1912\n\nAlaska January 3, 1959\n\nHawaii August 21, 1959\n\n[Wiki User](https://www.answers.com/page/wiki-users) \u2219 17y ago\n\n[Copy](#)\n\n### What else can I help you with?\n\nRelated Questions\n\nTrending Questions\n\n[During the 1700s who was the most powerful group of Native Americans in North America?](https://www.answers.com/travel-destinations/During_the_1700s_who_was_the_most_powerful_group_of_Native_Americans_in_North_America) [Can Chauhan rajput marry in Kumawat?](https://www.answers.com/travel-destinations/Can_Chauhan_rajput_marry_in_Kumawat) [What was an argument used in favor of dropping atomic bomb on japan apex?](https://www.answers.com/travel-destinations/What_was_an_argument_used_in_favor_of_dropping_atomic_bomb_on_japan_apex) [How far is Myrtle Beach South Carolina from Louisville Kentucky?](https://www.answers.com/travel-destinations/How_far_is_Myrtle_Beach_South_Carolina_from_Louisville_Kentucky) [Which group of people was not among the earliest Georgia settlers?](https://www.answers.com/travel-destinations/Which_group_of_people_was_not_among_the_earliest_Georgia_settlers) [What in china is actually located in more than one country?](https://www.answers.com/travel-destinations/What_in_china_is_actually_located_in_more_than_one_country) [What is the postal code for tarshish 12 in modi'in israel?](https://www.answers.com/travel-destinations/What_is_the_postal_code_for_tarshish_12_in_modi%27in_israel) [What are the three NBA teams that are in Texas?](https://www.answers.com/travel-destinations/What_are_the_three_NBA_teams_that_are_in_Texas) [What are Colorado's goods and services?](https://www.answers.com/travel-destinations/What_are_Colorado%27s_goods_and_services) [When is the mid autumn festival in china?](https://www.answers.com/travel-destinations/When_is_the_mid_autumn_festival_in_china) [What state has termites as the official state insect?](https://www.answers.com/travel-destinations/What_state_has_termites_as_the_official_state_insect) [Definition of outbound tourism?](https://www.answers.com/travel-destinations/Definition_of_outbound_tourism) [Is there an Ann Summers in Lancashire?](https://www.answers.com/travel-destinations/Is_there_an_Ann_Summers_in_Lancashire) [Who is Alberta's sergeant at arms?](https://www.answers.com/travel-destinations/Who_is_Alberta%27s_sergeant_at_arms) [What language does the word Nevada come from?](https://www.answers.com/travel-destinations/What_language_does_the_word_Nevada_come_from) [Ancient Athens civilization?](https://www.answers.com/travel-destinations/Ancient_Athens_civilization) [What blocks the ocean rains from reaching the interior of Mexico?](https://www.answers.com/travel-destinations/What_blocks_the_ocean_rains_from_reaching_the_interior_of_Mexico) [How big is King's park Perth?](https://www.answers.com/travel-destinations/How_big_is_King%27s_park_Perth) [How many countries can drive with Bahrain license?](https://www.answers.com/travel-destinations/How_many_countries_can_drive_with_Bahrain_license) [What is the population of Chapel Hill NC?](https://www.answers.com/travel-destinations/What_is_the_population_of_Chapel_Hill_NC)\n\n## Resources\n\n [Leaderboard](https://www.answers.com/leaderboard)   [All Tags](https://www.answers.com/tags)   [Unanswered](https://www.answers.com/group/unanswered)\n\n## Top Categories\n\n[Algebra](https://www.answers.com/algebra) [Chemistry](https://www.answers.com/chemistry) [Biology](https://www.answers.com/biology) [World History](https://www.answers.com/world-history) [English Language Arts](https://www.answers.com/english-language-arts) [Psychology](https://www.answers.com/psychology) [Computer Science](https://www.answers.com/computer-science) [Economics](https://www.answers.com/economics)\n\n## Product\n\n[Community Guidelines](https://www.answers.com/pages/answers-community-guidelines) [Honor Code](https://www.answers.com/pages/honor-code) [Flashcard Maker](https://www.answers.com/pages/flashcard-maker) [Study Guides](https://www.answers.com/pages/study-guides) [Math Solver](https://www.answers.com/pages/math-solver) [FAQ](https://www.answers.com/pages/faq)\n\n## Company\n\n[About Us](https://www.answers.com/pages/about-us) [Contact Us](https://www.answers.com/pages/contact-us) [Terms of Service](https://www.infospace.com/terms/terms-of-use.html) [Privacy Policy](https://system1.com/terms/privacy-policy) [Disclaimer](https://www.answers.com/pages/disclaimer) [Cookie Policy](https://www.answers.com/pages/cookie-policy) [IP Issues](https://www.answers.com/pages/copyright)\n\nCopyright \u00a92026 Infospace Holdings LLC, A System1 Company. All Rights Reserved. The material on this site can not be reproduced, distributed, transmitted, cached or otherwise used, except with prior written permission of Answers.\n\n ",
+  "https://en.wikipedia.org/wiki/USS_Maine": "# USS Maine\n\nList of ships with the same or similar names\n\nFour ships of the United States Navy have borne the name USS Maine, named for the 23rd state:\n\n- USS\u00a0Maine\u00a0(ACR-1), was a battleship whose 1898 sinking precipitated the Spanish\u2013American War.\n- USS\u00a0Maine\u00a0(BB-10), launched in 1901, was the lead ship of her class of battleships. She participated in the voyage of the Great White Fleet, and was decommissioned in 1920 to be sold for scrap in 1923.\n- USS\u00a0Maine\u00a0(BB-69) was to be a Montana-class battleship, and was cancelled in 1943.\n- USS\u00a0Maine\u00a0(SSBN-741), launched in 1994, is an Ohio-class nuclear ballistic missile submarine, in active service as of 2026.\n",
+  "https://www.newscentermaine.com/article/news/local/uss-maine-comes-to-maine-sub-sailors-connect-to-its-namesake-state-military-history/97-22f6161f-8e9e-44ad-a0cb-86076ce18f50": "x\n\nBreaking News\n\n[More ( ) \u00bb](https://www.newscentermaine.com/breaking-news)\n\n[](https://www.newscentermaine.com/)\n\n[Local News](https://www.newscentermaine.com/section/local)\n\n# USS Maine comes to Maine: Sub sailors connect to their namesake state\n\nCrew members of the USS Maine visit the state their submarine was named after to learn of its history and meaning.\n\n#### More Videos\n\nNext up in 5\n\n Example video title will go here for this video\n\n* Next up in 5\n  \n   Example video title will go here for this video\n* \n* \n* \n*\n\nAuthor: Don Carrigan\n\nPublished: 9:00 PM EDT June 21, 2022\n\nUpdated: 9:04 PM EDT June 21, 2022\n\n[Facebook](https://www.facebook.com/dialog/share?app_id=179811695390925&display=popup&href=https%3A%2F%2Fwww.newscentermaine.com%2Farticle%2Fnews%2Flocal%2Fuss-maine-comes-to-maine-sub-sailors-connect-to-its-namesake-state-military-history%2F97-22f6161f-8e9e-44ad-a0cb-86076ce18f50&redirect_uri=https%3A%2F%2Fwww.newscentermaine.com%2Farticle%2Fnews%2Flocal%2Fuss-maine-comes-to-maine-sub-sailors-connect-to-its-namesake-state-military-history%2F97-22f6161f-8e9e-44ad-a0cb-86076ce18f50)\n\nAUGUSTA, Maine \u2014 The ballistic missile submarine, the [USS Maine](https://www.csp.navy.mil/maine/About/) , usually prowls the Pacific ocean, her nuclear missiles a massive deterrent to any country looking to harm the United States.\n\nBut the USS Maine has only made a single visit to the state she is named for \u2014 in 1995 when she was commissioned in Kittery.\n\nThe sub and her two crews call Bangor Base, Washington home.\n\nThis week, however, the commanding officer, chief of the boat, and three other USS Maine crew members have traded coasts and are visiting Maine to learn more about the state and the legacy that the submarine carries.\n\nOn Tuesday, the crew visited the [Blaine House](https://www.blainehouse.org/) and the [State House](https://legislature.maine.gov/lio/security-screening/9120) in Augusta, where they met Gov. Mills and saw a prized piece of the submarine\u2019s legacy: part of the ornate silver service given to the [USS Maine battleship](https://www.history.com/this-day-in-history/the-maine-explodes) by the state after that ill-fated ship first took to the sea.\n\nCredit: NCM\n\nUSS Maine crew members meet Gov. Janet Mills\n\nThe silver, with elaborate pine cones and needles decorating it, was on board the battleship when it exploded and sank in Havana Harbor, Cuba in February of 1898. The tragedy killed more than 200 U.S. sailors and propelled the U.S. into the [Spanish-American War](https://history.state.gov/milestones/1866-1898/spanish-american-war) .\n\nCredit: NCM\n\nThe ornate silver piece that was onboard the USS Maine battleship when it sank in Havana Harbor, Cuba in 1898\n\nThat history is part of the legacy of a Navy ship named for the state of Maine, and the submarine crew members said they were glad to be able to learn more about it \u2014 including the fact that the silver from the battleship was eventually salvaged and given to the state.\n\n\u201cI thought that was amazing, [and] I didn\u2019t know we had recovered anything from the [USS] Maine,\u201d Lt. Erin Chandler said, who serves on the submarine and said she enjoys learning about the history.\n\nChief of the Boat Logan Helwig, who is the top-ranking enlisted sailor on board the USS Maine, said the history also means a lot to him.\n\n\u201cA ship that everyone has heard the name [of], a lot of legacy there \u2026 to be part of that and carry that legacy is a great honor,\" Helwig said. \"[I\u2019m] very privileged to be here.\u201d\n\nBeneath a framed photo of the wreckage of the USS Maine battleship is the Blaine House guest book. Each of the sailors paused, looked at the photo, and signed their name.\n\nCredit: NCM\n\nEach of the USS Maine sailors signed their name in the Blaine House guest book\n\nThe sailors had the chance to meet and talk briefly with Gov. Mills and toured the State House, seeing portraits of military leaders, like [Joshua Chamberlain](https://www.battlefields.org/learn/biographies/joshua-lawrence-chamberlain) , and learning about how the state\u2019s legislature does its work.\n\nCommander Darren Gerhardt praised the crew of the submarine.\n\n\u201c[The USS] Maine is an excellent ship, both crews are phenomenal, we work well together, morale is the best I\u2019ve seen of any crew I\u2019ve been on,\u201d Gerhardt said.\n\nGerhardt also said the visit is a reminder for all of them of the importance of their mission for Americans, like those in Maine. He said the events in the world in recent months show that the mission of the USS Maine is vital.\n\n\u201cFor a long time at the end of the Cold War, there were a lot of questions of why do we still operate deterrent nuclear submarine[s]?\" Gerhardt said. \"And I think that importance has come slamming home this year.\u201d\n\nThe war in Ukraine, as well as the other uncertainties in the world, Gerhardt said, point to the need for deterrents like the USS Maine.\n\n\u201cThe weight of our mission is bearing on us, not any change in how we do business or the stress of what we do, but the daily importance of what we\u2019re doing,\" Gerhardt added.\n\nThe crew enjoyed a lobster bake Tuesday afternoon and will visit other Maine locations, including the [Maine Maritime Museum](https://www.mainemaritimemuseum.org/) and [Bath Iron Works](https://www.gd.com/en/our-businesses/marine-systems/bath-iron-works) later in the week.\n\n## Related Articles\n\n* [Maine senators back bill to support vets exposed to burn pits](https://www.newscentermaine.com/article/news/national/military-news/sen-kings-burn-pits-bill-passed-for-veterans-maine-usa-healthcare-health-benefits/97-8155253b-8525-4a24-8855-d6ade105b62c)\n* [Bath Iron Works christens Navy's Arleigh Burke-class destroyer, DDG 122](https://www.newscentermaine.com/article/news/national/military-news/navy-destroyer-bears-name-of-decorated-marine-killed-in-wwi-uss-john-basilone-bath-iron-works-biw-shipyard/97-89a74943-46d9-4e2a-b18c-b1c2d26ac131)\n\n### More NEWS CENTER Maine stories\n\n[Click here to sign up for the daily NEWS CENTER Maine Break Time Newsletter](https://www.newscentermaine.com/email) .\n\n[For the latest breaking news, weather, and traffic alerts, download the NEWS CENTER Maine mobile app.](https://www.newscentermaine.com/app)\n\nClose Ad\n\nNEWS CENTER Maine",
+  "https://en-academic.com/dic.nsf/enwiki/126325": "![en-academic.com](//en-academic.com/images/Logo_en.png)\n![en-academic.com](//en-academic.com/images/Logo_h_en.png)\n\n## [Academic Dictionaries and Encyclopedias](//en-academic.com)\n\n|  |  |\n| --- | --- |\n| \u0412\u0441\u0435 \u044f\u0437\u044b\u043a\u0438\u0420\u0443\u0441\u0441\u043a\u0438\u0439\u0410\u043d\u0433\u043b\u0438\u0439\u0441\u043a\u0438\u0439\u0424\u0440\u0430\u043d\u0446\u0443\u0437\u0441\u043a\u0438\u0439\u041d\u0435\u043c\u0435\u0446\u043a\u0438\u0439\u0418\u0441\u043f\u0430\u043d\u0441\u043a\u0438\u0439\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500AlsatianAltaicArabicAragoneseArmenianAromanianAsturianAymaraAzerbaijaniBagoboBashkirBasqueBelarusianBulgarianBuryatCatalanChechenCherokeeCheyenneChineseChuvashCircassianCreeCrimean Tatar languageCroatianCzechDanishDolganDutchErzyaEsperantoEstonianEvenkiFaroeseFinnishGeorgianGreekGuaran\u00edHaitianHebrewHindiHornjoserbskaHungarianIcelandicIdioma urrumanoIndonesianIngushInupiaqIrishItalianJapaneseKabyleKarachayKazakhKhmerKlingonKomiKomiKoreanKumykKurdishKyrgyzLadinoLatinLatvianLingalaLithuanianLojbanLuxembourgishMacedonianMalayManchuM\u0101oriMariMayaMokshaMongolianMycenaeanNahuatlNogaiNorthern SamiNorwegianOld Church SlavonicOld RussianOrokOssetianOttoman TurkishP\u0101liPanjabiPapiamentoPersianPolishPortugueseQuechuaQuenyaRomanian, MoldavianSanskritScottish GaelicSerbianShorSilesianSlovakSloveneSumerianSwahiliSwedishTagalogTajikTatarThaiTibetan StandardTofalarTurkishTurkmenTuvanTwiUdmurtUighurUkrainianUrduUzbekVepsVietnameseWarayWelshYakutYiddishYorubaYupik    \u0412\u0441\u0435 \u044f\u0437\u044b\u043a\u0438\u0420\u0443\u0441\u0441\u043a\u0438\u0439\u0410\u043d\u0433\u043b\u0438\u0439\u0441\u043a\u0438\u0439\u0424\u0440\u0430\u043d\u0446\u0443\u0437\u0441\u043a\u0438\u0439\u041d\u0435\u043c\u0435\u0446\u043a\u0438\u0439\u0418\u0441\u043f\u0430\u043d\u0441\u043a\u0438\u0439\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500AfrikaansAlbanianArabicArmenianAzerbaijaniBasqueBulgarianCatalanChamorroCherokeeChineseChuvashCroatianCzechDanishDutchErzyaEstonianFaroeseFinnishGeorgianGreekHaitianHebrewHindiHungarianIcelandicIndonesianIrishItalianJapaneseKazakhKlingonKoreanKurdishLatinLatvianLithuanianMacedonianMalayMalteseM\u0101oriMariMokshaMongolianNorwegianOld Church SlavonicOld RussianP\u0101liPapiamentoPersianPolishPortugueseQuenyaRomanian, MoldavianSerbianSlovakSloveneSwahiliSwedishTagalogTamilTatarThaiTurkishUdmurtUighurUkrainianUrduVietnameseYoruba | Search! |\n\n## [Wikipedia](/contents.nsf/enwiki/)\n\n# USS Maine (BB-10)\n\n**USS \"Maine\" (BB-10)**, the lead ship of [her class](269620) of battleships, was the second ship of the United States Navy to be named in honor of [the 23rd state](12093).\n\nThe contract to build \"Maine\" was awarded to William Cramp and Sons of Philadelphia, Pennsylvania on 1 October 1898, and her keel was laid down on 15 February 1899, a year to the day after the destruction of [the first \"Maine\"](126079) She was [launched](38555) on 27 July 1901, sponsored by Miss Mary Preble Anderson, and [commissioned](38550) at Philadelphia on 29 December 1902 with Captain Eugene H.C. Leutze in command.\n\nFrom 1903 to 1907 \"Maine\" cruised along the [Atlantic](89) coast south to the West Indies, and she completed one cruise to the Mediterranean Sea. On 16 December 1907 she left Hampton Roads with the rest of the U.S. Atlantic Fleet en route to the Pacific Ocean where she joined ships of that fleet for a [cruise around the world](60951). In company with USS|Alabama|BB-8|2, she went to Guam and the Philippines, through the Suez Canal and the Mediterranean, and returned to the Atlantic coast in October 1908, considerably in advance of the rest of the \"Great White Fleet.\"\n\nFitted out as flagship of the Third Squadron, Atlantic Fleet, \"Maine\" resumed operations along the Atlantic coast and into Caribbean waters during the next several months. She decommissioned at Portsmouth, New Hampshire, on 31 August 1909. Recommissioned on 15 June 1911, \"Maine\" operated along the east coast. During World War I, she trained engineers, armed guard crews, and midshipmen. Following the defeat of the Central Powers, she took part in the review of the fleet at New York City on 26 December 1918.\n\n\"Maine\" operated with ships of the Atlantic Fleet until 15 May 1920 when she decommissioned at Philadelphia Navy Yard. She was sold on 23 January 1922 to Joseph G. Hitner and William F. Cutlet of Philadelphia, Pennsylvania for scrap. She was rendered incapable of further warlike service on 17 December 1923 in accordance with terms of the Washington Naval Treaty, and subsequently broken up and scrapped.\n\n**References**\n\nAlden, John D. \"American Steel Navy: A Photographic History of the U.S. Navy from the Introduction of the Steel Hull in 1883 to the Cruise of the Great White Fleet.\" Annapolis, Maryland: Naval Institute Press, 1989. ISBN 0870212486\n\nFriedman, Norman. \"U.S. Battleships: An Illustrated Design History.\" Annapolis, Maryland: Naval Institute Press, 1985. ISBN 0870217151\n\nReilly, John C. and Robert L. Scheina. \"American Battleships 1996-1923: Predreadnought Design and Construction.\" Annapolis, Maryland: Naval Institute Press, 1980. ISBN 0870215248\n\n**External links**\n\n\\* [*http://www.history.navy.mil/photos/sh-usn/usnsh-m/bb10.htm NAVAL HISTORICAL CENTER USS Maine (Battleship # 10, later BB-10), 1902-1922*]   \n\\* [*http://www.maritimequest.com/warship\\_directory/us\\_navy\\_pages/uss\\_maine\\_bb10.htm Maritimequest USS Maine BB-10 Photo Gallery*]   \n\\* [*http://www.navsource.org/archives/01/10a.htm NavSource Online: Battleship Photo Archive BB-10 USS MAINE 1899 - 1910*]\n\nThe contract to build \"Maine\" was awarded to William Cramp and Sons of Philadelphia, Pennsylvania on 1 October 1898, and her keel was laid down on 15 February 1899, a year to the day after the destruction of [the first \"Maine\"](126079) She was [launched](38555) on 27 July 1901, sponsored by Miss Mary Preble Anderson, and [commissioned](38550) at Philadelphia on 29 December 1902 with Captain Eugene H.C. Leutze in command.\n\nFrom 1903 to 1907 \"Maine\" cruised along the [Atlantic](89) coast south to the West Indies, and she completed one cruise to the Mediterranean Sea. On 16 December 1907 she left Hampton Roads with the rest of the U.S. Atlantic Fleet en route to the Pacific Ocean where she joined ships of that fleet for a [cruise around the world](60951). In company with USS|Alabama|BB-8|2, she went to Guam and the Philippines, through the Suez Canal and the Mediterranean, and returned to the Atlantic coast in October 1908, considerably in advance of the rest of the \"Great White Fleet.\"\n\nFitted out as flagship of the Third Squadron, Atlantic Fleet, \"Maine\" resumed operations along the Atlantic coast and into Caribbean waters during the next several months. She decommissioned at Portsmouth, New Hampshire, on 31 August 1909. Recommissioned on 15 June 1911, \"Maine\" operated along the east coast. During World War I, she trained engineers, armed guard crews, and midshipmen. Following the defeat of the Central Powers, she took part in the review of the fleet at New York City on 26 December 1918.\n\n\"Maine\" operated with ships of the Atlantic Fleet until 15 May 1920 when she decommissioned at Philadelphia Navy Yard. She was sold on 23 January 1922 to Joseph G. Hitner and William F. Cutlet of Philadelphia, Pennsylvania for scrap. She was rendered incapable of further warlike service on 17 December 1923 in accordance with terms of the Washington Naval Treaty, and subsequently broken up and scrapped.\n\n**References**\n\nAlden, John D. \"American Steel Navy: A Photographic History of the U.S. Navy from the Introduction of the Steel Hull in 1883 to the Cruise of the Great White Fleet.\" Annapolis, Maryland: Naval Institute Press, 1989. ISBN 0870212486\n\nFriedman, Norman. \"U.S. Battleships: An Illustrated Design History.\" Annapolis, Maryland: Naval Institute Press, 1985. ISBN 0870217151\n\nReilly, John C. and Robert L. Scheina. \"American Battleships 1996-1923: Predreadnought Design and Construction.\" Annapolis, Maryland: Naval Institute Press, 1980. ISBN 0870215248\n\n**External links**\n\n\\* [*http://www.history.navy.mil/photos/sh-usn/usnsh-m/bb10.htm NAVAL HISTORICAL CENTER USS Maine (Battleship # 10, later BB-10), 1902-1922*]   \n\\* [*http://www.maritimequest.com/warship\\_directory/us\\_navy\\_pages/uss\\_maine\\_bb10.htm Maritimequest USS Maine BB-10 Photo Gallery*]   \n\\* [*http://www.navsource.org/archives/01/10a.htm NavSource Online: Battleship Photo Archive BB-10 USS MAINE 1899 - 1910*]\n\nFrom 1903 to 1907 \"Maine\" cruised along the [Atlantic](89) coast south to the West Indies, and she completed one cruise to the Mediterranean Sea. On 16 December 1907 she left Hampton Roads with the rest of the U.S. Atlantic Fleet en route to the Pacific Ocean where she joined ships of that fleet for a [cruise around the world](60951). In company with USS|Alabama|BB-8|2, she went to Guam and the Philippines, through the Suez Canal and the Mediterranean, and returned to the Atlantic coast in October 1908, considerably in advance of the rest of the \"Great White Fleet.\"\n\nFitted out as flagship of the Third Squadron, Atlantic Fleet, \"Maine\" resumed operations along the Atlantic coast and into Caribbean waters during the next several months. She decommissioned at Portsmouth, New Hampshire, on 31 August 1909. Recommissioned on 15 June 1911, \"Maine\" operated along the east coast. During World War I, she trained engineers, armed guard crews, and midshipmen. Following the defeat of the Central Powers, she took part in the review of the fleet at New York City on 26 December 1918.\n\n\"Maine\" operated with ships of the Atlantic Fleet until 15 May 1920 when she decommissioned at Philadelphia Navy Yard. She was sold on 23 January 1922 to Joseph G. Hitner and William F. Cutlet of Philadelphia, Pennsylvania for scrap. She was rendered incapable of further warlike service on 17 December 1923 in accordance with terms of the Washington Naval Treaty, and subsequently broken up and scrapped.\n\n**References**\n\nAlden, John D. \"American Steel Navy: A Photographic History of the U.S. Navy from the Introduction of the Steel Hull in 1883 to the Cruise of the Great White Fleet.\" Annapolis, Maryland: Naval Institute Press, 1989. ISBN 0870212486\n\nFriedman, Norman. \"U.S. Battleships: An Illustrated Design History.\" Annapolis, Maryland: Naval Institute Press, 1985. ISBN 0870217151\n\nReilly, John C. and Robert L. Scheina. \"American Battleships 1996-1923: Predreadnought Design and Construction.\" Annapolis, Maryland: Naval Institute Press, 1980. ISBN 0870215248\n\n**External links**\n\n\\* [*http://www.history.navy.mil/photos/sh-usn/usnsh-m/bb10.htm NAVAL HISTORICAL CENTER USS Maine (Battleship # 10, later BB-10), 1902-1922*]   \n\\* [*http://www.maritimequest.com/warship\\_directory/us\\_navy\\_pages/uss\\_maine\\_bb10.htm Maritimequest USS Maine BB-10 Photo Gallery*]   \n\\* [*http://www.navsource.org/archives/01/10a.htm NavSource Online: Battleship Photo Archive BB-10 USS MAINE 1899 - 1910*]\n\nFitted out as flagship of the Third Squadron, Atlantic Fleet, \"Maine\" resumed operations along the Atlantic coast and into Caribbean waters during the next several months. She decommissioned at Portsmouth, New Hampshire, on 31 August 1909. Recommissioned on 15 June 1911, \"Maine\" operated along the east coast. During World War I, she trained engineers, armed guard crews, and midshipmen. Following the defeat of the Central Powers, she took part in the review of the fleet at New York City on 26 December 1918.\n\n\"Maine\" operated with ships of the Atlantic Fleet until 15 May 1920 when she decommissioned at Philadelphia Navy Yard. She was sold on 23 January 1922 to Joseph G. Hitner and William F. Cutlet of Philadelphia, Pennsylvania for scrap. She was rendered incapable of further warlike service on 17 December 1923 in accordance with terms of the Washington Naval Treaty, and subsequently broken up and scrapped.\n\n**References**\n\nAlden, John D. \"American Steel Navy: A Photographic History of the U.S. Navy from the Introduction of the Steel Hull in 1883 to the Cruise of the Great White Fleet.\" Annapolis, Maryland: Naval Institute Press, 1989. ISBN 0870212486\n\nFriedman, Norman. \"U.S. Battleships: An Illustrated Design History.\" Annapolis, Maryland: Naval Institute Press, 1985. ISBN 0870217151\n\nReilly, John C. and Robert L. Scheina. \"American Battleships 1996-1923: Predreadnought Design and Construction.\" Annapolis, Maryland: Naval Institute Press, 1980. ISBN 0870215248\n\n**External links**\n\n\\* [*http://www.history.navy.mil/photos/sh-usn/usnsh-m/bb10.htm NAVAL HISTORICAL CENTER USS Maine (Battleship # 10, later",
+  "https://www.flickr.com/photos/adavey/29840799035": "## Explore\n\n## Language\n\n## SmugMug Films\n\n## Quick links\n\n## Policies\n\n![The Battleship Maine | by A.Davey](//live.staticflickr.com/8850/29840799035_2e02f77326.jpg)\n![The Battleship Maine | by A.Davey](//live.staticflickr.com/8850/29840799035_2e02f77326.jpg)\n\nA.Davey\n\n# The Battleship Maine\n\n## *The Maine at Sea* Oil on canvas Image measures 12\" x 18\", unsigned. In a gilt wood frame, 15\" x 21\" overall. Anonymous copy after painting by Frederick Nelson Atwood. My thanks to Flirkr member rcaustintx for identifying this as a painting of the battleship Maine! **About Frederick Nelson Atwood:** Born 1844 in Barnstable, Provincetown, Massachusetts Died before 1900 FN Atwood descended from the Atwood family, one of the first groups of settlers in Barnstable, Massachusetts. His grandfather was a mariner and his own father was a fisherman who died when he was nine years old. His mother remarried and it is believed he spent a good portion of his youth around Edgecomb, Maine. By profession he was an interior decorator painter. Atwood descendants still have samples of decorating designs used to show potential customers. The 1880 Boston Directory said he was \"of Kennebunk, Maine\" with a Boston street address. Maine was the area that inspired him to paint the coastline, shipwrecks and ships using mainly gouache watercolor and some oils. It is believed he was a self-taught painter and he also took a great interest in invention. Family descendants also have portfolios of early flying machine designs or prototypes. **His most well known work is the gouache watercolor painting of the USS Maine painted in 1895. It currently hangs in the Naval Historical Center in Washington DC.** His painting of the USS Chicago, bought by the Naval Art Museum at the same time, has been missing since 1985, with the last known whereabouts being an office at the Pentagon. In 1999, Mr. Frank Sente published an article in American Philatelist citing the painting of the USS Maine as the basis for the \"Battleship\" revenue tax stamp that was used to raise funds for the Spanish American War in 1898. According to An Overview of US Scott Listed Revenue Stamps by Bob Hohertz, when the Tax Act of 1898 was passed to help finance the Spanish American War there was not much time to put together the necessary stamps before its effective date. As a result, provisional overprints on postage stamps were prepared, R 153 - 160. The series of low values of the regular issue bore the picture of a battleship, R161-172, while higher values featured Commerce and portraits, R173-194. These were used until 1902. Another series RB 20-31 Proprietary stamps used the same image. In 1898, the painting of the Maine was copyrighted by Chicago businessman Brigadier General Harris A Wheeler, and reproduced as Spanish American war memorabilia with the result that this painting was probably one of the most extensively used as a representative of the Spanish American War theme of \"Remember the Maine\". A July 27, 2003 auction at Thomaston Auctions sold a type of Folk Art memorabilia of the USS Maine in oil on tin with the American flag and the words \"Union forever\" for $475. He has been known to sign his works as FNA as well as FN Atwood and in some instances may be unsigned. A journal and letters dated between 1862 and 1870 have been discovered and the journal is presently held by The Museum of Flight in Seattle, Washington. The letters confirm the previous thinking that FNA was a decorator painter working for architects based mainly in and around the Chicago area during the boom building era of 1880 and 90's. In between jobs he painted pictures in oil and watercolor that he sold to supplement his income. He also took any other kind of work in design and advertising he could find. The Airship was a personal passion and his designs show an advanced thinking on the subject of propelled airflight that pre dates Wright Brothers. One of the main reasons he left Boston for Chicago was because of a woman. It seems he was a ladies man all the way and nearly neglected to divorce one before marrying another. By the time he was in his 30's he had about 7 children with three different women. 2 of them took him to court, one claimed bigamy (case dismissed) and another for support (they were never really married, but had 2 children). **About the Maine:** USS Maine (ACR-1) was an American naval ship that sank in Havana Harbor during the Cuban revolt against Spain, an event that became a major political issue in the United States. Commissioned in 1895, this was the first United States Navy ship to be named after the state of Maine.[a][1] Originally classified as an armored cruiser, she was built in response to the Brazilian battleship Riachuelo and the increase of naval forces in Latin America. Maine and her near-sister ship Texas reflected the latest European naval developments, with the layout of her main armament resembling that of the British ironclad Inflexible and comparable Italian ships. Her two gun turrets were staggered en \u00e9chelon, rather than on the centerline, with the fore gun sponsoned out on the starboard side of the ship and the aft gun on the port side,[2] with cutaways in the superstructure to allow both to fire ahead, astern or across her deck. She dispensed with full masts thanks to the increased reliability of steam engines by the time of her construction. Despite these advances, Maine was out of date by the time she entered service, due to her protracted construction period and changes in the role of ships of her type, naval tactics and technology. It took nine years to complete, and nearly three years for the armor plating alone.[2] The general use of steel in warship construction precluded the use of ramming without danger to the attacking vessel. The potential for blast damage from firing end on or cross-deck discouraged en \u00e9chelon gun placement. The changing role of the armored cruiser from a small, heavily armored substitute for the battleship to a fast, lightly armored commerce raider also hastened her obsolescence. Despite these disadvantages, Maine was seen as an advance in American warship design. Maine is best known for her loss in Havana Harbor on the evening of 15 February 1898. Sent to protect U.S. interests during the Cuban revolt against Spain, she exploded suddenly, without warning, and sank quickly, killing nearly three quarters of her crew. The cause and responsibility for her sinking remained unclear after a board of inquiry investigated. Nevertheless, popular opinion in the U.S., fanned by inflammatory articles printed in the \"yellow press\" by William Randolph Hearst and Joseph Pulitzer, blamed Spain. The phrase, \"Remember the Maine! To hell with Spain!\", became a rallying cry for action, which came with the Spanish\u2013American War later that year. While the sinking of Maine was not a direct cause for action, it served as a catalyst, accelerating the approach to a diplomatic impasse between the U.S. and Spain. The cause of Maine's sinking remains a subject of speculation. In 1898, an investigation of the explosion was carried out by a naval board appointed under the McKinley Administration. The consensus of the board was that Maine was destroyed by an external explosion from a mine. However, the validity of this investigation has been challenged. George W. Melville, a chief engineer in the Navy, proposed that a more likely cause for the sinking was from a magazine explosion within the vessel. The Navy's leading ordnance expert, Philip R. Alger, took this theory further by suggesting that the magazines were ignited by a spontaneous fire in a coal bunker.[3] The coal used in Maine was bituminous coal, which is known for releasing firedamp, a gas that is prone to spontaneous explosions. There is stronger evidence that the explosion of Maine was caused by an internal coal fire which ignited the magazines. This was a likely cause of the explosion, rather than the initial hypothesis of a mine. The ship lay at the bottom of the harbor until 1911. A cofferdam was then built around the wreck.[4] The hull was patched up until the ship was afloat, then towed to sea and sunk. The Maine now lies on the sea-bed 3,600 feet (1,100 m) below the surface. [en.wikipedia.org/wiki/USS\\_Maine\\_](https://en.wikipedia.org/wiki/USS_Maine_)(ACR-1)#1998\\_National\\_Geographic\\_investigation\n\n*The Maine at Sea*\n\nOil on canvas\n\nImage measures 12\" x 18\", unsigned. In a gilt wood frame, 15\" x 21\" overall.\n\nAnonymous copy after painting by Frederick Nelson Atwood.\n\nMy thanks to Flirkr member rcaustintx for identifying this as a painting of the battleship Maine!\n\n**About Frederick Nelson Atwood:**\n\nBorn 1844 in Barnstable, Provincetown, Massachusetts\n\nDied before 1900\n\nFN Atwood descended from the Atwood family, one of the first groups of settlers in Barnstable, Massachusetts. His grandfather was a mariner and his own father was a fisherman who died when he was nine years old. His mother remarried and it is believed he spent a good portion of his youth around Edgecomb, Maine.\n\nBy profession he was an interior decorator painter. Atwood descendants still have samples of decorating designs used to show potential customers. The 1880 Boston Directory said he was \"of Kennebunk, Maine\" with a Boston street address. Maine was the area that inspired him to paint the coastline, shipwrecks and ships using mainly gouache watercolor and some oils. It is believed he was a self-taught painter and he also took a great interest in invention. Family descendants also have portfolios of early flying machine designs or prototypes.\n\n**His most well known work is the gouache watercolor painting of the USS Maine painted in 1895. It currently hangs in the Naval Historical Center in Washington DC.** His painting of the USS Chicago, bought by the Naval Art Museum at the same time, has been missing since 1985, with the last known whereabouts being an office at the Pentagon.\n\nIn 1999, Mr. Frank Sente published an article in American Philatelist citing the painting of the USS Maine as the basis for the \"Battleship\" revenue tax stamp that was used to raise funds for the Spanish American War in 1898.\n\nAccording to An Overview of US Scott Listed Revenue Stamps by Bob Hohertz, when the Tax Act of 1898 was passed to help finance the Spanish American War there was not much time to put together the necessary stamps before its effective date. As a result, provisional overprints on postage stamps were prepared, R 153 - 160. The series of low values of the regular issue bore the picture of a battleship, R161-172, while higher values featured Commerce and portraits, R173-194. These were used until 1902. Another series RB 20-31 Proprietary stamps used the same image.\n\nIn 1898, the painting of the Maine was copyrighted by Chicago businessman Brigadier General Harris A Wheeler, and reproduced as Spanish American war memorabilia with the result that this painting was probably one of the most extensively used as a representative of the Spanish American War theme of \"Remember the Maine\". A July 27, 2003 auction at Thomaston Auctions sold a type of Folk Art memorabilia of the USS Maine in oil on tin with the American flag and the words \"Union forever\" for $475.\n\nHe has been known to sign his works as FNA as well as FN Atwood and in some instances may be unsigned.\n\nA journal and letters dated between 1862 and 1870 have been discovered and the journal is presently held by The Museum of Flight in Seattle, Washington.\n\nThe letters confirm the previous thinking that FNA was a decorator painter working for architects based mainly in and around the Chicago area during the boom building era of 1880 and 90's. In between jobs he painted pictures in oil and watercolor that he sold to supplement his income. He also took any other kind of work in design and advertising he could find. The Airship was a personal passion and his designs show an advanced thinking on the subject of propelled airflight that pre dates Wrig",
+  "https://www.alamy.com/on-november-18-1889-the-battleship-uss-maine-acr-1-is-launched-at-the-new-york-navy-yard-she-was-commissioned-in-1895-and-was-the-first-us-navy-warship-to-be-named-after-the-state-of-maine-she-gains-national-attention-when-she-exploded-suddenly-on-february-15-1898-while-in-havana-harbor-cuba-the-hampton-roads-naval-museum-contains-a-detailed-model-of-the-uss-maine-in-their-gallery-behind-the-model-is-the-naval-jack-from-the-maine-divers-investigating-the-explosion-on-the-battleship-recovered-the-jack-from-the-maine-on-the-reverse-it-reads-union-no-3-navy-yard-new-york-1892-th-image225517242.html": "# On November 18, 1889, the battleship USS Maine (ACR 1) is launched at the New York Navy Yard. She was commissioned in 1895, and was the first US Navy warship to be named after the state of Maine. She gains national attention when she exploded suddenly on February 15, 1898 while in Havana Harbor, Cuba. The Hampton Roads Naval Museum contains a detailed model of the USS Maine in their gallery. Behind the model is the Naval Jack from the Maine. Divers investigating the explosion on the battleship recovered the jack from the Maine. On the reverse, it reads \u201cUnion No. 3 Navy Yard New York 1892.\u201d Th\n\nCaptions are provided by our contributors.\n\n## Image details\n\nContributor:\n\n[David Wa](https://www.alamy.com/stock-photo/?name=David%20Wa&pseudoid=670FB0BF-0A94-4FD0-A5AC-08521E173A36)\n\nImage ID:\n\nR2W5F6\n\nFile size:\n\n5.7 MB (211.4 KB Compressed download)\n\nReleases:\n\nModel - no | Property - no\n\n[Do I need a release?](https://www.alamy.com/help/what-is-a-property-and-model-release/)\n\nDimensions:\n\n1873 x 1068 px | 31.7 x 18.1 cm | 12.5 x 7.1 inches | 150dpi\n\nMore information:\n\nAccess rights only. This is a handout or public domain image supplied by a third party. Alamy grants access to the digital file but provides no warranties regarding copyright or moral rights. Alteration, modification, or cropping is prohibited without prior approval. All commercial uses require advance authorization from the content provider.\n\nThis image could have imperfections as it\u2019s either historical or reportage.\n\nOn November 18, 1889, the battleship USS Maine (ACR 1) is launched at the New York Navy Yard. She was commissioned in 1895, and was the first US Navy warship to be named after the state of Maine. She gains national attention when she exploded suddenly on February 15, 1898 while in Havana Harbor, Cuba. The Hampton Roads Naval Museum contains a detailed model of the USS Maine in their gallery. Behind the model is the Naval Jack from the Maine. Divers investigating the explosion on the battleship recovered the jack from the Maine. On the reverse, it reads \u201cUnion No. 3 Navy Yard New York 1892.\u201d The Maine was launched in 1892.",
+  "https://www.facebook.com/firstladiesman/posts/nov-11-1889-washington-was-admitted-as-the-42nd-state-of-the-usa-caroline-harris/4565311743739679": "[](https://www.facebook.com/firstladiesman?__cft__\\[0\\]=AZg3ZV0li99zDDiUAPq-IBVFD0GRAEXjU5CgpfnoMipYGDKxtt14RQ2UcaZAJHg-77_e5oFZYTDHl27LSA290jyfxNOEmoC8IAlCl8rGBOO58v3yLjq-Ejgm1fdvbkun-dlW6iez7mPifobPfoiyoN7Comsx7QCu&__tn__=%3C%3C%2CP-R)\n\n## [**Andrew Och**](https://www.facebook.com/firstladiesman?__cft__\\[0\\]=AZg3ZV0li99zDDiUAPq-IBVFD0GRAEXjU5CgpfnoMipYGDKxtt14RQ2UcaZAJHg-77_e5oFZYTDHl27LSA290jyfxNOEmoC8IAlCl8rGBOO58v3yLjq-Ejgm1fdvbkun-dlW6iez7mPifobPfoiyoN7Comsx7QCu&__tn__=-UC%2CP-R)\n\nWednesday, November 11, 2026 at 1:30\u202fPM [November 11 at 1:30\u202fPM](https://www.facebook.com/firstladiesman/posts/pfbid02dzSge6NqqzogSvvkX3FLGpHwyaMDTgiRDiVozcNL9BGSQNBV2uBkGVECtrePH4B4l?__cft__\\[0\\]=AZg3ZV0li99zDDiUAPq-IBVFD0GRAEXjU5CgpfnoMipYGDKxtt14RQ2UcaZAJHg-77_e5oFZYTDHl27LSA290jyfxNOEmoC8IAlCl8rGBOO58v3yLjq-Ejgm1fdvbkun-dlW6iez7mPifobPfoiyoN7Comsx7QCu&__tn__=%2CO%2CP-R) \u00b7\n\nNov 11, 1889 - Washington was admitted as the 42nd state of the USA. Caroline Harrison was First Lady at the time. Mrs. Harrison was a talented painter and piano player. [www.firstladiesman.com](https://l.facebook.com/l.php?u=http%3A%2F%2Fwww.firstladiesman.com%2F&h=AUBPXMq92K1mn9wHqs5EcX0SxKaZEOvig_MDRyQ2MbbVQ1Zdmuk0mU2RhYkmdcoOpLQwF75uMb1f1E1CSQb5W8j4ltx-BAry1-Q4RgX0aZwWkJEfryMQ3I0Inhc6AOvsgIM7Fts4jL9_hsgBp6N4ozxi&__tn__=-UK-R&c\\[0\\]=AUCvqnyZi1YfRRODqIDh8tlbHyTxOWJaOrjPSwjUtZIKc9QR4-oUjaJ9qzCLj2urVTV2_Fhb2ZNl-epId3i6fHSUm0oYx8uagw2xPcEn7E9FhkC1q0bhgQnoY3cW6gTi1lgybj_brdSC1dQjxVQR8v1ika3smOpAH_AyWQ433JQWrlqnF5muCPuIIUf8jlE) [\\#ReadMoreIn2026](https://www.facebook.com/hashtag/readmorein2026?__eep__=6&__cft__\\[0\\]=AZg3ZV0li99zDDiUAPq-IBVFD0GRAEXjU5CgpfnoMipYGDKxtt14RQ2UcaZAJHg-77_e5oFZYTDHl27LSA290jyfxNOEmoC8IAlCl8rGBOO58v3yLjq-Ejgm1fdvbkun-dlW6iez7mPifobPfoiyoN7Comsx7QCu&__tn__=*NK-R) [\\#America250](https://www.facebook.com/hashtag/america250?__eep__=6&__cft__\\[0\\]=AZg3ZV0li99zDDiUAPq-IBVFD0GRAEXjU5CgpfnoMipYGDKxtt14RQ2UcaZAJHg-77_e5oFZYTDHl27LSA290jyfxNOEmoC8IAlCl8rGBOO58v3yLjq-Ejgm1fdvbkun-dlW6iez7mPifobPfoiyoN7Comsx7QCu&__tn__=*NK-R) \u2764\ufe0f \ud83e\udd0d \ud83d\udc99 \ud83c\uddfa\ud83c\uddf8 \ud83e\udd85 \ud83d\uddfd\n\n[No photo description available.](https://www.facebook.com/photo/?fbid=4565308953739958&set=a.1533589610245256&__cft__\\[0\\]=AZg3ZV0li99zDDiUAPq-IBVFD0GRAEXjU5CgpfnoMipYGDKxtt14RQ2UcaZAJHg-77_e5oFZYTDHl27LSA290jyfxNOEmoC8IAlCl8rGBOO58v3yLjq-Ejgm1fdvbkun-dlW6iez7mPifobPfoiyoN7Comsx7QCu&__tn__=EH-R)\n\nAll reactions:\n\n20\n\nLike\n\nComment\n\n## Related posts Titles are generated by AI from Meta\n\n[Washington became the 42nd U.S. state on November 11, 1889, following a proclamation signed by President Benjamin Harrison Washington . The only U.S. state named after a U.S. president (George Washington). Pan India Postal Pictorial Place Cancellations \u00b7 2 comments](https://www.facebook.com/groups/panindiapostal/permalink/4873412486221445/?from_related_discussions=true)\n\n[Washington became the forty-second state of the United States of America on November 11, 1889. After a hiatus of thirteen years when no new states were admitted to the Union, the United States Congress passed an act enabling the territories of Washington, North Dakota, South Dakota, and Montana to seek statehood. \ud83c\uddfa\ud83c\uddf8\ud83c\udf32 Follow\ud83d\udc47 \ud83d\udcf7 IG/@christobucy \u2605 \u2605 \u2605 #theamericannature #WashingtonStatehood #StatehoodAnniversary #USHistory #42ndState #WashingtonHistory #StatehoodDay United States Natures \u00b7 0 comments](https://www.facebook.com/groups/unitedstatesnatures/permalink/1035371968024240/?from_related_discussions=true)\n\n[Washington proudly became the 42nd state of the United States on November 11, 1889! Named in honor of George Washington, the first U.S. president, it is the only state bearing the name of a president. Olympia was chosen as our state capital, serving as the political heart of Washington, while Seattle quickly grew into the largest and most influential city, shaping much of the state\u2019s vibrant culture and economy. Washington State History \u00b7 2 comments](https://www.facebook.com/groups/1737856936769524/permalink/1744864999402051/?from_related_discussions=true)\n\n[Washington state's history and culture What National Day Is It Today? \u00b7 5 comments](https://www.facebook.com/groups/266384461777702/permalink/797199535362856/?from_related_discussions=true)\n\n[\\# \ud83c\udf4e \\*\\*Happy WASHINGTON Day\\*\\*\u2757 In 1889, Washington was admitted to the Union as the \\*\\*42nd state\\*\\*, with Seattle as its capital. Washington has rapidly grown and has become an important \\*\\*economic & cultural hub\\*\\* in the Pacific Northwest region. Learn about the state's history, culture, and famous landmarks, and discover why Washington is known as the \\*\\*\\*Evergreen State\\*\\*\\* on \\*\\*\\*May 10th\\*\\*\\*. # \ud83c\udf32 \\*The state has a diverse economy, with major industries including technology, aerospace, agriculture, and forestry.\\* #WashingtonDay #NationalWashingtonDay #StateofWashington #Washington #WA #StateHolidays #MayHolidays #Holiday #FindADayToLOVE #iHEARTdays \u2764\ufe0f What National Day Is It Today? \u00b7 4 comments](https://www.facebook.com/groups/266384461777702/permalink/998338161915658/?from_related_discussions=true)\n\nSee more from Andrew Och\n\nSee more from Andrew Och\n\nAllow the use of cookies from Facebook on this browser?\n\nEssential cookies: These cookies are required to use Meta Products and are necessary for our sites to work as intended.\n\nCookies from other companies: We use these cookies to show you ads off of Meta Products and to provide features like maps and videos on Meta Products. These cookies are optional.\n\nYou have control over the optional cookies we use. Learn more about cookies and how we use them, and review or change your choices at any time in our [Cookies Policy](https://www.facebook.com/policies/cookies/) .\n\nAbout cookies\n\nWhat are cookies?\n\nLearn more\n\nWhy do we use cookies?\n\nLearn more\n\nWhat are Meta Products?\n\nLearn more\n\nYour cookie choices\n\nLearn more\n\nCookies from other companies\n\nWe use cookies from [other companies](https://www.facebook.com/privacy/policies/cookies/?annotations\\[0\\]=explanation%2F3_companies_list) in order to show you ads off of our Products, and provide features like maps, payment services and video.\n\nChoose cookies by category\n\nHow we use these cookies\n\nIf you allow these cookies\n\nIf you don't allow these cookies\n\nOther ways you can control your information\n\nManage your ad experience in Accounts Center\n\nMore information about online advertising\n\nControlling cookies with browser settings\n\nAllow all cookies\n\nDecline optional cookies\n\nAllow all cookies\n\nDecline optional cookies",
+  "https://legallegacy.wordpress.com/2014/02/15/february-15-1898-explosion-of-the-u-s-battleship-maine-in-havana": "![](https://legallegacy.wordpress.com/wp-content/uploads/2009/04/cropped-dsc026856.jpg)\n![](https://s2.wp.com/wp-content/themes/pub/digg3/images/bg_header_overlay.png?m=1391151072i)\n\n# [Legal Legacy](https://legallegacy.wordpress.com/ \"Legal Legacy\")\n\n## Pages\n\n## Contact Us!\n\n## Recent Posts\n\n\u00a9 Legal Legacy, 2008-2020. Unauthorized use and/or duplication of this material without express and written permission from this blog\u2019s author and/or owner is strictly prohibited. Excerpts and links may be used, provided that full and clear credit is given to Legal Legacy with appropriate and specific direction to the original content.\n\n## [February 15, 1898 \u2013 Explosion of the U.S. Battleship Maine in\u00a0Havana](https://legallegacy.wordpress.com/2014/02/15/february-15-1898-explosion-of-the-u-s-battleship-maine-in-havana/ \"February 15, 1898 \u2013 Explosion of the U.S. Battleship Maine in\u00a0Havana\")\n\nOn this day in history, the U.S. battleship Maine blew up in Havana Harbor, killing 260 crew members and resulting in an escalation of tensions with Spain. The cause of the catastrophe was unclear, but, goaded by inflammatory articles by William Randolph Hearst and Joseph Pulitzer, the public demanded a declaration of war with Spain. \u201cRemember the Maine, to Hell with Spain!\u201d became a rallying cry for action.\n\n![USS Maine entering Havana harbor on January 25, 1898](https://legallegacy.wordpress.com/wp-content/uploads/2013/11/300px-uss_maine_entering_havana_harbor_hd-sn-99-01929.jpeg?w=468)\n\nUSS Maine entering Havana harbor on January 25, 1898\n\nOn April 11, 1898, President McKinley asked the Congress for permission to use force in Cuba. Senator Henry M. Teller of Colorado proposed an amendment to the declaration, proclaiming that the U.S. \u201chereby disclaims any disposition of intention to exercise sovereignty, jurisdiction, or control over said island except for pacification thereof, and asserts its determination, when that is accomplished, to leave the government and control of the island to its people.\u201d\n\n![Remember the \"Maine\", popular song in 1898 which included the line \"Avenge then the loss of our brave sailor laddies.\"](https://legallegacy.wordpress.com/wp-content/uploads/2014/02/index-php.jpeg?w=468)\n\nRemember the \u201cMaine\u201d, popular song in 1898 which included the line \u201cAvenge then the loss of our brave sailor laddies.\u201d\n\nNevertheless, the occupation of Cuba by U.S. troops continued for several years after the war was over. The hegemony of the U.S. was formalized by the Platt Amendment, introduced by Senator Orville Platt (R-Connecticut). Senator Platt also influenced the decision to annex Hawaii and occupy the Philippines. Approved on May 22, 1903, the Platt Amendment allowed the United States \u201cthe right to intervene for the preservation of Cuban independence, the maintenance of a government adequate for the protection of life, property, and individual liberty\u2026\u201d This amendment also permitted the United States to lease or buy lands for the purpose of the establishing naval bases (the main one was Guant\u00e1namo Bay) and coaling stations in Cuba. It barred Cuba from making a treaty that gave another nation power over its affairs, going into debt, or stopping the United States from imposing a sanitation program on the island.\n\n[![Screen Shot 2014-01-27 at 7.09.22 AM](https://legallegacy.wordpress.com/wp-content/uploads/2014/02/screen-shot-2014-01-27-at-7-09-22-am.png?w=468&h=352)](https://legallegacy.wordpress.com/wp-content/uploads/2014/02/screen-shot-2014-01-27-at-7-09-22-am.png)\n\n![Screen Shot 2014-01-27 at 7.09.22 AM](https://legallegacy.wordpress.com/wp-content/uploads/2014/02/screen-shot-2014-01-27-at-7-09-22-am.png?w=468&h=352)\n\nThe Platt Amendment supplied the terms under which the United States intervened in Cuban affairs in 1906, 1912, 1917, and 1920. By 1934, rising Cuban nationalism and widespread criticism of the Platt Amendment resulted in its repeal on May 29, 1934 as part of Franklin D. Roosevelt\u2019s Good Neighbor policy toward Latin America. The United States, however, retained its lease on Guant\u00e1namo Bay, where a naval base was established.\n\n[![Cu-map-guantanamo-city](https://legallegacy.wordpress.com/wp-content/uploads/2013/11/cu-map-guantanamo-city.gif?w=468&h=238)](https://legallegacy.wordpress.com/wp-content/uploads/2013/11/cu-map-guantanamo-city.gif)\n\n![Cu-map-guantanamo-city](https://legallegacy.wordpress.com/wp-content/uploads/2013/11/cu-map-guantanamo-city.gif?w=468&h=238)\n\n### Share this:\n\n### *Related*\n\nFiled under: [History](https://legallegacy.wordpress.com/category/history/), [legal](https://legallegacy.wordpress.com/category/legal/) | Tagged: [History](https://legallegacy.wordpress.com/tag/history/), [legal](https://legallegacy.wordpress.com/tag/legal/) |\n\n### Leave a Reply [Cancel reply](/2014/02/15/february-15-1898-explosion-of-the-u-s-battleship-maine-in-havana/#respond)\n\nName\n\nEmail\n\nWebsite\n\nTurn on JavaScript to leave a comment.\n\n\u0394\n\nThis site uses Akismet to reduce spam. [Learn how your comment data is processed.](https://akismet.com/privacy/)\n\n## Feedly RSS\n\n![follow us in feedly](https://i0.wp.com/s3.feedly.com/img/follows/feedly-follow-rectangle-volume-big_2x.png)\n![Follow on Bloglovin](https://i0.wp.com/www.bloglovin.com/widget/bilder/en/widget.gif)\n\n## Follow me on Twitter\n\n[Blog at WordPress.com.](https://wordpress.com/?ref=footer_blog) WP Designer.\n\n![](https://s-ssl.wordpress.com/i/logo/wpcom-gray-white.png?m=1479929237i)\n\nHave a WordPress.com account? [Log in now.](https://wordpress.com/log-in?redirect_to=https%3A%2F%2Flegallegacy.wordpress.com%2F2014%2F02%2F15%2Ffebruary-15-1898-explosion-of-the-u-s-battleship-maine-in-havana%2F&signup_flow=account)\n\n![](https://s-ssl.wordpress.com/i/logo/wpcom-gray-white.png?m=1479929237i)\n![](https://pixel.wp.com/b.gif?v=noscript)",
+  "https://www.reddit.com/r/wikipedia/comments/1oxcwxn/uss_maine_was_a_united_states_navy_ship_that_sank": "February 15, 1898 \u2013 An explosion sinks the battleship, USS Maine, in Cuba's Havana harbor, killing 260 of the fewer than 400 American crew",
+  "https://www.loc.gov/item/today-in-history/february-15": "Remember the Maine!\nOn February 15, 1898, an explosion of unknown origin sank the battleship U.S.S. Maine in the Havana, Cuba harbor, killing 266 of the 354 crew members. The sinking of the Maine incited United States\u2019 passions against Spain, eventually leading to a naval blockade of Cuba and a declaration of war.\nOstensibly on a friendly visit, the Maine had been sent to Cuba to protect the interests of Americans there after riots broke out in Havana in January. An official U.S. Naval Court of Inquiry reported on March 28 that the ship, one of the first American battleships and built at a cost of more than two million dollars, had been blown up by a mine without laying blame on any person or nation in particular, but public opinion in the United States blamed the Spanish military occupying Cuba anyway. Subsequent diplomatic communications failed to resolve the matter, leading to the start of the Spanish-American War by the end of April.\nThe Spanish-American War is notable as the first U.S. war documented by the motion picture camera. The Edison Manufacturing Company, for example, sent cameraman William Paley to Key West, Florida, where he filmed Burial of the \u201cMaine\u201d Victims on March 27, 1898. In late March he also filmed the Wreck of the Battleship \u201cMaine\u201d in the Havana harbor, and in late April and early May of that year he filmed, in Florida, military preparations for the war. A special \u201cWar Extra\u201d, issued on May 20, 1898, as a supplement to the Edison Manufacturing Company catalog, promised that these motion pictures \u201cwould be sure to satisfy the craving of the general public for absolutely true and accurate details regarding the movements of the United States Army getting ready for the invasion of Cuba.\u201d\nLearn More\n- The Spanish-American War in Motion Pictures collection features 68 motion pictures, produced between 1898 and 1901, of the Spanish-American War and the subsequent Philippine Revolution. For an overview of the films in this collection, with essays offering an historical context, view the special presentation The Motion Picture Camera Goes to War.\n- Spanish-American War: A Resource Guide links to a wide variety of digital materials relating to the Spanish-American War available on the Library\u2019s website as well as to external sites. The guide also includes a selected bibliography.\n- The World of 1898: International Perspectives on the Spanish American War is a presentation of the Library of Congress Hispanic Division. The site contains chronologies, bibliographies, and a variety of pictorial and textual materials from bilingual sources, supplemented by an overview essay about the war and the period.\n- To find additional images of the ill-fated battleship and its crew, search on Maine Battleship in the Library\u2019s digital collections containing prints and photographs.\n- Search Chronicling America to find historic American newspaper pages about the Spanish-American War. In addition, the Newspaper & Current Periodical Reading Room has created newspaper topics guides on the major events of the Spanish American War and the sinking of the Maine.\n- See the Today in History features on the arrival of the first U.S. Marines at Guant\u00e1namo Bay on June 10, 1898, the Battle of San Juan Hill on July 1, and the October 18 raising of the U.S. flag in Puerto Rico.",
+  "https://www.historytoday.com/archive/sinking-maine": "[Subscription](/subscription/subscribe)  \n[Offers](/subscription/subscribe)\n\n[Give a Gift](/subscription/gift-subscription)\n\n## Mini header menu\n\n* [Search](https://www.historytoday.com/site-search)\n* [Magazine](https://www.historytoday.com/magazine)\n* [Latest](https://www.historytoday.com/latest)\n* [Shop](https://www.historytoday.com/shop)\n\n[Subscribe](/subscribe)\n\n \n\n\n# The Sinking of the Maine\n\nThe United States battleship was blown up in an explosion during Cuba's uprising against Spain. What caused the explosion and who was responsible?\n\n**[Richard Cavendish](/author/richard-cavendish)** | Published in [History Today](/archive/history-today) [Volume 48 Issue 2 February 1998](/history-today-issues/volume-48-issue-2-february-1998)\n\nThis is your zeroth of two free articles.\n\nRegister for more free *History Today* articles.\n\n[Register](/user/register?lead_referrer=/archive/sinking-maine)\n\nAlready registered? Sign in [here](/user/login).\n\nAt 9.40pm on the night of 15 February 1898 the United States battleship *Maine*, riding quietly at anchor in Havana harbour, was suddenly blown up, apparently by a mine, in an explosion which tore her bottom out and sank her, killing 260 officers and men on board. In the morning only twisted parts of the huge warship\u2019s superstructure could be seen protruding above the water, while small boats moved about examining the damage.\n\n### **Register to read more articles for free.**\n\nWhen you register, you will receive the *History Today* newsletter. Click [here](/terms-of-use) to read our Terms of Use.\n\n[Register](/user/register?lead_referrer=/archive/sinking-maine)\n\nAlready have an account? [Sign in](/user/login).\n\n# The Sinking of the Maine\n\nThe United States battleship was blown up in an explosion during Cuba's uprising against Spain. What caused the explosion and who was responsible?\n\n**[Richard Cavendish](/author/richard-cavendish)** | Published in [History Today](/archive/history-today) [Volume 48 Issue 2 February 1998](/history-today-issues/volume-48-issue-2-february-1998)\n\nThis is your zeroth of two free articles.\n\nRegister for more free *History Today* articles.\n\n[Register](/user/register?lead_referrer=/archive/sinking-maine)\n\nAlready registered? Sign in [here](/user/login).\n\nAt 9.40pm on the night of 15 February 1898 the United States battleship *Maine*, riding quietly at anchor in Havana harbour, was suddenly blown up, apparently by a mine, in an explosion which tore her bottom out and sank her, killing 260 officers and men on board. In the morning only twisted parts of the huge warship\u2019s superstructure could be seen protruding above the water, while small boats moved about examining the damage. The *Maine* had been showing the flag in Cuba, where the Spanish regime was resisting an armed uprising by nationalist guerrillas.\n\nNo one has ever established exactly what caused the explosion or who was responsible, but the consequence was the brief Spanish-American War of 1898. American sentiment was strongly behind Cuban independence and many Americans blamed the Spanish for the outrage. The yellow press, led by William Randolph Hearst and Joseph Pulitzer, proprietors of the *New York Journal* and the *New York World*, took every opportunity to inflame the situation with the exhortation to \u2018Remember the Maine\u2019, publicise the alleged cruelties of Spanish repression and encourage a belligerent hunger for action. They were vigorously supported by hawkish senators and the Assistant Secretary of the Navy, Theodore Roosevelt, who attacked President McKinley for trying to cool the situation down. In the end the government in Spain declared war on the United States on April 24th. The American Congress had already authorised the use of armed force and the United States formally declared war on April 25th.\n\nIt was a singularly unequal contest. An American fleet under Commodore Dewey annihilated a Spanish fleet in Manila Bay in the Philippines with casual ease on May 1st (the total American butcher\u2019s bill was seven wounded). In June an American expeditionary force landed east of the Cuban city of Santiago, the troops sweating in the heavy woollen winter uniforms with which they had thoughtfully been issued, and eating what was called \u2018embalmed\u2019 beef out of cans, which may have caused more damage than enemy bullets.\n\nOn July 1st, Teddy Roosevelt\u2019s volunteer \u2018Rough Riders\u2019, whooping and hollering, helped Negro troopers of the 10th Cavalry to take the San Juan Heights above the city of Santiago, which surrendered on the 17th. The Spanish Cuban fleet, which had meanwhile fled Santiago harbour, was hunted down by American battleships \u2018like hounds after rabbits\u2019 and destroyed in four hours. American troops took Puerto Rico a few days afterwards and the Spanish government sued for peace.\n\nFar more Americans were killed by tropical diseases \u2013 typhoid, yellow fever and malaria \u2013 in the course of the war than fell in battle (roughly 4,000 to 300). When a peace treaty was signed in Paris in December, Spain lost its last colonies in the New World. The United States took the Philippines, Puerto Rico and the Pacific island of Guam, and achieved worldwide recognition as a great power. Cuba gained independence, Theodore Roosevelt earned a hero\u2019s reputation and the tinned beef inspired the first Food and Drug Act.\n\n[Cuba](/location/cuba)[USA](/location/usa)[Maritime](/themes/maritime)[School Resources](/collections/school-resources)\n\n## Related Articles\n\n##### [The Spanish-American War](/archive/spanish-american-war)\n\n##### [A Splendid Little War](/archive/focus/splendid-little-war)\n\n## Popular articles\n\n##### [The Great War\u2019s Cold Front](/archive/history-matters/great-wars-cold-front)\n\n##### [The Power of Gossip in Ancient Rome](/archive/history-matters/power-gossip-ancient-rome)\n\n ",
+  "https://www.instagram.com/p/DV5xKvRGNRE": "# Maine State Archives on Instagram: \"On this date in 1820, Maine officially entered the Union and became the 23rd state of America. \u201cAn A\u2026\"\n\nOn this date in 1820, Maine officially entered the Union and became the 23rd state of America. \u201cAn Act For The Admission Of The State of Maine Into The Union\u201d was signed into law March 3rd by President James Monroe, with the intent that the law take effect on the 15th of March.\n\nThe original letter, signed by James Monroe, is at the Archives :\nhttps://digitalmaine.com/cgi/viewcontent.cgi?article=1004&context=act_of_separation\n\n[Image: The graphic shows a copy of the Act For The Admission Of The State of Maine Into The Union, with a painting of President James Monroe and the text at the bottom says March 15 1820 Maine Statehood]\n\n- **Author:** [@mainestatearchives (Maine State Archives)](https://www.instagram.com/mainestatearchives/)\n- **Posted:** 2026-03-15T11:00:20+00:00\n- **Type:** feed\n- **Likes:** 5\n- **Comments:** 0\n",
+  "https://www.headcountcoffee.com/blogs/on-this-day/on-this-day-march-15-1820-maine-admitted-as-23rd-state": "![](//www.headcountcoffee.com/cdn/shop/files/logo_large-removebg-preview_1_1.png?height=36&v=1743691616)\n\n# On This Day, March 15: 1820 Maine Admitted as 23rd State\n\nGood stories deserve good coffee\n\n## Coffee that keeps you reading.\n\n![Ethiopian Yirgacheffe Coffee - Light Roast](//www.headcountcoffee.com/cdn/shop/files/20240811_204949829_iOS_240x.jpg?v=1762878265)\n\n### [Ethiopian Yirgacheffe Coffee](/products/ethiopian-coffee-guji-zone)\n\n### [Ethiopian Yirgacheffe Coffee](/products/ethiopian-coffee-guji-zone)\n\n$25.00\n\nBright, lively, and a little more distinctive.\n\n![Profiled Pour - Start Your Coffee Journey](//www.headcountcoffee.com/cdn/shop/files/20240811_204748351_iOS_240x.jpg?v=1762878868)\n\n### [Profiled Pour](/products/profiled-pour-your-custom-coffee-experiance)\n\n### [Profiled Pour](/products/profiled-pour-your-custom-coffee-experiance)\n\n$30.00\n\nFresh roasted coffee, built for a better cup.\n\n![La Llorona Espresso Roast \u2013 Dark Colombian Organic Coffee](//www.headcountcoffee.com/cdn/shop/files/LaLloronaNEWLABEL_2_240x.jpg?v=1782911518)\n\n### [La Llorona Espresso Roast](/products/la-llorona)\n\n### [La Llorona Espresso Roast](/products/la-llorona)\n\n$14.99\n\nBold, deeper, and built for longer reads.\n\n![1820 admission of Maine as 23rd U.S. state under Missouri Compromise preserving Senate balance between free and slave states.](//www.headcountcoffee.com/cdn/shop/articles/Headcount-Coffee-main_1_f72767c7-94b8-4eaa-b547-9aa775e58146.png?v=1772467679&width=3840)\n\nOn March 15, 1820, Congress admitted Maine to the United States as the 23rd state under legislation tied to the Missouri Compromise. President James Monroe signed the enabling act after both chambers approved Maine\u2019s separation from Massachusetts. With that signature, Maine entered the Union as a free state within a carefully balanced federal admission structure.\n\nBefore statehood, Maine functioned as the District of Maine under Massachusetts jurisdiction. Its residents had petitioned for separation multiple times, citing geographic distance from Boston and administrative inefficiencies. The admission process became entangled with sectional conflict over the expansion of slavery into western territories. Congressional workflow in 1819 and early 1820 linked Maine\u2019s request to Missouri\u2019s simultaneous application. Lawmakers paired Maine\u2019s entry as a free state with Missouri\u2019s admission as a slave state to preserve parity in the U.S. Senate.\n\nThe structural consequence was immediate stabilization within the Senate\u2019s sectional arithmetic. The Missouri Compromise also established a geographic boundary at latitude 36\u00b030\u2032 across the Louisiana Territory, restricting slavery north of that line except in Missouri. Maine\u2019s admission was therefore not an isolated statehood event but part of a federal balancing mechanism that governed territorial expansion for decades. While the compromise temporarily reduced legislative deadlock, it formalized a sectional framework that shaped congressional negotiations until the Civil War. March 15, 1820 marked Maine\u2019s entry into the Union and reinforced a Senate equilibrium built on regional symmetry.\n\n**Sources & Further Reading:**  \n\u2013 U.S. Statutes at Large, Missouri Compromise (1820)  \n\u2013 Maine State Archives, Statehood Records  \n\u2013 U.S. Senate Historical Office, Admission of States Overview\n\n*(One of many stories shared by Headcount Coffee, where mystery, history, and late-night reading meet.)*\n\nFrom Headcount Media\n\nGet more weird history, food rabbit holes, and coffee news by email, with the occasional\nHeadcount Coffee deal when we feel like doing something awesome, or if Bigfoot decides he wants to roast.\n\nReady for your next bag of coffee?\n\nDiscover organic, small-batch coffee from Headcount Coffee, freshly roasted in our Texas roastery and shipped fast so your next brew actually tastes fresh.\n\n## Keep Reading\n\n![1964 Verrazzano-Narrows Bridge opening in New York Harbor connecting Brooklyn and Staten Island through a new regional highway system.](//www.headcountcoffee.com/cdn/shop/articles/bridge_1_400x400.png?v=1795259077)\n\n### On This Day, Nov 21: 1964 Verrazzano-Narrows Bridge Opens\n\nNovember 21, 1964 brought the opening of the world's longest suspension bridge span, replacing indirect tra...\n\n![1983 Space Shuttle Challenger STS-6 launch at Kennedy Space Center showing NASA shuttle system and transition to continuous space communication infrastructure](//www.headcountcoffee.com/cdn/shop/articles/Headcount_-_Coffee_-_challenger_1_400x400.png?v=1775211583)\n\n### On This Day, April 4: 1983 NASA Launched Challenger STS-6\n\nApril 4, 1983 brought Challenger into service and introduced satellite relay systems that changed how NASA ...\n\n![1969 RFC 1 ARPANET document in computer lab showing early internet protocol system and collaborative network development process](//www.headcountcoffee.com/cdn/shop/articles/Headcount_-_Coffee_-_arpa_1_400x400.png?v=1775211282)\n\n### On This Day, April 7: 1969 RFC 1 Published for ARPANET\n\nApril 7, 1969 introduced RFC 1, turning network design into a shared documentation system that allowed ARPA...\n\n![1927 Bell Labs television transmission from New York to Washington DC showing early networked visual communication system and long distance signal transfer](//www.headcountcoffee.com/cdn/shop/articles/Headcount_-_Coffee_-_belllabs_1_400x400.png?v=1775211069)\n\n### On This Day, April 7: 1927 Bell Labs TV Sent to DC\n\nApril 7, 1927 connected New York and Washington by image, turning television from a lab experiment into a n...\n\n![1909 Robert Peary North Pole expedition showing Arctic exploration system and the challenge of navigation and verification in polar conditions](//www.headcountcoffee.com/cdn/shop/articles/Headcount_-_Coffee_-_northpole_1_400x400.png?v=1775210765)\n\n### On This Day, April 6: 1909 Peary Claims North Pole\n\nApril 6, 1909 placed Robert Peary at the center of a claim that shifted Arctic exploration from endurance t...\n\n![1994 Rwanda plane crash near Kigali showing presidential aircraft destruction and the immediate state collapse that triggered the genocide](//www.headcountcoffee.com/cdn/shop/articles/Headcount_-_Coffee_-_plane_1_3912a9b6-70d7-4d3c-8d63-357027773e4e_400x400.png?v=1775210588)\n\n### On This Day, April 6: 1994 Rwandan President Plane Shot Down\n\nApril 6, 1994 removed Rwanda\u2019s head of state in seconds and activated a coordinated system of violence that...\n\n![1930 Hostess Twinkies launch in Illinois bakery showing industrial snack production and the shift toward national packaged food distribution](//www.headcountcoffee.com/cdn/shop/articles/Headcount_-_Coffee_-_twinki_1_400x400.png?v=1775210349)\n\n### On This Day, April 6: 1930 Hostess Introduced Twinkies\n\nOn April 6, 1930, Hostess put Twinkies into the U.S. snack system, turning an idle bakery workflow into a p...\n\n![1896 opening of the first modern Olympic Games in Athens at Panathenaic Stadium establishing the modern international Olympic system.](//www.headcountcoffee.com/cdn/shop/articles/Headcount_-_Coffee_-_athens_1_400x400.png?v=1775210192)\n\n### On This Day, April 6: 1896 Modern Olympics Open in Athens\n\nApril 6, 1896, the modern Olympic Games opened in Athens, turning an international sports revival into a fu...\n\n![1984 Kareem Abdul Jabbar breaking NBA all time scoring record with skyhook shot surpassing Wilt Chamberlain.](//www.headcountcoffee.com/cdn/shop/articles/Headcount_-_Coffee_-_basketball_1_400x400.png?v=1775209921)\n\n### On This Day, April 5: 1984 Kareem Becomes Scoring Leader\n\nKareem Abdul-Jabbar became the NBA\u2019s all-time scoring leader on April 5, 1984, surpassing Wilt Chamberlain\u2019...\n\n![1614 marriage of Pocahontas and John Rolfe in Virginia Colony creating temporary peace between settlers and Powhatan Confederacy.](//www.headcountcoffee.com/cdn/shop/articles/Headcount_-_Coffee_-_marry_1_400x400.png?v=1775209515)\n\n### On This Day, April 5: 1614 Pocahontas Marries John Rolfe\n\nApril 5, 1614, Pocahontas married John Rolfe, stabilizing relations between English settlers and the Powhat...\n\n![1933 Cullen Harrison Act allowing beer sales marking beginning of end of Prohibition in United States.](//www.headcountcoffee.com/cdn/shop/articles/Headcount_-_Coffee_-_beer_1_a1f01b21-c0c0-4402-876d-bf8142df6cb6_400x400.png?v=1775209312)\n\n### On This Day, April 7: 1933 Cullen-Harrison Act Signed\n\nFDR signed the Cullen-Harrison Act on April 7, 1933, allowing legal beer sales and beginning the rollback o...\n\n![1792 first presidential veto by George Washington rejecting congressional apportionment bill and establishing executive authority.](//www.headcountcoffee.com/cdn/shop/articles/Headcount_-_Coffee_-_washinton_1_400x400.png?v=1775209124)\n\n### On This Day, April 5: 1792 Washington Issues First Veto\n\nGeorge Washington issued the first U.S. presidential veto on April 5, 1792, rejecting a congressional appor...\n\n![1949 NATO treaty signing in Washington establishing collective defense alliance among United States Canada and European nations.](//www.headcountcoffee.com/cdn/shop/articles/Headcount_-_Coffee_-_nato_1_400x400.png?v=1775208889)\n\n### On This Day, April 4: 1949 NATO Treaty Signed\n\nApril 4, 1949, twelve nations formed NATO, creating a shared military defense system.\n\n![1969 first temporary artificial heart implant by Denton Cooley demonstrating mechanical circulatory support in surgery.](//www.headcountcoffee.com/cdn/shop/articles/Headcount_-_Coffee_-_surgary_1_400x400.png?v=1775208671)\n\n### On This Day, April 4: 1969 First Artificial Heart Implant\n\nApril 4, 1969, the first temporary artificial heart was implanted, enabling short-term mechanical circulation.\n\nA Headcount Media publication.\n\n### Join the List\n\nA welcome note will land in your inbox, along with a small thank-you.  \nThen it\u2019s stories. American history, strange corners of culture, food and drink, machines and motion, and files that refuse to stay buried.\n\nOccasional emails. Easy unsubscribe.\n\nLoading\u2026",
+  "https://onl.li/tools/historical-events-448/united-states/maine-admitted-as-the-23rd-state-15-march-1820": "On March 15, 1820, Maine officially entered the Union as the 23rd state after separating from Massachusetts. Its admission became intertwined with the Missouri Compromise, under which Maine entered as a free state while Missouri was eventually admitted as a slave state, restoring the numerical balance between free and slave states. The 1820 federal census later counted Maine's population at 298,335.\n\n## Key Takeaways\n\n- On March 15, 1820, Maine officially entered the United States as the 23rd state.\n- Congress approved Maine's admission act on March 3, 1820, with statehood taking effect March 15.\n- Maine's admission was part of the broader Missouri Compromise settlement; Missouri subsequently entered as a slave state on August 10, 1821.\n- The Missouri Compromise prohibited slavery in the remaining Louisiana Purchase territory north of 36\u00b030\u2032, except Missouri.\n- The 1820 Census recorded 298,335 people in Maine, but Census Day was August 7 rather than the March statehood date.\n- Maine's admission initially created 12 free states and 11 slave states; Missouri's later admission restored a 12-to-12 state balance.\n\n## Why Maine Broke Away From Massachusetts\n\nFor decades, residents of the District of Maine debated whether to separate from Massachusetts. The movement gained strength after the American Revolution, particularly among inland and frontier communities that resented political decisions being made far away in Boston. Coastal merchants, however, often opposed separation because of their commercial connections with Massachusetts, so support was far from uniform.\n\nThe War of 1812 became an important turning point. British forces occupied portions of Maine, and Massachusetts was widely criticized in the district for failing to provide adequate military protection. Maine's official historical account says the war persuaded many coastal residents who had previously opposed separation that Massachusetts was either unable or unwilling to protect them effectively.\n\nYears of unsuccessful separation campaigns finally culminated in a decisive vote on July 26, 1819. Maine voters approved separation by 17,091 to 7,132, after which delegates met in Portland beginning October 11 to draft a new state constitution. Voters approved that constitution in December, clearing the way for congressional admission.\n\n## How Maine Achieved Statehood Between 1819 and 1820\n\nMassachusetts formally consented to Maine's separation through legislation passed on June 19, 1819, provided that Maine voters approved the move and completed the required constitutional process. The July referendum produced a decisive majority for separation, and a constitutional convention met in Portland that October under the leadership of William King, who would become Maine's first governor.\n\nCongress then confronted Maine's application at the same time it was embroiled in the much more divisive question of admitting Missouri. Northern lawmakers sought restrictions on slavery in Missouri, while Southern lawmakers resisted admitting another free state without preserving sectional balance. Maine's otherwise relatively straightforward statehood application consequently became linked politically to the national struggle over slavery.\n\nPresident James Monroe approved An Act for the admission of the state of Maine into the Union on March 3, 1820. The statute explicitly provided that \u201cfrom and after\u201d March 15, Maine would become one of the United States on an equal footing with the original states. Maine therefore legally became the 23rd state on March 15, 1820. The later [1869 Deed of Surrender](https://onl.li/tools/historical-events-448/canada/hudsons-bay-company-charter-grants-control-over-ruperts-land-1-june-1670) involved a very different territorial transfer in Canada.\n\n## Maine at Statehood: Who Lived There and What They Faced\n\nThe federal census conducted later in 1820 recorded 298,335 residents in Maine. Because the official census date was August 7, the figure is best described as Maine's 1820 population rather than an exact count from the day statehood began. Maine's government described the new state as having nine counties and 236 towns around this period.\n\nMaine's early population and economy reflected its extensive coastline, forests, farms, rivers, and scattered settlements:\n\n- Wabanaki communities had lived in the region for generations and continued confronting land loss and pressure from expanding settler government.\n- Maritime communities depended heavily on fishing, shipping, shipbuilding, and coastal commerce.\n- Agriculture and timber employed large numbers of residents, particularly away from the coast.\n- Transportation remained difficult across many interior areas, although roads and established coastal and river trade routes already linked important settlements.\n- Portland became the temporary capital, remaining so until the state government moved to Augusta in 1832.\n\nThe original description of Maine as simply an economically isolated frontier is therefore too broad. Maine already possessed significant maritime commerce and established towns, even while large interior regions remained difficult to reach and required additional roads and public infrastructure. The new state government had to govern both commercially developed coastal communities and rapidly expanding inland settlements.\n\n## Maine's Role in the Missouri Compromise\n\nMaine's admission became inseparable from the sectional crisis over Missouri. Missouri sought admission with slavery permitted, threatening to upset what had been an 11-free-state to 11-slave-state balance before Maine's creation. Congressional leaders eventually constructed a broader settlement that allowed Maine to enter free while allowing Missouri to organize without a federal prohibition on slavery.\n\nThe compromise also prohibited slavery in the rest of the Louisiana Purchase north of latitude 36\u00b030\u2032, except within Missouri. It therefore did not establish the line as a universal boundary for every future U.S. territory. The restriction applied specifically to federal territory acquired through the Louisiana Purchase and remained federal law until the Kansas-Nebraska Act repealed it in 1854.\n\nTiming is important. Maine became a state on March 15, 1820, while Missouri did not achieve final admission until August 10, 1821, after a further controversy over provisions in Missouri's constitution. Maine therefore entered first, but the two statehood questions remain historically linked because Congress used them as part of the same sectional compromise over slavery. The [first coast-to-coast Canadian radio broadcasts](https://onl.li/tools/historical-events-448/canada/first-canadian-radio-network-broadcasts-nationwide-4-november-1924) occurred more than a century later and involved a very different kind of national integration.\n\n## How Maine's Admission Changed the Balance of the Union\n\nWhen Maine entered on March 15, it temporarily gave free states a numerical advantage rather than creating immediate equality.\n\nHere's what the actual balance looked like:\n\n- Before Maine: 11 free states and 11 slave states\n- After Maine's admission: 12 free states and 11 slave states\n- Senate representation after Maine: 24 senators from free states and 22 from slave states\n- After Missouri's 1821 admission: 12 free states and 12 slave states\n- Senate representation after Missouri: 24 senators from each bloc\n- Territorial provision: slavery was prohibited in the remaining Louisiana Purchase north of 36\u00b030\u2032, except Missouri.\n\nThat distinction corrects the article's most important numerical mistake: 12 referred to states, not Senate seats. Every state had two senators, so an equal 12-to-12 state balance meant 24 senators associated with each sectional bloc.\n\nThe arrangement temporarily reduced the immediate political crisis, but it did not resolve the underlying struggle over slavery's expansion. The Missouri question had demonstrated how every new state could affect sectional power, and subsequent western expansion repeatedly reopened the same conflict. Canada's later [British North America Act](https://onl.li/tools/historical-events-448/canada/first-parliament-of-canada-meets-in-ottawa-14-september-1867) likewise confronted questions of regional representation, although within a very different constitutional system.\n\n## What Maine's Early Statehood Meant for the Free-State Bloc\n\nMaine's admission added two senators from a free state, but its political importance should not be exaggerated into a permanent new advantage for the North. For roughly seventeen months, Maine's entry produced a 12-to-11 free-state advantage. Missouri's admission in August 1821 then restored equal numbers of free and slave states.\n\nThe deeper significance lay in the precedent created by the Missouri controversy. Admission of new states was no longer merely a matter of population and territorial development; it had become inseparable from the political balance surrounding slavery. Both sections understood that each additional state brought two Senate seats and could alter control over national policy.\n\nMaine's statehood therefore became historically important for two different reasons. For Mainers, March 15, 1820 marked the culmination of decades of efforts to establish a government independent of Massachusetts. Nationally, Maine became one half of a congressional compromise that temporarily managed\u2014but did not solve\u2014the growing sectional conflict over slavery that would eventually overwhelm the political system four decades later.",
+  "https://www.facebook.com/MaineStateArchives/posts/on-this-date-in-1820-maine-officially-entered-the-union-and-became-the-23rd-stat/1397762169048662": "[](https://www.facebook.com/MaineStateArchives?__cft__\\[0\\]=AZhR6ZYTlt0ECD7GKWS-RyXlsUqUS6bN4kN2_P3H9oK3qhX5psj0E2dLf0AM9uRFYE7oUU2yP4ACio2V_hxDokCJVoQlD2j2eHXpCXfPso3hIP9Bj_b5UmFZVibzwyvyBVcGT3u69TsszOz0WRrBTOgnCr2RKPDa&__tn__=%3C%3C%2CP-R)\n\n## [**Maine State Archives**](https://www.facebook.com/MaineStateArchives?__cft__\\[0\\]=AZhR6ZYTlt0ECD7GKWS-RyXlsUqUS6bN4kN2_P3H9oK3qhX5psj0E2dLf0AM9uRFYE7oUU2yP4ACio2V_hxDokCJVoQlD2j2eHXpCXfPso3hIP9Bj_b5UmFZVibzwyvyBVcGT3u69TsszOz0WRrBTOgnCr2RKPDa&__tn__=-UC%2CP-R)\n\nSunday, March 15, 2026 at 11:00\u202fAM [March 15](https://www.facebook.com/MaineStateArchives/posts/pfbid0fseuUkNXosN2d5xJiyowGKGdaq5vBxYq95qKvRvQnFrnr47DKajdwBhbo2d5bwopl?__cft__\\[0\\]=AZhR6ZYTlt0ECD7GKWS-RyXlsUqUS6bN4kN2_P3H9oK3qhX5psj0E2dLf0AM9uRFYE7oUU2yP4ACio2V_hxDokCJVoQlD2j2eHXpCXfPso3hIP9Bj_b5UmFZVibzwyvyBVcGT3u69TsszOz0WRrBTOgnCr2RKPDa&__tn__=%2CO%2CP-R) \u00b7\n\nOn this date in 1820, Maine officially entered the Union and became the 23rd state of America. \u201cAn Act For The Admission Of The State of Maine Into The Union\u201d was signed into law March 3rd by President James Monroe, with the intent that the law take effect on the 15th of March.\n\nThe original letter, signed by James Monroe, is at the Archives :\n\n[https://digitalmaine.com/cgi/viewcontent.cgi?article=1004...](https://l.facebook.com/l.php?u=https%3A%2F%2Fdigitalmaine.com%2Fcgi%2Fviewcontent.cgi%3Farticle%3D1004%26context%3Dact_of_separation&h=AUCKEJwkkWR9uRpkry7wB4NNdcbxt4FHp8sePCNCRo6DYD8IrfEI_gh079u58NWKIBnSx1n6dmwaBvXV3GEGlm9Z4ne6IWH3NgRP4RJfX2Ak9PAW9SDQd6ZpuMvp4C1fofybJ6FhvNKuEfOp_ajJmdwe&__tn__=-UK-R&c\\[0\\]=AUAShlsXXUq2Crd-M_0kEpiV9koOvPA80ITDDPhWfkYDTVutHQZHE8yU-I30n_y_RzdyI1hLCkfqd3TsPfk_8_6udwFllV5iGxDcNOk01LpfuyUuUWeX-5wSBtlr3JyyvxtbT496WNnNBPvwqRaf1Z16DIVs4SNduS2Yzpf_8B0gLlupqRuxbe-cGyBRUWU)\n\n[The graphic shows a copy of the Act For The Admission Of The State of Maine Into The Union, with a painting of President James Monroe and the text at the bottom says March 15 1820 Maine Statehood](https://www.facebook.com/photo/?fbid=1397762149048664&set=a.296771479147742&__cft__\\[0\\]=AZhR6ZYTlt0ECD7GKWS-RyXlsUqUS6bN4kN2_P3H9oK3qhX5psj0E2dLf0AM9uRFYE7oUU2yP4ACio2V_hxDokCJVoQlD2j2eHXpCXfPso3hIP9Bj_b5UmFZVibzwyvyBVcGT3u69TsszOz0WRrBTOgnCr2RKPDa&__tn__=EH-R)\n\nAll reactions:\n\n87\n\n5 comments\n\n156 shares\n\nLike\n\nComment\n\nMiranda Devenish-Benefield\n\nThe state seal was reportedly created at the former Reed Mansion in Waldoboro, the home of Col. Isaac Reed. The home burned down in 2017 due to a fire during renovations.\n\n* [38w](https://www.facebook.com/MaineStateArchives/posts/pfbid0fseuUkNXosN2d5xJiyowGKGdaq5vBxYq95qKvRvQnFrnr47DKajdwBhbo2d5bwopl?comment_id=856122940775424&__cft__\\[0\\]=AZhR6ZYTlt0ECD7GKWS-RyXlsUqUS6bN4kN2_P3H9oK3qhX5psj0E2dLf0AM9uRFYE7oUU2yP4ACio2V_hxDokCJVoQlD2j2eHXpCXfPso3hIP9Bj_b5UmFZVibzwyvyBVcGT3u69TsszOz0WRrBTOgnCr2RKPDa&__tn__=R\\]-R)\n\n[](https://www.facebook.com/sheldon.walton?comment_id=Y29tbWVudDoxMzk3NzYyMTY5MDQ4NjYyXzEyNTQxNTI1MjMzNDY5ODM%3D&__cft__\\[0\\]=AZhR6ZYTlt0ECD7GKWS-RyXlsUqUS6bN4kN2_P3H9oK3qhX5psj0E2dLf0AM9uRFYE7oUU2yP4ACio2V_hxDokCJVoQlD2j2eHXpCXfPso3hIP9Bj_b5UmFZVibzwyvyBVcGT3u69TsszOz0WRrBTOgnCr2RKPDa&__tn__=R\\]-R)\n\n[Sheldon Walton](https://www.facebook.com/sheldon.walton?comment_id=Y29tbWVudDoxMzk3NzYyMTY5MDQ4NjYyXzEyNTQxNTI1MjMzNDY5ODM%3D&__cft__\\[0\\]=AZhR6ZYTlt0ECD7GKWS-RyXlsUqUS6bN4kN2_P3H9oK3qhX5psj0E2dLf0AM9uRFYE7oUU2yP4ACio2V_hxDokCJVoQlD2j2eHXpCXfPso3hIP9Bj_b5UmFZVibzwyvyBVcGT3u69TsszOz0WRrBTOgnCr2RKPDa&__tn__=R\\]-R)\n\nAn ancestor, Joseph Knapp (I believe) had something to do with drafting the Constitution or writing it...or being involved, somehow.\n\n* [38w](https://www.facebook.com/MaineStateArchives/posts/pfbid0fseuUkNXosN2d5xJiyowGKGdaq5vBxYq95qKvRvQnFrnr47DKajdwBhbo2d5bwopl?comment_id=1254152523346983&__cft__\\[0\\]=AZhR6ZYTlt0ECD7GKWS-RyXlsUqUS6bN4kN2_P3H9oK3qhX5psj0E2dLf0AM9uRFYE7oUU2yP4ACio2V_hxDokCJVoQlD2j2eHXpCXfPso3hIP9Bj_b5UmFZVibzwyvyBVcGT3u69TsszOz0WRrBTOgnCr2RKPDa&__tn__=R\\]-R)\n\nUrsula Jackson\n\nHappy Birthday Maine!\n\n* [38w](https://www.facebook.com/MaineStateArchives/posts/pfbid0fseuUkNXosN2d5xJiyowGKGdaq5vBxYq95qKvRvQnFrnr47DKajdwBhbo2d5bwopl?comment_id=25867984212870482&__cft__\\[0\\]=AZhR6ZYTlt0ECD7GKWS-RyXlsUqUS6bN4kN2_P3H9oK3qhX5psj0E2dLf0AM9uRFYE7oUU2yP4ACio2V_hxDokCJVoQlD2j2eHXpCXfPso3hIP9Bj_b5UmFZVibzwyvyBVcGT3u69TsszOz0WRrBTOgnCr2RKPDa&__tn__=R\\]-R)\n\nKirsten Williams Mogensen\n\nChris Douglass Mogensen\n\n* [38w](https://www.facebook.com/MaineStateArchives/posts/pfbid0fseuUkNXosN2d5xJiyowGKGdaq5vBxYq95qKvRvQnFrnr47DKajdwBhbo2d5bwopl?comment_id=1457900129205913&__cft__\\[0\\]=AZhR6ZYTlt0ECD7GKWS-RyXlsUqUS6bN4kN2_P3H9oK3qhX5psj0E2dLf0AM9uRFYE7oUU2yP4ACio2V_hxDokCJVoQlD2j2eHXpCXfPso3hIP9Bj_b5UmFZVibzwyvyBVcGT3u69TsszOz0WRrBTOgnCr2RKPDa&__tn__=R\\]-R)\n\nRecent posts\n\n[](https://www.facebook.com/MaineStateArchives?__cft__\\[0\\]=AZhuSm61Q18IQeNJSMRhHrV8rBkLWcSl0cguTFaTZPF5S213JtZtOtSeQG792XBb4N_zX2MM3MBEewkBVBkBLuEOSZaHL6V57GCWrPZLxZuIZSDeZKlRB1VC8RZxaH-yGm7qZhfWjNhXXTgu5lCo5C42A_Qg1sivmwMOnZNGNV_1XmXqVXt6kMf6--8&__tn__=%3C%3C%2CP-R)\n\n## [**Maine State Archives**](https://www.facebook.com/MaineStateArchives?__cft__\\[0\\]=AZhuSm61Q18IQeNJSMRhHrV8rBkLWcSl0cguTFaTZPF5S213JtZtOtSeQG792XBb4N_zX2MM3MBEewkBVBkBLuEOSZaHL6V57GCWrPZLxZuIZSDeZKlRB1VC8RZxaH-yGm7qZhfWjNhXXTgu5lCo5C42A_Qg1sivmwMOnZNGNV_1XmXqVXt6kMf6--8&__tn__=-UC%2CP-R)\n\n5d, 5 days ago Friday, December 4, 2026 at 5:36\u202fPM [5d](https://www.facebook.com/MaineStateArchives/posts/pfbid02V5DygFxD614QAGSj6F9f3EGotL8B8ULoBRh6TucgHuwBUzdmFkCssTgcsv6seSddl?__cft__\\[0\\]=AZhuSm61Q18IQeNJSMRhHrV8rBkLWcSl0cguTFaTZPF5S213JtZtOtSeQG792XBb4N_zX2MM3MBEewkBVBkBLuEOSZaHL6V57GCWrPZLxZuIZSDeZKlRB1VC8RZxaH-yGm7qZhfWjNhXXTgu5lCo5C42A_Qg1sivmwMOnZNGNV_1XmXqVXt6kMf6--8&__tn__=%2CO%2CP-R) \u00b7\n\nThe Maine Archives recently obtained a treasure trove of historical records from the Lincoln County Courts, and this week, our archivists discovered a very recognizable signature among them. In 1772, a suit was brought by Prudence Chapman, the widow of Ralph Chapman of Pownalborough, who had drowned when the sloop Kennebeck wrecked in Muscongus Bay off Medumcook (Friendship) in 1768 taking all hands down with her. Local residents salvaged cargo as it washed ashore and claimed they lawfully posted it for reclamation (before keeping it for themselves). Chapman\u2019s widow claimed the salvagers were thieves. Goods Chapman had purchased from Boston merchant John Hancock were among the cargo, and Hancock sent an inventory of those goods to be used as evidence in the case. Hancock\u2019s signature, not yet famous in 1772, is as bold as ever. We can\u2019t wait to see what else we find among the Lincoln collection!\n\n[Image shows a piece of 1700's paperwork with John Hancock's signature on it, with the words \"DOI Signatory's Signature Discovered\".](https://www.facebook.com/photo/?fbid=1659609799530563&set=a.296771479147742&__cft__\\[0\\]=AZhuSm61Q18IQeNJSMRhHrV8rBkLWcSl0cguTFaTZPF5S213JtZtOtSeQG792XBb4N_zX2MM3MBEewkBVBkBLuEOSZaHL6V57GCWrPZLxZuIZSDeZKlRB1VC8RZxaH-yGm7qZhfWjNhXXTgu5lCo5C42A_Qg1sivmwMOnZNGNV_1XmXqVXt6kMf6--8&__tn__=EH-R)\n\nAll reactions:\n\n410\n\n9 comments\n\n40 shares\n\nLike\n\nComment\n\n[](https://www.facebook.com/MaineStateArchives?comment_id=Y29tbWVudDoxNjU5NjA2MDQyODY0MjcyXzE3MTUzMTk0NjY2NDA1NDA%3D&__cft__\\[0\\]=AZhuSm61Q18IQeNJSMRhHrV8rBkLWcSl0cguTFaTZPF5S213JtZtOtSeQG792XBb4N_zX2MM3MBEewkBVBkBLuEOSZaHL6V57GCWrPZLxZuIZSDeZKlRB1VC8RZxaH-yGm7qZhfWjNhXXTgu5lCo5C42A_Qg1sivmwMOnZNGNV_1XmXqVXt6kMf6--8&__tn__=R\\]-R)\n\nAuthor\n\n[Maine State Archives](https://www.facebook.com/MaineStateArchives?comment_id=Y29tbWVudDoxNjU5NjA2MDQyODY0MjcyXzE3MTUzMTk0NjY2NDA1NDA%3D&__cft__\\[0\\]=AZhuSm61Q18IQeNJSMRhHrV8rBkLWcSl0cguTFaTZPF5S213JtZtOtSeQG792XBb4N_zX2MM3MBEewkBVBkBLuEOSZaHL6V57GCWrPZLxZuIZSDeZKlRB1VC8RZxaH-yGm7qZhfWjNhXXTgu5lCo5C42A_Qg1sivmwMOnZNGNV_1XmXqVXt6kMf6--8&__tn__=R\\]-R)\n\nWe have been processing the Lincoln County Court records since the summer and hope to have many of the more interesting 18th century records imaged and online soon. Like the story of Captain James Patterson\u2019s sloop Kennebeck, these cases offer a glimps\u2026\n\nSee more\n\n* [1d](https://www.facebook.com/MaineStateArchives/posts/pfbid02V5DygFxD614QAGSj6F9f3EGotL8B8ULoBRh6TucgHuwBUzdmFkCssTgcsv6seSddl?comment_id=1715319466640540&__cft__\\[0\\]=AZhuSm61Q18IQeNJSMRhHrV8rBkLWcSl0cguTFaTZPF5S213JtZtOtSeQG792XBb4N_zX2MM3MBEewkBVBkBLuEOSZaHL6V57GCWrPZLxZuIZSDeZKlRB1VC8RZxaH-yGm7qZhfWjNhXXTgu5lCo5C42A_Qg1sivmwMOnZNGNV_1XmXqVXt6kMf6--8&__tn__=R\\]-R)\n\n3\n\nTracy Blake-Bell\n\nIs this Captain James Patterson\u2019s ship?\n\n* [4d](https://www.facebook.com/MaineStateArchives/posts/pfbid02V5DygFxD614QAGSj6F9f3EGotL8B8ULoBRh6TucgHuwBUzdmFkCssTgcsv6seSddl?comment_id=1681506890049192&__cft__\\[0\\]=AZhuSm61Q18IQeNJSMRhHrV8rBkLWcSl0cguTFaTZPF5S213JtZtOtSeQG792XBb4N_zX2MM3MBEewkBVBkBLuEOSZaHL6V57GCWrPZLxZuIZSDeZKlRB1VC8RZxaH-yGm7qZhfWjNhXXTgu5lCo5C42A_Qg1sivmwMOnZNGNV_1XmXqVXt6kMf6--8&__tn__=R\\]-R)\n\nKorinne Tanzer\n\nTracy Blake-Bell it is!\n\n* [20h](https://www.facebook.com/MaineStateArchives/posts/pfbid02V5DygFxD614QAGSj6F9f3EGotL8B8ULoBRh6TucgHuwBUzdmFkCssTgcsv6seSddl?comment_id=1681506890049192&reply_comment_id=1532699088709007&__cft__\\[0\\]=AZhuSm61Q18IQeNJSMRhHrV8rBkLWcSl0cguTFaTZPF5S213JtZtOtSeQG792XBb4N_zX2MM3MBEewkBVBkBLuEOSZaHL6V57GCWrPZLxZuIZSDeZKlRB1VC8RZxaH-yGm7qZhfWjNhXXTgu5lCo5C42A_Qg1sivmwMOnZNGNV_1XmXqVXt6kMf6--8&__tn__=R\\]-R)\n\n1\n\nTracy Blake-Bell\n\nKorinne Tanzer of course you know this interesting detail! You are absolutely brilliant!\n\n* [16h](https://www.facebook.com/MaineStateArchives/posts/pfbid02V5DygFxD614QAGSj6F9f3EGotL8B8ULoBRh6TucgHuwBUzdmFkCssTgcsv6seSddl?comment_id=1681506890049192&reply_comment_id=1668775881605648&__cft__\\[0\\]=AZhuSm61Q18IQeNJSMRhHrV8rBkLWcSl0cguTFaTZPF5S213JtZtOtSeQG792XBb4N_zX2MM3MBEewkBVBkBLuEOSZaHL6V57GCWrPZLxZuIZSDeZKlRB1VC8RZxaH-yGm7qZhfWjNhXXTgu5lCo5C42A_Qg1sivmwMOnZNGNV_1XmXqVXt6kMf6--8&__tn__=R\\]-R)\n\nChristina Grass\n\nWow! Very cool.\n\n* [4d](https://www.facebook.com/MaineStateArchives/posts/pfbid02V5DygFxD614QAGSj6F9f3EGotL8B8ULoBRh6TucgHuwBUzdmFkCssTgcsv6seSddl?comment_id=2373930933370410&__cft__\\[0\\]=AZhuSm61Q18IQeNJSMRhHrV8rBkLWcSl0cguTFaTZPF5S213JtZtOtSeQG792XBb4N_zX2MM3MBEewkBVBkBLuEOSZaHL6V57GCWrPZLxZuIZSDeZKlRB1VC8RZxaH-yGm7qZhfWjNhXXTgu5lCo5C42A_Qg1sivmwMOnZNGNV_1XmXqVXt6kMf6--8&__tn__=R\\]-R)\n\n1\n\nCheryl Weinschenk Freye\n\nWhat a fun treasure hunt!\n\n* [4d](https://www.facebook.com/MaineStateArchives/posts/pfbid02V5DygFxD614QAGSj6F9f3EGotL8B8ULoBRh6TucgHuwBUzdmFkCssTgcsv6seSddl?comment_id=4308997192576948&__cft__\\[0\\]=AZhuSm61Q18IQeNJSMRhHrV8rBkLWcSl0cguTFaTZPF5S213JtZtOtSeQG792XBb4N_zX2MM3MBEewkBVBkBLuEOSZaHL6V57GCWrPZLxZuIZSDeZKlRB1VC8RZxaH-yGm7qZhfWjNhXXTgu5lCo5C42A_Qg1sivmwMOnZNGNV_1XmXqVXt6kMf6--8&__tn__=R\\]-R)\n\n1\n\n[](https://www.facebook.com/stacey.neufeld.77?comment_id=Y29tbWVudDoxNjU5NjA2MDQyODY0MjcyXzIwNzU1MDYxNDk4MzUxNjg%3D&__cft__\\[0\\]=AZhuSm61Q18IQeNJSMRhHrV8rBkLWcSl0cguTFaTZPF5S213JtZtOtSeQG792XBb4N_zX2MM3MBEewkBVBkBLuEOSZaHL6V57GCWrPZLxZuIZSDeZKlRB1VC8RZxaH-yGm7qZhfWjNhXXTgu5lCo5C42A_Qg1sivmwMOnZNGNV_1XmXqVXt6kMf6--8&__tn__=R\\]-R)\n\n[Stacey Neufeld](https://www.facebook.com/stacey.neufeld.77?comment_id=Y29tbWVudDoxNjU5NjA2MDQyODY0MjcyXzIwNzU1MDYxNDk4MzUxNjg%3D&__cft__\\[0\\]=AZhuSm61Q18IQeNJSMRhHrV8rBkLWcSl0cguTFaTZPF5S213JtZtOtSeQG792XBb4N_zX2MM3MBEewkBVBkBLuEOSZaHL6V57GCWrPZLxZuIZSDeZKlRB1VC8RZxaH-yGm7qZhfWjNhXXTgu5lCo5C42A_Qg1sivmwMOnZNGNV_1XmXqVXt6kMf6--8&__tn__=R\\]-R)\n\nAre they going to be online for the rest of us?\n\n* [5d](https://www.facebook.com/MaineStateArchives/posts/pfbid02V5DygFxD614QAGSj6F9f3EGotL8B8ULoBRh6TucgHuwBUzdmFkCssTgcsv6seSddl?comment_id=2075506149835168&__cft__\\[0\\]=AZhuSm61Q18IQeNJSMRhHrV8rBkLWcSl0cguTFaTZPF5S213JtZtOtSeQG792XBb4N_zX2MM3MBEewkBVBkBLuEOSZaHL6V57GCWrPZLxZuIZSDeZKlRB1VC8RZxaH-yGm7qZhfWjNhXXTgu5lCo5C42A_Qg1sivmwMOnZNGNV_1XmXqVXt6kMf6--8&__tn__=R\\]-R)\n\n1\n\nBruce T. Moore\n\namazing some autioner did not get hold of these and sell them\n\n* [5d](https://www.facebook.com/MaineStateArchives/posts/pfbid02V5DygFxD614QAGSj6F9f3EGotL8B8ULoBRh6TucgHuwBUzdmFkCssTgcsv6seSd",
+  "https://content.govdelivery.com/accounts/MEGOV/bulletins/712131": "[Maine.gov Governor Mills Subscriptions](https://www.maine.gov/governor/)\n\n# Governor Highlights Maine Statehood Day\n\nHaving trouble viewing this email? [View it as a Web page](https://content.govdelivery.com/accounts/MEGOV/bulletins/712131) .\n\n**For Immediate Release: Thursday, Mar. 15**\n\n**Contact: Adrienne Bennett, Press Secretary (207) 287-2531**\n\n_Governor Highlights Maine Statehood Day_\n\n_Maine\u2019s 193 rd Anniversary of Statehood_\n\nAUGUSTA \u2013 To recognize Maine\u2019s 193 rd anniversary of statehood on Tuesday, March 15 th , Governor Paul R. LePage issued a proclamation calling attention to Statehood Day.\n\nMaine entered the Union as a \u201cfree state\u201d on March 15, 1820 through the Missouri Compromise. As part of that agreement, slavery was to be illegal in Maine and permitted in Missouri.\n\n\u201cMaine Statehood Day offers us an opportunity to celebrate our history,\u201d said Governor LePage. \u201cIt commemorates the admission of Maine as a state into the United States of America and the ideals and wisdom of those men and women who have formed Maine's history and traditions.\u201d\n\nThe language of the proclamation is as follows:\n\nWHEREAS, Maine was admitted to the Union on March 15, 1820, becoming the twenty-third state; and\n\nWHEREAS, the People of the State of Maine hold strong to a history of political independence and take pride in the building of a unique state character that embraces tolerance, resourcefulness, civic involvement, and caring for the community and environment; and\n\nWHEREAS, the remembrance of Maine\u2019s beginnings is important to every citizen of the State of Maine; and\n\nWHEREAS, March 15th of each year is designated Statehood Day, commemorating the admission of Maine as a state into the United States of America and the ideals and wisdom of those men and women who have formed Maine's history and traditions,\n\nNOW, THEREFORE, I, PAUL R. LEPAGE, Governor of the State of Maine, do hereby proclaim March 15, 2013 as STATEHOOD DAY throughout the State of Maine, and urge all citizens to recognize this observance.\n\n|CONNECT WITH GOVERNOR LEPAGE: | | | | | | |\n| --- | --- | --- | --- | --- | --- | --- |\n|[Sign up for email updates](http://public.govdelivery.com/accounts/MEGOV/subscribers/new) |[Facebook](https://www.facebook.com/mainesgov) |[Twitter](https://twitter.com/Governor_LePage) |[YouTube](https://www.youtube.com/user/GovLePage) |[Flicker](http://www.flickr.com/photos/govlepage/ \"Flickr\") |\n\n\\###\n\n* * *\n\n|_This service is provided to you at no charge_ | |\n| --- | --- |\n|[](http://www.maine.gov/) |Questions for Governor LePage? [Contact Us](http://www.maine.gov/governor/lepage/citizen_services/index.shtml) |\n\n|STAY CONNECTED: | | | | | | |\n| --- | --- | --- | --- | --- | --- | --- |\n|[Sign up for email updates](http://public.govdelivery.com/accounts/MEGOV/subscribers/new) |[Facebook](https://www.facebook.com/mainesgov) |[Twitter](https://twitter.com/Governor_LePage) |[YouTube](https://www.youtube.com/user/GovLePage) |[Flicker](http://www.flickr.com/photos/govlepage/ \"Flickr\") |\n\n[Bookmark and Share](https://content.govdelivery.com/accounts/MEGOV/bulletins/712131?reqfrom=share)\n\nSUBSCRIBER SERVICES:  \n[Manage Preferences](http://public.govdelivery.com/accounts/MEGOV/subscribers/new?preferences=true) | Unsubscribe | [Help](mailto:support@govdelivery.com)\n\nMAINE.GOV:  \nThe official website of the State of Maine [Home](http://www.maine.gov/portal/index.php) | [Online Services](http://www.maine.gov/portal/online_services/index.html) | [Privacy Policy](http://www.maine.gov/portal/policies/privacy.html)\n\nPowered by  \n[Powered By Granicus Communications](http://www.govdelivery.com/)\n\n  \n[Privacy Policy](http://www.maine.gov/portal/policies/privacy.html) | [Cookie Statement](https://support.granicus.com/s/article/Granicus-LLC-Subscriber-Cookie-Statement) | [Help](https://subscriberhelp.granicus.com/)",
+  "https://www.facebook.com/groups/232264111587505/posts/1437751437705427": "# Jackson Eggers on Facebook: \"Maine was admitted as a free state in March of 1820 under President James Monroe as part of the Miss\u2026\"\n\nMaine was admitted as a free state in March of 1820 under President James Monroe as part of the Missouri Compromise, a landmark agreement that balanced slave and free states, admitting Missouri as a slave state and restricting slavery's expansion north of the 36\u00b030\u2032 latitude line, all signed by Monroe after constitutional review to preserve national unity.\n\n- **Author:** Jackson Eggers\n- **Group:** [The Presidents Group](https://www.facebook.com/groups/232264111587505/)\n- **Posted:** 2026-03-14T09:05:38+00:00\n- **Reactions:** 23\n- **Comment count:** 1\n- **Shares:** 1\n- **Privacy:** Public group\n\n## Comments\n\n- **John Dereszewski**: While Monroe did sign the Compromise, I have always wondered just how active his participation in the process leading to the compromise was. The usual historic interpretation places the major credit to Henry Clay and that it was primarily the role of Congress and not the Executive to address issues like this. Thus Monroe's participation has always been placed under the radar. It would be interesting to see how much he and his administration had, or did not, have to do with its passage.\n",
+  "https://stateslaws.com/when-did-maine-become-a-state-the-missouri-compromise-and-march-15-1820": "Maine became a state on March 15, 1820, entering the Union as the 23rd state. Its admission was the free-state half of the Missouri Compromise, a congressional bargain that paired Maine\u2019s entry with Missouri\u2019s as a slave state to keep the Senate\u2019s sectional balance intact. The question of when Maine became a state has a simple date for an answer, but the date itself exists because of a national fight over slavery that nearly stopped the admission from happening at all.\n\n## Why Maine Was Seeking Statehood in the First Place\n\nFor nearly 170 years, Maine was not a state but a district of Massachusetts. The arrangement went back to 1652, when Kittery residents swore allegiance to the Massachusetts Bay Colony, with other coastal communities following by 1658.[1](javascript:void%280%29)Maine Memory Network. [Maine\u2019s Colonial History Under Massachusetts](https://bicentennial.mainememory.net/page/4611/display.html) Massachusetts used military pressure to extract \u201carticles of submission\u201d from Maine leaders, effectively making the territory a \u201ccolony within a colony.\u201d[2](javascript:void%280%29)Secretary of the Commonwealth of Massachusetts. [Did You Know: Maine](https://www.sec.state.ma.us/divisions/state-house-tours/did-you-know/Maine.htm) Maine had no legislature or executive of its own; its delegates traveled to Boston to sit in the Massachusetts General Court.[3](javascript:void%280%29)Maine Memory Network. [Maine Bicentennial](https://bicentennial.mainememory.net/)\n\nSeparation sentiment grew after the Revolution but kept failing at the ballot box. Between 1792 and 1819, at least six formal separation votes went to the Massachusetts General Court, with others dismissed for insufficient ballots.[3](javascript:void%280%29)Maine Memory Network. [Maine Bicentennial](https://bicentennial.mainememory.net/) Coastal merchants who depended on Boston trade opposed independence; frontier settlers favored it. The War of 1812 broke the stalemate. British forces seized Maine\u2019s coast east of Penobscot Bay, and the Massachusetts legislature refused to send help, focusing instead on defending its own territory.[4](javascript:void%280%29)Maine Secretary of State. [The War of 1812 and Maine Statehood](https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/A%20sample%20attachment.pdf) The abandonment pushed the merchant class into the separation camp.\n\nIn 1819, Massachusetts finally agreed to let Maine go. The Massachusetts Senate passed the separation bill 26 to 11, the House followed 193 to 59, and Governor John Brooks signed the Act of Separation on June 19, 1819. The act required Maine voters to approve separation by a margin of at least 1,500 votes. On July 26, 1819, they did, 17,091 to 7,132.[5](javascript:void%280%29)Maine Memory Network. [The Act of Separation](https://bicentennial.mainememory.net/page/4617/display.html)\n\nDelegates convened in Portland on October 11, 1819, drafted a state constitution by October 29, and presented it to Maine voters, who approved it in January 1820.[6](javascript:void%280%29)Maine Legislature. [History of Maine](https://www.maine.gov/legis/general/history/hstry5.htm) The new constitution eliminated property requirements for voting, extended suffrage to all male U.S. citizens 21 and older including Black men, and disenfranchised women, the poor, and \u201cIndians not taxed.\u201d[7](javascript:void%280%29)Maine Memory Network. [Constitution of the State of Maine](https://www.mainememory.net/record/101558) By the start of 1820, Maine had done everything it could do on its own. What remained was congressional approval, and that is where the trouble started.\n\n## How the Missouri Compromise Delayed and Shaped the Date\n\nMaine\u2019s admission bill arrived in Congress during a crisis over slavery that had already deadlocked another state\u2019s application. In February 1819, Representative James Tallmadge Jr. of New York had proposed amendments to Missouri\u2019s statehood bill that would have barred new slavery in Missouri and required gradual emancipation. The House passed the amendments; the Senate rejected them; the dispute carried into the next Congress.[8](javascript:void%280%29)U.S. House of Representatives. [The Tallmadge Amendment](https://history.house.gov/Blog/2021/July/7-27-Tallmadge/)\n\nAt that moment the Union stood at eleven free states and eleven slave states. The Senate\u2019s balance of power depended on holding that count even. Southern senators would not let Maine come in as a free state unless Missouri came in with it as a slave state. On January 6, 1820, the Senate formally tied the two together by attaching a Missouri admission amendment to the Maine bill.[9](javascript:void%280%29)U.S. Capitol Visitor Center. [Amendment to the Bill for Admission of Maine](https://www.visitthecapitol.gov/artifact/amendment-bill-admission-state-maine-union-allowing-admission-state-missouri-january-6)\n\nSpeaker of the House Henry Clay brokered the final package, which had three parts: Maine would enter as a free state, Missouri would enter as a slave state, and slavery would be prohibited in the remainder of the Louisiana Purchase territory north of the 36\u00b030\u2032 latitude line. That geographic line came from an amendment by Senator Jesse Thomas of Illinois.[10](javascript:void%280%29)U.S. Census Bureau. [Maine Statehood and the Missouri Compromise](https://www.census.gov/about/history/stories/monthly/2025/march-2025.html)\n\nThe procedural moves in the final days mattered. The House passed the compromise bill on March 2, 1820. The following day, pro-slavery representatives moved to reconsider. Clay ruled the motion out of order until routine business finished, quietly signed the bill during the window, and sent it to the Senate before his opponents could reopen the vote. A biographer later called it the \u201cneatest and cleverest parliamentary trick ever sprung in the House.\u201d[11](javascript:void%280%29)U.S. Senate. [The Missouri Compromise](https://www.senate.gov/artandhistory/history/minute/Missouri_Compromise.htm)\n\nPresident James Monroe signed the Missouri Compromise on March 6, 1820. He had worked privately to secure its passage, corresponding with Virginia Senator James Barbour and warning he would veto any bill that imposed restrictions on Missouri not applied to other states.[12](javascript:void%280%29)University of Virginia \u2013 Miller Center. [James Monroe Key Events](https://millercenter.org/president/james-monroe/key-events) Nine days later, on March 15, 1820, Maine was officially admitted to the Union.[10](javascript:void%280%29)U.S. Census Bureau. [Maine Statehood and the Missouri Compromise](https://www.census.gov/about/history/stories/monthly/2025/march-2025.html)\n\nFor many in Maine the compromise sat uneasily. John Holmes, one of the state\u2019s first U.S. senators and a leader of the separation movement, voted for the deal and then wrote a public letter defending his choice. Thomas Jefferson received a copy and wrote back with his well-known warning that the slavery question would eventually tear the Union apart.[13](javascript:void%280%29)Maine Memory Network. [John Holmes and the Missouri Compromise](https://www.mainememory.net/record/102122)\n\nThe compromise itself held for 34 years. Congress repealed it with the Kansas-Nebraska Act of 1854, and in 1857 the Supreme Court declared it unconstitutional in *Dred Scott v. Sandford*.[14](javascript:void%280%29)National Archives. [Missouri Compromise](https://www.archives.gov/milestone-documents/missouri-compromise) Maine\u2019s statehood, of course, was not undone.\n\n## What Happened on March 15, 1820\n\nWhen Maine formally entered the Union, its new constitution took effect and its first government began operating. William King, a wealthy Bath merchant and shipbuilder who had commanded the Maine militia during the War of 1812, became the first governor. The constitutional convention had elected him 153 to 1.[15](javascript:void%280%29)Maine Public. [How William King Overcame Challenges to Become Maine\u2019s First Governor](https://www.mainepublic.org/maine/2020-02-11/how-william-king-overcame-challenges-to-become-maines-first-governor) His tenure was short. On May 28, 1821, he resigned to accept an appointment from President Monroe to negotiate a treaty with Spain.[16](javascript:void%280%29)Digital Maine. [Governor William King Papers](https://digitalmaine.com/governor_william_king_papers/) During his year in office, his administration established the state\u2019s Supreme Judicial Courts and Courts of Common Pleas and built out the basic machinery of state government.\n\nPortland served as the first capital, with the understanding that the arrangement was temporary because the city sat at the southern tip of the state.[17](javascript:void%280%29)Maine State Legislature. [History of the State House](https://legislature.maine.gov/general/history-of-the-state-house/9137) Massachusetts did not entirely let go even after statehood. The commonwealth kept ownership of half the public land in Maine until Maine bought it back in 1853.[2](javascript:void%280%29)Secretary of the Commonwealth of Massachusetts. [Did You Know: Maine](https://www.sec.state.ma.us/divisions/state-house-tours/did-you-know/Maine.htm)\n\n## Statehood Didn\u2019t Settle Maine\u2019s Borders\n\nAdmission to the Union in 1820 did not fix Maine\u2019s northern boundary. The 1783 Treaty of Paris had left the line between Maine and British-controlled New Brunswick poorly defined, and both sides claimed overlapping territory in the Aroostook region. A proposed compromise from King William of the Netherlands in 1831 was accepted by Britain but rejected by the U.S. Senate under pressure from Maine.[18](javascript:void%280%29)Digital Maine. [The Aroostook War](https://digitalmaine.com/arc_aroostook_war/)\n\nThe dispute escalated in February 1839 into the Aroostook War, sometimes called the \u201cBloodless War.\u201d British troops marched from Quebec, Maine appropriated $800,000 and called for 10,000 militia volunteers, and Congress authorized 50,000 troops and $10 million. President Martin Van Buren sent General Winfield Scott to Augusta, and on March 21, 1839, Scott and British negotiator Sir John Harvey reached a truce. No shots were fired.[19](javascript:void%280%29)Encyclopaedia Britannica. [Aroostook War](https://www.britannica.com/event/Aroostook-War)\n\nPermanent resolution came with the Webster-Ashburton Treaty, signed on August 9, 1842, by U.S. Secretary of State Daniel Webster and British envoy Lord Ashburton. The treaty established the boundary using specific geographic landmarks, opened the St. John River to navigation by both nations, and required the United States to pay Maine and Massachusetts $300,000 for their agreement to the new line. A joint commission was directed to meet in Bangor on May 1, 1843, to survey and mark the border.[20](javascript:void%280%29)Yale Law School \u2013 Avalon Project. [The Webster-Ashburton Treaty](https://avalon.law.yale.edu/19th_century/br-1842.asp) The map of Maine as it exists today took shape 22 years after statehood, not on the day it was admitted.",
+  "https://www.instagram.com/p/C4iE8TULT1f": "[Log In](/accounts/login/?next=%2Fp%2FC4iE8TULT1f&source=desktop_nav)\n\n[Sign Up](/accounts/emailsignup/)\n\nNever miss a post from learningplunge\n\nSign up for Instagram to stay in the loop.\n\n[Sign up](/accounts/emailsignup/)\n\n[Log in](/accounts/login/?source=desktop_dynamic_landing_dialog)\n\n[learningplunge](/learningplunge/)\n\n\u2022\n\nFollow\n\n---\n\n[learningplunge](/learningplunge/)\n\nOn March 15, 1820, after voting to separate from Massachusetts, Maine became the 23rd state as part of a compromise under President Monroe.   \n2\ufe0f\u20e33\ufe0f\u20e3  \nMaine was part of Massachusetts as a result of a charter granted by Britain in 1629. At the end of the Revolution, some settlers in Maine sought separation, but the coastal merchants in the Maine territory resisted because they did not want to be subject to tariffs. But the War of 1812 swayed sentiments. During the War, the British were encamped in Maine, and they remained even after the War and the Maine District received no help in evicting them. In addition, Massachusetts was largely Federalist and the majority in Maine favored states\u2019 rights and the Democratic-Republicans. And finally, the tariff laws changed. Led by the 1st Governor of Maine, William King, the District of Maine finally had enough support to separate from Massachusetts and seek statehood on its own. The vote for separation was 17,000 to 700.  \n\u2714\ufe0f  \nOnce Maine voted for independence from Massachusetts, it faced another challenge. At the time, there was an even balance of slave states and free states. Missouri had sought statehood and set off a national debate. Southerners wanted Missouri to be admitted as the 1st state west of the Mississippi to allow slavery. The House narrowly passed a bill to end slavery in Missouri, but in the Senate, which was evenly split, the bill failed. Henry Clay proposed a compromise: admit Missouri as a slave state and Maine as a free state.  \n\ud83e\udd1d  \nPresident Monroe signed the Missouri Compromise into law and Maine became the 23rd state on March 15, 1820. More than a year later, on August 10, 1821, Missouri entered the Union as the 24th state and a slave state.\n\n[learningplunge](/learningplunge/)\n\n[#onthisdayinhistory](/explore/tags/onthisdayinhistory/) [#onthisday](/explore/tags/onthisday/) [#otd](/explore/tags/otd/) [#todayinhistory](/explore/tags/todayinhistory/) [#thisdayinhistory](/explore/tags/thisdayinhistory/) [#dailyhistory](/explore/tags/dailyhistory/) [#history](/explore/tags/history/)\n\nReply\n\n593\n\n[Log in](/accounts/login/?next=%2Fp%2FC4iE8TULT1f&source=post_comment_input) to like or comment.\n\n---\n\nMore posts from [learningplunge](/learningplunge/)\n\n[See more posts](/learningplunge/)\n\n---",
+  "https://digitalarchives.maine.gov/bicentennial_2": "Skip to content\n\n[](https://digitalarchives.maine.gov/)\n\n* [Home](https://digitalarchives.maine.gov/)\n* [Browse](https://digitalarchives.maine.gov/browse)\n* [Curated Collections](https://digitalarchives.maine.gov/curated_collections)\n  \n    + [Maine- From District to Statehood](https://digitalarchives.maine.gov/bicentennial)\n    + [Wabanaki Relations](https://digitalarchives.maine.gov/wabanaki_relations)\n* [](https://digitalarchives.maine.gov#)\n  \n    + [**ES**](https://digitalarchives.maine.gov/lang/es)\n* \n\nMaine: From District to Statehood\n\nEarly Statehood\n\nOn March 15, 1820, the District of Maine officially became a state when the Act of Separation was passed by Congress and signed by President James Monroe. Now the state had to set about creating its own government and laws. The first election was held on April 3, 1820. William King ran unopposed for governor. The first legislative session started on May 31, and the inauguration of Governor King on June 2. In his address King outlined his thoughts of how to build on the ideas of the Constitution. For the month of June 1820 the first legislature debated and passed the first Act and Resolves of the state and confirmed the Constitutional officers: the Secretary of State, Treasurer, and Attorney General.\n\n* * *\n\n[Act Of Admission Of Maine To The Union](https://digitalarchives.maine.gov/view/212391 \"Act Of Admission Of Maine To The Union\")\n\n* * *\n\n\u00ab Previous\n\nNext \u00bb\n\npowered by [LIBNOVA](http://www.libnova.com) [Digital Preservation.](http://www.libnova.com)\n\n##### Quick Links\n\n[State Archives](https://www.maine.gov/sos/arc/) [MSA catalog](https://archives.maine.gov/) [About the Archives](https://www.maine.gov/sos/arc/about/index.html) [Secretary of State Home](https://www.maine.gov/sos/) [Maine.gov](https://www.maine.gov/portal/index.html) [Maine Constitution](http://legislature.maine.gov/const/)\n\n##### Contact Information\n\nTelephone: 207-287-5790  \nEmail: [maine.archives@maine.gov](mailto:maine.archives@maine.gov)\n\n##### Open to Collaborate\n\nMaine State Archives is committed to the development of new modes of collaboration, engagement, and partnership with Indigenous peoples for the care and stewardship of past and future heritage collections.\n\n[_Learn more about this notification_](https://localcontexts.org/notice/open-to-collaborate/)\n\n##### Accessibility of Information\n\nIf content on this website is not accessible and you would like to request the information in a different format, please contact (207) 626-8400.\n\n[_Language Access_](https://www.maine.gov/sos/language/index.html)",
+  "https://www.facebook.com/groups/234039950342068/posts/873694966376560": "# Betty Briner Davidson on Facebook: \"April 2, 2020 U.S. History The White House Historical Association The First Ladies (Elizabeth Monroe\u2026\"\n\nApril 2, 2020\nU.S. History \nThe White House Historical Association\nThe First Ladies (Elizabeth Monroe)\n\nElizabeth Jane Monroe (n\u00e9e Kortright; June 30, 1768 \u2013 September 23, 1830) was the First Lady of the United States from 1817 to 1825, as the wife of James Monroe, President of the United States. Due to the fragile condition of Elizabeth's health, many of the duties of official White House hostess were assumed by her eldest daughter, Eliza Monroe Hay.\n\nBirth, parents, and childhood\nBorn in New York City on June 30, 1768, Elizabeth was the youngest daughter  of Lawrence Kortright, a wealthy merchant, and Hannah (n\u00e9e Aspinwall) Kortright. Elizabeth Monroe's paternal 2nd great grandfather, Cornelius Jansen Kortright, was born in Holland, Netherlands in the year of 1645, and immigrated to New York in the year of 1663. His father, Jan Bastiaenson Van Kortrijk, was also born in Holland, Netherlands in the year of 1618 and immigrated with his son to New York. Jan Bastiaenson's father, Bastiaen Van Kortrijk, was born in the city of Kortrijk in Flanders, Belgium in the year of 1586, and immigrated to Holland, Netherlands in the year of 1615. Elizabeth's father was one of the founders of the New York Chamber of Commerce. During the Revolutionary War, he was part owner of several privateers fitted out at New York, and it has also been documented that he owned at least four slaves.[3] He purchased land tracts in what is now Delaware county, New York, and from the sale of this land the town of Kortright, New York, was formed.\n\nElizabeth acquired social graces and elegance at an early age. She grew up in a household with four older siblings: Sarah, Hester, John and Mary. According to the parish records of Trinity Church, New York, Elizabeth's mother, Hannah, died on September 6 or 7, 1777, at the age of 39. The cause of death was recorded as resulting from Child Bed. An unidentified sibling of Elizabeth, age 13 months, succumbed to flux and fever a few days later. Mother and infant were both buried at St. George's Chapel in New York. At the time of their deaths, Elizabeth was nine years old. Her father never remarried.\nOn August 3, 1778, almost a year after the death of Elizabeth's mother, the home of the Lawrence Kortright family was nearly destroyed by fire during a blaze which caused damage and destruction to fifty homes near Cruger's Wharf in lower Manhattan. A historian later wrote that this blaze was due to the mismanagement of British troops while directing the firefighters. Elizabeth, age 10, with her father and siblings, survived the fire unscathed.\n\nCourtship and marriage\nElizabeth first caught the attention of James Monroe in 1785 while he was in New York City serving as a member of the Continental Congress. William Grayson, James Monroe's cousin and fellow Congressman from Virginia, described Elizabeth and her sisters as having \"made so brilliant and lovely an appearance\" at a theater one evening, \"as to depopulate all the other boxes of all the genteel male people therein.\" James, age twenty-six, married Elizabeth, age seventeen, on February 16, 1786, at her father's home in New York City. The marriage was performed by Reverend Benjamin Moore, and recorded in the parish records of Trinity Church, New York. After a brief honeymoon on Long Island, the newlyweds returned to New York to live with her father until Congress adjourned. Their first child, whom they named Eliza Kortright Monroe, was born in December, 1786, in Virginia.\n\nAmbassador's wife......\nIn 1794, James was appointed United States Minister to France by President George Washington. In Paris, as wife of the American Minister during the Reign of Terror, she helped secure the release of Madame La Fayette, wife of the Marquis de Lafayette, when she learned of her imprisonment and threatened death by guillotine. The Monroes also provided support and shelter to the American citizen Thomas Paine in Paris, after he was arrested for his opposition to the execution of Louis XVI. While in France, the Monroes' daughter Eliza became a friend of Hortense de Beauharnais, step-daughter of Napoleon, and both girls received their education in the school of Madame Jeanne Campan. James was recalled from his Ambassadorship in 1796, due to his support of France in the opposition of the Jay Treaty.\n\nGovernor's wife......\nThe Monroes returned to Virginia, where he became governor. A son, James Monroe, Jr., was born in 1799 but died in 1801. During this time, Elizabeth suffered the first of a series of seizures and collapses (possibly epilepsy), which would plague her for the rest of her life, and gradually cause her to restrict social activities. The Monroe's third child, a daughter whom they named Maria Hester, was born in Virginia in early 1802.\n\nLife in Great Britain\nIn 1803, President Jefferson appointed James to be United States Minister to Great Britain, and also the United States Minister to Spain. Elizabeth found the social climate there less favorable than in France, possibly because British society resented the United States' refusal to ally against France despite the governmental change. In 1804, James was sent as a special envoy to France to negotiate the purchase of Louisiana, in addition to remaining the Ambassador to both Great Britain and Spain. That same year the Monroes were invited by Napoleon Bonaparte to attend his coronation in Paris, as part of the official American delegation.\n\nReturn to Virginia and Washington.....\nThe Monroes returned to Virginia in 1807. James Monroe won election and returned to the Virginia House of Delegates, and also resumed his legal career. In 1811 Monroe won election to another term as governor of Virginia, but served only four months. In April 1811, his friend President James Madison appointed Monroe Secretary of State, and the Senate agreed. However, Monroe had little to do with the War of 1812, as President Madison and the War Hawks in Congress were dominant. During the War, Elizabeth stayed primarily inland in Virginia, on the Monroe family estates, Oak Hill in Loudoun and later Ashlawn-Highland in Albemarle Counties.\n\nThe war went very badly, so Madison turned to Monroe for help, appointing him Secretary of War in September 1814 after the British had invaded the national capital and burned the White House. Monroe resigned as Secretary of State on October 1 but no successor was ever appointed, so he handled both offices from October 1, 1814, to February 28, 1815. As Secretary of War, Monroe formulated plans to invade Canada a second time to win the war, but the peace treaty was ratified in February, 1815, before any armies moved north. Monroe therefore resigned as Secretary of War and was formally reappointed Secretary of State. Monroe stayed on at State until March 4, 1817, when he began his term as the new President of the United States.\n\nFirst Lady of the United States.....\nElizabeth began her tenure as First Lady on March 4, 1817, when her husband commenced his first term as the fifth president of the United States. However, the White House was still under reconstruction, so Elizabeth hosted the inaugural ball at their private residence on I Street, and part of the time the First Family lived in the Octagon House. Since all the White House furnishings had been destroyed, the Monroes brought some from their private residences. Her husband was re-elected to a second term in office in 1820, and Elizabeth attended the inaugural ball held in Brown's Hotel. Therefore, she remained in her role of First Lady until March 4, 1825.\nAlthough Elizabeth Monroe regained a measure of respect and admiration during her husband's second term, she compared poorly to her predecessor, Dolley Madison, who had captivated Washington society, setting a standard by which future First Ladies were measured. Furthermore, Elizabeth and her eldest daughter may have sought to make access to the White House more socially exclusive, reflecting French practices, which were barely tolerated given American democratic values, although President Monroe's term was also known for the good feelings and relations. Still, Elizabeth had made such an impression upon General Andrew Jackson that her husband always mentioned her to him in their correspondence. Elizabeth also drew favorable reviews as the couple briefly hosted General Lafayette during his return tour through America. During Elizabeth's illnesses, some of the social duties were carried out by her daughters, as discussed below. Furthermore, James or Elizabeth destroyed her correspondence, both between themselves and with others, before her death.\n\nChildren.....\nJames and Elizabeth had three children:\n* Elizabeth (\"Eliza\") Kortright Monroe Hay (1786\u2013January 27, 1840): Born in Virginia in December, 1786,[14] Eliza was educated at the school of Madame Jeanne Campan in Paris, when her father served as United States Ambassador to France. Eliza appeared to many a haughty, pompous socialite, quick to remind others of her good breeding and lofty station. In late September or early October 1808 she married George Hay,[15] a prominent Virginia attorney who had served as prosecutor in the trial of Aaron Burr and later U.S. District Judge. Their daughter, Hortense, was named in honor of her childhood friend and classmate, Hortense de Beauharnais, step-daughter of Napoleon. During her father's presidency, Eliza alienated most of Washington society for her refusal to call on wives of the diplomatic corps, as was the custom, and caused another social furor in closing her sister's wedding to all but family and friends. For all her apparent vanity, however, she demonstrated genuine compassion during the fever epidemic that swept Washington during her father's Presidency. She spent many sleepless nights selflessly caring for victims. Following the deaths of her husband and father, Eliza moved to Paris, France, where she died on January 27, 1840.\n* \n* James Spence Monroe (1799\u20131800): The only son of the Monroes, James Spence was 16 months old when he died after \"several days sickness\". \n* \n* Maria Hester Monroe Gouverneur (1802\u2013June 20, 1850) In an April 12, 1802 letter to James Madison, James Monroe states that his wife recently added a daughter to their family. This would indicate Maria's birth most likely took place between January 1 and early April, 1802. The following year, while still an infant, Maria accompanied her parents to London, when James Monroe became Ambassador from the United States to the Court of St. James. Upon the family's return to the United States, Maria finished school in Philadelphia. On March 9, 1820, she married her first cousin, Samuel L. Gouverneur, in the first wedding of a president's child at the White House. Many in Washington criticized the Monroes for keeping the wedding private; just 42 members of the family and close friends were invited. Friction between Maria's husband and her outspoken sister strained family relations thereafter. The Gouverneurs moved to New York City. Former President Monroe, upon losing his wife in 1830, moved in with them. President John Quincy Adams appointed her husband postmaster of New York City. Maria died on June 20, 1850, at the age of 48, at Oak Hill, in Loudon County, Virginia.\n* \nDeath and legacy.......\nAfter Monroe's terms as president expired, he and Elizabeth faced considerable debts from their years of public service, both from non-reimbursed entertaining expenses and because Monroe was forced to manage their various properties remotely. Monroe sold his plantation, Highland in Albemarle County to pay debts, and both retired to Oak Hill in Loudoun County, nearer Washington, D.C. and their daughter Eliza and her husband (although the Hays moved to Richmond in 1825 when he became the U.S. District Judge for Virginia). Although retiring, Elizabeth managed to travel to Ne"
+ },
+ "item": {
+  "id": "frames_228",
+  "question": "The US Naval ship that sunk in Havana Harbor on February 15, 1898, is named for a state that was admitted to the Union while what woman was serving as First Lady?",
+  "gold": "Elizabeth Monroe",
+  "reasoning_types": "Multiple constraints | Temporal reasoning",
+  "kind": "factual"
+ }
+}

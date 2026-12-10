@@ -1,0 +1,459 @@
+{
+ "objective": "Use this information: -The Dragonfly Sea is a novel by Yvonne Adhiambo Owuor. -It has a publisher. -The publisher has two co-founders.  What was the original name of the university where the male co-founder of this publisher studied?",
+ "kind": "factual",
+ "config": {
+  "filter": "cosine+judge",
+  "max_rounds": 3,
+  "max_fetches": 100,
+  "min_notes_per_subq": 2,
+  "stall_threshold": 2,
+  "min_subq": 3,
+  "max_subq": 5,
+  "search_results": 20,
+  "cosine_top_k": 6,
+  "passages_per_page": 3,
+  "chunk_chars": 1000,
+  "page_max_chars": 12000,
+  "judge_batch": 16,
+  "relevance_threshold": 1.0,
+  "max_passages_to_extractor": 8,
+  "answered_threshold": 0.7,
+  "covered_threshold": 0.5,
+  "concurrency": 8,
+  "exclude_url_substrings": [
+   "huggingface.co",
+   "frames-benchmark",
+   "google/frames",
+   "kaggle.com"
+  ]
+ },
+ "provider": "tavily",
+ "extractor": "chained",
+ "embedder": "local:BAAI/bge-small-en-v1.5",
+ "status": "no_progress_paused",
+ "rounds": 2,
+ "answer": "The provided evidence does not contain information about the original name of the university where the male co-founder of the publisher studied.",
+ "report": "# Publisher Co-founder's University\n\n**Answer:** The provided evidence does not contain information about the original name of the university where the male co-founder of the publisher studied.\n\n## Summary\nThe novel \"The Dragonfly Sea\" was written by Yvonne Adhiambo Owuor [2]. The publisher of this novel is identified by multiple sources, with \"Duckworth Books\" being the most consistently cited [2, 3, 9]. September is an imprint of Duckworth Books [2]. Duckworth Books was founded in 1898 by Gerald Duckworth and was originally known as Gerald Duckworth and Company [9]. In 1968, Colin Haycraft and Tim Simon purchased Gerard Duckworth & Co. [8]. The question asks for the original name of the university where the male co-founder of the publisher studied. However, the provided evidence notes do not offer any information regarding the educational background of the founders or co-founders of Duckworth Books or any other mentioned publisher.\n\n## Key findings\n\n*   **Novel and Author:** \"The Dragonfly Sea\" is a novel by Yvonne Adhiambo Owuor [2].\n*   **Publisher Identification:** The publisher of \"The Dragonfly Sea\" is identified as Duckworth Books [2, 3, 9]. September is an imprint of Duckworth Books [2].\n*   **Publisher Founding:** Duckworth Books was founded in 1898 by Gerald Duckworth and was originally named Gerald Duckworth and Company [9].\n*   **Publisher Acquisition:** Gerard Duckworth & Co. was purchased in 1968 by Colin Haycraft and Tim Simon [8].\n\n## Gaps and caveats\nThe provided evidence notes do not contain any information about the educational institutions attended by the founders or co-founders of Duckworth Books or any other publisher mentioned. Therefore, the original name of the university where the male co-founder of this publisher studied cannot be determined from the given information.\n\n## Sources\n[2] The Dragonfly Sea by Yvonne Adhiambo Owuor (9781914613081/Paperback) | LoveReading - https://www.lovereading.co.uk/book/21883/The-Dragonfly-Sea-by-Yvonne-Adhiambo-Owuor.html\n[3] The Dragonfly Sea by Yvonne Adhiambo Owuor, Hardcover, 9781912836475 | Buy online at The Nile - https://www.thenile.co.nz/books/yvonne-adhiambo-owuor/the-dragonfly-sea/9781912836475\n[8] Duckworth Books ::: Open WIKI - https://owiki.org/wiki/Duckworth_Books\n[9] Duckworth Books ::: Open WIKI - https://owiki.org/wiki/Duckworth_Overlook\n",
+ "sources": {
+  "1": {
+   "url": "https://en.wikipedia.org/wiki/The_Dragonfly_Sea",
+   "title": "The Dragonfly Sea - Wikipedia"
+  },
+  "2": {
+   "url": "https://www.lovereading.co.uk/book/21883/The-Dragonfly-Sea-by-Yvonne-Adhiambo-Owuor.html",
+   "title": "The Dragonfly Sea by Yvonne Adhiambo Owuor (9781914613081/Paperback) | LoveReading"
+  },
+  "3": {
+   "url": "https://www.thenile.co.nz/books/yvonne-adhiambo-owuor/the-dragonfly-sea/9781912836475",
+   "title": "The Dragonfly Sea by Yvonne Adhiambo Owuor, Hardcover, 9781912836475 | Buy online at The Nile"
+  },
+  "4": {
+   "url": "https://www.biblio.com/book/dragonfly-sea-novel-owuor-yvonne-adhiambo/d/1655763496",
+   "title": "The Dragonfly Sea by Yvonne Adhiambo Owuor | Paperback | Vintage | 9781101973622 - Biblio"
+  },
+  "5": {
+   "url": "https://en.wikipedia.org/wiki/Doubleday_(publisher)",
+   "title": "Doubleday (publisher)"
+  },
+  "6": {
+   "url": "https://www.londonreviewbookshop.co.uk/stock/the-dragonfly-sea-yvonne-adhiambo-owuor",
+   "title": "The Dragonfly Sea | Yvonne Adhiambo Owuor | London Review Bookshop"
+  },
+  "7": {
+   "url": "https://thehungryreader.wordpress.com/2019/03/15/the-dragonfly-sea-by-yvonne-adhiambo-owuor",
+   "title": "The Dragonfly Sea by Yvonne Adhiambo Owuor | Of Books and Reading"
+  },
+  "8": {
+   "url": "https://owiki.org/wiki/Duckworth_Books",
+   "title": "Duckworth Books ::: Open WIKI"
+  },
+  "9": {
+   "url": "https://owiki.org/wiki/Duckworth_Overlook",
+   "title": "Duckworth Books ::: Open WIKI"
+  }
+ },
+ "notes": [
+  {
+   "fact": "The publisher of 'The Dragonfly Sea' is Knopf Publishers.",
+   "url": "https://en.wikipedia.org/wiki/The_Dragonfly_Sea",
+   "title": "The Dragonfly Sea - Wikipedia",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "The Dragonfly Sea was written by Yvonne Adhiambo Owuor and published by September an imprint of Duckworth Books",
+   "url": "https://www.lovereading.co.uk/book/21883/The-Dragonfly-Sea-by-Yvonne-Adhiambo-Owuor.html",
+   "title": "The Dragonfly Sea by Yvonne Adhiambo Owuor (9781914613081/Paperback) | LoveReading",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "The publisher is Duckworth Books.",
+   "url": "https://www.thenile.co.nz/books/yvonne-adhiambo-owuor/the-dragonfly-sea/9781912836475",
+   "title": "The Dragonfly Sea by Yvonne Adhiambo Owuor, Hardcover, 9781912836475 | Buy online at The Nile",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Publisher Vintage",
+   "url": "https://www.biblio.com/book/dragonfly-sea-novel-owuor-yvonne-adhiambo/d/1655763496",
+   "title": "The Dragonfly Sea by Yvonne Adhiambo Owuor | Paperback | Vintage | 9781101973622 - Biblio",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "The firm was founded as Doubleday & McClure Company in 1897 by Frank Nelson Doubleday in partnership with Samuel Sidney McClure.",
+   "url": "https://en.wikipedia.org/wiki/Doubleday_(publisher)",
+   "title": "Doubleday (publisher)",
+   "subq_id": "sq2",
+   "root": "sq2"
+  },
+  {
+   "fact": "Founders: Frank Nelson Doubleday; S. S. McClure.",
+   "url": "https://en.wikipedia.org/wiki/Doubleday_(publisher)",
+   "title": "Doubleday (publisher)",
+   "subq_id": "sq2",
+   "root": "sq2"
+  },
+  {
+   "fact": "The publisher is September Publishing.",
+   "url": "https://www.londonreviewbookshop.co.uk/stock/the-dragonfly-sea-yvonne-adhiambo-owuor",
+   "title": "The Dragonfly Sea | Yvonne Adhiambo Owuor | London Review Bookshop",
+   "subq_id": "sq1.r1",
+   "root": "sq1"
+  },
+  {
+   "fact": "The publication date is 2 September 2021.",
+   "url": "https://www.londonreviewbookshop.co.uk/stock/the-dragonfly-sea-yvonne-adhiambo-owuor",
+   "title": "The Dragonfly Sea | Yvonne Adhiambo Owuor | London Review Bookshop",
+   "subq_id": "sq1.r1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Publisher: Knopf",
+   "url": "https://thehungryreader.wordpress.com/2019/03/15/the-dragonfly-sea-by-yvonne-adhiambo-owuor",
+   "title": "The Dragonfly Sea by Yvonne Adhiambo Owuor | Of Books and Reading",
+   "subq_id": "sq1.r1",
+   "root": "sq1"
+  },
+  {
+   "fact": "In 1968, Gerard Duckworth & Co. was purchased by Colin Haycraft and a friend Tim Simon.",
+   "url": "https://owiki.org/wiki/Duckworth_Books",
+   "title": "Duckworth Books ::: Open WIKI",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "Duckworth Books is a British publisher founded in 1898 by Gerald Duckworth.",
+   "url": "https://owiki.org/wiki/Duckworth_Overlook",
+   "title": "Duckworth Books ::: Open WIKI",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "Duckworth Books was originally Gerald Duckworth and Company.",
+   "url": "https://owiki.org/wiki/Duckworth_Overlook",
+   "title": "Duckworth Books ::: Open WIKI",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  }
+ ],
+ "drafts": [
+  {
+   "round": 1,
+   "answer": "The provided evidence does not contain information about the original name of the university where the male co-founder of the publisher studied.",
+   "p_answered": 0.05,
+   "coverage": {
+    "sq1": 0.45,
+    "sq2": 0.64,
+    "sq3": 0.22,
+    "sq4": 0.03
+   },
+   "gaps": [
+    [
+     "sq1",
+     "Who is the publisher of the novel 'The Dragonfly Sea' by Yvonne Adhiambo Owuor?  [verifier coverage 0.45]"
+    ],
+    [
+     "sq2",
+     "Who are the co-founders of this publisher?  [only 1 supporting page(s), need 2]"
+    ],
+    [
+     "sq3",
+     "Which of the co-founders is male and where did he study?  [only 0 supporting page(s), need 2; verifier coverage 0.22]"
+    ],
+    [
+     "sq4",
+     "What was the original name of the university where he studied?  [only 0 supporting page(s), need 2; verifier coverage 0.03]"
+    ]
+   ],
+   "gate_failed": [
+    "sq2",
+    "sq3",
+    "sq4"
+   ],
+   "verdict": "not_achieved",
+   "notes": 6,
+   "fetches_used": 24,
+   "round_wall_s": 33.47
+  },
+  {
+   "round": 2,
+   "answer": "The provided evidence does not contain information about the original name of the university where the male co-founder of the publisher studied.",
+   "p_answered": 0.04,
+   "coverage": {
+    "sq1": 0.41,
+    "sq2": 0.42,
+    "sq3": 0.08,
+    "sq4": 0.05
+   },
+   "gaps": [
+    [
+     "sq1",
+     "Confirm the publisher of 'The Dragonfly Sea' by Yvonne Adhiambo Owuor: is it Knopf, Vintage, Duckworth Books, or another?  [verifier coverage 0.41]"
+    ],
+    [
+     "sq2",
+     "List the co-founders of Duckworth Books with reliable sources  [verifier coverage 0.42]"
+    ],
+    [
+     "sq3",
+     "Biography of male co-founder of Duckworth Books: name and university education  [only 0 supporting page(s), need 2; verifier coverage 0.08]"
+    ],
+    [
+     "sq4",
+     "Original historical name of the university attended by [Male Co-Founder Name] before renaming  [only 0 supporting page(s), need 2; verifier coverage 0.05]"
+    ]
+   ],
+   "gate_failed": [
+    "sq3",
+    "sq4"
+   ],
+   "verdict": "not_achieved",
+   "notes": 12,
+   "fetches_used": 48,
+   "round_wall_s": 16.59
+  }
+ ],
+ "goal": {
+  "objective": "Use this information: -The Dragonfly Sea is a novel by Yvonne Adhiambo Owuor. -It has a publisher. -The publisher has two co-founders.  What was the original name of the university where the male co-founder of this publisher studied?",
+  "status": "no_progress_paused",
+  "phase": "executing",
+  "rounds": 2,
+  "stall_count": 2,
+  "sub_questions": [
+   {
+    "id": "sq1",
+    "root": "sq1",
+    "text": "Who is the publisher of the novel 'The Dragonfly Sea' by Yvonne Adhiambo Owuor?",
+    "round": 0
+   },
+   {
+    "id": "sq2",
+    "root": "sq2",
+    "text": "Who are the co-founders of this publisher?",
+    "round": 0
+   },
+   {
+    "id": "sq3",
+    "root": "sq3",
+    "text": "Which of the co-founders is male and where did he study?",
+    "round": 0
+   },
+   {
+    "id": "sq4",
+    "root": "sq4",
+    "text": "What was the original name of the university where he studied?",
+    "round": 0
+   },
+   {
+    "id": "sq1.r1",
+    "root": "sq1",
+    "text": "Confirm the publisher of 'The Dragonfly Sea' by Yvonne Adhiambo Owuor: is it Knopf, Vintage, Duckworth Books, or another?",
+    "round": 1
+   },
+   {
+    "id": "sq2.r1",
+    "root": "sq2",
+    "text": "List the co-founders of Duckworth Books with reliable sources",
+    "round": 1
+   },
+   {
+    "id": "sq3.r1",
+    "root": "sq3",
+    "text": "Biography of male co-founder of Duckworth Books: name and university education",
+    "round": 1
+   },
+   {
+    "id": "sq4.r1",
+    "root": "sq4",
+    "text": "Original historical name of the university attended by [Male Co-Founder Name] before renaming",
+    "round": 1
+   }
+  ],
+  "history": [
+   {
+    "event": "goal_created",
+    "round": 0,
+    "objective": "Use this information: -The Dragonfly Sea is a novel by Yvonne Adhiambo Owuor. -It has a publisher. -The publisher has two co-founders.  What was the original name of the university where the male co-founder of this publisher studied?"
+   },
+   {
+    "event": "planned",
+    "round": 0,
+    "sub_questions": [
+     "Who is the publisher of the novel 'The Dragonfly Sea' by Yvonne Adhiambo Owuor?",
+     "Who are the co-founders of this publisher?",
+     "Which of the co-founders is male and where did he study?",
+     "What was the original name of the university where he studied?"
+    ]
+   },
+   {
+    "event": "round_started",
+    "round": 1,
+    "open": [
+     "sq1",
+     "sq2",
+     "sq3",
+     "sq4"
+    ]
+   },
+   {
+    "event": "verdict",
+    "round": 1,
+    "verdict": "not_achieved",
+    "p_answered": 0.05,
+    "gaps": [
+     "sq1",
+     "sq2",
+     "sq3",
+     "sq4"
+    ]
+   },
+   {
+    "event": "rewritten",
+    "round": 1,
+    "sub_questions": [
+     "Confirm the publisher of 'The Dragonfly Sea' by Yvonne Adhiambo Owuor: is it Knopf, Vintage, Duckworth Books, or another?",
+     "List the co-founders of Duckworth Books with reliable sources",
+     "Biography of male co-founder of Duckworth Books: name and university education",
+     "Original historical name of the university attended by [Male Co-Founder Name] before renaming"
+    ]
+   },
+   {
+    "event": "round_started",
+    "round": 2,
+    "open": [
+     "sq1.r1",
+     "sq2.r1",
+     "sq3.r1",
+     "sq4.r1"
+    ]
+   },
+   {
+    "event": "verdict",
+    "round": 2,
+    "verdict": "not_achieved",
+    "p_answered": 0.04,
+    "gaps": [
+     "sq1",
+     "sq2",
+     "sq3",
+     "sq4"
+    ]
+   }
+  ]
+ },
+ "metrics": {
+  "total_wall_s": 55.33,
+  "stage_busy_s": {
+   "plan": 1.91,
+   "search": 17.03,
+   "embed_snippets": 5.72,
+   "embed_chunks": 35.98,
+   "fetch": 85.69,
+   "judge_relevance": 0.92,
+   "extract": 11.79,
+   "synthesize": 2.62,
+   "verify": 0.19,
+   "rewrite": 3.37
+  },
+  "stage_calls": {
+   "plan": 1,
+   "search": 8,
+   "embed_snippets": 8,
+   "embed_chunks": 56,
+   "fetch": 8,
+   "judge_relevance": 8,
+   "extract": 5,
+   "synthesize": 2,
+   "verify": 2,
+   "rewrite": 1
+  },
+  "models": {
+   "deepseek/deepseek-v3.2": {
+    "calls": 15,
+    "prompt_tokens": 11297,
+    "completion_tokens": 953,
+    "cost_usd": 0.003618976000000001,
+    "latency_s": 29.121577501296997
+   },
+   "jev:typesafe/jev-1.14-20261014": {
+    "calls": 18,
+    "prompt_tokens": 59123,
+    "completion_tokens": 2321,
+    "cost_usd": 0.002483166,
+    "latency_s": 1.8771395683288574
+   },
+   "google/gemini-2.5-flash-lite": {
+    "calls": 2,
+    "prompt_tokens": 854,
+    "completion_tokens": 740,
+    "cost_usd": 0.0003814,
+    "latency_s": 2.6153178215026855
+   }
+  },
+  "tokens_total": 75288,
+  "cost_usd": 0.006484,
+  "counters": {
+   "searches": 8,
+   "duplicate_urls_skipped": 5,
+   "snippets_embedded": 155,
+   "fetch_method:tavily_extract": 41,
+   "pages_fetch_attempted": 48,
+   "pages_fetched_ok": 46,
+   "fetch_method:parallel_extract": 4,
+   "chunks_embedded": 416,
+   "judge_calls": 16,
+   "passages_judged": 136,
+   "pages_kept": 9,
+   "fetch_method:excerpt": 2,
+   "pages_snippet_fallback": 2,
+   "fetch_fail_reason:tavily_extract_empty": 3,
+   "fetch_fail_reason:http_403": 2,
+   "fetch_fail_reason:jina_too_short": 2,
+   "fetch_method:jina": 1,
+   "fetch_fail_reason:too_short": 1,
+   "illegal_citations_removed": 0,
+   "illegal_urls_removed": 0,
+   "rewrites": 1
+  }
+ },
+ "page_text": {
+  "https://en.wikipedia.org/wiki/The_Dragonfly_Sea": "# *The Dragonfly Sea*\n\nThe Dragonfly Sea\n\n![](https://thumb.wikimedia.org/wikipedia/en/thumb/5/50/The_Dragonfly_Sea.jpg/250px-The_Dragonfly_Sea.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)\n\nFirst edition cover\n\nAuthor[Yvonne Adhiambo Owuor](https://en.wikipedia.org/wiki/Yvonne_Adhiambo_Owuor)\n\nPublisher[Knopf Publishers](https://en.wikipedia.org/wiki/Knopf_Publishers)\n\nPublication dateMarch 12, 2019\n\n[ISBN](https://en.wikipedia.org/wiki/ISBN_%28identifier%29)[978-0-451-49404-7](https://en.wikipedia.org/wiki/Special:BookSources/978-0-451-49404-7)\n\n***The Dragonfly Sea*** is a [coming-of-age](https://en.wikipedia.org/wiki/Coming-of-age) family novel by [Kenyan](https://en.wikipedia.org/wiki/Kenya) writer [Yvonne Adhiambo Owuor](https://en.wikipedia.org/wiki/Yvonne_Adhiambo_Owuor). It was published by [Knopf Publishers](https://en.wikipedia.org/wiki/Alfred_A._Knopf), imprint of [Penguin Random House](https://en.wikipedia.org/wiki/Penguin_Random_House), in 2019.[\\[1\\]](#cite_note-1)[\\[2\\]](#cite_note-2)[\\[3\\]](#cite_note-3)[\\[4\\]](#cite_note-4)[\\[5\\]](#cite_note-5)\n\n## References\n\n[\n\n[edit](https://en.wikipedia.org/w/index.php?title=The_Dragonfly_Sea&action=edit&section=1)]\n\n1. [\u2191](#cite_ref-1) [\"Fiction Review: The Dragonfly Sea by Yvonne Adhiambo Owuor\"](https://www.publishersweekly.com/978-0-451-49404-7). [*Publishers Weekly*](https://en.wikipedia.org/wiki/Publishers_Weekly). December 17, 2018. [Archived](https://web.archive.org/web/20240418132622/https://www.publishersweekly.com/978-0-451-49404-7) from the original on April 18, 2024. Retrieved August 18, 2024.\n2. [\u2191](#cite_ref-2) Gordon, Peter (June 10, 2019). [\"\"The Dragonfly Sea\" by Yvonne Adhiambo Owuor\"](https://asianreviewofbooks.com/content/the-dragonfly-sea-by-yvonne-adhiambo-owuor/). *Asian Review Of Books*. [Archived](https://web.archive.org/web/20240411065952/https://asianreviewofbooks.com/content/the-dragonfly-sea-by-yvonne-adhiambo-owuor/) from the original on April 11, 2024. Retrieved August 18, 2024.\n3. [\u2191](#cite_ref-3) [\"THE DRAGONFLY SEA | KIRKUS REVIEWS\"](https://www.kirkusreviews.com/book-reviews/yvonne-adhiambo-owuor/the-dragonfly-sea/). [*Kirkus Reviews*](https://en.wikipedia.org/wiki/Kirkus_Reviews). January 21, 2019. [Archived](https://web.archive.org/web/20240818170516/https://www.kirkusreviews.com/book-reviews/yvonne-adhiambo-owuor/the-dragonfly-sea/) from the original on August 18, 2024. Retrieved August 18, 2024.\n4. [\u2191](#cite_ref-4) Mathew, Shaj (May 9, 2019). [\"A Kenyan Woman Probes Ancient Links Between Africa and Asia\"](https://www.nytimes.com/2019/05/09/books/review/dragonfly-sea-yvonne-adhiambo-owuor.html). [*The New York Times*](https://en.wikipedia.org/wiki/The_New_York_Times). [Archived](https://web.archive.org/web/20240528151613/https://www.nytimes.com/2019/05/09/books/review/dragonfly-sea-yvonne-adhiambo-owuor.html) from the original on May 28, 2024. Retrieved August 18, 2024.\n5. [\u2191](#cite_ref-5) [\"The Best Books of 2019, So Far\"](https://www.vanityfair.com/style/photos/2019/07/the-best-books-of-2019-so-far). [*Vanity Fair*](https://en.wikipedia.org/wiki/Vanity_Fair_%28magazine%29). July 8, 2019. [Archived](https://web.archive.org/web/20210116025829/https://www.vanityfair.com/style/photos/2019/07/the-best-books-of-2019-so-far) from the original on January 16, 2021. Retrieved August 18, 2024.",
+  "https://en.wikipedia.org/wiki/Doubleday_(publisher)": "# Doubleday (publisher)\n\nAmerican publishing company\n\n- Parent company: Knopf Doubleday Publishing Group (Penguin Random House)\n- Status: Imprint\n- Founded: 1897\n- Founders: Frank Nelson Doubleday; S. S. McClure\n- Country of origin: United States\n- Headquarters location: 1745 Broadway, New York City, U.S.\n- Publication types: Commercial fiction, literary fiction, and serious nonfiction books\n- Official website: knopfdoubleday.com/imprint/doubleday/\n\nDoubleday is an American publishing company. It was founded as the Doubleday & McClure Company in 1897. By 1947, it was the largest book publisher in the United States. It published the work of mostly American authors under a number of imprints and distributed them through its own stores.\n\nIn 2009, Doubleday merged with Knopf Publishing Group to form the Knopf Doubleday Publishing Group, which, as of 2018, is part of Penguin Random House.\n\n## History\n\n### 19th century\n\nThe firm was founded as Doubleday & McClure Company in 1897 by Frank Nelson Doubleday in partnership with Samuel Sidney McClure. McClure had founded the first American newspaper syndicate in 1884 (McClure Syndicate) and the monthly McClure's Magazine in 1893. One of their first bestsellers was The Day's Work by Rudyard Kipling, a short story collection that Macmillan published in Britain late in 1898. Other authors published by the company in its early years include W. Somerset Maugham and Joseph Conrad. Theodore Roosevelt Jr. later served as a vice-president of the company.\n\n### 20th century\n\nThe partnership ended in 1900. McClure and John Sanborn Phillips, the co-founder of his magazine, formed McClure, Phillips and Company. Doubleday and Walter Hines Page formed Doubleday, Page & Company.\n\nThe bestselling novels of Thomas Dixon Jr., including The Leopard's Spots, 1902 and The Clansman, 1905, \"changed a struggling publishing venture into the empire that Doubleday was to become\". At the same time, Doubleday helped Dixon launch his writing career. Page and Dixon were both from North Carolina and had known each other in Raleigh, North Carolina.\n\nIn 1910, Doubleday, Page & Co. moved its operations, which included a train station, to Garden City, New York, on Long Island. The company purchased much of the land on the east side of Franklin Avenue, and estate homes were built for many of its executives on Fourth Street. Co-founder and Garden City resident Walter Hines Page was named Ambassador to Great Britain in 1916. In 1922, the company founded its juvenile department, the second in the nation, with May Massee as head. The founder's son Nelson Doubleday joined the firm in the same year.\n\nIn 1927, Doubleday, Page merged with the George H. Doran Company, creating Doubleday, Doran, then the largest publishing business in the English-speaking world. Doubleday Canada Limited launches in the thirties. In 1944, Doubleday, Doran acquired the Philadelphia medical publisher Blakiston.\n\nIn 1946, the company became Doubleday and Company. Nelson Doubleday resigned as president, but continued as chairman of the board until his death on January 11, 1949. Douglas Black took over as president from 1946 to 1963. His tenure attracted numerous public figures to the publishing company, including Dwight D. Eisenhower, Harry S. Truman, Douglas MacArthur, Robert Taft, and Andr\u00e9 Malraux. He was a strong opponent of censorship and felt that it was his responsibility to the American public to publish controversial titles. Black also expanded Doubleday's publishing program by opening two new printing plants; creating a new line of quality paperbacks, under the imprint Anchor Books; founding mail-order subscription book clubs in its book club division; opening 30 new retail stores in 25 cities; and opening new editorial offices in San Francisco, London, and Paris.\n\nBy 1947, Doubleday was the largest publisher in the United States, with annual sales of more than 30\u00a0million books. In 1954, Doubleday sold Blakiston to McGraw-Hill.\n\nDoubleday's son-in-law John Sargent was president and CEO from 1963 to 1978. In 1964, Doubleday acquired the educational publisher Laidlaw.\n\nIn 1967, the company purchased the Dallas-based Trigg-Vaughn group of radio and TV stations to create Doubleday Broadcasting. After expanding during the 1970s and 1980s, Doubleday sold the broadcasting division in 1986.\n\nNelson Doubleday Jr. succeeded John Sargent as president and CEO from 1978 to 1985.\n\nIn 1976, Doubleday bought paperback publisher Dell Publishing. In 1980, the company bought the New York Mets baseball team. The Mets defeated the Boston Red Sox to win the World Series in 1986 in a seven-game contest. In 1981, Doubleday promoted James R. McLaughlin to the presidency of Dell Publishing.\n\nSales slowed in the early 1980s and earnings fell precipitously. Doubleday Jr., brought James McLaughlin over (from subsidiary Dell) to help streamline and downsize. McLaughlin went on to succeed Doubleday Jr., as president and CEO, with Doubleday Jr., becoming chairman of the board.\n\nBy 1986, the firm was a fully integrated international communications company, doing trade publishing, mass-market paperback publishing, book clubs, and book manufacturing, together with ventures in broadcasting and advertising. The company had offices in London and Paris and wholly owned subsidiaries in Canada, Australia, and New Zealand, with joint ventures in the UK and the Netherlands. Nelson Doubleday Jr. sold the publishing company to Bertelsmann in 1986 for a reported $475 million, with James R. McLaughlin resigning on December 17, 1986. After the purchase, Bertelsmann sold Laidlaw to Macmillan Inc.\n\nThe sale of Doubleday to Bertelsmann did not include the Mets, which Nelson Doubleday and minority owner Fred Wilpon had purchased from Doubleday & Company for $85 million. In 2002, Doubleday sold his stake in the Mets to Wilpon for $135 million after a feud over the monetary value of the team.\n\nIn 1988, portions of the firm became part of the Bantam Doubleday Dell Publishing Group, which in turn became a division of Random House in 1998. Doubleday was combined in a group with Broadway Books, Anchor Books was combined with Vintage Books as a division of Knopf, while Bantam and Dell became a separate group.\n\nIn 1996, Doubleday founded the Christian publisher WaterBrook Press.\n\n### 21st century\n\nWaterBrook acquired Harold Shaw Publishers in 2000 and Multnomah Publishers in 2006.\n\nIn late 2008 and early 2009, Doubleday imprint merged with Knopf Publishing Group to form the Knopf Doubleday Publishing Group. In October 2008, Doubleday laid off about 10% of its staff (16 people) across all departments. That December, the Broadway, Doubleday Business, Doubleday Religion, and WaterBrook Multnomah divisions were moved to Crown Publishing Group, a subsidiary of Random House in Manhattan.\n\n## Presidents\n\n- Frank Doubleday, founder, 1897\u20131922\n- Nelson Doubleday, 1922\u20131946\n- Douglas Black, 1946\u20131963\n- John Turner Sargent Sr., 1963\u20131978\n- Nelson Doubleday Jr., 1978\u20131983\n- James R. McLaughlin, 1983\u20131986\n\n## Editors\n\n- May Massee, head of juvenile publishing from 1922 to 1932\n- Jacqueline Kennedy Onassis, associate editor from 1978 to 1982 and senior editor from 1982 to 1994\n- T. O'Conor Sloane III, senior editor from 1960 to 1977\n\n## Authors\n\n- Chinua Achebe\n- Andre Agassi\n- Felipe Alfau\n- Isaac Asimov\n- Margaret Atwood\n- John Barth\n- Evelyn Berckman\n- Ray Bradbury\n- Dan Brown\n- Bill Bryson\n- Pat Conroy\n- Philip K. Dick\n- Theodore Dreiser\n- Daphne du Maurier\n- Jennifer Egan\n- Raymond E. Feist\n- Graeme Gibson\n- Erving Goffman\n- David Grann\n- John Grisham\n- Mark Haddon\n- Arthur Hailey\n- Alex Haley\n- Noah Hawley\n- Dolores Hitchens\n- Laura Z. Hobson\n- Lilly Singh\n- Michael Jackson\n- Carl Jung\n- Michio Kaku\n- Stephen King\n- Rudyard Kipling\n- Jon Krakauer\n- Jonathan Lethem\n- Alistair MacLean\n- Peter Mayle\n- Andy McNab\n- Herman Melville\n- Michael A. O'Donnell\n- Kirby Page\n- Chuck Palahniuk\n- Vera Pavlova\n- Harvey Pekar\n- Terry Pratchett\n- Christopher Reich\n- Judith Rossner\n- Thorne Smith\n- Bill Strickland\n- Paul Shaffer\n- Una Lucy Silberrad\n- Wallace Stegner\n- Immanuel Velikovsky\n- Jose Antonio Villarreal\n- Colson Whitehead\n- Jacqueline Wilson\n- P. G. Wodehouse\n- William H. Whyte\n- Hanya Yanagihara\n\n## Employees\n\n- William Faulkner worked part-time at the Doubleday Bookstore in New York City in 1921.\n\n## Imprints\n\nThe following imprints exist or have existed under Doubleday:\n\n- Anchor Books (sometime as Anchor Doubleday), produced quality paperbacks for bookstores; named for the anchor that (along with a dolphin) forms Doubleday's colophon; later part of the Knopf Publishing Group's Vintage Anchor unit\n- Best in Children's Books, a mail-order collection of original children's short story anthologies\n- Blakiston Co., medical and scientific books. Sold in 1947 to McGraw-Hill\n- Blue Ribbon Books, purchased in 1939 from Reynal & Hitchcock\n- Book League of America, contemporary and world classic literature, purchased in 1936\n- The Crime Club, active through much of the 20th century, publishing mystery and detective novels, most notably the Fu Manchu series by Sax Rohmer and the Saint series by Leslie Charteris\n- Garden City Publishing Co., established as a separate firm by Nelson Doubleday, Garden City's books were primarily reprints of books first offered by Doubleday, printed from the original plates but on less expensive paper. It was named for the village of the same name on Long Island in which Doubleday was headquartered until 1986, and which still houses Bookspan, the direct marketer of general interest and specialty book clubs run by Doubleday Direct and Book of the Month Club holdings.\n- Image Books, Catholic Books, moved to Crown Publishing Group\n- Nan A. Talese/Doubleday, a literary imprint established in 1990. Talese, the imprint's publisher and editorial director, was a senior vice president of Doubleday.\n- Permabooks, paperback division established in 1948\n- Rimington & Hooper, high-quality limited editions\n- Triangle Books, purchased in 1939 from Reynal & Hitchcock; sold inexpensive books through chain stores\n- Zenith Books, aimed at African-American youths\n\n## Bookstores\n\n- Doubleday Bookstores were purchased by Barnes & Noble in 1990 and operated by B. Dalton.\n",
+  "https://www.lovereading.co.uk/book/21883/The-Dragonfly-Sea-by-Yvonne-Adhiambo-Owuor.html": "\"This sumptuous voyage of a novel takes in coming of age experiences, cultural conflict and sweeping tides of history as it traverses Kenya, China and Turkey. Magical.\"\n\nSensuous, lyrical, and suffused in the natural world, especially a sense of the ebb and flow of the ocean, Yvonne Adhiambo Owuor\u2019s *The Dragonfly Sea* shimmers with passion, humanity, and quickening waves of history. And all this unfolds and undulates through tracing the journey of a young girl, Ayaana, forming a novel to take your time over, to luxuriate in and return to. It\u2019s a rich banquet of beautiful words.\n\nBeginning on an Indian Ocean island in the Lamu Archipelago, off the coast of Kenya, fearless Ayaana and her mother live a kind of lonely, haunted existence. She has no father, nor a father figure, until a sailor comes into their lives. Without her mother\u2019s approval, Muhidin becomes Ayaana\u2019s friend and teacher.\n\nHer life reels and realigns in cycles, seeing her voyage to China with the promise of education and a different future. As her journey surges and ebbs, ebbs and surges, the author lays bare conflicts of the both personal and political kind (colonialism, radicalisation) with individuals and nations caught in the nets of global forces.\n\nThrough loss and longing, there\u2019s a sense of becoming whole again, finding refuge, and finding oneself.\n\n'One of the most unforgettable books I have read in the last few years... What a writer! What a thinker! What a woman!' Fiammetta Rocco\n\n|  |  |\n|---|---|\n| **Primary Genre** | [Modern and Contemporary Fiction](https://www.lovereading.co.uk/genres/fba/modern-and-contemporary-fiction) |\n| **Other Genres:** |  |\n| **Recommendations:** |  |\n\n[Win a copy of Such a Nice Boy by Rebecca Spargo](https://www.lovereading.co.uk/competitions/971/Win-a-copy-of-Such-a-Nice-Boy-by-Rebecca-Spargo.html)\n\n**Closing date:** 06/12/2026\n\n[Win a Signed Copy of Alpha Female by Carrie Hughes](https://www.lovereading.co.uk/competitions/972/Win-a-Signed-Copy-of-Alpha-Female-by-Carrie-Hughes.html)\n\n**Closing date:** 31/12/2026\n\nThe Dragonfly Sea features in the following genres: Modern and Contemporary Fiction, General Fiction, Fiction, Sharing Diverse Voices, Books of the Month, Recommendations\n\nPaperback, Hardback. \u00a38.99, down from the \u00a39.99 cover price. In Stock.\n\nThe Dragonfly Sea was written by Yvonne Adhiambo Owuor and published by September an imprint of Duckworth Books\n\nThe Dragonfly Sea has 487 pages\n\n\u00a38.99, reduced from \u00a39.99. In Stock.",
+  "https://www.biblio.com/book/dragonfly-sea-novel-owuor-yvonne-adhiambo/d/1655763496": "# The Dragonfly Sea Paperback -\n## by Yvonne Adhiambo Owuor\n### From the publisher\nAyaana ends up embarking on a dramatic ship's journey to the Far East, where she will discover friends and enemies; be seduced by the charming but unreliable scion of a powerful Turkish business family; reclaim her devotion to the sea; and come to find her own tenuous place amid a landscape of beauty and violence and surprising joy. [...] \n### Details\n* Title  The Dragonfly Sea\n* Author  Yvonne Adhiambo Owuor\n* Binding Paperback\n* Pages 512\n* Volumes 1\n* Language ENG\n* Publisher Vintage\n* ISBN 9781101973622 / 1101973625\n* Weight 0.8 lbs (0.36 kg)\n* Dimensions 7.9 x 5.2 x 0.9 in (20.07 x 13.21 x 2.29 cm)\n* Themes\n  + Topical: Coming of Age\n  + Topical: Family\n* Category Fiction - General\n* Dewey Decimal Code 823.92 [...] \n## The Dragonfly Sea: A novel\n### by Owuor, Yvonne Adhiam\n* Used\n* Very Good\n* Paperback\nCondition\n:   Very Good\n\nBinding\n:   Paperback\n\nISBN 10 / ISBN 13\n:   9781101973622 / 1101973625\n\nQuantity Available\n:   1\n\nSeller\n:   World of Books Ltd\n\nItem Price\n:   $27.22\n\n    $11.67 Shipping to USA\n\n#### Show Details\n\nDescription:\n\nPaperback. Very Good.\n\nAdd to Wishlist\n\nAdd to Wishlist\n\nItem Price\n\n$27.22\n\n$11.67 Shipping to USA\n\nThe Dragonfly Sea\n\nStock Photo: Cover May Be Different",
+  "https://www.thenile.co.nz/books/yvonne-adhiambo-owuor/the-dragonfly-sea/9781912836475": "# The Dragonfly Sea\n\n- Hardcover\n  \n  496pages\n- Release Date\n  \n  2 September 2021\n\n## Summary\n\n\u2018One of the most unforgettable books I have read in the last few years\u2026 What a writer! What a thinker! What a woman!\u2019 Fiammetta Rocco\n\nFrom the award-winning author of Dust comes a magical, sea-saturated, coming-of-age novel that transports readers from Kenya to China and Turkey.\n\nOn an island in the Lamu Archipelago lives a solitary, stubborn child called Ayaana and her mother, Munira. When a sailor, Muhidin, enters their lives, the child finds something she has never had before: a father. But as Ayaana grows into adulthood, forces of nature and history begin to reshape her life, leading her to distant countries and fraught choices. Selected as a descendant of long-ago Chinese shipwrecked sailors Ayaana is sent to study in China. Leaving her resourceful single mother, she is forced to grow up fast.\n\nWhether it\u2019s the scarred captain of the Chinese shipping container that transports Ayaana or the son of Turkish shipping magnate who trades in refugees, Owuor never loses a profound sense of empathy for her characters. She evokes a fascinating kind of beauty in this dangerous, chaotic world and its ever-shifting oceans and trade.\n\nTold with a glorious lyricism, The Dragonfly Sea is a transcendent story of love and adventure, and of the inexorable need for shelter in a dangerous world.\n\n\u2018One of Africa\u2019s most exciting voices \u2026 The Dragonfly Sea is a continent-hopping novel of epic proportions.\u2019 Refinery29\n\n\u2018In its omnivorous interest in the world, The Dragonfly Sea is a paean to both cultural diffusion and difference \u2026 as much as \\[the novel] traces the globe, it also depicts an internal pilgrimage, its heroine in rose attar a broken saint.\u2019 New York Times\n\n\u2018Owuor continues to break ground among contemporary African writers.\u2019 Vanity Fair\n\n### BookDetails\n\n| ISBN-13: | 9781912836475 |\n|---|---|\n| ISBN-10: | 1912836475 |\n| Author: | Yvonne Adhiambo Owuor |\n| Publisher: | Duckworth Books |\n| Imprint: | September Publishing |\n| Format: | Hardcover |\n| Number of Pages: | 496 |\n| Release Date: | 2 September 2021 |\n| Weight: | 764g |\n| Dimensions: | 156mm x 234mm |\n\n![The Dragonfly Sea by Yvonne Adhiambo Owuor - ISBN: 9781912836475](https://images.thenile.io/r1000/9781912836475.jpg)\n\n###### You Can Find This BookIn\n\n## Critics Review\n\n\u2018Owuor\u2019s rich prose makes a pointed commentary about interconnectedness\u2019 **C. A. Davids, *Guardian***\n\n\u2018A daring and compelling novel, evocative and lavishly detailed\u2019 **Abdulrazak Gurnah, Nobel prize-winning author of *Afterlives***\n\n\u2018One of Africa\u2019s most exciting voices\u2026 *The Dragonfly Sea* is a continent-hopping novel of epic proportions\u2019 **Refinery29**\n\n\u2018*The Dragonfly Sea* transported me at a time I really wanted to be transported. Lyrical, compassionate, and deeply original, it has stayed with me, and is the novel I have most enjoyed this year\u2019 **Sathnam Sanghera, author of *Empireland***\n\n\u2018One of the most unforgettable books I have read in the last few years\u2026 What a writer! What a thinker! What a woman!\u2019 **Fiammetta Rocco**\n\n\u2018A paean to both cultural diffusion and difference\u2019 **New York Times Book Review**\n\n\u2018Owuor writes in heart-stopping bursts of imagery and retooled language\u2026 gloriously unique\u2019 **Vanity Fair**\n\n\u2018This lushly written epic of contemporary cultural clashes and world politics is as magically enveloping as a fairy tale\u2019 **People**\n\n\u2018Moving, epic and transcendent, *The Dragonfly Sea* is a glorious tale that spans two continents, multiple cultures and the lives of endearing characters\u2019 **Bad Form Review**\n\n\u2018You will smell the sea, be swayed by its currents and feel the texture of the place with every flip of the page\u2026 It will transport you to other lands, and also break your heart. Thankfully, when the characters are reshaped by the waters and find themselves again, you will also patch yourself together\u2026 A mesmerizing rendering of a little talked about island and its people\u2019 **The East African (Kenya)**\n\n\u2018Unprecedented\u2026 The aptness of the descriptions, the exactness of geographies and the intricate histories of hurt tell of extensive research and very serious reading behind it\u2026 *The Dragonfly Sea* offers a new journey of liberation, discovery, reflection, interaction and even new imagination\u2019 **Daily Nation (Kenya)**\n\n\u2018People, music, languages sail back and forth; *The Dragonfly Sea* colourfully dips in and out of several languages\u2026 \\[a] lyrical and contemplative book\u2019 **Asian Review of Books**\n\n## Yvonne Adhiambo Owuor\n\n**Yvonne Adhiambo Owuor** was born in Kenya. She is the author of *Weight of Whispers*, *Dust*, which was shortlisted for the Folio Prize, and *The Dragonfly Sea*. Winner of the Caine Prize for African Writing (2003), she has twice received an Iowa International Writers Fellowship and was shortlisted for the FT/OppenheimerFunds Emerging Voices award. Her work has appeared in *McSweeney\u2019s* and other publications, and she has twice been a TEDx speaker (Nairobi and Euston). She has been a resident and fellow in several places including the Lannan Foundation, the Wissenschaftskolleg zu Berlin, Civitella Ranieri, Dorothea Schlegel and the Stellenbosch Institute for Advanced Studies. She spends most of her time in Nairobi, Kenya.\n\n## Returns\n\nThis item is eligible for free returns within 30 days of delivery. See our returns policy for further details.",
+  "https://owiki.org/wiki/Duckworth_Books": "\u2bc8\n\n\u2630\n\n# Duckworth Books\n\n  \n**Duckworth Books** , originally **[Gerald Duckworth](https://owiki.org/wiki/Gerald_Duckworth) [and Company](https://owiki.org/wiki/And_Company)** , is a British publisher founded in 1898 by [Gerald Duckworth](https://owiki.org/wiki/Gerald_Duckworth) .  \n[WWW duckworthbooks.co.uk](https://www.duckworthbooks.co.uk/)\n\n## History\n\nGerald Duckworth founded the company in 1898, setting up its office at 3 [Henrietta Street, Covent Garden](https://owiki.org/wiki/Henrietta_Street%2C_Covent_Garden) . Staff included [Edward Garnett](https://owiki.org/wiki/Edward_Garnett) as literary advisor and [(Herbert) Jonathan Cape](https://owiki.org/wiki/Jonathan_Cape) as the sales manager.  \nUntil the mid-1920s, the company's notable authors included [Hilaire Belloc](https://owiki.org/wiki/Hilaire_Belloc) , [Anton Chekhov](https://owiki.org/wiki/Anton_Chekhov) , [W. H. Davies](https://owiki.org/wiki/W._H._Davies) , [Elinor Glyn](https://owiki.org/wiki/Elinor_Glyn) , [W. H. Hudson](https://owiki.org/wiki/W._H._Hudson) , [Henry James](https://owiki.org/wiki/Henry_James) , [D. H. Lawrence](https://owiki.org/wiki/D._H._Lawrence) , [W. Heath Robinson](https://owiki.org/wiki/W._Heath_Robinson) and [Virginia Woolf](https://owiki.org/wiki/Virginia_Woolf) . Authors in the next two decades included [John Galsworthy](https://owiki.org/wiki/John_Galsworthy) , [Anthony Powell](https://owiki.org/wiki/Anthony_Powell) and [Edith Sitwell](https://owiki.org/wiki/Edith_Sitwell) .  \nFollowing Gerald Duckworth's death in 1937, control of the company passed to Mervyn Horder and Patrick Crichton-Smith. The company, heavily in debt after the [Great Depression](https://owiki.org/wiki/Great_Depression) , suffered the loss of \"its entire stock of unbound sheets\" as the result of [bomb damage](https://owiki.org/wiki/Bomb_damage) during [the Second World War](https://owiki.org/wiki/The_Second_World_War) . From 1945 until the 1970s [the firm](https://owiki.org/wiki/The_firm) published authors such [Simone de Beauvoir](https://owiki.org/wiki/Simone_de_Beauvoir) , [Charlotte Mew](https://owiki.org/wiki/Charlotte_Mew) and [Evelyn Waugh](https://owiki.org/wiki/Evelyn_Waugh) .  \nIn 1968, Gerard Duckworth & Co. was purchased by Colin Haycraft and a friend Tim Simon. Haycraft would run the company until his death in 1994. In this period Haycraft was described as a \"one man university press\" publishing at Duckworth a \"body of works on Greek and [Roman literature](https://owiki.org/wiki/Roman_literature) , philosophy and society\" whose scholarship and originality \"equalled the output of the large university houses\". Meanwhile his wife, the writer [Alice Thomas Ellis](https://owiki.org/wiki/Alice_Thomas_Ellis) , was Duckworth's fiction editor and was responsible for publishing \"Duckworth's best-selling author\", [Beryl Bainbridge](https://owiki.org/wiki/Beryl_Bainbridge) .  \nThe company moved from Henrietta Street to The Old Piano Factory in [Camden](https://owiki.org/wiki/Camden_Town) , [North London](https://owiki.org/wiki/North_London) , on [Old Gloucester](https://owiki.org/wiki/Old_Gloucester) Street, made famous by [Alan Bennett](https://owiki.org/wiki/Alan_Bennett) in his [bestselling book](https://owiki.org/wiki/Bestselling_book) , _The [Lady in the Van](https://owiki.org/wiki/Lady_in_the_Van) ._  \nIn the period from the 1970s to [the 1990s](https://owiki.org/wiki/The_1990s) authors published by the company including [John Bayley](https://owiki.org/wiki/John_Bayley_%28writer%29) , [Beryl Bainbridge](https://owiki.org/wiki/Beryl_Bainbridge) , [Jeffrey Bernard](https://owiki.org/wiki/Jeffrey_Bernard) , [Alice Thomas Ellis](https://owiki.org/wiki/Alice_Thomas_Ellis) , [Penelope Fitzgerald](https://owiki.org/wiki/Penelope_Fitzgerald) , [Ogden Nash](https://owiki.org/wiki/Ogden_Nash) , [Dorothy Parker](https://owiki.org/wiki/Dorothy_Parker) and [Oliver Sacks](https://owiki.org/wiki/Oliver_Sacks) .  \nIn 1998 the company celebrated its centenary and moved its premises to [Frith Street](https://owiki.org/wiki/Frith_Street) , [Soho](https://owiki.org/wiki/Soho) .  \nIn 2003, the company suffered a [financial collapse](https://owiki.org/wiki/Financial_collapse) and was put into [receivership](https://owiki.org/wiki/Receivership) . Its assets were bought by [Peter Mayer](https://owiki.org/wiki/Peter_Mayer) , a former [chief executive](https://owiki.org/wiki/Chief_executive) of [Penguin Books](https://owiki.org/wiki/Penguin_Books) , who already owned [The Overlook Press](https://owiki.org/wiki/The_Overlook_Press) of [New York City](https://owiki.org/wiki/New_York_City) . Under new leadership, the company published authors such as [Max Brooks](https://owiki.org/wiki/Max_Brooks) , [Julia Child](https://owiki.org/wiki/Julia_Child) , [J. J. Connolly](https://owiki.org/wiki/J._J._Connolly) , [Suzanne Fagence Cooper](https://owiki.org/wiki/Suzanne_Fagence_Cooper) and [Ray Kurzweil](https://owiki.org/wiki/Ray_Kurzweil) . In 2007 it was reported that Duckworth's trade books were then to be published \"under the Duckworth Overlook\" imprint while academic books would continue to \"carry just the Duckworth name\".  \nIn 2010, Duckworth's academic list was acquired by [Bloomsbury Publishing](https://owiki.org/wiki/Bloomsbury_Publishing) .  \nAfter Mayer's death in 2018, Duckworth was sold to Prelude Books and is now operated under the leadership of [Pete Duncan](https://owiki.org/wiki/Pete_Duncan) and Matt Casbourne. Prelude Books rebranded itself under the name Duckworth Books and as of 2020 the company has been operating from an office in [Richmond-upon-Thames](https://owiki.org/wiki/Richmond-upon-Thames) with a focus on publishing non-fiction and [historical fiction](https://owiki.org/wiki/Historical_fiction) .  \n## Book series\n\n* [Covent Garden](https://owiki.org/wiki/Covent_Garden) Library\n* Crown Library\n* [Great Lives](https://owiki.org/wiki/Great_Lives)\n* Greenback Library\n* Hundred Years Series\n* [The Library](https://owiki.org/wiki/The_Library) of Art\n* Masters of Painting\n* Modern Plays\n* New Reader\u2019s Library\n* Noted Irish Lives\n* [The Popular](https://owiki.org/wiki/The_Popular) Library of Art\n* Reader\u2019s Library\n* [The Roadmender](https://owiki.org/wiki/The_Roadmender) Series\n* The Student Series\n* Studies in Theology\n* Two Shillings Net Series\n\nContent is available under [Creative Commons Attribution-ShareAlike 4.0](https://owiki.org/wiki/Creative_Commons) unless otherwise noted.\n\nStatus: ONLINE\n\nVersion: 1\\.05",
+  "https://www.londonreviewbookshop.co.uk/stock/the-dragonfly-sea-yvonne-adhiambo-owuor": "[Skip to content](#main-content)\n\n* [Sign in](/account)\n* [Basket 0](/basket)\n\n[London Review Bookshop](/ \"London Review Bookshop\")\n\n* [Home](/)\n* [Books](/booklists)\n* [Events](/events)\n* [Podcasts & video](/podcasts-video)\n* [About us](/about-us)\n* [Blog](/blog)\n* [St. JOHN](/st-john)\n\n---\n\n* [Sign in](/account)\n* [Contact us](/about-us#contact)\n\nWe are currently unable to process orders for destinations within the EU, due to changes in tariffs. Please contact books@lrbshop.co.uk for further advice\n\n![]()\n\n# The Dragonfly Sea\n\n## Yvonne Adhiambo Owuor\n\n \u00a316.99 \n\nOut of stock. More coming soon\n\nWe send all orders via Royal Mail: within the UK, choose from 1st Class, 2nd Class or Special Delivery; for the rest of the world, International Standard or International Tracked. Delivery and packaging charges are calculated automatically at the checkout.\n\nTo collect orders in person from the Bookshop, choose Click and Collect at the checkout.\n\n---\n\nSeptember Publishing\n\n2 September 2021\n\nISBN: 9781912836475\n\nHardback\n\n496 pages\n\n### From the publisher\n\nFrom the award-winning author of Dust comes a magical, sea-saturated, coming-of-age novel that transports readers from Kenya to China and Turkey. On an island in the Lamu Archipelago lives a solitary, stubborn child called Ayaana and her mother, Munira. When a sailor named Muhidin, also an outsider, enters their lives, Ayaana finds something she has never had before: a father. But as she grows into adulthood, forces of nature, history and religion begin to reshape Ayaana's life - leading her overseas where new intimacies offer fraught choices. Told with a glorious, sensual lyricism, The Dragonfly Sea is a transcendent story of passion and adventure; of theinexorable need for loving shelter in a dangerous world.\n\n[Books](/booklists)\n\n[Events](/events)\n\n[Podcasts & Video](/podcasts-video)\n\n[Search](/search-site)\n\n ",
+  "https://thehungryreader.wordpress.com/2019/03/15/the-dragonfly-sea-by-yvonne-adhiambo-owuor": "# [Of Books and Reading](https://thehungryreader.wordpress.com/ \"Of Books and Reading\")\n\n## Hmmm so I am the Hungry Reader. The one who reads. The one who is constantly reading or wanting to read constantly. This blog is all about the books I have read, the ones that I am reading and gems that I plan to read in the future or whenever it arrives.\n\n# The Dragonfly Sea by Yvonne Adhiambo\u00a0Owuor\n\n[Leave a reply](https://thehungryreader.wordpress.com/2019/03/15/the-dragonfly-sea-by-yvonne-adhiambo-owuor/#respond)\n\n![The Dragonfly Sea by Yvonne Adhiambo Owuor](https://thehungryreader.wordpress.com/wp-content/uploads/2019/03/the-dragonfly-sea-by-yvonne-adhiambo-owuor.jpeg?w=625) Title: The Dragonfly Sea  \n Author: Yvonne Adhiambo Owuor  \n Publisher: Knopf  \n ISBN: 978-0451494047  \n Genre: Coming of Age, Literary Fiction  \n Pages: 512  \n Source: Publisher  \n Rating: 5 stars\n\nBooks that manage to capture place, time, person, and at the same time keep the prose intact and tight are rare to come about. The Dragonfly Sea is one of them. It scores very high on each of these parameters and then some more. When I say more, I mean what the reader feels for the characters, which to me is primary. The Dragonfly Sea is the kind of book that will keep you enthralled, and make you wonder about the Kenyan landscape \u2013 but more than anything else it will leave you wanting more of Owuor\u2019s writing.\n\nThe book opens on the island of Pate, off the coast of Kenya, where stubborn Ayaana lives with her mother, Munira. Ayaana has never known what it\u2019s like to be with a father, till Muhidin, a sailor enters their lives and things start to change. There is so much happening in the book that for some time I had to just pause and take a breath. That\u2019s the power of this book. It also reminded me of Homegoing but not so much. So, it is its own person so to say and I love that about it.\n\nThe Dragonfly Sea is a coming-of-age book that is unlike any other I have read. Maybe it is the setting, but mostly it is the way Owuor has written this book. This is the first time I am read something by her, and it won\u2019t definitely be the last. Ayaana\u2019s voice, her thoughts, and the way circumstances impact her thoughts are beautifully expressed throughout the book. Whether is a visitor with a murky past or from dragonflies to a tsunami or kidnappers, or even her journey to the Far East, every plot-line has a purpose to serve and even though the book stretches to five hundred and twelve pages, it is worth every sentence.\n\nOwuor\u2019s prose strikes you immediately, it almost jumps at you and you also have to reread some sentences to make sense of what\u2019s going on. It might even take some time for the reader to get into the book, but once you get the hang of the plot and the sub-plots, there\u2019s no stopping you. I loved how descriptions change as per place, which of course they will, but I guess just the deftness with which it is done is remarkable. All details are laid out, and that helps a lot. The emotions of characters are unpredictable and that helps steer the novel in various directions, which is needed for a saga such as this one.\n\nThe Dragonfly Sea is one of those books that has it all \u2013 adventure, compassion, the choices we make and how difficult they prove to be, and of course more than anything else the need for home \u2013 to what becomes home and where we feel at ease. It is the kind of book you want to come home to at the end of the day and not stop reading at all. A fantastic read that is not to be missed.\n\n### Share this:\n\n* [Share on X (Opens in new window) X](https://thehungryreader.wordpress.com/2019/03/15/the-dragonfly-sea-by-yvonne-adhiambo-owuor/?share=twitter&nb=1)\n* [Share on Facebook (Opens in new window) Facebook](https://thehungryreader.wordpress.com/2019/03/15/the-dragonfly-sea-by-yvonne-adhiambo-owuor/?share=facebook&nb=1)\n* [Email a link to a friend (Opens in new window) Email](mailto:?subject=%5BShared%20Post%5D%20The%20Dragonfly%20Sea%20by%20Yvonne%20Adhiambo%20Owuor&body=https%3A%2F%2Fthehungryreader.wordpress.com%2F2019%2F03%2F15%2Fthe-dragonfly-sea-by-yvonne-adhiambo-owuor%2F&share=email&nb=1)\n\nLike Loading...\n\n### *Related*\n\n### Leave a Reply [Cancel reply](/2019/03/15/the-dragonfly-sea-by-yvonne-adhiambo-owuor/#respond)\n\n* [Comment](https://thehungryreader.wordpress.com/2019/03/15/the-dragonfly-sea-by-yvonne-adhiambo-owuor/#respond)\n* Reblog\n* Subscribe Subscribed\n\n  [![](https://s-ssl.wordpress.com/i/logo/wpcom-gray-white.png?m=1479929237i)Of Books and Reading](https://thehungryreader.wordpress.com)\n\n  Have a WordPress.com account? [Log in now.](https://wordpress.com/log-in?redirect_to=https%3A%2F%2Fthehungryreader.wordpress.com%2F2019%2F03%2F15%2Fthe-dragonfly-sea-by-yvonne-adhiambo-owuor%2F&signup_flow=account)\n* [![](https://s-ssl.wordpress.com/i/logo/wpcom-gray-white.png?m=1479929237i)Of Books and Reading](https://thehungryreader.wordpress.com)\n\n  [Copy shortlink](https://wp.me/pxlIt-2pi)[View post in Reader](https://wordpress.com/reader/blogs/7948305/posts/9256)\n\n  [Manage subscriptions](https://subscribe.wordpress.com/)[Sign up](https://wordpress.com/start/)[Log in](https://wordpress.com/log-in?redirect_to=https%3A%2F%2Fthehungryreader.wordpress.com%2F2019%2F03%2F15%2Fthe-dragonfly-sea-by-yvonne-adhiambo-owuor%2F&signup_flow=account)\n\n  [Report this content](https://wordpress.com/abuse/?report_url=https://thehungryreader.wordpress.com/2019/03/15/the-dragonfly-sea-by-yvonne-adhiambo-owuor/)\n\n  Collapse this bar\n\nLoading Comments...\n\nCreate your own website, free on WordPress.com.Create your own website.\n\n[Start free](https://wordpress.com/start/?ref=marketing_bar)\n\n ",
+  "https://owiki.org/wiki/Duckworth_Overlook": "\u2bc8\n\n\u2630\n\n# Duckworth Books\n\n  \n**Duckworth Books** , originally **[Gerald Duckworth](https://owiki.org/wiki/Gerald_Duckworth) [and Company](https://owiki.org/wiki/And_Company)** , is a British publisher founded in 1898 by [Gerald Duckworth](https://owiki.org/wiki/Gerald_Duckworth) .  \n[WWW duckworthbooks.co.uk](https://www.duckworthbooks.co.uk/)\n\n## History\n\nGerald Duckworth founded the company in 1898, setting up its office at 3 [Henrietta Street, Covent Garden](https://owiki.org/wiki/Henrietta_Street%2C_Covent_Garden) . Staff included [Edward Garnett](https://owiki.org/wiki/Edward_Garnett) as literary advisor and [(Herbert) Jonathan Cape](https://owiki.org/wiki/Jonathan_Cape) as the sales manager.  \nUntil the mid-1920s, the company's notable authors included [Hilaire Belloc](https://owiki.org/wiki/Hilaire_Belloc) , [Anton Chekhov](https://owiki.org/wiki/Anton_Chekhov) , [W. H. Davies](https://owiki.org/wiki/W._H._Davies) , [Elinor Glyn](https://owiki.org/wiki/Elinor_Glyn) , [W. H. Hudson](https://owiki.org/wiki/W._H._Hudson) , [Henry James](https://owiki.org/wiki/Henry_James) , [D. H. Lawrence](https://owiki.org/wiki/D._H._Lawrence) , [W. Heath Robinson](https://owiki.org/wiki/W._Heath_Robinson) and [Virginia Woolf](https://owiki.org/wiki/Virginia_Woolf) . Authors in the next two decades included [John Galsworthy](https://owiki.org/wiki/John_Galsworthy) , [Anthony Powell](https://owiki.org/wiki/Anthony_Powell) and [Edith Sitwell](https://owiki.org/wiki/Edith_Sitwell) .  \nFollowing Gerald Duckworth's death in 1937, control of the company passed to Mervyn Horder and Patrick Crichton-Smith. The company, heavily in debt after the [Great Depression](https://owiki.org/wiki/Great_Depression) , suffered the loss of \"its entire stock of unbound sheets\" as the result of [bomb damage](https://owiki.org/wiki/Bomb_damage) during [the Second World War](https://owiki.org/wiki/The_Second_World_War) . From 1945 until the 1970s [the firm](https://owiki.org/wiki/The_firm) published authors such [Simone de Beauvoir](https://owiki.org/wiki/Simone_de_Beauvoir) , [Charlotte Mew](https://owiki.org/wiki/Charlotte_Mew) and [Evelyn Waugh](https://owiki.org/wiki/Evelyn_Waugh) .  \nIn 1968, Gerard Duckworth & Co. was purchased by Colin Haycraft and a friend Tim Simon. Haycraft would run the company until his death in 1994. In this period Haycraft was described as a \"one man university press\" publishing at Duckworth a \"body of works on Greek and [Roman literature](https://owiki.org/wiki/Roman_literature) , philosophy and society\" whose scholarship and originality \"equalled the output of the large university houses\". Meanwhile his wife, the writer [Alice Thomas Ellis](https://owiki.org/wiki/Alice_Thomas_Ellis) , was Duckworth's fiction editor and was responsible for publishing \"Duckworth's best-selling author\", [Beryl Bainbridge](https://owiki.org/wiki/Beryl_Bainbridge) .  \nThe company moved from Henrietta Street to The Old Piano Factory in [Camden](https://owiki.org/wiki/Camden_Town) , [North London](https://owiki.org/wiki/North_London) , on [Old Gloucester](https://owiki.org/wiki/Old_Gloucester) Street, made famous by [Alan Bennett](https://owiki.org/wiki/Alan_Bennett) in his [bestselling book](https://owiki.org/wiki/Bestselling_book) , _The [Lady in the Van](https://owiki.org/wiki/Lady_in_the_Van) ._  \nIn the period from the 1970s to [the 1990s](https://owiki.org/wiki/The_1990s) authors published by the company including [John Bayley](https://owiki.org/wiki/John_Bayley_%28writer%29) , [Beryl Bainbridge](https://owiki.org/wiki/Beryl_Bainbridge) , [Jeffrey Bernard](https://owiki.org/wiki/Jeffrey_Bernard) , [Alice Thomas Ellis](https://owiki.org/wiki/Alice_Thomas_Ellis) , [Penelope Fitzgerald](https://owiki.org/wiki/Penelope_Fitzgerald) , [Ogden Nash](https://owiki.org/wiki/Ogden_Nash) , [Dorothy Parker](https://owiki.org/wiki/Dorothy_Parker) and [Oliver Sacks](https://owiki.org/wiki/Oliver_Sacks) .  \nIn 1998 the company celebrated its centenary and moved its premises to [Frith Street](https://owiki.org/wiki/Frith_Street) , [Soho](https://owiki.org/wiki/Soho) .  \nIn 2003, the company suffered a [financial collapse](https://owiki.org/wiki/Financial_collapse) and was put into [receivership](https://owiki.org/wiki/Receivership) . Its assets were bought by [Peter Mayer](https://owiki.org/wiki/Peter_Mayer) , a former [chief executive](https://owiki.org/wiki/Chief_executive) of [Penguin Books](https://owiki.org/wiki/Penguin_Books) , who already owned [The Overlook Press](https://owiki.org/wiki/The_Overlook_Press) of [New York City](https://owiki.org/wiki/New_York_City) . Under new leadership, the company published authors such as [Max Brooks](https://owiki.org/wiki/Max_Brooks) , [Julia Child](https://owiki.org/wiki/Julia_Child) , [J. J. Connolly](https://owiki.org/wiki/J._J._Connolly) , [Suzanne Fagence Cooper](https://owiki.org/wiki/Suzanne_Fagence_Cooper) and [Ray Kurzweil](https://owiki.org/wiki/Ray_Kurzweil) . In 2007 it was reported that Duckworth's trade books were then to be published \"under the Duckworth Overlook\" imprint while academic books would continue to \"carry just the Duckworth name\".  \nIn 2010, Duckworth's academic list was acquired by [Bloomsbury Publishing](https://owiki.org/wiki/Bloomsbury_Publishing) .  \nAfter Mayer's death in 2018, Duckworth was sold to Prelude Books and is now operated under the leadership of [Pete Duncan](https://owiki.org/wiki/Pete_Duncan) and Matt Casbourne. Prelude Books rebranded itself under the name Duckworth Books and as of 2020 the company has been operating from an office in [Richmond-upon-Thames](https://owiki.org/wiki/Richmond-upon-Thames) with a focus on publishing non-fiction and [historical fiction](https://owiki.org/wiki/Historical_fiction) .  \n## Book series\n\n* [Covent Garden](https://owiki.org/wiki/Covent_Garden) Library\n* Crown Library\n* [Great Lives](https://owiki.org/wiki/Great_Lives)\n* Greenback Library\n* Hundred Years Series\n* [The Library](https://owiki.org/wiki/The_Library) of Art\n* Masters of Painting\n* Modern Plays\n* New Reader\u2019s Library\n* Noted Irish Lives\n* [The Popular](https://owiki.org/wiki/The_Popular) Library of Art\n* Reader\u2019s Library\n* [The Roadmender](https://owiki.org/wiki/The_Roadmender) Series\n* The Student Series\n* Studies in Theology\n* Two Shillings Net Series\n\nContent is available under [Creative Commons Attribution-ShareAlike 4.0](https://owiki.org/wiki/Creative_Commons) unless otherwise noted.\n\nStatus: ONLINE\n\nVersion: 1\\.05"
+ },
+ "item": {
+  "id": "frames_558",
+  "question": "Use this information: -The Dragonfly Sea is a novel by Yvonne Adhiambo Owuor. -It has a publisher. -The publisher has two co-founders.  What was the original name of the university where the male co-founder of this publisher studied?",
+  "gold": "King's College",
+  "reasoning_types": "Multiple constraints | Post processing",
+  "kind": "factual"
+ }
+}

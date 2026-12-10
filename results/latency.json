@@ -1,0 +1,134 @@
+{
+ "factual|cosine_judge|before": {
+  "total_p50": 160.53,
+  "total_p90": 347.218,
+  "total_mean": 202.546,
+  "plan_p50": 3.049,
+  "research_p50": 42.717500000000015,
+  "research_p90": 177.2597,
+  "tail_p50": 11.816499999999998,
+  "tail_p90": 28.834600000000005,
+  "rounds": 2.1333333333333333
+ },
+ "factual|cosine_judge|after": {
+  "total_p50": 69.12,
+  "total_p90": 234.3439999999999,
+  "total_mean": 99.016,
+  "plan_p50": 2.072,
+  "research_p50": 26.768499999999996,
+  "research_p90": 37.6649,
+  "tail_p50": 3.222999999999999,
+  "tail_p90": 5.400600000000004,
+  "rounds": 2.1333333333333333
+ },
+ "factual|judge_only|before": {
+  "total_p50": 109.0,
+  "total_p90": 178.95799999999997,
+  "total_mean": 120.87666666666668,
+  "plan_p50": 2.327,
+  "research_p50": 58.709,
+  "research_p90": 94.86180000000004,
+  "tail_p50": 11.104000000000006,
+  "tail_p90": 13.224999999999998,
+  "rounds": 1.3333333333333333
+ },
+ "factual|judge_only|after": {
+  "total_p50": 76.32,
+  "total_p90": 222.21599999999995,
+  "total_mean": 95.79266666666666,
+  "plan_p50": 2.005,
+  "research_p50": 31.2545,
+  "research_p90": 37.1472,
+  "tail_p50": 4.528500000000001,
+  "tail_p90": 7.428700000000002,
+  "rounds": 1.8666666666666667
+ },
+ "open|cosine_judge|before": {
+  "total_p50": 76.57,
+  "total_p90": 114.545,
+  "total_mean": 82.27666666666666,
+  "plan_p50": 2.787,
+  "research_p50": 50.42,
+  "research_p90": 86.974,
+  "tail_p50": 21.270000000000003,
+  "tail_p90": 29.546499999999998,
+  "rounds": 1.0
+ },
+ "open|cosine_judge|after": {
+  "total_p50": 38.905,
+  "total_p90": 146.18,
+  "total_mean": 71.27000000000001,
+  "plan_p50": 2.8695,
+  "research_p50": 31.8455,
+  "research_p90": 138.69,
+  "tail_p50": 4.052999999999999,
+  "tail_p90": 5.429000000000009,
+  "rounds": 1.0
+ },
+ "open|judge_only|before": {
+  "total_p50": 152.52,
+  "total_p90": 184.91000000000003,
+  "total_mean": 158.27666666666667,
+  "plan_p50": 3.2715,
+  "research_p50": 113.221,
+  "research_p90": 155.0885,
+  "tail_p50": 29.106499999999997,
+  "tail_p90": 36.824,
+  "rounds": 1.0
+ },
+ "open|judge_only|after": {
+  "total_p50": 38.96,
+  "total_p90": 151.13500000000002,
+  "total_mean": 73.18,
+  "plan_p50": 2.723,
+  "research_p50": 29.4825,
+  "research_p90": 142.2995,
+  "tail_p50": 7.237500000000001,
+  "tail_p90": 9.224000000000002,
+  "rounds": 1.0
+ },
+ "all|cosine_judge|before": {
+  "total_p50": 103.37,
+  "total_p90": 339.94,
+  "total_mean": 168.18333333333334,
+  "plan_p50": 2.945,
+  "research_p50": 45.98950000000001,
+  "research_p90": 174.34190000000004,
+  "tail_p50": 12.942499999999995,
+  "tail_p90": 29.492100000000015,
+  "rounds": 1.8095238095238095
+ },
+ "all|cosine_judge|after": {
+  "total_p50": 55.33,
+  "total_p90": 246.16,
+  "total_mean": 91.08857142857144,
+  "plan_p50": 2.573,
+  "research_p50": 28.1715,
+  "research_p90": 39.011300000000006,
+  "tail_p50": 3.686,
+  "tail_p90": 5.510000000000003,
+  "rounds": 1.8095238095238095
+ },
+ "all|judge_only|before": {
+  "total_p50": 134.28,
+  "total_p90": 194.79,
+  "total_mean": 131.56238095238098,
+  "plan_p50": 2.571,
+  "research_p50": 70.03999999999999,
+  "research_p90": 120.924,
+  "tail_p50": 12.1815,
+  "tail_p90": 29.106499999999997,
+  "rounds": 1.2380952380952381
+ },
+ "all|judge_only|after": {
+  "total_p50": 63.51,
+  "total_p90": 256.22,
+  "total_mean": 89.33190476190477,
+  "plan_p50": 2.266,
+  "research_p50": 31.2545,
+  "research_p90": 37.3168,
+  "tail_p50": 4.8795,
+  "tail_p90": 8.121799999999999,
+  "rounds": 1.619047619047619
+ }
+}

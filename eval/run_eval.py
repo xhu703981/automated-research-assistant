@@ -13,7 +13,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 # default extractor: ChainedExtractor (Tavily Extract -> hedged Parallel -> HTTP chain)
 from ara.clients import Clients
-from ara.config import Config
+from ara.config import Config, FILTERS
 from ara.runtime import run_goal
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -43,7 +43,7 @@ def run_one(config, item, outdir, clients):
     trace.unlink(missing_ok=True)
     t = time.time()
     try:
-        if config not in Config.FILTERS:
+        if config not in FILTERS:
             raise ValueError(f"unknown config {config!r}")
         res = run_goal(item["question"], Config(filter=config), clients, item["kind"], trace)
     except Exception as e:
@@ -64,7 +64,9 @@ def main():
     a = ap.parse_args()
     items = load(a.parts.split(","))[: a.limit or None]
     clients = Clients.default(need_embedder=True)
-    jobs = [(c, it) for c in a.configs.split(",") for it in items]
+    cfgs = a.configs.split(",")
+    # interleaved: item 1 in every config, item 2 in every config, ... so configs share machine load
+    jobs = [(c, it) for it in items for c in cfgs]
     with ThreadPoolExecutor(a.workers) as ex:
         for msg in ex.map(lambda j: run_one(j[0], j[1], Path(a.out), clients), jobs):
             print(msg, flush=True)

@@ -1,0 +1,661 @@
+{
+ "objective": "Please consider the following clues and answer the question that follows:  1. This mosque is located in the city dubbed the \"Jerusalem of the Balkans.\" 2, The mosque was commissioned by an authoritarian dictator born in a small village 10 km west of Yogyakarta.  Question: What is the height difference between the twin towers of the mosque and its dome?",
+ "kind": "factual",
+ "config": {
+  "filter": "judge_only",
+  "max_rounds": 3,
+  "max_fetches": 100,
+  "min_notes_per_subq": 2,
+  "stall_threshold": 2,
+  "min_subq": 3,
+  "max_subq": 5,
+  "search_results": 20,
+  "cosine_top_k": 6,
+  "passages_per_page": 3,
+  "chunk_chars": 1000,
+  "page_max_chars": 12000,
+  "judge_batch": 16,
+  "relevance_threshold": 1.0,
+  "max_passages_to_extractor": 8,
+  "answered_threshold": 0.7,
+  "covered_threshold": 0.5,
+  "concurrency": 8,
+  "exclude_url_substrings": [
+   "huggingface.co",
+   "frames-benchmark",
+   "google/frames",
+   "kaggle.com"
+  ]
+ },
+ "provider": "tavily",
+ "extractor": "chained",
+ "embedder": "local:BAAI/bge-small-en-v1.5",
+ "status": "budget_limited",
+ "rounds": 2,
+ "answer": "The provided evidence notes do not contain information about the height difference between the twin towers of the mosque and its dome.",
+ "report": "# Mosque Tower and Dome Height Comparison\n\n**Answer:** The provided evidence notes do not contain information about the height difference between the twin towers of the mosque and its dome.\n\n## Summary\nThe research question asks for the height difference between the twin towers of a mosque and its dome, based on clues identifying the mosque's location and its commissioner. The city dubbed the \"Jerusalem of the Balkans\" is identified as Sarajevo [1, 2, 3, 6, 7, 8]. The mosque was commissioned by an authoritarian dictator born near Yogyakarta [9]. However, the evidence notes provide conflicting heights for the dome of various mosques and do not mention the height of any twin towers associated with these mosques.\n\n## Key findings\n\n*   **Location Identification:** The city known as the \"Jerusalem of the Balkans\" is Sarajevo [1, 2, 3, 6, 7, 8]. Thessaloniki was also known by this moniker [4].\n*   **Commissioner Identification:** An authoritarian dictator was born in a small village 10 km west of Yogyakarta [9]. This individual later used the name \"Haji Mohammad Suharto\" [9].\n*   **Dome Height Information:** Multiple dome heights are provided, including 23 m [10], 36 meters [11], 25 meters [12], and 83.2 meters for the Grand Mosque of Astana [13]. The King Fahd Mosque in Sarajevo has a dome with a height of 20 meters [14, 18]. Other mosques are also noted to have domes of 20 meters [15, 16, 17, 19, 20].\n\n## Gaps and caveats\nThe provided evidence notes do not offer any information regarding the height of twin towers of any mosque. Furthermore, the conflicting heights provided for the dome of various mosques make it impossible to definitively identify the specific mosque in question and its dome height without further clarification. Therefore, the height difference between the twin towers and the dome cannot be determined.\n\n## Sources\n[1] Sarajevo - Olympic Cities - https://olympiccities.org/sarajevo\n[2] Sarajevo. \"Jerusalem of the Balkans\". It is one of a few major European cities ... - https://www.reddit.com/r/AskBalkans/comments/mgj6oo/contest_sarajevo_jerusalem_of_the_balkans_it_is\n[3] Capital city known as the \"Jerusalem of the Balkans\" - Crossword Clue Answers - Crossword Solver - https://crossword-solver.io/clue/capital-city-known-as-the-jerusalem-of-the-balkans\n[4] Thessaloniki: Remembering the 'Jerusalem of the Balkans' - https://www.dw.com/en/thessaloniki-remembering-the-jerusalem-of-the-balkans/a-76468523\n[6] \"Capital city known as the \"Jerusalem of the Balkans\"\" - https://minutecryptic.today/crossword-clue/nyt/capital-city-known-as-the-jerusalem-of-the-balkans\n[7] Jerusalem of the Balkans (Sarajevo) - H.E. Sven Alkalaj, H.E. Jakob Finci and Hazzan Igor Kozemjakin - https://www.youtube.com/watch?v=sOEGymokWj0\n[8] Capital city known as the \"Jerusalem of the Balkans\" \u2014 Crossword Clue - https://www.thewordfinder.com/crossword-solver/nyt-daily/capital-city-known-as-the-jerusalem-of-the-balkans?date=2026-08-26&len=8\n[9] The Dictator Sub Indonesia ~upd~ - http://3.96.183.5:3020/the-dictator-sub-indonesia-upd\n[10] GOSB Mosque \u2013 Mosqpedia - https://mosqpedia.org/masajid/gosb-mosque\n[11] Yeni Mosque - https://en-academic.com/dic.nsf/enwiki/2554043\n[12] Dian Al-Mahri Mosque - https://en.wikipedia.org/wiki/Dian_Al-Mahri_Mosque\n[13] Facebook - https://www.facebook.com/fb-answers/largest-mosque-dome-in-the-world\n[14] Alipa\u0161ina in Sarajevo, Bosnia and Herzegovina | Voicemarks - https://voicemarks.app/places/bosnia-and-herzegovina/sarajevo/sarajevo/alipasina\n[15] https://mosqpedia.org/masajid/king-fahd-mosque-2/ - https://mosqpedia.org/masajid/king-fahd-mosque-2\n[16] King Fahd Mosque (Sarajevo) - https://en.wikipedia.org/wiki/King_Fahd_Mosque_(Sarajevo)\n[17] King Fahd Mosque (Sarajevo) - Alchetron, the free social encyclopedia - https://alchetron.com/King-Fahd-Mosque-(Sarajevo)\n[18] King Fahd Mosque, Sarajevo, B&H - \"the largest mosque in the Balkans,\" with its minarets and the outer dome reaching 46 m and 20 m, respectively. It can take 1500 people, plus additional 850 in its yard. - https://www.reddit.com/r/europe/comments/9imnie/king_fahd_mosque_sarajevo_bh_the_largest_mosque\n[19] About: King Fahd Mosque (Sarajevo) - https://dbpedia.org/page/King_Fahd_Mosque_(Sarajevo)\n[20] King Fahd Mosque, Sarajevo, Bosnia \u2013 Muslim Mosques - https://muslimmosques1.wordpress.com/2014/12/28/king-fahd-mosque-sarajevo-bosnia\n",
+ "sources": {
+  "1": {
+   "url": "https://olympiccities.org/sarajevo",
+   "title": "Sarajevo - Olympic Cities"
+  },
+  "2": {
+   "url": "https://www.reddit.com/r/AskBalkans/comments/mgj6oo/contest_sarajevo_jerusalem_of_the_balkans_it_is",
+   "title": "Sarajevo. \"Jerusalem of the Balkans\". It is one of a few major European cities ..."
+  },
+  "3": {
+   "url": "https://crossword-solver.io/clue/capital-city-known-as-the-jerusalem-of-the-balkans",
+   "title": "Capital city known as the \"Jerusalem of the Balkans\" - Crossword Clue Answers - Crossword Solver"
+  },
+  "4": {
+   "url": "https://www.dw.com/en/thessaloniki-remembering-the-jerusalem-of-the-balkans/a-76468523",
+   "title": "Thessaloniki: Remembering the 'Jerusalem of the Balkans'"
+  },
+  "5": {
+   "url": "https://www.reddit.com/r/AskBalkans/comments/170fzyg/sarajevo_proudly_lives_by_its_name_as_the",
+   "title": "Sarajevo proudly lives by its name as the \"Jerusalem of Europe\". Have you visited Sarajevo?"
+  },
+  "6": {
+   "url": "https://minutecryptic.today/crossword-clue/nyt/capital-city-known-as-the-jerusalem-of-the-balkans",
+   "title": "\"Capital city known as the \"Jerusalem of the Balkans\"\""
+  },
+  "7": {
+   "url": "https://www.youtube.com/watch?v=sOEGymokWj0",
+   "title": "Jerusalem of the Balkans (Sarajevo) - H.E. Sven Alkalaj, H.E. Jakob Finci and Hazzan Igor Kozemjakin"
+  },
+  "8": {
+   "url": "https://www.thewordfinder.com/crossword-solver/nyt-daily/capital-city-known-as-the-jerusalem-of-the-balkans?date=2026-08-26&len=8",
+   "title": "Capital city known as the \"Jerusalem of the Balkans\" \u2014 Crossword Clue"
+  },
+  "9": {
+   "url": "http://3.96.183.5:3020/the-dictator-sub-indonesia-upd",
+   "title": "The Dictator Sub Indonesia ~upd~"
+  },
+  "10": {
+   "url": "https://mosqpedia.org/masajid/gosb-mosque",
+   "title": "GOSB Mosque \u2013 Mosqpedia"
+  },
+  "11": {
+   "url": "https://en-academic.com/dic.nsf/enwiki/2554043",
+   "title": "Yeni Mosque"
+  },
+  "12": {
+   "url": "https://en.wikipedia.org/wiki/Dian_Al-Mahri_Mosque",
+   "title": "Dian Al-Mahri Mosque"
+  },
+  "13": {
+   "url": "https://www.facebook.com/fb-answers/largest-mosque-dome-in-the-world",
+   "title": "Facebook"
+  },
+  "14": {
+   "url": "https://voicemarks.app/places/bosnia-and-herzegovina/sarajevo/sarajevo/alipasina",
+   "title": "Alipa\u0161ina in Sarajevo, Bosnia and Herzegovina | Voicemarks"
+  },
+  "15": {
+   "url": "https://mosqpedia.org/masajid/king-fahd-mosque-2",
+   "title": "https://mosqpedia.org/masajid/king-fahd-mosque-2/"
+  },
+  "16": {
+   "url": "https://en.wikipedia.org/wiki/King_Fahd_Mosque_(Sarajevo)",
+   "title": "King Fahd Mosque (Sarajevo)"
+  },
+  "17": {
+   "url": "https://alchetron.com/King-Fahd-Mosque-(Sarajevo)",
+   "title": "King Fahd Mosque (Sarajevo) - Alchetron, the free social encyclopedia"
+  },
+  "18": {
+   "url": "https://www.reddit.com/r/europe/comments/9imnie/king_fahd_mosque_sarajevo_bh_the_largest_mosque",
+   "title": "King Fahd Mosque, Sarajevo, B&H - \"the largest mosque in the Balkans,\" with its minarets and the outer dome reaching 46 m and 20 m, respectively. It can take 1500 people, plus additional 850 in its yard."
+  },
+  "19": {
+   "url": "https://dbpedia.org/page/King_Fahd_Mosque_(Sarajevo)",
+   "title": "About: King Fahd Mosque (Sarajevo)"
+  },
+  "20": {
+   "url": "https://muslimmosques1.wordpress.com/2014/12/28/king-fahd-mosque-sarajevo-bosnia",
+   "title": "King Fahd Mosque, Sarajevo, Bosnia \u2013 Muslim Mosques"
+  }
+ },
+ "notes": [
+  {
+   "fact": "Sarajevo is often called the 'Jerusalem of Europe' or 'Jerusalem of the Balkans'.",
+   "url": "https://olympiccities.org/sarajevo",
+   "title": "Sarajevo - Olympic Cities",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Sarajevo is called the Jerusalem of the Balkans.",
+   "url": "https://www.reddit.com/r/AskBalkans/comments/mgj6oo/contest_sarajevo_jerusalem_of_the_balkans_it_is",
+   "title": "Sarajevo. \"Jerusalem of the Balkans\". It is one of a few major European cities ...",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "The capital city known as the 'Jerusalem of the Balkans' is SARAJEVO.",
+   "url": "https://crossword-solver.io/clue/capital-city-known-as-the-jerusalem-of-the-balkans",
+   "title": "Capital city known as the \"Jerusalem of the Balkans\" - Crossword Clue Answers - Crossword Solver",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Thessaloniki was known as the 'Jerusalem of the Balkans'.",
+   "url": "https://www.dw.com/en/thessaloniki-remembering-the-jerusalem-of-the-balkans/a-76468523",
+   "title": "Thessaloniki: Remembering the 'Jerusalem of the Balkans'",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Thessaloniki is Greece's second city.",
+   "url": "https://www.dw.com/en/thessaloniki-remembering-the-jerusalem-of-the-balkans/a-76468523",
+   "title": "Thessaloniki: Remembering the 'Jerusalem of the Balkans'",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Thessaloniki is a trading and port city on the Aegean Sea.",
+   "url": "https://www.dw.com/en/thessaloniki-remembering-the-jerusalem-of-the-balkans/a-76468523",
+   "title": "Thessaloniki: Remembering the 'Jerusalem of the Balkans'",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "At the beginning of the 20th century, Thessaloniki's total population was estimated at 120,000 to 130,000.",
+   "url": "https://www.dw.com/en/thessaloniki-remembering-the-jerusalem-of-the-balkans/a-76468523",
+   "title": "Thessaloniki: Remembering the 'Jerusalem of the Balkans'",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Approximately 60,000 to 62,000 of Thessaloniki's residents were Jewish at the beginning of the 20th century.",
+   "url": "https://www.dw.com/en/thessaloniki-remembering-the-jerusalem-of-the-balkans/a-76468523",
+   "title": "Thessaloniki: Remembering the 'Jerusalem of the Balkans'",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Sarajevo proudly lives by its name as the 'Jerusalem of Europe'.",
+   "url": "https://www.reddit.com/r/AskBalkans/comments/170fzyg/sarajevo_proudly_lives_by_its_name_as_the",
+   "title": "Sarajevo proudly lives by its name as the \"Jerusalem of Europe\". Have you visited Sarajevo?",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Jerusalem of the Balkans is the right name.",
+   "url": "https://www.reddit.com/r/AskBalkans/comments/170fzyg/sarajevo_proudly_lives_by_its_name_as_the",
+   "title": "Sarajevo proudly lives by its name as the \"Jerusalem of Europe\". Have you visited Sarajevo?",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "The capital city known as the 'Jerusalem of the Balkans' is SARAJEVO.",
+   "url": "https://minutecryptic.today/crossword-clue/nyt/capital-city-known-as-the-jerusalem-of-the-balkans",
+   "title": "\"Capital city known as the \"Jerusalem of the Balkans\"\"",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Sarajevo is known as the 'Jerusalem of the Balkans'.",
+   "url": "https://www.youtube.com/watch?v=sOEGymokWj0",
+   "title": "Jerusalem of the Balkans (Sarajevo) - H.E. Sven Alkalaj, H.E. Jakob Finci and Hazzan Igor Kozemjakin",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Sarajevo is referred to as 'small Jerusalem'.",
+   "url": "https://www.youtube.com/watch?v=sOEGymokWj0",
+   "title": "Jerusalem of the Balkans (Sarajevo) - H.E. Sven Alkalaj, H.E. Jakob Finci and Hazzan Igor Kozemjakin",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Sarajevo is called 'Jerusalem in Latino' (Ladino).",
+   "url": "https://www.youtube.com/watch?v=sOEGymokWj0",
+   "title": "Jerusalem of the Balkans (Sarajevo) - H.E. Sven Alkalaj, H.E. Jakob Finci and Hazzan Igor Kozemjakin",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "The answer to 'Capital city known as the \"Jerusalem of the Balkans\"' is SARAJEVO (8 letters).",
+   "url": "https://www.thewordfinder.com/crossword-solver/nyt-daily/capital-city-known-as-the-jerusalem-of-the-balkans?date=2026-08-26&len=8",
+   "title": "Capital city known as the \"Jerusalem of the Balkans\" \u2014 Crossword Clue",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "SARAJEVO is the capital city known as the 'Jerusalem of the Balkans'.",
+   "url": "https://www.thewordfinder.com/crossword-solver/nyt-daily/capital-city-known-as-the-jerusalem-of-the-balkans?date=2026-08-26&len=8",
+   "title": "Capital city known as the \"Jerusalem of the Balkans\" \u2014 Crossword Clue",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "The clue 'Capital city known as the \"Jerusalem of the Balkans\"' appeared in NYT Crossword on 26th Aug 2026.",
+   "url": "https://www.thewordfinder.com/crossword-solver/nyt-daily/capital-city-known-as-the-jerusalem-of-the-balkans?date=2026-08-26&len=8",
+   "title": "Capital city known as the \"Jerusalem of the Balkans\" \u2014 Crossword Clue",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Suharto was born in Kemusuk, near the city of Yogyakarta, during the Dutch colonial era.",
+   "url": "http://3.96.183.5:3020/the-dictator-sub-indonesia-upd",
+   "title": "The Dictator Sub Indonesia ~upd~",
+   "subq_id": "sq2",
+   "root": "sq2"
+  },
+  {
+   "fact": "After completing the Hajj in 1991, he was given the Islamic name \"Mohammad\" by King Fahd of Saudi Arabia.",
+   "url": "http://3.96.183.5:3020/the-dictator-sub-indonesia-upd",
+   "title": "The Dictator Sub Indonesia ~upd~",
+   "subq_id": "sq2",
+   "root": "sq2"
+  },
+  {
+   "fact": "Throughout the 1990s and until his death, Suharto used the name \"Haji Mohammad Suharto\".",
+   "url": "http://3.96.183.5:3020/the-dictator-sub-indonesia-upd",
+   "title": "The Dictator Sub Indonesia ~upd~",
+   "subq_id": "sq2",
+   "root": "sq2"
+  },
+  {
+   "fact": "The dome\u2019s height is 23 m.",
+   "url": "https://mosqpedia.org/masajid/gosb-mosque",
+   "title": "GOSB Mosque \u2013 Mosqpedia",
+   "subq_id": "sq4",
+   "root": "sq4"
+  },
+  {
+   "fact": "The dome has a height of 36 meters.",
+   "url": "https://en-academic.com/dic.nsf/enwiki/2554043",
+   "title": "Yeni Mosque",
+   "subq_id": "sq4",
+   "root": "sq4"
+  },
+  {
+   "fact": "The main dome measures thirty-six meters in height.",
+   "url": "https://en-academic.com/dic.nsf/enwiki/2554043",
+   "title": "Yeni Mosque",
+   "subq_id": "sq4",
+   "root": "sq4"
+  },
+  {
+   "fact": "The dome has a height of 25 meters.",
+   "url": "https://en.wikipedia.org/wiki/Dian_Al-Mahri_Mosque",
+   "title": "Dian Al-Mahri Mosque",
+   "subq_id": "sq4",
+   "root": "sq4"
+  },
+  {
+   "fact": "The dome has a bottom diameter of 16 meters.",
+   "url": "https://en.wikipedia.org/wiki/Dian_Al-Mahri_Mosque",
+   "title": "Dian Al-Mahri Mosque",
+   "subq_id": "sq4",
+   "root": "sq4"
+  },
+  {
+   "fact": "The dome has a diameter of 20 meters.",
+   "url": "https://en.wikipedia.org/wiki/Dian_Al-Mahri_Mosque",
+   "title": "Dian Al-Mahri Mosque",
+   "subq_id": "sq4",
+   "root": "sq4"
+  },
+  {
+   "fact": "The height of the dome is almost 83.2 meters.",
+   "url": "https://www.facebook.com/fb-answers/largest-mosque-dome-in-the-world",
+   "title": "Facebook",
+   "subq_id": "sq4",
+   "root": "sq4"
+  },
+  {
+   "fact": "The Grand Mosque of Astana in Kazakhstan has the largest dome of its kind in the world at 83.2 meters high.",
+   "url": "https://www.facebook.com/fb-answers/largest-mosque-dome-in-the-world",
+   "title": "Facebook",
+   "subq_id": "sq4",
+   "root": "sq4"
+  },
+  {
+   "fact": "The dome rises 83.2 meters.",
+   "url": "https://www.facebook.com/fb-answers/largest-mosque-dome-in-the-world",
+   "title": "Facebook",
+   "subq_id": "sq4",
+   "root": "sq4"
+  },
+  {
+   "fact": "The King Fahd Mosque has a dome with a height of 20 meters.",
+   "url": "https://voicemarks.app/places/bosnia-and-herzegovina/sarajevo/sarajevo/alipasina",
+   "title": "Alipa\u0161ina in Sarajevo, Bosnia and Herzegovina | Voicemarks",
+   "subq_id": "sq4.r1",
+   "root": "sq4"
+  },
+  {
+   "fact": "The mosque has one green Dome which is 20 meters high.",
+   "url": "https://mosqpedia.org/masajid/king-fahd-mosque-2",
+   "title": "https://mosqpedia.org/masajid/king-fahd-mosque-2/",
+   "subq_id": "sq4.r1",
+   "root": "sq4"
+  },
+  {
+   "fact": "Dome height (outer): 20 m (66 ft)",
+   "url": "https://en.wikipedia.org/wiki/King_Fahd_Mosque_(Sarajevo)",
+   "title": "King Fahd Mosque (Sarajevo)",
+   "subq_id": "sq4.r1",
+   "root": "sq4"
+  },
+  {
+   "fact": "Dome height (outer) is 20 m.",
+   "url": "https://alchetron.com/King-Fahd-Mosque-(Sarajevo)",
+   "title": "King Fahd Mosque (Sarajevo) - Alchetron, the free social encyclopedia",
+   "subq_id": "sq4.r1",
+   "root": "sq4"
+  },
+  {
+   "fact": "The outer dome of the King Fahd Mosque in Sarajevo reaches 20 m.",
+   "url": "https://www.reddit.com/r/europe/comments/9imnie/king_fahd_mosque_sarajevo_bh_the_largest_mosque",
+   "title": "King Fahd Mosque, Sarajevo, B&H - \"the largest mosque in the Balkans,\" with its minarets and the outer dome reaching 46 m and 20 m, respectively. It can take 1500 people, plus additional 850 in its yard.",
+   "subq_id": "sq4.r1",
+   "root": "sq4"
+  },
+  {
+   "fact": "The dome height outer is 20 m.",
+   "url": "https://dbpedia.org/page/King_Fahd_Mosque_(Sarajevo)",
+   "title": "About: King Fahd Mosque (Sarajevo)",
+   "subq_id": "sq4.r1",
+   "root": "sq4"
+  },
+  {
+   "fact": "The mosque has one Dome which is 20 meters high.",
+   "url": "https://muslimmosques1.wordpress.com/2014/12/28/king-fahd-mosque-sarajevo-bosnia",
+   "title": "King Fahd Mosque, Sarajevo, Bosnia \u2013 Muslim Mosques",
+   "subq_id": "sq4.r1",
+   "root": "sq4"
+  }
+ ],
+ "drafts": [
+  {
+   "round": 1,
+   "answer": "The provided evidence notes do not contain information about the height difference between the twin towers of the mosque and its dome.",
+   "p_answered": 0.05,
+   "coverage": {
+    "sq1": 0.9,
+    "sq2": 0.29,
+    "sq3": 0.04,
+    "sq4": 0.46
+   },
+   "gaps": [
+    [
+     "sq2",
+     "What mosque in that city was commissioned by an authoritarian dictator born near Yogyakarta?  [only 1 supporting page(s), need 2; verifier coverage 0.29]"
+    ],
+    [
+     "sq3",
+     "What are the heights of the twin towers of that mosque?  [only 0 supporting page(s), need 2; verifier coverage 0.04]"
+    ],
+    [
+     "sq4",
+     "What is the height of the dome of that mosque?  [verifier coverage 0.46]"
+    ]
+   ],
+   "gate_failed": [
+    "sq2",
+    "sq3"
+   ],
+   "verdict": "not_achieved",
+   "notes": 29,
+   "fetches_used": 80,
+   "round_wall_s": 35.78
+  },
+  {
+   "round": 2,
+   "answer": "The provided evidence notes do not contain information about the height difference between the twin towers of the mosque and its dome.",
+   "p_answered": 0.04,
+   "coverage": {
+    "sq1": 0.98,
+    "sq2": 0.41,
+    "sq3": 0.06,
+    "sq4": 0.95
+   },
+   "gaps": [
+    [
+     "sq2",
+     "Which mosque in Sarajevo was commissioned by Suharto?  [only 1 supporting page(s), need 2; verifier coverage 0.41]"
+    ],
+    [
+     "sq3",
+     "King Fahd Mosque Sarajevo twin minarets height  [only 0 supporting page(s), need 2; verifier coverage 0.06]"
+    ]
+   ],
+   "gate_failed": [
+    "sq2",
+    "sq3"
+   ],
+   "verdict": "not_achieved",
+   "notes": 36,
+   "fetches_used": 100,
+   "round_wall_s": 21.54
+  }
+ ],
+ "goal": {
+  "objective": "Please consider the following clues and answer the question that follows:  1. This mosque is located in the city dubbed the \"Jerusalem of the Balkans.\" 2, The mosque was commissioned by an authoritarian dictator born in a small village 10 km west of Yogyakarta.  Question: What is the height difference between the twin towers of the mosque and its dome?",
+  "status": "budget_limited",
+  "phase": "executing",
+  "rounds": 2,
+  "stall_count": 1,
+  "sub_questions": [
+   {
+    "id": "sq1",
+    "root": "sq1",
+    "text": "Which city is known as the 'Jerusalem of the Balkans'?",
+    "round": 0
+   },
+   {
+    "id": "sq2",
+    "root": "sq2",
+    "text": "What mosque in that city was commissioned by an authoritarian dictator born near Yogyakarta?",
+    "round": 0
+   },
+   {
+    "id": "sq3",
+    "root": "sq3",
+    "text": "What are the heights of the twin towers of that mosque?",
+    "round": 0
+   },
+   {
+    "id": "sq4",
+    "root": "sq4",
+    "text": "What is the height of the dome of that mosque?",
+    "round": 0
+   },
+   {
+    "id": "sq2.r1",
+    "root": "sq2",
+    "text": "Which mosque in Sarajevo was commissioned by Suharto?",
+    "round": 1
+   },
+   {
+    "id": "sq3.r1",
+    "root": "sq3",
+    "text": "King Fahd Mosque Sarajevo twin minarets height",
+    "round": 1
+   },
+   {
+    "id": "sq4.r1",
+    "root": "sq4",
+    "text": "King Fahd Mosque Sarajevo dome height meters",
+    "round": 1
+   }
+  ],
+  "history": [
+   {
+    "event": "goal_created",
+    "round": 0,
+    "objective": "Please consider the following clues and answer the question that follows:  1. This mosque is located in the city dubbed the \"Jerusalem of the Balkans.\" 2, The mosque was commissioned by an authoritarian dictator born in a small village 10 km west of Yogyakarta.  Question: What is the height difference between the twin towers of the mosque and its dome?"
+   },
+   {
+    "event": "planned",
+    "round": 0,
+    "sub_questions": [
+     "Which city is known as the 'Jerusalem of the Balkans'?",
+     "What mosque in that city was commissioned by an authoritarian dictator born near Yogyakarta?",
+     "What are the heights of the twin towers of that mosque?",
+     "What is the height of the dome of that mosque?"
+    ]
+   },
+   {
+    "event": "round_started",
+    "round": 1,
+    "open": [
+     "sq1",
+     "sq2",
+     "sq3",
+     "sq4"
+    ]
+   },
+   {
+    "event": "verdict",
+    "round": 1,
+    "verdict": "not_achieved",
+    "p_answered": 0.05,
+    "gaps": [
+     "sq2",
+     "sq3",
+     "sq4"
+    ]
+   },
+   {
+    "event": "rewritten",
+    "round": 1,
+    "sub_questions": [
+     "Which mosque in Sarajevo was commissioned by Suharto?",
+     "King Fahd Mosque Sarajevo twin minarets height",
+     "King Fahd Mosque Sarajevo dome height meters"
+    ]
+   },
+   {
+    "event": "round_started",
+    "round": 2,
+    "open": [
+     "sq2.r1",
+     "sq3.r1",
+     "sq4.r1"
+    ]
+   },
+   {
+    "event": "verdict",
+    "round": 2,
+    "verdict": "not_achieved",
+    "p_answered": 0.04,
+    "gaps": [
+     "sq2",
+     "sq3"
+    ]
+   },
+   {
+    "event": "budget_limited",
+    "round": 2
+   }
+  ]
+ },
+ "metrics": {
+  "total_wall_s": 63.51,
+  "stage_busy_s": {
+   "plan": 2.61,
+   "search": 8.85,
+   "fetch": 105.28,
+   "judge_relevance": 0.81,
+   "extract": 13.46,
+   "synthesize": 3.64,
+   "verify": 0.24,
+   "rewrite": 3.59
+  },
+  "stage_calls": {
+   "plan": 1,
+   "search": 7,
+   "fetch": 6,
+   "judge_relevance": 6,
+   "extract": 5,
+   "synthesize": 2,
+   "verify": 2,
+   "rewrite": 1
+  },
+  "models": {
+   "deepseek/deepseek-v3.2": {
+    "calls": 25,
+    "prompt_tokens": 19183,
+    "completion_tokens": 1813,
+    "cost_usd": 0.006178531999999999,
+    "latency_s": 56.18320107460022
+   },
+   "jev:typesafe/jev-1.14-20261014": {
+    "calls": 62,
+    "prompt_tokens": 329618,
+    "completion_tokens": 13071,
+    "cost_usd": 0.013843956000000003,
+    "latency_s": 8.255360841751099
+   },
+   "google/gemini-2.5-flash-lite": {
+    "calls": 2,
+    "prompt_tokens": 1953,
+    "completion_tokens": 797,
+    "cost_usd": 0.0005141,
+    "latency_s": 3.6429080963134766
+   }
+  },
+  "tokens_total": 366435,
+  "cost_usd": 0.020537,
+  "counters": {
+   "searches": 7,
+   "duplicate_urls_skipped": 0,
+   "fetch_method:tavily_extract": 81,
+   "pages_fetch_attempted": 100,
+   "pages_fetched_ok": 94,
+   "judge_calls": 60,
+   "passages_judged": 825,
+   "fetch_method:parallel_extract": 13,
+   "fetch_method:excerpt": 6,
+   "pages_snippet_fallback": 6,
+   "fetch_fail_reason:tavily_extract_empty": 7,
+   "fetch_fail_reason:parallel_extract_empty": 1,
+   "fetch_fail_reason:http_403": 3,
+   "fetch_fail_reason:jina_too_short": 5,
+   "fetch_fail_reason:empty_extract": 2,
+   "pages_kept": 20,
+   "fetch_method:jina": 1,
+   "fetch_fail_reason:http_525": 1,
+   "fetch_fail_reason:deadline": 1,
+   "illegal_citations_removed": 0,
+   "illegal_urls_removed": 0,
+   "rewrites": 1,
+   "skipped_budget": 39,
+   "disk_cache_hits": 1
+  }
+ },
+ "page_text": {
+  "https://en.wikipedia.org/wiki/Dian_Al-Mahri_Mosque": "# Dian Al-Mahri Mosque\n\nMosque in Depok, Banten, Indonesia\n\n- Affiliation: Islam\n- Branch/tradition: Sunni\n- Location: Depok, West Java, Indonesia\n- Coordinates: 6\u00b023\u203203\u2033S 106\u00b046\u203219\u2033E\ufeff / \ufeff6.384098\u00b0S 106.772003\u00b0E\n- Type: Mosque\n- Style: Arabic, Persian, Indian\n- Completed: 2006\n- Capacity: 20,000 pilgrims\n- Dome: 5\n- Dome dia. (outer): 20 m\n- Minaret: 6\n- Minaret height: 40 m\n\nDian Al-Mahri Mosque, also known as Golden Dome Mosque (Masjid Kubah Emas), is a mosque built on the edge of Raya street, Depok City in West Java, Indonesia. In addition to being a place of daily worship for Muslims, this mosque area attracts many locals and tourists because its domes are made of gold. Because of the vastness of the area and its accessibility to the public, this place is often a holiday destination for family or a place to take a rest.\n\n## History\n\nThe mosque was built by Hj. Dian Djuriah Maimun Al Rashid, a businesswoman from Banten, who has bought its land in 1996. The construction had begun in 2001 and finished around the end of 2006. The mosque was inaugurated to the public on December 31, 2006, coinciding with the second Eid al-Adha of the year. With an area of 50 hectares, the building occupies an area of 60 x 120 meters or about 8000 square meters. The mosque itself can accommodate around 20,000 worshipers. The area of the mosque with the size of 50,000 m2 is often referred as one of the largest in Southeast Asia.\n\n## Architecture\n\nThe mosque has three domes, one main dome and two small domes. The entire dome is coated with gold as thick as two to three millimeters and decorated with crystal mosaics, making it the most unique feature of the mosque. Shape of the main dome resembles the dome of Taj Mahal in India. The dome has a bottom diameter of 16 meters, a diameter of 20 meters, and a height of 25 meters. While other smaller domes have a diameter of under 6 meters, middle 7 meters, and height 8 meters.\n\nAs for the interior, there are chandeliers imported directly from Italy weighing 8 tons inside the mosque. In addition, the ornate relief above the imam's residence is made of 18 carat gold. The fence on the second floor as well as the ceiling of the mosque have decorative calligraphy. As for material of the crown pillars of the mosque, it amounts to 168 pieces of layered gold residue. The prayer hall is painted in monochrome color scheme with the main element of cream, in order to give its mood a quiet and warm feeling. The material is made of marble imported from Turkey and Italy.  \nIn general, its architectural style follows the design from the Middle East with features like domes, minarets, Obelisk, and the use of decorative detail or decoration with geometric patterns, in order to reinforce the Islamic character of its architecture. Another feature is the entrance gateway portal and geometric decoration and obelisk as its ornament.  \nThe inner courtyard measures 45 x 57 meters and is able to accommodate 8,000 worshipers. Six minarets are hexagonal, symbolizing the pillars of faith, towering as high as 40 meters. The six towers were clad in a gray granite stone imported from Italy with a circular ornament. At its peak is a 24 carat gold-plated mosaic dome. Shape of the domes on the minaret resembles Persian and Indian style. Five domes represent the Islamic pillars, all of which are wrapped in 24 karat gold-plated mosaics whose material is imported from Italy.\n",
+  "https://mosqpedia.org/masajid/gosb-mosque": "![](https://mosqpedia.org/wp-content/uploads/2024/09/Zqmq6iEEHRAiXnQoQ1BlVA98I6eD4sAs6yEg5agf.jpeg)\n\n### [Alaz Albay: Architecture Engineering Consultancy](https://mosqpedia.org/manaber/alaz-albay/)\n\n![Share](https://mosqpedia.org/wp-content/uploads/2024/08/share.png)\n\n\u201cCreating a metaphor of infinity with the wide dome with one opening placed on a square  \nbase\u201d This was one of mimar Sinan\u2019s methods and architectural goals, and this method has affected the design of the mosque. The design of the mosque is a single huge dome over a basic square base the as in the quote.\n\nThe dome rising from the stone dock as a factory\u2019s chimney, as an aim to link the mosque with the industry due to the location of the mosque, where is it on one of the industrial city\u2019s entry. Despite the bold and eye-catching design of the fa\u00e7ade, the interior design was simple as an aim to give the worshipers a peaceful and comfortable atmosphere while worshipping.\n\nThe mosque has one minaret and the height of it is 41.35 m. The dome\u2019s diameter is 28,10 m while the height is 23 m.\n\nThe goal of the mosque is not only a spiritual purpose it is also designed to be a place to gather, share information and individual social awareness. The mosque is facilitated with the basic mosque facilities restrooms, bathing cubicles, shoes racks, pulpit, and advanced facilities sanctuary, library, gravel docks in the open area, and coffin rest.\n\nPlease Sign In\n\nRegister\n\nI agree to the terms outlined below:\n\nYou agree to upload and assign Mosqpedia Database the rights to use the content worldwide and in perpetuity across all current and future media platforms. Mosqpedia Database may edit, copy, adapt and translate your contribution.\n\nThe content will be distributed under the Creative Commons Attribution-[Deed \u2013 Attribution-NonCommercial-NoDerivatives 4.0 International \u2013 Creative Commons](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.en)\n\nAll data will be stored in line with data protection regulations.",
+  "https://www.thewordfinder.com/crossword-solver/nyt-daily/capital-city-known-as-the-jerusalem-of-the-balkans?date=2026-08-26&len=8": "# Capital city known as the \"Jerusalem of the Balkans\" \u2014 Crossword Clue\n\nStuck on the 8\u2013letter crossword clue \u201cCapital city known as the \"Jerusalem of the Balkans\"\u201d? This page covers its appearance in NYT Crossword on 26th Aug 2026. You can reveal the answer at your pace \u2014 one letter at a time or the whole word in one go. We also provide helpful extras where available: an AI-generated hint, a dictionary definition, other clues that share the same answer, and a jumbled-letters view for quick anagramming.\n\n## Answer\n\n## Hints\n\nWant a nudge without spoilers? Try revealing a hint or two, it might be just enough to get you unstuck.\n\n![Capital city known as the \"Jerusalem of the Balkans\" crossword clue image](https://images.thewordfinder.com/crossword-clue/eyJjbHVlIjoiQ2FwaXRhbCBjaXR5IGtub3duIGFzIHRoZSBcIkplcnVzYWxlbSBvZiB0aGUgQmFsa2Fuc1wiIiwibGVuIjo4LCJkYXRlIjoiMjAyNi0wOC0yNiIsInB1YiI6Ik5ZVCBDcm9zc3dvcmQifQ==.png?width=800&height=420)\n\n## Frequently asked questions about the crossword clue \u201cCapital city known as the \"Jerusalem of the Balkans\"\u201d\n\nThe answer to \u201cCapital city known as the \"Jerusalem of the Balkans\"\u201d is SARAJEVO (8 letters).\n\nWe last saw \u201cCapital city known as the \"Jerusalem of the Balkans\"\u201d in NYT Crossword on 26th Aug 2026.\n\nThe 8-letter answer for \u201cCapital city known as the \"Jerusalem of the Balkans\"\u201d is SARAJEVO.\n\nIf you\u2019re still stuck on \u201cCapital city known as the \"Jerusalem of the Balkans\"\u201d, try checking other answer lengths or using crossing letters to narrow the solution.\n\n### Daily Game Solvers, Hints and Answers\n\nWe help you solve your favourite daily game\n\n### NYT PipsSolver\n\n### WordleSolver\n\n### Word GridSolver\n\n### Spelling BeeSolver\n\n### StackedHints\n\n### Connections Hints\n\n### Letter BoxedSolver\n\n### StrandsHints\n\n## Feedback\n\nWe invite you\n\n[to share your feedback](https://forms.gle/GvUusWPPJ56M4BEMA)with us! Your thoughts and suggestions are invaluable in helping us enhance our content and better serve our players. Whether you have ideas for improvement, questions, or comments about your experience, we\u2019d love to hear from you. Please take a moment to let us know how we\u2019re doing - your input truly makes a difference!",
+  "https://olympiccities.org/sarajevo": "\u00a9 City of Sarajevo\n\n### Information\n\n|  |  |\n|---|---|\n| Country: | Bosnia and Herzegovina |\n| Population: | 325,416 inhab. |\n| Mayor: | Mr. Predrag Puhari\u0107 |\n| Area: | 141.5 km\u00b2 |\n| Official language: | Bosnian |\n| Official website: | [www.sarajevo.ba](https://www.sarajevo.ba/en) |\n| Olympic edition: | Winter Olympic Games Sarajevo 1984 |\n\n![](https://olympiccities.org/wp-content/uploads/2025/02/JO_Sarajevo_1984.png \"JO_Sarajevo_1984\")\n\n## SARAJEVO\n\n### The capital of Bosnia\n\nSarajevo is the capital and largest city of Bosnia and Herzegovina, with 310,605 people in the four municipalities that make up the city, and a metro-area population of 436,572 people in the Sarajevo Canton as of June 2010. It is also the capital of the Federation of Bosnia and Herzegovina entity as well as the center of the Sarajevo Canton.\n\nThis hilly city lies in the Sarajevo valley of Bosnia, surrounded by the Dinaric Alps and situated along the Miljacka River. The valley itself once formed a vast expanse of greenery but gave way to urban expansion and development in the post-World War II era. The city is surrounded by heavily forested hills and five major mountains. The highest of the surrounding peaks is Treskavica at 2,088 meters (6,850 ft), then Bjela\u0161nica at 2,067 meters (6,781 ft), Jahorina at 1,913 meters (6,276 ft), Trebevi\u0107 at 1,627 meters (5,338 ft), with 1,502 meters (4,928 ft) Igman being the shortest. The last four are also known as the Olympic Mountains of Sarajevo.\n\n#### Proud to have religious and cultural diversity\n\nThe city is famous for its traditional religious diversity, with adherents of Islam, Orthodoxy, Catholicism and Judaism having coexisted there for centuries. Due to this long and rich history of religious diversity, Sarajevo is often called the \u201cJerusalem of Europe\u201d or \u201cJerusalem of the Balkans\u201d.\n\n#### A strong history for a stronger future\n\nAlthough settlement in the area stretches back to prehistoric times, the modern city arose as an Ottoman stronghold in the 15th century. Sarajevo has attracted international attention several times throughout its history. In 1885, Sarajevo was the first city in Europe and second in the world to have a full-time electric tram network, the first being San Francisco, California. In 1914, Sarajevo was sadly the site of the assassination of Fran\u00e7ois-Ferdinand d\u2019Autriche that sparked World War I. Seventy years later, it hosted the 1984 Winter Olympics. For nearly four years, from 1992\u20131996, the city suffered under the Siege of Sarajevo during the Bosnian War of independence.\n\n## olympic LEGACY STAKEHOLDERS\n\n### CITY OF SARAJEVO\n\n![](https://olympiccities.org/wp-content/uploads/2025/02/City-of-Sarajevo_300x250.png)\n\n###### Description\n\nSarajevo is the capital and largest city of Bosnia and Herzegovina, with 310,605 people in the four municipalities that make up the city, and a metro-area population of 436,572 people in the Sarajevo Canton as of June 2010. The city hosted the 1984 Winter Olympics. City of Sarajevo is the administrative, economic, cultural, academic & sport center. It is the unit of local self-governance that consists of four municipalities: Stari Grad, Centar, Novo Sarajevo & Novi Grad.\n\n###### More about\n\n### ASSOCIATION \"ALTAIR\" - SARAJEVO OLYMPIC WEEK\n\n![](https://olympiccities.org/wp-content/uploads/2025/02/Association_Altait_Sarajevo_Olympic_Week_300x250.png)\n\n###### Description\n\nSarajevo Olympic Week is a celebration of sports, culture, and the spirit of the Olympics, breathing new life into the legacy of Sarajevo\u2019s Olympic Heritage. Set against the stunning backdrop of Bosnia and Herzegovina\u2019s capital, this week-long festival unites local communities, international guests, athletes, and artists. Featuring thrilling sports events, cultural events, inspiring performances, and panel discussions, Sarajevo Olympic Week promotes unity, resilience, and passion. It\u2019s more than an event\u2014it\u2019s a vibrant homage to Olympic values and a powerful reminder of Sarajevo\u2019s unique place in sports & cultural history, inspiring a new generation to dream big.\n\n###### More about\n\nWebsite: [www.sow.ba](http://www.sow.ba)\n\n### OLYMPIC CENTER JAHORINA\n\n![](https://olympiccities.org/wp-content/uploads/2025/02/Olympic-Center-Jahorina_300x250.png)\n\n###### Description\n\nJahorina is a combination of modern and traditional, revolutionary and historical, with a special seal of unquestionable hospitality. It is everything that a skier looks for in winter travel. Join us for skiing under clear skies and sunshine that highlight landscapes we will tell our children about. Skiing under the stars on Jahorina is an unforgettable experience that often puts us in a dilemma as to whether we enjoy its slopes more during the day or at night. Maybe you\u2019ll enjoy a warm snowcat ride more, who knows, but it is certainly worth experiencing.\n\nHave fun with your little ones at the 600-metre-long sledding run, take an aerial ride, and snap a selfie inside Southeast Europe\u2019s most modern gondola, while rushing to the tops of its 53km of homologated ski trails and take your skills to new heights with one of the Jahorina Olympic Centre Ski & Snowboard School\u2019s exceptional instructors. Discover the perfect spot for a quick bite in the Olympic restaurant-bar, but make sure to also stop by one of its fanciful after-ski parties 1.879 meters above sea level. Jahorina rewards all early birds eager for more amusement with an unforgettable dayspring, yet sunsets should also not be missed.\n\n###### More about\n\nWebsite: [www.oc-jahorina.com](http://www.oc-jahorina.com)\n\n### Olympic Committee of Bosnia and Herzegovina\n\n![](https://olympiccities.org/wp-content/uploads/2026/02/NOC_Bosnia-Herzegovina_Logo_300x250.png)\n\n###### Description\n\nThe Olympic Committee of Bosnia and Herzegovina wasestablishedon June 4, 1992. After its establishment and international recognition, the Olympic Committee of Bosnia and Herzegovina was registered on December 8, 2002, in the register of the Ministry of Justice as the first sportsorganisationin which sports associations unite. With this registration, along with the signing of the Lausanne Declaration on July 28, 1999, the Olympic Committee of Bosnia and Herzegovina wasestablishedas the umbrella sports body of the country. As a member of the IOC, NOC BiH is obliged to adhere to the rules of the Olympic Charter, the IOC Statutes, the IOC Ethical Code, the World Anti-Doping Code, the joint Lausanne Declaration, the Law on Associations and Foundations of Bosnia and Herzegovina, and the Law on Sports of Bosnia and Herzegovina.\n\n###### More about\n\nWebsite: [okbih.ba](https://okbih.ba/en)",
+  "https://www.dw.com/en/thessaloniki-remembering-the-jerusalem-of-the-balkans/a-76468523": "1. [Skip to content](#main-content)\n2. [Skip to main menu](#navigation)\n3. [Skip to more DW sites](#footer)\n\nIn focus\n\n[COP31](/en/cop31-antalya/t-79851214)[Artificial intelligence](/en/artificial-intelligence/t-42133476)[Ukraine war](/en/russias-war-in-ukraine/t-60931789)\n\n[Latest audio](/en/latest-audio/s-62391692)[Latest videos](/en/latest-videos/st-62391524)\n\n[Live TV](/en/live-tv/channel-english \"Go to TV livestream - channel DW English\")\n\nSociety[Greece](/en/greece/t-19065475)\n\n# Thessaloniki: Remembering the 'Jerusalem of the Balkans'\n\nDiogenis Dimitrakopoulos Thessaloniki\n\nMarch 21, 2026\n\nThe near-total annihilation of Greece\u2019s Jewish communities sends a strong message to this day. Memorials, education and a new Holocaust museum aim to combat a rise in antisemitism and dangerous misconceptions.\n\n[Prefer DW on Google](https://www.google.com/preferences/source?q=dw.com \"External link \u2014 Prefer DW on Google\")\n\nMembers of the Greek parliament took part in the 'Never Again' memorial march in Thessaloniki on March 15Image:\n\nAdvertisement\n\nIf you stand at the old train station in Thessaloniki today, time seems to have stood still. The rusted tracks\u00a0glimmer\u00a0in the pale light of the Greek spring. It\u00a0looks unremarkable, but the site is\u00a0an open wound in\u00a0[European history](/en/greeces-first-jewish-mayor-shines-spotlight-on-multicultural-history/a-49093890).\n\nIn March 1943, the sirens marked the beginning of one of the most efficient and cruelest waves of deportation under the Nazis. Nearly 50,000 people \u2014 descendants of Sephardic Jews who had fled to the Ottoman Empire from the Spanish Inquisition since the late 15th century \u2014 were crammed into cattle trucks and\u00a0deported from their Greek homeland to the Auschwitz-Birkenau [concentration camp](/en/concentration-camps/t-38397836), where they were\u00a0murdered.\n\nFor centuries, Thessaloniki was a cultural melting pot. Walking through the city, you\u00a0could hear a linguistic mix: Greek, Turkish, French\u00a0and Ladino \u2014 a form of medieval Spanish enriched with Hebrew, Turkish\u00a0and Greek words, spoken by the city's Sephardic Jews.\n\n![man holding balloon places flowers on the hatch of a freight train car]()\n\nPeople at the memorial march in Thessaloniki placed flowers on red freight train cars to mark the deportation of the city\u2019s JewsImage: Diogenis Dimitrakopoulos/DW\n\n## 'Jerusalem of the Balkans'\n\nThe trading and port city on the Aegean Sea was known as the \"Jerusalem of the Balkans.\" Even at the beginning of the 20th century \u2014 when the total population was estimated at 120,000 to 130,000 \u2014 approximately 60,000 to 62,000 of Thessaloniki's residents were Jewish, making up roughly 50% of the population.\n\nAt the start of the Nazi German occupation in 1941, the [Jewish community](/en/jewish-life-in-europe/t-69012234)\u00a0in Thessaloniki was approximately 52,000 to 56,000 people, out of a total population of about 260,000 to 300,000. From March to August 1943, according to estimates, approximately 48,000 Jews were deported by the Nazis from Thessaloniki by train, primarily to\u00a0[Auschwitz](/en/auschwitz/t-18214264).\n\nWithin a few months, the large Jewish community had almost completely disappeared. Jewish life in the city was wiped out. Only about 2,000 Jewish residents survived the [Holocaust](/en/holocaust/t-17427407), mostly by going into hiding. Very few returned alive from the concentration camps.\n\n## 'Forgetting is a second death'\n\nBehind these historical facts lie countless personal tragedies. Renee Revah lost most of her ancestors in the Holocaust. Among them were her great-grandmother\u00a0Sol Venezia\u00a0and her children Olga, Lina\u00a0and Isaac, as well as other relatives. The victims are commemorated annually with a memorial march that leads to the site of the deportations.\n\n![woman with reddish-brown hair wearing sunglasses stands by billboard]()\n\nRenee Revah lost most of her ancestors during the HolocaustImage: Diogenis Dimitrakopoulos/DW\n\n\"My grandfather's relatives gathered here in this square, believing they were being sent to forced labor in factories across Eastern Europe,\" said Revah . \"They boarded the trains, were crammed together there, and from that point on, all trace of them was lost.\" Her grandfather survived the Holocaust because he went into hiding in Athens. He later learned that most of his family had been deported and then murdered.\n\nThe commemoration of the deportation of the Jews from Thessaloniki remains a significant date in Greek remembrance culture. \"This commemoration is a matter of great importance, for forgetting is a second death for these victims,\" said Savvina Mermigka, a student. \"As a young person, I've noticed that there's been a very strong rise in [antisemitism](/en/antisemitism/t-38206553) lately, and I believe that this can only be countered by educating people about historical events.\"\n\n![A woman stands in front of a freight car with a red flower attached to it]()\n\nStudent Savvina Mermigka also took part in the memorial march Image: Diogenis Dimitrakopoulos\n\nAntisemitism is a problem throughout Greece. The General Secretariat for Religious Affairs has recorded nearly 60 incidents over the past eight years, including antisemitic graffiti, damage to monuments, cemeteries\u00a0and places of worship, as well as physical attacks on people.\n\nFollowing the events of October 7, 2023 in Israel, the Central Board of Jewish Communities in Greece\u00a0and the Jewish Community of Athens also noted a dramatic rise in antisemitic acts, particularly online and on social media.\n\n## Scant knowledge of Jewish life, history\n\nThere are many reasons for this trend. One\u00a0is that Greek school lessons do not dwell on\u00a0the history of Jewish life in Greece, the Jewish communities and their culture, nor the Holocaust. This is a\u00a0major problem, said student Filippos Mermigkas, who attended the memorial march with\u00a0his sister,\u00a0Savvina.\n\n\"For example, as a young person, after graduating from Greek school, I only superficially knew about the Holocaust in Greece,\" he said. \"Remembering these people who died a martyr's death is especially important for young people, who are not very informed about the Jewish community and its place in the world \u2014 particularly today, in a politically tense situation where half-truths prevail. I see this a lot among young people. They often have misconceptions about the Jewish community.\"\n\nAfter the end of [World War II](/en/world-war-ii/t-17430557), there was a long silence in both [Greece](/en/greece/t-19065475) and [Germany](/en/germany/t-17871182)\u00a0regarding the crimes of the Nazi occupation. A reappraisal of history and genuine engagement with issues of remembrance, or even reconciliation, took place only belatedly and tentatively. Though Germany long focused on the crimes against the Ashkenazi Jews of Central Europe, the fate of the Sephardic Jews, particularly in Southeastern Europe, remained a blind spot in the culture of remembrance.\n\nThat\u00a0changed in recent years. The fate of Thessaloniki's Jewish population has also come to the forefront of the debate on remembrance. Greece plans to build a Holocaust museum in Thessaloniki, which is currently under construction, reflecting a new approach. The museum was first proposed in 2013 by the then-mayor of Thessaloniki, Giannis Boutaris, who was a strong advocate for addressing the city's Jewish history.\n\n## Shared European cultural memory\n\nFollowing lengthy bureaucratic hurdles and approval processes, construction began in early 2024. The project is currently well underway and the opening is set for 2028.\n\nGerman President [Frank-Walter Steinmeier](/en/frank-walter-steinmeier/t-17345761) last visited the site in October 2024 during a state visit. In his speech, he expressed his shame over German crimes in Greece and stressed that the museum is a commitment to democracy.\n\n![ A woman with short, gray hair by a freight car decorated with red and white flowers]()\n\nMonica Frank, Germany's consul general in Thessaloniki, hopes the new museum will become a 'place of dialogue'Image: Diogenis Dimitrakopoulos/DW\n\nThe Greek Holocaust Museum will have a total budget of approximately \u20ac40 million ($46 million). Germany has contributed \u20ac10 million so far. The new museum is intended to become an important symbol of a shared European culture of remembrance. It is also about acknowledging the crimes committed against the approximately 50,000 deported Jews of Thessaloniki, whose fate is an inseparable part of German and Greek history.\n\n\"We are united in our efforts to create a place to remember the Jewish communities of Greece, but we are also united in our responsibility to ensure that it becomes a place of dialogue,\" said Monika Frank, Germany's consul general in Thessaloniki.\n\nThe silence at the old train station in Thessaloniki after the memorial march serves as a warning. It reminds us that \"never again\"\u00a0must not be merely an echo of the past, but a conscious decision \u2014 in favor of remembrance and against hatred.\n\n*This article was originally written in German.*\n\nAdvertisement\n\n[Skip next section Explore more](#post-more-on-topic)\n\n## Explore more\n\n### [Greece: How the Jewish cemetery in Thessaloniki disappeared](/en/greece-how-the-jewish-cemetery-in-thessaloniki-disappeared/video-70346445)\n\n### [Greece: How the Jewish cemetery in Thessaloniki disappeared](/en/greece-how-the-jewish-cemetery-in-thessaloniki-disappeared/video-70346445)\n\n[There was a time when Greece's second city, Thessaloniki, was known as the Jerusalem of the Balkans. Its Jewish cemetery was once one of the largest in the world. Now, only traces of it remain, dotted around the city.](/en/greece-how-the-jewish-cemetery-in-thessaloniki-disappeared/video-70346445)\n\nSocietySeptember 27, 202403:41 min\n\n### [New memorial highlights Nazis' overlooked crimes in Greece](/en/new-memorial-highlights-nazis-overlooked-crimes-in-greece/a-56031474)\n\n### [New memorial highlights Nazis' overlooked crimes in Greece](/en/new-memorial-highlights-nazis-overlooked-crimes-in-greece/a-56031474)\n\n[Most Germans know little about the war crimes committed by the Nazis in Greece during World War II. A memorial in M\u00fcnster has been set up to remember the Greek victims who were deported and killed.](/en/new-memorial-highlights-nazis-overlooked-crimes-in-greece/a-56031474)\n\nHistoryDecember 23, 2020\n\n### [Greece: Remembering German war crimes, the Holocaust and the Civil War](/en/greece-remembering-german-war-crimes-the-holocaust-and-the-civil-war/a-60289293)\n\n### [Greece: Remembering German war crimes, the Holocaust and the Civil War](/en/greece-remembering-german-war-crimes-the-holocaust-and-the-civil-war/a-60289293)\n\n[A virtual exhibition combines art and history to shed new light on the German occupation of Greece during World War II](/en/greece-remembering-german-war-crimes-the-holocaust-and-the-civil-war/a-60289293)\n\nArtsDecember 30, 2021\n\n[Skip next section Similar stories](#post-related-content-by-similarity)\n\n## Similar stories\n\n### [Fears of rising antisemitism in Europe](/en/fears-of-rising-antisemitism-in-europe/a-79921783)\n\n[What does the promise \"Never Again\" mean for Jewish life in Europe today?](/en/fears-of-rising-antisemitism-in-europe/a-79921783)\n\nPoliticsNovember 11, 2026\n\n### [Germany news: Germany holds national day of remembrance](/en/germany-news-germany-holds-national-day-of-remembrance/live-79947500)\n\n[Events were held for the 'Volkstrauertag,' a day commemorating victims of war and oppression.](/en/germany-news-germany-holds-national-day-of-remembrance/live-79947500)\n\nPoliticsNovember 15, 2026\n\n### [Travel Tip: Sarajevo \u2014 a melting pot between East and West](/en/travel-tip-sarajevo-a-melting-pot-between-east-and-west/video-79943313)\n\n[Tips for a day in the multicultural city of Sarajevo, by Euromaxx reporter Anja Koch.](/en/travel-tip-sarajevo-a-melting-pot-between-east-and-west/video-79943313)\n\nTravelNovember 17, 202604:28 min\n\nShow more\n\n[Skip next section More on Society from Europe](#post-related-content-by-thematic-focus-region)\n",
+  "https://www.facebook.com/fb-answers/largest-mosque-dome-in-the-world": "## Largest Mosque Dome in the World\n\nSummarized by Meta AI\n\n46 people talking about this\n\nThe Grand Mosque of Astana in Kazakhstan has the largest dome of its kind in the world at 83.2 meters high and 62 meters in diameter. For single-dome mosques without internal pillars, Masjid e Tooba in Karachi holds the record with a 212-foot diameter dome.\n\nGrand Mosque of Astana - Largest Dome Overall\n\nThe Grand Mosque of Astana is often cited as having the world\u2019s largest dome for a mosque. Built in Kazakhstan, the dome rises 83.2 meters with a 62-meter diameter and is supported by four 130-meter minarets symbolizing the five pillars of Islam. Visitors note the scale is hard to capture in photos.\n\n[Post media preview **Serena Dong** Introducing the Grand Mosque of Astana, kazakhstan is the largest mosque in Central Asia and one of the largest in the world. 357 57](https://www.facebook.com/theserenadong/posts/introducing-the-grand-mosque-of-astana-kazakhstan-is-the-largest-mosque-in-centr/962784725645066/?ref=fb_answers)\n\n[Post media preview **Souradip Ghosh** This is the Astana Grand Mosque - the largest mosque in Central Asia and one of the largest in the world. 206 36](https://www.facebook.com/bublai1990/posts/this-is-the-astana-grand-mosque-the-largest-mosque-in-central-asia-and-one-of-th/10224646041478554/?ref=fb_answers)\n\n[**Mysorrow** \ud835\uddd4\ud835\ude00\ud835\ude01\ud835\uddee\ud835\uddfb\ud835\uddee \ud835\uddda\ud835\uddff\ud835\uddee\ud835\uddfb\ud835\uddf1 \ud835\udde0\ud835\uddfc\ud835\ude00\ud835\uddfe\ud835\ude02\ud835\uddf2 \ud83d\udd4c The main dome of the mosque is the largest of its kind in the world.[2] The height of the dome is almost 83.2 meters with a diameter of 62 meters. The surrounding four minarets are 130 meters and are made of five parts to symbolize the five pillars of Islam - faith, prayer, fasting, zakat and pilgrimage. One of the towers in the left wing has been opened to the public. Guests can take an elevator up and admire the view of the city. The entrance door of the mosque is considered one of the tallest wooden doors in the world, standing at 12.4 meters with a weight of one and a half tons. The material is made of hard iroko wood, which grows in tropical Africa. The doors are decorated with Kazakh patterns and the outer walls with white Arabic script on a blue background. The interior doors of the mosque are 12 meters high and the windows are made of handmade stained glass with colorful ornaments.[2] The walls of the mosque and the inside of the dome are decorated with colorful patterns, verses from the Koran and prayers. The Arabic calligraphy was illustrated by Kazakh master Asylbek Baizakuly. The wall on the side facing the qibla is inscribed with the 99 names of Allah, illuminated with golden light from within. The mosaic wall is 100 meters long and 22.4 meters high and consists of 25 million glasses of different colors.[2] The big hall and the women's prayer zone are fully covered with Kazakh ornamental carpets. The total area of the carpet is 15,525 square meters, making it the largest handmade carpet in the world. ramadan isiamic islam mosque astanagrandmosque 8 2](https://www.facebook.com/ak.mysorrow/posts/%F0%9D%97%94%F0%9D%98%80%F0%9D%98%81%F0%9D%97%AE%F0%9D%97%BB%F0%9D%97%AE-%F0%9D%97%9A%F0%9D%97%BF%F0%9D%97%AE%F0%9D%97%BB%F0%9D%97%B1-%F0%9D%97%A0%F0%9D%97%BC%F0%9D%98%80%F0%9D%97%BE%F0%9D%98%82%F0%9D%97%B2-the-main-dome-of-the-mosque-is-the-largest-of-its-kind-in-th/725272482937120/?ref=fb_answers)\n\nMasjid e Tooba - Largest Single Dome Without Pillars\n\nIf you\u2019re looking at single-dome mosques without internal supporting columns, Masjid e Tooba in Karachi, Pakistan takes the title. Known locally as Gol Masjid, its white marble dome spans 212 feet in diameter and 51.48 feet high, resting entirely on perimeter walls to create a pillar-free prayer hall for up to 5,000 worshippers.\n\n[Post media preview **Inside Pakistan** Pakistan is also home to the largest single dome mosque in the world \u2013 Masjid e Tooba. 53 1](https://www.facebook.com/InsidePakistanOfficialy/posts/pakistan-is-also-home-to-the-largest-single-dome-mosque-in-the-world-masjid-e-to/131037806156830/?ref=fb_answers)\n\n[Post media preview **CSS PMS Current Affairs & General knowledge** Masjid-e-Tooba, also known as Gol Masjid, is a prominent landmark in Karachi\u2019s DHA Phase II and is renowned for having the world\u2019s largest single dome without internal supporting columns.](https://www.facebook.com/groups/257548266105976/posts/1406857387841719/?ref=fb_answers)\n\n[**Ashhar Naseem** Warld largest mosque without pillars(dome mosque) 43 6](https://www.facebook.com/ashhar.naseem/posts/warld-largest-mosque-without-pillarsdome-mosque/6714928748565482/?ref=fb_answers)\n\nOther Notable Large Mosque Domes\n\nSeveral other mosques are famous for their domes, though they\u2019re smaller than Astana\u2019s. The Sheikh Zayed Grand Mosque in Abu Dhabi has 82 domes, with the main dome reaching about 32.6 meters in diameter and 84 meters high, plus it holds Guinness records for the largest hand-knotted carpet and chandelier. In Bahrain, the Al-Fateh Mosque features the world\u2019s largest fiberglass dome at over 60 tonnes.\n\n[**Eva Marie Javican Juntilla** The diameter of the largest dome is approximately 32.6 metres and rises to a height of 84 metres. 27 24](https://www.facebook.com/eva.fonda.9237/posts/the-domes-of-sheikh-zayed-grand-mosque-are-the-finest-example-of-islamic-art-com/24516820977949707/?ref=fb_answers)\n\n[Post media preview **Ada Lee** The huge dome built on top of the Al-Fateh Mosque was constructed entirely of fibreglass. 64 3](https://www.facebook.com/Adzroblescalabio.daylightvamp/posts/the-mosque-was-the-largest-place-of-worship-in-bahrain-it-is-located-next-to-the/6299937553361188/?ref=fb_answers)\n\n[Post media preview **Islamic Arts NFTs** Weighing over 60 tonnes, the dome is currently the world's largest fiberglass dome. 32 2](https://www.facebook.com/IslamicArtsNFTs/posts/the-al-fateh-grand-mosque-of-bahrain-it-is-one-of-the-largest-mosques-in-the-wor/121009680477474/?ref=fb_answers)\n\n[Post media preview **Claire Maguire** The mosque features 82 domes, with the largest reaching 270ft (84 meters) high. 82 22](https://www.facebook.com/claire.maguire/posts/sheikh-zayed-grand-mosque-in-abu-dhabi-is-a-truly-stunning-place-it-was-designed/10171019533680001/?ref=fb_answers)",
+  "https://en-academic.com/dic.nsf/enwiki/2554043": "* [EN](#)\n  + [RU](//dic.academic.ru)\n  + [DE](//de-academic.com)\n  + [ES](//es-academic.com)\n  + [FR](//fr-academic.com)\n* [Remember this site](#)\n* [Embed dictionaries into your website](//partners.academic.ru/partner_proposal.php)\n\n## [Academic Dictionaries and Encyclopedias](//en-academic.com)\n\n* [Wikipedia](#)\n* [Interpretations](#)\n\n## [Wikipedia](/contents.nsf/enwiki/)\n\n# Yeni Mosque\n\nYeni Mosque\n:   Infobox religious building  \n     building\\_name = Yeni Mosque  \n     infobox\\_width = 300px  \n       \n\n    ---\n\n      \n     image\\_size = 200px  \n     caption = The New Mosque seen from Golden Horn  \n     map\\_type =  \n     map\\_size =  \n     map\\_caption =  \n     location = Istanbul, Turkey  \n     geo = coord|41|01|03|N|28|58|07|E  \n     latitude =  \n     longitude =  \n     religious\\_affiliation = Islam  \n     rite =  \n     region =  \n     state =  \n     province =  \n     territory =  \n     prefecture =  \n     sector =  \n     district =  \n     cercle =  \n     municipality =  \n     consecration\\_year =  \n     status =  \n     functional\\_status =  \n     heritage\\_designation =   \n     leadership =  \n     website =  \n     architecture = yes  \n     architect = Davut Aga, Dalgic Ahmed Cavus, Mustafa Aga  \n     architecture\\_type = mosque  \n     architecture\\_style =  \n     general\\_contractor =  \n     facade\\_direction =  \n     groundbreaking = 1597  \n     year\\_completed = 1665  \n     construction\\_cost =  \n     specifications = yes  \n     capacity =  \n     length =  \n     width =  \n     width\\_nave =  \n     height\\_max =  \n     dome\\_quantity =  \n     dome\\_height\\_outer = M to ft|36  \n     dome\\_height\\_inner =   \n     dome\\_dia\\_outer =   \n     dome\\_dia\\_inner = M to ft|17.5  \n     minaret\\_quantity = 2  \n     minaret\\_height =  \n     spire\\_quantity =  \n     spire\\_height =  \n     materials = granite, marbleThe **Yeni Mosque**, **New Mosque** or **Mosque of the Valide Sultan** ( \\_tr. \"Yeni Cami\", \"Yeni Valide Camii\") is an [Ottoman](13554) imperial mosque located in the Emin\u00f6n\u00fc district of Istanbul, Turkey. It is situated on the Golden Horn at the southern end of the Galata Bridge. It is one of the best-known sights of Istanbul.\n\n    **History**\n\n    The first stage in construction of the mosque started in 1597 with a decree by Safiye Sultan, the wife of Sultan Murad III. The original architect was Davut Aga, an apprentice to the great Mimar Sinan. However, Davut Aga died in 1599 and was replaced by Dalgic Ahmed Cavus.\n\n    The project was hampered by political disconnect, and its location and monetary implications created dissent in the court. The Emin\u00f6n\u00fc neighborhood was the city's foremost commercial center, and home to a predominantly [Jewish](9537) population. In situating the mosque there, Safiye Sultan hoped to extend the sphere of Islamic influence within the city, capitalizing on the growing discontent of local and foreign merchants with the growing power and influence of their Jewish counterparts, which gave the Sultan an easy justification for confiscating their property. However, the vast monetary outlay drew sharp criticism. In particular, the Janissaries resented the growing political power of the Valide Sultan, and believed the mosque to be an unnecessary expenditure. Safiye Sultan was forced to abandon the project upon Mehmet III's death. The new Sultan Ahmed I had no interest in pursuing the project after Safiye Sultan was relegated to the harem and the construction was abandoned.\n\n    The partially constructed structure fell into ruins, and was largely destroyed by a fire in 1660. Later that year, the imperial architect Mustafa Aga suggested that Valide Turhan Hadice, mother of Sultan Mehmet IV, complete the project as a work of piety. The mosque was finally finished in 1663, and inaugurated in 1665.\n\n    **Architecture**\n\n    **Exterior**\n\n    The exterior of the mosque itself boasts sixty-six domes and semi domes in a pyramidal arrangement, as well as two minarets. The main dome measures thirty-six meters in height, and is supported by four flanking semi-domes. The dome plan of the New Mosque is based on the earlier Sinan's \u015eehzade Mosque and Sedefhar Mehmet A\u011fa's Sultan Ahmed Mosque.\n\n    As with other imperial mosques in Istanbul, the mosque itself is preceded by a monumental courtyard (\"avlu\") on its west side. The courtyard at the New Mosque is 39 meters on a side, bordered on its inner side by a colonnaded peristyle covered by 24 small domes. An elegant \"sadirvan\" ([ablution fountain](1421683)) stands in the center, but is only ornamental, as the ritual purifications are performed with water taps on the south wall of the mosque. The fa\u00e7ade of the mosque under the porch is decorated with [\u0130znik tiles](4560037). Stone blocks supplied from the island of Rhodes were used in the construction of the mosque.\n\n    **Interior**\n\n    The interior of the mosque is a square 41 meters on each side. The central area is defined by four large piers which are the main support for the dome. On the sides and rear of the central area are colonnades of slender marble columns connected by arches in a variety of styles. The dome is 17.5 meters in diameter and has a height of 36 meters. The interior space is extended with semi-domes along the east-west axis of the building, with smaller domes above each corner of the nave and even smaller domes above the corners of the galleries.\n\n    The northeast corner of the gallery has a gilded screen, behind which members of the imperial court could attend services. This Royal Loge is connected by a long elevated passageway to a Royal Pavilion in the northeast corner of the mosque complex.\n\n    The interior of the mosque is decorated with blue, green and white [\u0130znik tiles](4560037), which are considered somewhat inferior in quality to tiles in earlier imperial mosques. The mihrab is decorated with gilded stalactites and the mimbar had a conical canopy with slender marble columns.\n\n    **Complex**\n\n    As with other imperial mosques in Istanbul, the New Mosque was designed as a \"kulliye\", or complex with adjacent structures to service both religious and cultural needs. The original complex consisted of the mosque itself, a hospital, primary school, [public bath](6117794)s, \"Turbe\", two public fountains and a market. To this complex was added a library during the reign of Sultan Ahmet III.\n\n    The large L-shaped market survives today as the [Egyptian Bazaar](875374) (also known as the \"Spice Bazaar\"), a well-known Istanbul tourist attraction.\n\n    The mausoleum (\"turbe\") holds the graves of the Valide Sultan Turhan Hadice, her son Mehmet IV as well as five later sultans (Mustafa II, Ahmet II, Mahmut I, Osman III and Murat V) and various members of the court.\n\n    Ongoing restoration and maintenance works are implemented by the Turkish General Directorate of Foundations.\n\n    **Gallery**\n\n    **References**\n\n    \\*cite book  \n     last = Faroqhi  \n     first = Suraiyah  \n     year = 2005  \n     title = Subjects of the Sultan: Culture and Daily Life in the Ottoman Empire   \n     publisher = I B Tauris  \n     location =   \n     id = ISBN 1850437602   \n    \\*cite book  \n     last = Freely  \n     first = John  \n     year = 2000  \n     title = Blue Guide Istanbul  \n     publisher = W. W. Norton & Company  \n     location =   \n     id = ISBN 0393320146\n\n    **External links**\n\n    \\* [*http://www.istanbulportal.com/istanbulportal/History-10.aspx \"New Mosque\" Istanbul Portal - \"History of Precincts \"*]   \n    \\* [*http://www.panoramikistanbul.com/yenicamii.html 360\u00b0 panoramic view of the New Mosque*]   \n    \\* [*http://www.turkeytravelplanner.com/galeri/istanbul\\_winter/photopages/004.html Turkey Travel Planner - Information on the New Mosque*]\n  \n\n*Wikimedia Foundation. 2010.*\n\n[**\u0418\u0433\u0440\u044b \u26bd**](https://games.academic.ru) **[\u041d\u0443\u0436\u043d\u043e \u0441\u0434\u0435\u043b\u0430\u0442\u044c \u041d\u0418\u0420?](https://homework.academic.ru/?type_id=1 \"\u043e\u043d\u043b\u0430\u0439\u043d-\u0441\u0435\u0440\u0432\u0438\u0441 \u043f\u043e\u043c\u043e\u0449\u0438 \u0441\u0442\u0443\u0434\u0435\u043d\u0442\u0430\u043c\")**\n\n* [Marcel Tiemann](https://en-academic.com/dic.nsf/enwiki/2554041 \"Marcel Tiemann\")\n* [Abdulah Gegi\u0107](https://en-academic.com/dic.nsf/enwiki/2554044 \"Abdulah Gegi\u0107\")\n\n\u00a9 Academic, 2000-2026\n\n* Contact us: [Technical Support](#), [Advertising](#)\n\n[Dictionaries export](//partners.academic.ru/partner_proposal.php), created on PHP,\nJoomla,\nDrupal,\nWordPress, MODx.\n\n* Mark and share\n* Search through all dictionaries\n* Translate\u2026\n* Search Internet\n\n### Share the article and excerpts\n\n##### Direct link\n\n\u2026 Do a right-click on the link above  \nand select \u201cCopy\u00a0Link\u201d\n\n  \n  \n  \n  \n  \n  \n  \n  \n  \n   \n  \n  \n  \n  \n  ",
+  "https://www.reddit.com/r/AskBalkans/comments/170fzyg/sarajevo_proudly_lives_by_its_name_as_the": "# Sarajevo proudly lives by its name as the \"Jerusalem of Europe\". Have you visited Sarajevo?\n## Post details\nr/AskBalkans | 223 upvotes | 59 comments | Posted by u/[deleted] on 2023-10-05T11:53:11.868Z\n\n## Content\nNone [...] \n\n## Top Comments\n- Jerusalem of the Balkans is the right name\n- Visited it often, such a beautiful city with a lot to see.\n- Your buildings are much nicer, but on a level of religious coexistence this is basically every small town in Albania.\n- Sarajevo is a Bosniak city and always was the Serbs betrayed that trust. [...] \n- Yes, truly a beautiful and special city.\n- There is like 500 mosques for every church there\n- \n- Haven\u2019t t but now I definitely want to!\n- Don't go during Summer, too many hecking tourists\n- Bih is my number on my bucket list",
+  "https://www.youtube.com/watch?v=sOEGymokWj0": "# Jerusalem of the Balkans (Sarajevo) - H.E. Sven Alkalaj, H.E. Jakob Finci and Hazzan Igor Kozemjakin\n\nSarajevo\u2019s Jewish leaders gather with SHIN-DC to celebrate their community on the anniversary of Kristallnacht\n \nThe Sarajevo community will be represented by Jakob Finci, the President of the community and Bosnia\u2019s former ambassador to Switzerland. Jakob Finci played a large role during the Bosnian war \u2013 La Benevolencija, the Jewish cultural-educational and humanitarian society that he founded, spearheaded early efforts to get medical supplies to the population, eventually becoming the only local organization delivering humanitarian relief on a non-sectarian basis.\n\ufeff\nFinci will talk about the community\u2019s history, Ladino, interreligious relations, and Jewish life in BiH today, including issues related to election reform and minorities.\n \nThe event will also feature opening remarks by Sven Alkalaj, Bosnia\u2019s Permanent Representative to the United Nations, and a presentation by Sarajevo\u2019s Cantor Igor Kozemjakin on the community\u2019s musical traditions, as well as the \u201cPurim di Saray\u201d commemorating the events of 1819 when Sarajevo Muslims revolted against their governor to secure the release of Jewish prisoners he had held for a high ransom.\n \nBy the 1940s, Sarajevo\u2019s Jewish community, like most others in Europe, was nearly eviscerated by the Holocaust. Indeed, Finci himself was born in the Rab concentration camp \u2013 the first person in his family not to be born in Sarajevo in 350 years.\n \nOccurring as we mark the 84th anniversary of Kristallnacht, the event will honor the memory of Ladino-speaking Holocaust survivor Moshe (Moris) ben David Albahari who passed away at the end of October.  Born in 1930, Albahari who was one of Sarajevo\u2019s last Ladino speakers joined the Yugoslav Partisans at age 11, having escaped transport to the Nazi death camps. Overall, 100,000 Ladino-speaking Jews from the wider Balkans perished during the Holocaust.\n \nAt the end of October, European Commission President Ursula von der Leyen urged Bosnian leaders to work together to bring the country closer to membership in the European Union, after the bloc\u2019s executive arm recommended it be granted EU candidate status.\n \nHowever, some view parts of Bosnia\u2019s governance structure as imperfect because Jews, Roma and others not recognized as one of three \u201cconstituent peoples\u201d cannot stand for high offices. \u201cThe constitution we have now is not good enough \u2013 we need to have equal rights for all. Roma and Jews are not second-class citizens,\u201d stated Finci.\n \nSHIN-DC is a cultural diplomacy non-profit that focuses on celebrating Sephardic and underrepresented Jewish cultural heritages worldwide.\n \nFor more information about the program, visit https://shindc.org/JBalkans1\n\n- **Author:** SHIN DC Sephardic Heritage INternational DC\n- **Channel:** <https://www.youtube.com/@shindcsephardicheritageint925>\n- **Published:** 2022-11-15\n- **View count:** 812 views\n\n## Transcript\n\nforeign [Music] all right good good afternoon and good evening Excellency is honored guests friends I'm Franza freim katsir director of safaric Heritage International in DC or Shin DC and We Gather today with sarajevo's Jewish leaders to celebrate their Community occurring as we Mark the 84th anniversary of Christiana the Sarajevo Community dedicates this program in honor of the memory of ladino speaking Holocaust Survivor Moshe Morris Ben David al-bahari who passed away at the end of October in past and Ghana Eden um May his memory be for a blessing born in 1930 Morris al-bahari who was one of sarajevo's last Latino speakers joined the Yugoslav partisans at age 11 having escaped transport to the Nazi death camps a number of Mr al-bahari's loved ones and colleagues are present today including her colleague Brian kershen I would also like to acknowledge Lev ratnovsky for his generous support and many thanks to our community co-sponsors our Sephardic family bendichasmanos Seattle Sephardic Network bendigamos Amsterdam Temple Moses in Florida cashier Israel congregation in Washington D.C and the Safari Hebrew community of Cape Town thanks to everyone who also helped us to get the word out today's program is the first in a new Shin DC series focusing on Jewish communities of the Balkans we will now receive opening remarks from his excellencies Sven alkaline Bosnian herzegovina's permanent representative to the U.N over to you Ambassador alkaline thank you Ephraim uh I welcome all participants of today's Zoom Forum on uh safaric community in Bosnia Herzegovina in Sarajevo uh it's a it's a great pleasure to participate in this Sephardic Heritage International DC Forum which and looking at the participants I he a key number of very familiar faces Phil Phil is here and that's nice here and and the others I'm very glad to to see them participating today I'm also honored to uh participate together with my dear colleaguese the president of uh Jewish Community La Bella Valencia and other and also uh hasn't been for today's participation who will be able really to present the life and the during the siege of survival the life during before and and after we don't need to present uh you how we used to live in sarahah what Sarah represents in general and uh uh what's the essence of sarevo Bosnia Herzegovina is very complex country it comprises of three uh one state two entities and uh for religions for major religions and uh that's uh how Bosnia Herzegovina was\n\npresented and lived all these years throughout the pre-war pre first uh for pre-secondo Holocaust during Holocaust and after during the siege of survival uh we in Bosnia Herzegovina share anecdote that uh it's a Bosnia Herzegovina is uh like a mixture like if you are making a bread then if you make a bread you use the major ingredients water yeast flour and uh is that if you bake it it's not tasty something is missing that uh what is missing the salt that leads to salt is a tiny Jewish community in Sarai when Bosnia herzegold the history of cerebral begins with the first arrivals of the Jews after exiled from Spain via turkey to the ottoman Ottoman Empire and they settled there in Sarai in Bosnia Herzegovina in general the the great Sultan uh the Magnificent he said who is this stupid leader who left all this uh important and knowledgeable people out of their country who can make the prosperous of the country and so the Jews exactly did that in Bosnia that's why the the life of all four religious communities thrived throughout all these times and then we have the the major houses of worship of all this uh religions standing side by side practically not far distance between each other and what is important to mention that during all these times they were never destruction of any of those war crimes or uh houses of worshiped by any of the other other religious even even during the siege of Sarai or Muslims were repairing Orthodox Church which was destroyed by to some extent by the Serbian selling forces so all in all uh it resembles like small Jerusalem but that we were talking about she called Jerusalem in Latino so this is how we we lived throughout this time uh Sarai was known by its hagadas there's also very important issues of coexistence in Purim or the Sarajevo than other other events which I believe my colleagues will enlighten uh later on I can in into that into interact have interaction by mentioning one uh important episode regarding the hagada but I'll let let my colleague continue and start presenting uh the situation and the life of survival is during all this historical time so I'll uh save the privilege to enter once again thank you thank you Ambassador alkaline for your most fitting remarks it's a great honor and pleasure to have you with us today and to celebrate the Jewish community of Sarajevo we will now turn to the president of the community Ambassador Jacob fincy and also Hassan Igor Benson\n\nwho serves at the historic Sarajevo synagogue that's Ambassador fincy is the former ambassador of Bosnia and herzogavina to Switzerland he is a founding member and president of the inter-religious Council of Bosnia and that Herzegovina Master fincy also played a large role during the Bosnian War which you've heard a bit about um which is the Jewish cultural educational and humanitarian society that he founded spearheaded spearheaded early efforts to get medical supplies to the population eventually becoming the only local organization delivering humanitarian relief on a non-sectarian basis is a board member at La Bene Valencia and was senior advisor at the inter-religious Council of Bosnia near to Covina it's also a council member at the Council of national minorities of Sarajevo by the 1940s San Diego's Jewish Community like most others in Europe was nearly eviscerated by the Holocaust indeed Ambassador fincy himself was born in the concentration camp the first person in his family not to be born in Sarajevo in 350 years Ambassador fincy it is such an honor to celebrate sarajevo's Jewish Community with you and with you today so ambassador fincy can you please Begin by sharing the history of the community with us good afternoon welcome all of you around I saw on the list of participants a few familiar names and I would like to greet them especially naturally history of the Jewish community of Sarajevo is really a long one because Community was established in 1565 uh all you know that the expansion from Spain happened in 1492 at that time some Jews together with Columbus went to the states some of them came to the Balkans till today we are discussing who made the mistake and took the wrong direction but we are where we are and we are all of you where you are and I'm glad that we can communicate at least via Zoom if not personally eaten every time so in this long history of Sarah Evo just because we lived in a big Society in the beginning the community was 100 percent Sephardic style Community but very soon the first ashkenazis arrived especially when Bosnia was given to austral Guardian Empire on the end of the Berlin Congress in 1878 and the first ashkenati Jews arrived for us to be quite honest it was a little bit strange for the old Safari Humanities arrival to see these people because obviously they are Jewish but they cannot speak the language he said speaking Latino like all the normal symphonic Jews they used to speak hideous language that we really cannot understand and from that time that's because we are always working with everything we invent the job that distance canalsis maybe they are Jews maybe not but we will accept them as the best friend of the Jews and even today if you're asking it's whatever who are the best friends of the Jews because we have three main National Community you always from the Jews we're here to answer naturally astronautis\n\nuh was always down free of ghetto free of any prosecution and Jews live absolutely normally together with others till today we don't have part of forever that can be called Jewish part or Jewish corner of we used to have seven synagogues five of them survived and even now are standing only one synagogue is working and Igor because leading regular service and we regularly don't have problems with the mignon not even on Friday evening uh life in sareevo is life in former former socialist countries which are not socialist anymore the only problem with Bosnia is that we pass through the very difficult War we lost 100 000 people in Bosnia we lost more than half a million inhabitants who left Bosnia during the war and now are living all over the world and some of them are now on the line and they're listening that this and maybe they will find some additional explanations why they they left the river and why they are not living with us anymore we are now a small community in Bossier City of around 1 000 Jews 600 is living in San Diego and the rest is in the small towns like mostar then it's a tusla Baya Luca double and all together we are Jewish Co",
+  "https://www.reddit.com/r/AskBalkans/comments/mgj6oo/contest_sarajevo_jerusalem_of_the_balkans_it_is": "Sarajevo. \"Jerusalem of the Balkans\". It is one of a few major European cities. But only Sarajevo is called the Jerusalem of the Balkans. 15km",
+  "https://minutecryptic.today/crossword-clue/nyt/capital-city-known-as-the-jerusalem-of-the-balkans": "![Minute Cryptic logo](/logo-mark.svg)\n![](/wordhint/menu/nyt-crossword.svg)\n![](/wordhint/menu/nyt-crossword.svg)\n\n# Capital city known as the \"Jerusalem of the Balkans\"\n\n\u2713 Latest answer \u2014 August 26, 2026\n\n\u2193 35 Down \u00b7 8 letters\n\n## Reveal the answer\n\nTap a tile for one letter, or reveal the complete answer.\n\n0 of 8 letters revealed.\n\nNYT Crossword\n\n## This clue\u2019s Wednesday, August 26, 2026 appearance\n\nTap a square to reveal a letter.\n\nOr reveal one clue at a time with the Hint and Answer buttons below.\n\n### \u2192Across\n\n### \u2193Down\n\nThe published answer to **\u201cCapital city known as the \"Jerusalem of the Balkans\"\u201d** in NYT Crossword:\n\n## \u201cCapital city known as the \"Jerusalem of the Balkans\"\u201d answer\n\nSARAJEVO\n\nReveal the letters individually above, or follow the highlighted entry in the complete puzzle. You can reveal other clues without opening every answer.\n\n## When else has \u201cCapital city known as the \"Jerusalem of the Balkans\"\u201d appeared?\n\nA clue can be reused on another date with a different answer. Up to 12 recent matching appearances from the checked API history are shown below:\n\n## Frequently asked questions\n\n### What is the answer to \u201cCapital city known as the \"Jerusalem of the Balkans\"\u201d?\n\nThe August 26, 2026 answer is **SARAJEVO**. Match the clue number and direction shown above to your puzzle.\n\n### How many letters are in the answer?\n\nThis entry contains 8 letters.\n\n### When and where did this clue appear?\n\nIt appears in the August 26, 2026 NYT Crossword. The matching clue numbers and directions are listed above.\n\n### Can this clue have a different answer?\n\nYes. Check the puzzle date, answer length, and crossings. The appearances above list only records actually found in the API; no additional history is invented.\n\n### Where are the rest of this puzzle\u2019s answers?\n\nUse the grid and clues above or open the [NYT Crossword answers for August 26, 2026](/nyt-crossword-answers/2026-08-26).\n\nThis is an independent puzzle-help site, not affiliated with or endorsed by New York Times.\n\n## More NYT Crossword clues\n\nBrowse every Across and Down entry in the complete puzzle summary.\n\n![Minute Cryptic logo](/logo-mark.svg)\n\nYour daily companion for Minute Cryptic, Krillion Daily Dives, Themed Packs, and puzzle hints. Solve smarter with spoiler-safe breakdowns.\n\n### Krillion Hub\n\n### Quick Links\n\n### Resources\n\n### Legal\n\n\u00a9 2026 minutecryptic.today. All rights reserved.\n\nThis is an unofficial fan site. Minute Cryptic is a trademark of its respective owners. We are not affiliated with or endorsed by LinkedIn or the Minute Cryptic creators.\n\n![Featured on Twelve Tools](https://twelve.tools/badge0-light.svg)",
+  "https://crossword-solver.io/clue/capital-city-known-as-the-jerusalem-of-the-balkans": "![Crossword Solver logo](/_app/immutable/assets/Logo-header-desktop.DDYUi1fL.svg)\n\nCrossword Solver\n\nArticles\n\nSend Feedback\n\n## Feedback\n\nDo you have suggestions or want to report a missing word?\n\n\u00a9 2020 - 2026 Copyright: crossword-solver.io\n\n## Search Answers\n\n## Search Crossword Answers\n\nSelect Length\n\nFor multiple-word answers, ignore spaces. E.g., YESNO (yes no), etc.\n\n# **Capital city known as the \"Jerusalem of the Balkans\"** Crossword Clue\n\nHere is the answer for the crossword clue Capital city known as the \"Jerusalem of the Balkans\" last seen in New York Times puzzle. We have found 40 possible answers for this clue in our database.\nAmong them, one solution stands out with a 98% match which has a length of 8 letters. We think the likely answer to this clue is\nSARAJEVO.\n\n### Today's Mini Crossword\n\nLike NYT Mini, but free. Forever. No playwall. Love the NYT Mini? You'll like our free daily Mini Crossword. Fresh puzzles every day, no\npaywall.\n\n## Crossword Answer For Capital city known as the \"Jerusalem of the Balkans\":\n\nYou can click on thetiles to\nreveal letter by letter before uncovering the full solution.\n\n## 40 Potential Answers:\n\n| Rank | Answer | Length | Source | Date |\n| --- | --- | --- | --- | --- |\n| 98% | [SARAJEVO](/answer/sarajevo/) Capital city known as the \"Jerusalem of the Balkans\" | (8) | New York Times | Aug 26, 2026 |\n| 7% | [GENEVA](/answer/geneva/) City known as the \"Peace Capital\" | (6) | New York Times | Nov 30, 2026 |\n| 7% | [TIRANA](/answer/tirana/) Balkan capital (6) | (6) | The Sun Mini | Nov 29, 2026 |\n| 6% | [CAIRO](/answer/cairo/) Capital city | (5) | The Telegraph Quick | Nov 12, 2026 |\n| 6% | [HANOI](/answer/hanoi/) World capital known as the \"City for Peace\" | (5) | New York Times | Oct 22, 2026 |\n| 5% | [INDIANAPOLIS](/answer/indianapolis/) Capital and largest city of Indiana (12) | (12) | Mirror Quiz | Dec 8, 2026 |\n| 5% | [CHENNAI](/answer/chennai/) City once known as Madras (7) | (7) | The Guardian Weekend | Dec 5, 2026 |\n| 5% | [ABUJA](/answer/abuja/) City that replaced Lagos as Nigeria's capital in 1991 | (5) | New York Times | Dec 1, 2026 |\n| 5% | [BUCHAREST](/answer/bucharest/) Search tub frantically in capital city (9) | (9) | The Guardian Quick Cryptic | Nov 28, 2026 |\n| 5% | [LIMA](/answer/lima/) Peruvian capital city | (4) | The Times Concise | Nov 26, 2026 |\n\n## To get better results - specify the **word length** & **known letters** in the search.\n\n## Last appeared together with the following clues in New York Times puzzle\n\n![Capital city known as the \"Jerusalem of the Balkans\" Crossword Clue](https://api.crossword-solver.io/v1/clue-image/Capital%20city%20known%20as%20the%20%22Jerusalem%20of%20the%20Balkans%22)\n\n## Fresh Clues From Recent Puzzles\n\n## Your Crossword Clues FAQ Guide\n\n### What are the top solutions for *Capital city known as the \"Jerusalem of the Balkans\"*?\n\nWe found 40 solutions for Capital city known as the \"Jerusalem of the Balkans\". The top solutions are determined by popularity, ratings and frequency of searches. The most likely answer for the clue is SARAJEVO.\n\n### How many solutions does *Capital city known as the \"Jerusalem of the Balkans\"* have?\n\nWith crossword-solver.io you will find 40 solutions. We use historic puzzles to find the best matches for your question. We add many new clues on a daily basis.\n\n### How can I find a solution for *Capital city known as the \"Jerusalem of the Balkans\"*?\n\nWith our crossword solver search engine you have access to over 7 million clues. You can narrow down the possible answers by specifying the number of letters it contains. We found more than 40 answers for Capital city known as the \"Jerusalem of the Balkans\".\n\n### Crossword Answers\n\n![Crossword Solver logo](/_app/immutable/assets/Logo-desktop.bRoc59_S.svg)\n\nTool for instant solutions to your favorite crossword puzzles.\n\n## About Us\n\n## Clue Lists\n\n## Feedback\n\nDo you have suggestions or want to report a missing word?\n\n![arrow-right](data:image/svg+xml,%3c?xml%20version='1.0'%20encoding='UTF-8'?%3e%3csvg%20width='20px'%20height='20px'%20viewBox='0%200%2020%2020'%20version='1.1'%20xmlns='http://www.w3.org/2000/svg'%20xmlns:xlink='http://www.w3.org/1999/xlink'%3e%3ctitle%3e945B8F8C-D0FF-4779-BDEA-ADA77BD50A93@1x%3c/title%3e%3cg%20id='Specs'%20stroke='none'%20stroke-width='1'%20fill='none'%20fill-rule='evenodd'%3e%3cg%20id='0.3-Spec-Footer'%20transform='translate(-226,%20-5933)'%3e%3cg%20id='icon-arrow-right-20'%20transform='translate(236,%205943)%20rotate(-360)%20translate(-236,%20-5943)translate(226,%205933)'%3e%3crect%20id='Rectangle'%20x='-4.45598494e-13'%20y='-2.27373675e-13'%20width='20'%20height='20'%3e%3c/rect%3e%3cpolygon%20id='Fill-2'%20fill='%23FFFFFF'%20points='11.25%203.75%2010.35625%204.620625%2015.09375%209.375%202.5%209.375%202.5%2010.625%2015.09375%2010.625%2010.35625%2015.358125%2011.25%2016.25%2017.5%2010'%3e%3c/polygon%3e%3c/g%3e%3c/g%3e%3c/g%3e%3c/svg%3e)\n\n\u00a9 2020 - 2026 Copyright: crossword-solver.io",
+  "http://3.96.183.5:3020/the-dictator-sub-indonesia-upd": "Plans to award the status of National Hero to Suharto are being considered by the Indonesian government and have been debated vigorously.\n\nAfter completing the Hajj in 1991, he was given the Islamic name \"Mohammad\" by King Fahd of Saudi Arabia and received the honorific title Hajji. Throughout the 1990s and until his death, Suharto used the name \"Haji Mohammad Suharto\".\n\nSuharto was born in Kemusuk, near the city of Yogyakarta, during the Dutch colonial era. He grew up in humble circumstances.",
+  "https://mosqpedia.org/masajid/king-fahd-mosque-2": "The mosque has one green Dome which is 20 meters high and its outer diameter is 18 meters. It also has two Minarets which stands at a height of 48 meters. The mosque is surrounded by a fence, and the flooring materials are luxuries marble and granite. The large court is decorated with a large fountain in front of the mosque. The interior is rich with the Islamic patterns and in the middle of the dome there is a huge  \nchandelier, the altar and pulpit are symbolized to show the relation between Muslims and their qibla in Mecca. The mosque is featured with a special heating system from the underground of the mosque. The mosque is provided by 60 ablution facilities for men and women. The upper level of the worship hall is for women worship.\n\nThe building is not just a mosque, but it is actually a cultural centre within the same building. The centre is consisting of several sections, the most important section is Arabic language section that been facilitated to teach the non-Arabic in addition there are some religious classes. The second section is the computer lap. The central library is the largest section in the centre after the prayer hall.\n\nPlease Sign In\n\nRegister\n\nI agree to the terms outlined below:\n\nYou agree to upload and assign Mosqpedia Database the rights to use the content worldwide and in perpetuity across all current and future media platforms. Mosqpedia Database may edit, copy, adapt and translate your contribution.\n\nThe content will be distributed under the Creative Commons Attribution-[Deed \u2013 Attribution-NonCommercial-NoDerivatives 4.0 International \u2013 Creative Commons](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.en)\n\nAll data will be stored in line with data protection regulations.",
+  "https://voicemarks.app/places/bosnia-and-herzegovina/sarajevo/sarajevo/alipasina": "![](/icons/icon-192-v2.svg)\n\nPark\n\n# Alipa\u0161ina\n\nAlipa\u0161ina, Sarajevo 71000, Bosnia and Herzegovina\n\nAbout this place\n\n## Discover Alipa\u0161ina\n\nAlipa\u0161ino polje is a prominent neighborhood in Sarajevo, Bosnia and Herzegovina, situated within the Novi Grad municipality. Developed between 1974 and 1979, it comprises three sub-neighborhoods: Faza A, Faza B, and Faza C, each named sequentially based on their construction phases. The area is characterized by a mix of residential and commercial buildings, with structures ranging from four to eighteen floors. During the Bosnian War and the subsequent siege of Sarajevo, many buildings in Alipa\u0161ino polje sustained damage, affecting both facades and interiors. Despite these challenges, the neighborhood has undergone significant reconstruction and revitalization efforts in the years following the conflict. As of recent estimates, Alipa\u0161ino polje is home to approximately 27,274 residents across its six local communities. ([en.wikipedia.org](https://en.wikipedia.org/wiki/Alipa%C5%A1ino_polje?utm_source=voicemarks.app))\n\nA notable landmark in the area is the King Fahd Mosque, also known as the King Fahd Bin Abdul Aziz Alsaud Mosque. Completed in 2000, it stands as the largest mosque in Sarajevo and the Balkans. Funded by Saudi Arabia, the mosque features a dome with a height of 20 meters and a diameter of 18 meters, complemented by a 46-meter-high minaret. The mosque's capacity is 1,500 worshippers, with an additional 850 in its yard, reflecting its significant role in the community. ([en.wikipedia.org](https://en.wikipedia.org/wiki/King_Fahd_Mosque_%28Sarajevo%29?utm_source=voicemarks.app))\n\nThe neighborhood is also home to the QSI International School of Sarajevo, an educational institution that offers an American-based curriculum to students aged 3 to 18. Established in 1997, the school has approximately 170 students representing 37 nationalities, highlighting the area's diverse and international community. ([en.wikipedia.org](https://en.wikipedia.org/wiki/Sarajevo_International_School?utm_source=voicemarks.app))\n\nIn recent years, Alipa\u0161ino polje has seen infrastructural improvements, including the planting of 30 new plane trees along Alipa\u0161ina Street. This initiative, completed in December 2013, aimed to enhance the aesthetic appeal and environmental quality of the area, contributing to the overall revitalization efforts. ([radiosarajevo.ba](https://radiosarajevo.ba/vijesti/lokalne-teme/sarajevo-alipasina-ulica-dobila-novi-drvored/134417?utm_source=voicemarks.app))\n\nOverall, Alipa\u0161ino polje exemplifies Sarajevo's resilience and growth, blending modern development with cultural landmarks and a vibrant community spirit.\n\nLocation\n\n## Find Alipa\u0161ina\n\n![Map showing Alipa\u0161ina](https://maps.googleapis.com/maps/api/staticmap?center=43.8610785,18.4120147&zoom=15&size=720x360&scale=2&markers=color:red%7C43.8610785,18.4120147&key=AIzaSyD__eBzPdFI4_PBp3C8JH5ZKhGGzGuUQzU)\n\n## Take the guide with you\n\nGet the Voicemarks app to discover audio guides for thousands of places on a live map, wherever you wander.\n\nKeep exploring\n\n## Other places in Sarajevo\n\nExplore more nearby Voicemarks in this locality.\n\nSarajevo\n\n## Abdesthana Mosque (Dzamija Abdesthana)\n\n\u0160ejh Feruhova d\u017eamija \u0160ejh Feruhova d\u017eamija, poznata i kao Abdesthana, smje\u0161tena je u sarajevskom naselju...\n\nSarajevo\n\n## Ablakovina park\n\nAblakovina Park Ablakovina Park, situated in the Stari Grad municipality of Sarajevo, Bosnia and...\n\nSarajevo\n\n## Ajas Pasha's palace (Ajas-pa\u0161in dvor)\n\nAjas-pa\u0161in dvor Situated in the heart of Sarajevo, the building at \u0106umurija 8 has a rich history that...\n\nSarajevo\n\n## Ali Pasha Park\n\nAli Pasha's Mosque Ali Pasha's Mosque, constructed between 1560 and 1561, stands as a testament to the...\n\n![Ali Pasha's Mosque](https://auth.voicemarks.app/storage/v1/object/public/places-image/ChIJAxT9KdrIWEcRWOo_N6i0alA.jpg)\n\nSarajevo\n\n## Ali Pasha's Mosque\n\nAli Pasha's Mosque Constructed between 1560 and 1561, this mosque stands as a testament to the city's rich...\n\n![Alifakovac Fountain](https://auth.voicemarks.app/storage/v1/object/public/places-image/ChIJW2UHMgDJWEcRrHmIztDMeKU.jpg)\n\nSarajevo\n\n## Alifakovac Fountain\n\nAlifakovac Fountain The Alifakovac Fountain, located in the historic Alifakovac neighborhood of Sarajevo,...\n\nNearby\n\n## More in Sarajevo\n\nThere are 438 places across Sarajevo.\n\nNovo Sarajevo\n\n## Air quality meter University (Mjera\u010d kvaliteta zraka Univerzitet)\n\nThe Ma\u0161inski fakultet (Faculty of Mechanical Engineering) at the University of Sarajevo has been at the...\n\n![Christian Baptist Church in BIH](https://auth.voicemarks.app/storage/v1/object/public/places-image/ChIJifgHpOHIWEcRz-Rsd6k_1sc.jpg)\n\nNovo Sarajevo\n\n## Christian Baptist Church in BIH\n\nChristian Baptist Church in Bosnia and Herzegovina The Christian Baptist Church in Bosnia and Herzegovina,...\n\nNovo Sarajevo\n\n## Church of St. Nikola Taveli\u0107 (Crkva sv. Nikole Taveli\u0107a)\n\nSveti\u0161te sv. Nikole Taveli\u0107a Sveti\u0161te sv. Nikole Taveli\u0107a, smje\u0161teno u sarajevskom naselju Kova\u010di\u0107i,...\n\n![G. Kova\u010di\u0107i/Radni\u010dka Mosque (D\u017eamija G. Kova\u010di\u0107i/Radni\u010dka)](https://auth.voicemarks.app/storage/v1/object/public/places-image/ChIJRchpATvJWEcRmIv0hHlmZIM.jpg)\n\nNovo Sarajevo\n\n## G. Kova\u010di\u0107i/Radni\u010dka Mosque (D\u017eamija G. Kova\u010di\u0107i/Radni\u010dka)\n\nSveti\u00c3\u2026\u00c2\u00a1te Sv. Nikole Taveli\u00c3\u201e\u00e2\u20ac\u00a1a Sveti\u00c3\u2026\u00c2\u00a1te Sv. Nikole Taveli\u00c3\u201e\u00e2\u20ac\u00a1a, located in the Kova\u00c3\u201e\u00c2\u008di\u00c3\u201e\u00e2\u20ac\u00a1i...\n\n![History Museum Of Bosnia and Herzegovina](https://auth.voicemarks.app/storage/v1/object/public/places-image/ChIJIygAAiHJWEcRoUdb04Yu3MY.jpg)\n\nNovo Sarajevo\n\n## History Museum Of Bosnia and Herzegovina\n\nHistory Museum of Bosnia and Herzegovina Situated in the heart of Sarajevo, the Historical Museum of...\n\n![ICAR Canned Beef Monument](https://auth.voicemarks.app/storage/v1/object/public/places-image/ChIJaZagz6rJWEcRLk9-XiF8aZc.jpg)\n\nNovo Sarajevo\n\n## ICAR Canned Beef Monument\n\nICAR Canned Beef Monument The ICAR Canned Beef Monument in Sarajevo stands as a poignant and ironic...\n\nMore places\n\n## More in Bosnia and Herzegovina\n\nExplore more Voicemarks across Bosnia and Herzegovina, beyond Sarajevo.\n\nTravnik\n\n## 365travels (365putovanja)\n\n365putovanja is a travel agency based in Sarajevo, Bosnia and Herzegovina, specializing in organizing...",
+  "https://muslimmosques1.wordpress.com/2014/12/28/king-fahd-mosque-sarajevo-bosnia": "Sarajevo is the capital city of Bosnia and the largest town of the country. The total population of Sarajevo is around 370,000 residents. The towns surrounding Sarajevo has a total residents of around 610,000 persons. It is fenced with the Alps known as **Dinaric** and it runs along the river which known by the name **Miljacka** in the center of Southeastern Europe and the Balkans.\n\nSarajevo is the main place in Bosnia which is well known for cultural, political, science, arts of Bosnia Herzegovina and it has impact in the region of its education, media, fashion, music etc. This is the reason why Bosnia Herzegovina is taken to be the largest center of development and plays an important role in the region. This city is famous for assortment of different religions which happens to be present for centuries. Because of the rich cultural and religion presence in Sarajevo, it is also sometimes termed as the \u201c**Jerusalem of the Balkans**\u201d\n\nKing Fahd mosque is the biggest mosque as far as the capacity is concerned. It can accommodate around 1,500 worshippers in the main hall and at the time of important occasions its capacity is increased by another 850 people who can offer prayers in the yard which is built within the premises.\n\nThe mosque has been funded by the Saudi Arabian government in Sarajevo which is the largest mosque in the Balkans and it is important that it attracts people because it has been constructed after five years of the agreement.\n\nThe mosque has one Dome which is 20 meters high and its outer diameter is 18 meters. It also has one Minaret which stands at an height of 48 meters. This mosque has all the facilities that a mosque is required to have.\n\n![1](https://muslimmosques1.wordpress.com/wp-content/uploads/2014/12/160.jpg?w=552)\n\n![2](https://muslimmosques1.wordpress.com/wp-content/uploads/2014/12/243.jpg?w=552)\n\n![3](https://muslimmosques1.wordpress.com/wp-content/uploads/2014/12/343.jpg?w=552)\n\n![4](https://muslimmosques1.wordpress.com/wp-content/uploads/2014/12/443.jpg?w=552)\n\n![5](https://muslimmosques1.wordpress.com/wp-content/uploads/2014/12/542.jpg?w=552)\n\n![6](https://muslimmosques1.wordpress.com/wp-content/uploads/2014/12/637.jpg?w=552)\n\n![7](https://muslimmosques1.wordpress.com/wp-content/uploads/2014/12/739.jpg?w=552)\n\n![8](https://muslimmosques1.wordpress.com/wp-content/uploads/2014/12/837.jpg?w=552)\n\n![9](https://muslimmosques1.wordpress.com/wp-content/uploads/2014/12/935.jpg?w=552)\n\n![10](https://muslimmosques1.wordpress.com/wp-content/uploads/2014/12/1028.jpg?w=552)\n\n![11](https://muslimmosques1.wordpress.com/wp-content/uploads/2014/12/1117.jpg?w=552)\n\n![12](https://muslimmosques1.wordpress.com/wp-content/uploads/2014/12/1215.jpg?w=552)\n\n![13](https://muslimmosques1.wordpress.com/wp-content/uploads/2014/12/1313.jpg?w=552)",
+  "https://en.wikipedia.org/wiki/King_Fahd_Mosque_(Sarajevo)": "# King Fahd Mosque (Sarajevo)\n\nMosque in Sarajevo, Bosnia and Herzegovina\n\n- Affiliation: Sunni Islam\n- Ecclesiastical or organisational status: Mosque\n- Status: Active\n- Location: Samira Fraste bb, Alipa\u0161ino polje, Sarajevo\n- Country: Bosnia and Herzegovina\n- Coordinates: 43\u00b050\u203223\u2033N 18\u00b020\u203236\u2033E\ufeff / \ufeff43.83972\u00b0N 18.34333\u00b0E\n- Type: Mosque\n- Completed: 2000\n- Capacity: 1,500 worshipers\n- Dome: 1\n- Dome height (outer): 20 m (66 ft)\n- Dome dia. (outer): 18 m (59 ft)\n- Minaret: 2\n- Minaret height: 46 m (151 ft)\n\nThe King Fahd Mosque (Bosnian: D\u017eamija kralja Fahda), also known as King Fahd Bin Abdul Aziz Alsaud Mosque Bosnian: D\u017eamija kralja Fahd Bin Abdul Aziz Alsauda), is a Sunni mosque, located in the Alipa\u0161ino polje neighbourhood of Sarajevo, in Bosnia and Herzegovina. It was established and funded by Saudi Arabia, and is named in honour of Saudi King Fahd.\n\n## Gallery\n\n- The front door of the mosque\n- The mosque interior\n- Religious books inside the mosque\n",
+  "https://dbpedia.org/page/King_Fahd_Mosque_(Sarajevo)": "![About DBpedia](/statics/images/dbpedia_logo_land_120.png)\n\n# **About:** [King Fahd Mosque (Sarajevo)](http://dbpedia.org/resource/King_Fahd_Mosque_(Sarajevo))\n\nMosque\n\n![thumbnail](http://commons.wikimedia.org/wiki/Special:FilePath/King_Fahd_Mosque_Sarajevo_(6).jpg?width=300)\n\n| Property | Value |\n| --- | --- |\n| [dbo:description](http://dbpedia.org/ontology/description) | * mosk\u00e9 (sv) * nkramodan (tw) * xhami (sq) * \u0574\u0566\u056f\u056b\u0569 (hy) * mosque (en) * masjid di Bosnia dan Herzegovina (in) * moskee in Bosni\u00eb en Herzegovina (nl) * Moschee in Sarajevo (de) * d\u017eamija u Sarajevu (bs) * me\u0161ita v Sarajevu (cs) * moschea di Sarajevo (it) * \u0645\u0633\u062c\u062f \u0641\u064a \u0633\u0631\u0627\u064a\u064a\u0641\u0648 (ar) * Bosniya va Gersegovinaning Sarayevo shahridagi eng katta masjid (uz) |\n| [dbo:thumbnail](http://dbpedia.org/ontology/thumbnail) | * [wiki-commons:Special:FilePath/King\\_Fahd\\_Mosque\\_Sarajevo\\_(6).jpg?width=300](http://commons.wikimedia.org/wiki/Special:FilePath/King_Fahd_Mosque_Sarajevo_(6).jpg?width=300) |\n| [dbo:wikiPageExternalLink](http://dbpedia.org/ontology/wikiPageExternalLink) | * <https://cityseeker.com/sarajevo/876154-king-fahd-mosque> |\n| [dbo:wikiPageWikiLink](http://dbpedia.org/ontology/wikiPageWikiLink) | * [dbr:Islam](http://dbpedia.org/resource/Islam) * [dbr:Saudi\\_Arabia](http://dbpedia.org/resource/Saudi_Arabia) * [dbr:Balkans](http://dbpedia.org/resource/Balkans) * [dbr:Sunni\\_Islam](http://dbpedia.org/resource/Sunni_Islam) * [dbr:Mosque](http://dbpedia.org/resource/Mosque) * [dbr:Fahd\\_of\\_Saudi\\_Arabia](http://dbpedia.org/resource/Fahd_of_Saudi_Arabia) * [dbc:Mosques\\_in\\_Sarajevo](http://dbpedia.org/resource/Category:Mosques_in_Sarajevo) * [dbc:Bosnia\\_and\\_Herzegovina\u2013Saudi\\_Arabia\\_relations](http://dbpedia.org/resource/Category:Bosnia_and_Herzegovina\u2013Saudi_Arabia_relations) * [dbr:Sarajevo,\\_Bosnia\\_and\\_Herzegovina](http://dbpedia.org/resource/Sarajevo,_Bosnia_and_Herzegovina) * [dbr:Alipa\u0161ino\\_polje,\\_Sarajevo](http://dbpedia.org/resource/Alipa\u0161ino_polje,_Sarajevo) * [dbr:List\\_of\\_things\\_named\\_after\\_Saudi\\_Kings](http://dbpedia.org/resource/List_of_things_named_after_Saudi_Kings) |\n| [dbp:architectureType](http://dbpedia.org/property/architectureType) | * [dbr:Mosque](http://dbpedia.org/resource/Mosque) |\n| [dbp:capacity](http://dbpedia.org/property/capacity) | * 1500 (xsd:integer) |\n| [dbp:caption](http://dbpedia.org/property/caption) | * The mosque's parking lot (en) |\n| [dbp:domeDiaOuter](http://dbpedia.org/property/domeDiaOuter) | * 18 m (en) |\n| [dbp:domeHeightOuter](http://dbpedia.org/property/domeHeightOuter) | * 20 m (en) |\n| [dbp:location](http://dbpedia.org/property/location) | * Samira Fraste bb, Sarajevo, Bosnia and Herzegovina, 71000 (en) |\n| [dbp:mapRelief](http://dbpedia.org/property/mapRelief) | * yes (en) |\n| [dbp:mapSize](http://dbpedia.org/property/mapSize) | * 225 (xsd:integer) |\n| [dbp:mapType](http://dbpedia.org/property/mapType) | * Bosnia and Herzegovina (en) |\n| [dbp:minaretHeight](http://dbpedia.org/property/minaretHeight) | * 46 m (en) |\n| [dbp:name](http://dbpedia.org/property/name) | * King Fahd Mosque (en) |\n| [dbp:nativeName](http://dbpedia.org/property/nativeName) | * D\u017eamija kralja Fahda (en) |\n| [dbp:nativeNameLang](http://dbpedia.org/property/nativeNameLang) | * bs (en) |\n| [dbp:religiousAffiliation](http://dbpedia.org/property/religiousAffiliation) | * [dbr:Islam](http://dbpedia.org/resource/Islam) |\n| [dbp:tradition](http://dbpedia.org/property/tradition) | * [dbr:Sunni\\_Islam](http://dbpedia.org/resource/Sunni_Islam) |\n| [dbp:wikiPageUsesTemplate](http://dbpedia.org/property/wikiPageUsesTemplate) | * [dbt:Europe-mosque-stub](http://dbpedia.org/resource/Template:Europe-mosque-stub) * [dbt:Sarajevo](http://dbpedia.org/resource/Template:Sarajevo) * [dbt:Better\\_source\\_needed](http://dbpedia.org/resource/Template:Better_source_needed) * [dbt:Coord](http://dbpedia.org/resource/Template:Coord) * [dbt:Infobox\\_religious\\_building](http://dbpedia.org/resource/Template:Infobox_religious_building) * [dbt:Langx](http://dbpedia.org/resource/Template:Langx) * [dbt:POV](http://dbpedia.org/resource/Template:POV) * [dbt:Reflist](http://dbpedia.org/resource/Template:Reflist) * [dbt:Short\\_description](http://dbpedia.org/resource/Template:Short_description) * [dbt:Commons\\_category](http://dbpedia.org/resource/Template:Commons_category) * [dbt:BosniaHerzegovina-struct-stub](http://dbpedia.org/resource/Template:BosniaHerzegovina-struct-stub) * [dbt:Mosques\\_in\\_Bosnia\\_and\\_Herzegovina](http://dbpedia.org/resource/Template:Mosques_in_Bosnia_and_Herzegovina) |\n| [dbp:yearCompleted](http://dbpedia.org/property/yearCompleted) | * 2000 (xsd:integer) |\n| [dct:subject](http://purl.org/dc/terms/subject) | * [dbc:Mosques\\_in\\_Sarajevo](http://dbpedia.org/resource/Category:Mosques_in_Sarajevo) * [dbc:Bosnia\\_and\\_Herzegovina\u2013Saudi\\_Arabia\\_relations](http://dbpedia.org/resource/Category:Bosnia_and_Herzegovina\u2013Saudi_Arabia_relations) |\n| [georss:point](http://www.georss.org/georss/point) | * 43.83965 18.343305555555556 |\n| [rdf:type](http://www.w3.org/1999/02/22-rdf-syntax-ns#type) | * [owl:Thing](http://www.w3.org/2002/07/owl#Thing) * [wikidata:Q1370598](http://www.wikidata.org/entity/Q1370598) * [wikidata:Q41176](http://www.wikidata.org/entity/Q41176) * [dbo:ArchitecturalStructure](http://dbpedia.org/ontology/ArchitecturalStructure) * [dbo:ArchitecturalStructure](http://dbpedia.org/ontology/ArchitecturalStructure) * [dbo:Building](http://dbpedia.org/ontology/Building) * [dbo:Building](http://dbpedia.org/ontology/Building) * [dbo:Mosque](http://dbpedia.org/ontology/Mosque) * [dbo:ReligiousBuilding](http://dbpedia.org/ontology/ReligiousBuilding) * [dbo:ReligiousBuilding](http://dbpedia.org/ontology/ReligiousBuilding) * [dbo:ReligiousBuilding](http://dbpedia.org/ontology/ReligiousBuilding) * [geo:SpatialThing](http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing) |\n| [rdfs:label](http://www.w3.org/2000/01/rdf-schema#label) | * King Fahd Mosque (Sarajevo) (en) * Me\u0161ita kr\u00e1le Fahda (cs) * \u0645\u0633\u062c\u062f \u0627\u0644\u0645\u0644\u0643 \u0641\u0647\u062f (\u0633\u0631\u0627\u064a\u064a\u0641\u0648) (ar) * K\u00f6nig-Fahd-Moschee (Sarajevo) (de) * Moschea di Re Fahd (it) |\n| [owl:sameAs](http://www.w3.org/2002/07/owl#sameAs) | * [freebase:King Fahd Mosque (Sarajevo)](http://rdf.freebase.com/ns/m.065zy0x) * [yago-res:King Fahd Mosque (Sarajevo)](http://yago-knowledge.org/resource/King_Fahd_Mosque_(Sarajevo)) * [wikidata:King Fahd Mosque (Sarajevo)](http://www.wikidata.org/entity/Q959465) * [dbpedia-de:King Fahd Mosque (Sarajevo)](http://de.dbpedia.org/resource/K\u00f6nig-Fahd-Moschee_(Sarajevo)) * [dbpedia-it:King Fahd Mosque (Sarajevo)](http://it.dbpedia.org/resource/Moschea_di_Re_Fahd) * [dbpedia-et:King Fahd Mosque (Sarajevo)](http://et.dbpedia.org/resource/Kralja_Fahda_mo\u0161ee) * [dbpedia-ar:King Fahd Mosque (Sarajevo)](http://ar.dbpedia.org/resource/\u0645\u0633\u062c\u062f_\u0627\u0644\u0645\u0644\u0643_\u0641\u0647\u062f_(\u0633\u0631\u0627\u064a\u064a\u0641\u0648)) * [dbpedia-arz:King Fahd Mosque (Sarajevo)](http://arz.dbpedia.org/resource/\u0645\u0633\u062c\u062f_\u0627\u0644\u0645\u0644\u0643_\u0641\u0647\u062f) * [dbpedia-bs:King Fahd Mosque (Sarajevo)](http://bs.dbpedia.org/resource/D\u017eamija_kralja_Fahda_(Sarajevo)) * [dbpedia-cs:King Fahd Mosque (Sarajevo)](http://cs.dbpedia.org/resource/Me\u0161ita_kr\u00e1le_Fahda) * [dbpedia-ms:King Fahd Mosque (Sarajevo)](http://ms.dbpedia.org/resource/Masjid_Raja_Fahd_(Sarajevo)) * [dbpedia-sh:King Fahd Mosque (Sarajevo)](http://sh.dbpedia.org/resource/D\u017eamija_kralja_Fahda_(Sarajevo)) * [dbpedia-sq:King Fahd Mosque (Sarajevo)](http://sq.dbpedia.org/resource/Xhamia_e_mbretit_Fahd) * [dbpedia-sr:King Fahd Mosque (Sarajevo)](http://sr.dbpedia.org/resource/\u040f\u0430\u043c\u0438\u0458\u0430_\u043a\u0440\u0430\u0459\u0430_\u0424\u0430\u0445\u0434\u0430) * [dbpedia-ur:King Fahd Mosque (Sarajevo)](http://ur.dbpedia.org/resource/\u0634\u0627\u06c1_\u0641\u06c1\u062f_\u0645\u0633\u062c\u062f\u060c_\u0633\u0631\u0627\u0626\u06cc\u0648\u0648) * [dbpedia-global:King Fahd Mosque (Sarajevo)](https://global.dbpedia.org/id/56Ri9) |\n| [geo:geometry](http://www.w3.org/2003/01/geo/wgs84_pos#geometry) | * POINT(18.343305587769 43.839649200439) |\n| [geo:lat](http://www.w3.org/2003/01/geo/wgs84_pos#lat) | * 43.839649 (xsd:float) |\n| [geo:long](http://www.w3.org/2003/01/geo/wgs84_pos#long) | * 18.343306 (xsd:float) |\n| [prov:wasDerivedFrom](http://www.w3.org/ns/prov#wasDerivedFrom) | * [wikipedia-en:King\\_Fahd\\_Mosque\\_(Sarajevo)?oldid=1299355211&ns=0](http://en.wikipedia.org/wiki/King_Fahd_Mosque_(Sarajevo)?oldid=1299355211&ns=0) |\n| [foaf:depiction](http://xmlns.com/foaf/0.1/depiction) | * [wiki-commons:Special:FilePath/King\\_Fahd\\_Mosque\\_Sarajevo\\_(11).jpg](http://commons.wikimedia.org/wiki/Special:FilePath/King_Fahd_Mosque_Sarajevo_(11).jpg) * [wiki-commons:Special:FilePath/King\\_Fahd\\_Mosque\\_Sarajevo\\_(14).jpg](http://commons.wikimedia.org/wiki/Special:FilePath/King_Fahd_Mosque_Sarajevo_(14).jpg) * [wiki-commons:Special:FilePath/King\\_Fahd\\_Mosque\\_Sarajevo\\_(5).jpg](http://commons.wikimedia.org/wiki/Special:FilePath/King_Fahd_Mosque_Sarajevo_(5).jpg) * [wiki-commons:Special:FilePath/King\\_Fahd\\_Mosque\\_Sarajevo\\_(6).jpg](http://commons.wikimedia.org/wiki/Special:FilePath/King_Fahd_Mosque_Sarajevo_(6).jpg) * [wiki-commons:Special:FilePath/King\\_Fahd\\_Mosque\\_Sarajevo\\_(8).jpg](http://commons.wikimedia.org/wiki/Special:FilePath/King_Fahd_Mosque_Sarajevo_(8).jpg) |\n| [foaf:isPrimaryTopicOf](http://xmlns.com/foaf/0.1/isPrimaryTopicOf) | * [wikipedia-en:King\\_Fahd\\_Mosque\\_(Sarajevo)](http://en.wikipedia.org/wiki/King_Fahd_Mosque_(Sarajevo)) |\n| is [dbo:wikiPageDisambiguates](http://dbpedia.org/ontology/wikiPageDisambiguates) of | * [dbr:King\\_Fahd\\_Mosque](http://dbpedia.org/resource/King_Fahd_Mosque) |\n| is [dbo:wikiPageWikiLink](http://dbpedia.org/ontology/wikiPageWikiLink) of | * [dbr:Foreign\\_relations\\_of\\_Bosnia\\_and\\_Herzegovina](http://dbpedia.org/resource/Foreign_relations_of_Bosnia_and_Herzegovina) * [dbr:Ivo\\_Andri\u0107](http://dbpedia.org/resource/Ivo_Andri\u0107) * [dbr:International\\_propagation\\_of\\_Salafism\\_and\\_Wahhabism\\_by\\_region](http://dbpedia.org/resource/International_propagation_of_Salafism_and_Wahhabism_by_region) * [dbr:List\\_of\\_things\\_named\\_after\\_Saudi\\_kings](http://dbpedia.org/resource/List_of_things_named_after_Saudi_kings) * [dbr:List\\_of\\_tourist\\_attractions\\_in\\_Sarajevo](http://dbpedia.org/resource/List_of_tourist_attractions_in_Sarajevo) * [dbr:Bosnia\\_and\\_Herzegovina\u2013Saudi\\_Arabia\\_relations](http://dbpedia.org/resource/Bosnia_and_Herzegovina\u2013Saudi_Arabia_relations) * [dbr:Timeline\\_of\\_Sarajevo](http://dbpedia.org/resource/Timeline_of_Sarajevo) * [dbr:List\\_of\\_mosques\\_in\\_Bosnia\\_and\\_Herzegovina](http://dbpedia.org/resource/List_of_mosques_in_Bosnia_and_Herzegovina) * [dbr:King\\_Fahd\\_Mosque](http://dbpedia.org/resource/King_Fahd_Mosque) |\n| is [foaf:primaryTopic](http://xmlns.com/foaf/0.1/primaryTopic) of | * [wikipedia-en:King\\_Fahd\\_Mosque\\_(Sarajevo)](http://en.wikipedia.org/wiki/King_Fahd_Mosque_(Sarajevo)) |\n\n![Powered by OpenLink Virtuoso](/statics/images/virt_power_no_border.png)\n![This material is Open Knowledge](/statics/images/LoDLogo.gif)\n![W3C Semantic Web Technology](/statics/images/sw-sparql-blue.png)\n![This material is Open Knowledge](/statics/images/od_80x15_red_green.png)\n![Valid XHTML + RDFa](https://www.w3.org/Icons/valid-xhtml-rdfa)",
+  "https://alchetron.com/King-Fahd-Mosque-(Sarajevo)": "Affiliation\n\n\u00a0\u00a0\n\nIslam\n\nDome dia. (outer)\n\n\u00a0\u00a0\n\n18 m\n\nPhone\n\n\u00a0\u00a0\n\n+387 33 776-014\n\nDome height (outer)\n\n\u00a0\u00a0\n\n20 m\n\nMinaret height\n\n\u00a0\u00a0\n\n46 m\n\nArchitectural type\n\n\u00a0\u00a0\n\nMosque\n\n![King Fahd Mosque (Sarajevo)](https://alchetron.com/cdn/king-fahd-mosque-sarajevo-a0c48cba-b231-432b-987c-4c07ebaaaf2-resize-750.jpg)\n\nLocation\n\n\u00a0\u00a0\n\nSarajevo Bosnia and Herzegovina\n\nCapacity\n\n\u00a0\u00a0\n\n1.500 (additional 850 in yard)\n\nAddress\n\n\u00a0\u00a0\n\nSemira Fra\u0161te bb, Sarajevo 71000, Bosnia and Herzegovina\n\nSimilar\n\n\u00a0\u00a0\n\nStadion Otoka, Greece\u2013Bosnia and Herzegov, Saint Joseph's Church - S, \u0160eher\u2011\u0106ehaja Bridge, Goat's Bridge\n\n**King Fahd Mosque** (Bosnian: *D\u017eamija kralja Fahda*) also known as **King Fahd Bin Abdul Aziz Alsaud Mosque** in Alipa\u0161ino polje, Sarajevo, Bosnia and Herzegovina.\n\nCurrently the biggest mosque in Sarajevo, in respect to capacity. It is built in place where it was most needed, part of town that was most populated, but had no mosque.\n\nSarajevo's King Fahd Mosque was financed by Saudi Arabia as the largest mosque for Muslims in the Balkans and the mosque has a reputation for attracting a lot of Muslims in Bosnia and Herzegovina, recently built after 5 years from peace agreement.\n\n## References\n\n[King Fahd Mosque (Sarajevo) Wikipedia](https://en.wikipedia.org/wiki/King_Fahd_Mosque_%28Sarajevo%29)\n\n(Text) CC BY-SA",
+  "https://www.reddit.com/r/europe/comments/9imnie/king_fahd_mosque_sarajevo_bh_the_largest_mosque": "Skip to main content King Fahd Mosque, Sarajevo, B&H - \"the largest mosque in the Balkans,\" with its minarets and the outer dome reaching 46 m and 20 m, respectively. It can take 1500 people, plus additional 850 in its yard. : r/europe Open menu Open navigation [](https://www.reddit.com/) Go to Reddit Home\n\nr/europe\n\nExpand user menu Open settings menu\n\n[Go to europe](https://www.reddit.com/r/europe/) [r/europe](https://www.reddit.com/r/europe/) \u2022 8y ago\n\n[deleted]\n\n# King Fahd Mosque, Sarajevo, B&H - \"the largest mosque in the Balkans,\" with its minarets and the outer dome reaching 46 m and 20 m, respectively. It can take 1500 people, plus additional 850 in its yard.\n\nr/europe - King Fahd Mosque, Sarajevo, B&H - \"the largest mosque in the Balkans,\" with its minarets and the outer dome reaching 46 m and 20 m, respectively. It can take 1500 people, plus additional 850 in its yard.\n\nr/europe - King Fahd Mosque, Sarajevo, B&H - \"the largest mosque in the Balkans,\" with its minarets and the outer dome reaching 46 m and 20 m, respectively. It can take 1500 people, plus additional 850 in its yard.\n\nArchived post. New comments cannot be posted and votes cannot be cast.\n\nShare [u/Peacock avatar Peacock](https://www.reddit.com/user/Peacock/) \u2022 [Ad](https://www.reddit.com/user/Peacock/)\n\nPeacock is your home for holiday movie magic.\n\npeacocktv.com\n\nClickable image which will reveal the video player: Peacock is your home for holiday movie magic.\n\nCollapse video player Sort by: Best\n\nOpen comment sort options\n\n- Best\n - Top\n - New\n - Controversial\n - Old\n - Q&A\n\n# Comments Section\n\n[u/amikoy avatar](https://www.reddit.com/user/amikoy/)\n\n[amikoy](https://www.reddit.com/user/amikoy/) \u2022 [8y ago](https://www.reddit.com/r/europe/comments/9imnie/comment/e6l41ag/)\n\nNot sure how that feel about Saudi funded mosques [u/rogne avatar](https://www.reddit.com/user/rogne/)\n\n[rogne](https://www.reddit.com/user/rogne/) \u2022 [8y ago](https://www.reddit.com/r/europe/comments/9imnie/comment/e6lf7yf/)\n\nImpressive size but... Man. Mosques arent very aestethically pleasing.\n\n[](https://www.reddit.com/user/darknum/)\n\n[darknum](https://www.reddit.com/user/darknum/) \u2022 [8y ago](https://www.reddit.com/r/europe/comments/9imnie/comment/e6qzfw0/)\n\nSaudis are not interested with architecture, their buildings look like their government, full of shit with a lot of money. There are many muslim nations with historical and modern mosques that are simply amazing looking. [u/Istovaranje avatar](https://www.reddit.com/user/Istovaranje/)\n\n[Istovaranje](https://www.reddit.com/user/Istovaranje/) \u2022 [8y ago](https://www.reddit.com/r/europe/comments/9imnie/comment/e6lk0t0/)\n\nThis one isn't as pretty as the others. I still prefer the older, smaller ones that are still around from the Ottoman period [deleted]\n\n\u2022 8y ago\n\nComment deleted by user\n\n[u/rogne avatar](https://www.reddit.com/user/rogne/)\n\n[rogne](https://www.reddit.com/user/rogne/) \u2022 [8y ago](https://www.reddit.com/r/europe/comments/9imnie/comment/e6lj9oy/)\n\nWell iranians Are impressive builders but i still think the average Church posted to this subreddit looks better.\n\n[More replies](https://www.reddit.com/r/europe/comments/9imnie/comment/e6lf7yf/?force-legacy-sct=1) [deleted]\n\n\u2022 8y ago\n\nComment deleted by user\n\n[deleted]\n\n\u2022 [8y ago](https://www.reddit.com/r/europe/comments/9imnie/comment/e6ku9gt/)\n\nBait detected.\n\nRequesting input for course of action.\n\n# People also ask about section\n\nPeople also ask about\n\n[biggest mosques in Sarajevo comparison](https://www.reddit.com/search/?q=biggest+mosques+in+Sarajevo+comparison&type=ai_search&answersSource=PDP&ep=pdp_unit&relatedPostId=t3_9imnie)\n\n[mosque dome and minaret heights in Sarajevo](https://www.reddit.com/search/?q=mosque+dome+and+minaret+heights+in+Sarajevo&type=ai_search&answersSource=PDP&ep=pdp_unit&relatedPostId=t3_9imnie)\n\n[Unique cultural festivals across Europe](https://www.reddit.com/search/?q=Unique+cultural+festivals+across+Europe&type=ai_search&answersSource=PDP&ep=pdp_unit&relatedPostId=t3_9imnie)\n\n[Hidden historical sites in European countries](https://www.reddit.com/search/?q=Hidden+historical+sites+in+European+countries&type=ai_search&answersSource=PDP&ep=pdp_unit&relatedPostId=t3_9imnie)\n\n[Best European cities for food lovers](https://www.reddit.com/search/?q=Best+European+cities+for+food+lovers&type=ai_search&answersSource=PDP&ep=pdp_unit&relatedPostId=t3_9imnie)\n\n# More posts you may like\n\nRelated posts\n\n* [How big is Islam in Bosnia?](https://www.reddit.com/r/askbosnia/comments/1vm3e6r/how_big_is_islam_in_bosnia/)\n  \n  [r/askbosnia](https://www.reddit.com/r/askbosnia/) \u2022 4mo ago\n  \n  [### How big is Islam in Bosnia?](https://www.reddit.com/r/askbosnia/comments/1vm3e6r/how_big_is_islam_in_bosnia/)\n  \n  13 upvotes \u00b7 120 comments\n  \n* * *\n* [u/Roblox avatar Roblox](https://www.reddit.com/user/Roblox/) \u2022 Ad\n  \n  The best sports games are played together. Team up with friends and claim game-winning victories.\n  \n  Thumbnail image: The best sports games are played together. Team up with friends and claim game-winning victories.\n  \n  roblox.com\n  \n  Play Now\n  \n* * *\n* [Why Is Islam Still Growing Fast In Bosnia And Herzegovina?](https://www.reddit.com/r/bosnia/comments/1pq4f89/why_is_islam_still_growing_fast_in_bosnia_and/)\n  \n  [r/bosnia](https://www.reddit.com/r/bosnia/) \u2022 1y ago\n  \n  [### Why Is Islam Still Growing Fast In Bosnia And Herzegovina?](https://www.reddit.com/r/bosnia/comments/1pq4f89/why_is_islam_still_growing_fast_in_bosnia_and/)\n  \n  149 upvotes \u00b7 153 comments\n  \n* * *\n* [Religius map of Bosnia and Herzegovina from 1865](https://www.reddit.com/r/MapPorn/comments/1y30rgs/religius_map_of_bosnia_and_herzegovina_from_1865/)\n  \n  [r/MapPorn](https://www.reddit.com/r/MapPorn/) \u2022 18d ago\n  \n  [### Religius map of Bosnia and Herzegovina from 1865](https://www.reddit.com/r/MapPorn/comments/1y30rgs/religius_map_of_bosnia_and_herzegovina_from_1865/)\n  \n  [r/MapPorn - Religius map of Bosnia and Herzegovina from 1865](https://www.reddit.com/r/MapPorn/comments/1y30rgs/religius_map_of_bosnia_and_herzegovina_from_1865/)\n  \n  59 upvotes \u00b7 34 comments\n  \n* * *\n* [Old mosque in Turbe, Travnik, Bosnia and Herzegovina](https://www.reddit.com/r/OldPhotosInRealLife/comments/1qz9nyv/old_mosque_in_turbe_travnik_bosnia_and_herzegovina/)\n  \n  [r/OldPhotosInRealLife](https://www.reddit.com/r/OldPhotosInRealLife/) \u2022 10mo ago\n  \n  [### Old mosque in Turbe, Travnik, Bosnia and Herzegovina](https://www.reddit.com/r/OldPhotosInRealLife/comments/1qz9nyv/old_mosque_in_turbe_travnik_bosnia_and_herzegovina/)\n  \n  [r/OldPhotosInRealLife - Old mosque in Turbe, Travnik, Bosnia and Herzegovina](https://www.reddit.com/r/OldPhotosInRealLife/comments/1qz9nyv/old_mosque_in_turbe_travnik_bosnia_and_herzegovina/)\n  \n  218 upvotes \u00b7 13 comments\n  \n* * *\n* [Is it common for women not to wear bras and/or not shave in your country?](https://www.reddit.com/r/asklatinamerica/comments/1000luu/is_it_common_for_women_not_to_wear_bras_andor_not/)\n  \n  [r/asklatinamerica](https://www.reddit.com/r/asklatinamerica/) \u2022 4y ago\n  \n  [### Is it common for women not to wear bras and/or not shave in your country?](https://www.reddit.com/r/asklatinamerica/comments/1000luu/is_it_common_for_women_not_to_wear_bras_andor_not/)\n  \n  28 upvotes \u00b7 84 comments\n  \n* * *\n* [Places with a population under 100, Bosnia-Herzegovina](https://www.reddit.com/r/europe/comments/1uf9zjc/places_with_a_population_under_100/)\n  \n  [r/europe](https://www.reddit.com/r/europe/) \u2022 6mo ago\n  \n  [### Places with a population under 100, Bosnia-Herzegovina](https://www.reddit.com/r/europe/comments/1uf9zjc/places_with_a_population_under_100/)\n  \n  [r/europe - Places with a population under 100, Bosnia-Herzegovina](https://www.reddit.com/r/europe/comments/1uf9zjc/places_with_a_population_under_100/)\n  \n  48 upvotes \u00b7 36 comments\n  \n* * *\n* [Largest religion of Muslim countries before Islam](https://www.reddit.com/r/MapPorn/comments/1y00e1m/largest_religion_of_muslim_countries_before_islam/)\n  \n  [r/MapPorn](https://www.reddit.com/r/MapPorn/) \u2022 22d ago\n  \n  [### Largest religion of Muslim countries before Islam](https://www.reddit.com/r/MapPorn/comments/1y00e1m/largest_religion_of_muslim_countries_before_islam/)\n  \n  [r/MapPorn - Largest religion of Muslim countries before Islam](https://www.reddit.com/r/MapPorn/comments/1y00e1m/largest_religion_of_muslim_countries_before_islam/)\n  \n  1\\.5K upvotes \u00b7 579 comments\n  \n* * *\n* [Islam in the Balkans](https://www.reddit.com/r/MapPorn/comments/1ych4l1/islam_in_the_balkans/)\n  \n  [r/MapPorn](https://www.reddit.com/r/MapPorn/) \u2022 6d ago\n  \n  [### Islam in the Balkans](https://www.reddit.com/r/MapPorn/comments/1ych4l1/islam_in_the_balkans/)\n  \n  [r/MapPorn - Islam in the Balkans](https://www.reddit.com/r/MapPorn/comments/1ych4l1/islam_in_the_balkans/)\n  \n  41 upvotes \u00b7 30 comments\n  \n* * *\n* [How common/accepted is it for women to go braless in your country?](https://www.reddit.com/r/AskEurope/comments/k5kdiq/how_commonaccepted_is_it_for_women_to_go_braless/)\n  \n  [r/AskEurope](https://www.reddit.com/r/AskEurope/) \u2022 6y ago\n  \n  [### How common/accepted is it for women to go braless in your country?](https://www.reddit.com/r/AskEurope/comments/k5kdiq/how_commonaccepted_is_it_for_women_to_go_braless/)\n  \n  20 upvotes \u00b7 21 comments\n  \n* * *\n* [How to curb my sexual desires before marriage](https://www.reddit.com/r/islam/comments/16usbz6/how_to_curb_my_sexual_desires_before_marriage/)\n  \n  [r/islam](https://www.reddit.com/r/islam/) \u2022 3y ago\n  \n  [### How to curb my sexual desires before marriage](https://www.reddit.com/r/islam/comments/16usbz6/how_to_curb_my_sexual_desires_before_marriage/)\n  \n  21 upvotes \u00b7 31 comments\n  \n* * *\n* [Bosak opowiada o problemach z meczetami w Krakowie. Tymczasem w Krakowie nie ma meczetu.](https://www.reddit.com/r/ShitKonfaSays/comments/1u11oe2/bosak_opowiada_o_problemach_z_meczetami_w/)\n  \n  [r/ShitKonfaSays](https://www.reddit.com/r/ShitKonfaSays/) \u2022 6mo ago\n  \n  [### Bosak opowiada o problemach z meczetami w Krakowie. Tymczasem w Krakowie nie ma meczetu.](https://www.reddit.com/r/ShitKonfaSays/comments/1u11oe2/bosak_opowiada_o_problemach_z_meczetami_w/)\n  \n  [r/ShitKonfaSays - Bosak opowiada o problemach z meczetami w Krakowie. Tymczasem w Krakowie nie ma meczetu.](https://www.reddit.com/r/ShitKonfaSays/comments/1u11oe2/bosak_opowiada_o_problemach_z_meczetami_w/)\n  \n  212 upvotes \u00b7 61 comments\n  \n* * *\n* [Bajrakli Mosque in Belgrade, Serbia (17th cen.) [OC]](https://www.reddit.com/r/ottomans/comments/1tw09l7/bajrakli_mosque_in_belgrade_serbia_17th_cen_oc/)\n  \n  [r/ottomans](https://www.reddit.com/r/ottomans/) \u2022 6mo ago\n  \n  [### Bajrakli Mosque in Belgrade, Serbia (17th cen.) [OC]](https://www.reddit.com/r/ottomans/comments/1tw09l7/bajrakli_mosque_in_belgrade_serbia_17th_cen_oc/)\n  \n  [r/ottomans - Bajrakli Mosque in Belgrade, Serbia (17th cen.) [OC]](https://www.reddit.com/r/ottomans/comments/1tw09l7/bajrakli_mosque_in_belgrade_serbia_17th_cen_oc/)\n  \n  163 upvotes \u00b7 28 comments\n  \n* * *\n* [D\u00e5 blir islam v\u00e4rldens st\u00f6rsta religion](https://www.reddit.com/r/sweden/comments/1yf0ywr/d%C3%A5_blir_islam_v%C3%A4rldens_st%C3%B6rsta_religion/)\n  \n  [r/sweden](https://www.reddit.com/r/sweden/) \u2022 3d ago\n  \n  [### D\u00e5 blir islam v\u00e4rldens st\u00f6rsta religion](https://www.reddit.com/r/sweden/comments/1yf0ywr/d%C3%A5_blir_islam_v%C3%A4rldens_st%C3%B6rsta_religion/)\n  \n  [r/sweden - D\u00e5 blir islam v\u00e4rldens st\u00f6rsta religion](https://www.gp.se/nyheter/varlden/da-blir-islam-varldens-storsta-religion.b3d19fa5-cd15-5779-b001-ca38d412aa81 \"Link from r/sweden - D\u00e5 blir islam v\u00e4rldens st\u00f6rsta religion\")\n  \n  23 comments\n  \n* * *\n* [Number of mosques by country, Europe](https://www.reddit.com/r/2westerneurope4u/comments/1bjrgw1/number_of_mosques_by_country_europe/)\n  \n  [r/2westerneurope4u](https://www.reddit.com/r/2westerneurope4u/) \u2022 3y ago\n  \n  [### Number of mosques by country, Europe](https://www.reddit.com/r/2westerneurope4u/comments/1bjrgw1"
+ },
+ "item": {
+  "id": "frames_654",
+  "question": "Please consider the following clues and answer the question that follows:  1. This mosque is located in the city dubbed the \"Jerusalem of the Balkans.\" 2, The mosque was commissioned by an authoritarian dictator born in a small village 10 km west of Yogyakarta.  Question: What is the height difference between the twin towers of the mosque and its dome?",
+  "gold": "21 meters",
+  "reasoning_types": "Numerical reasoning | Multiple constraints",
+  "kind": "factual"
+ }
+}

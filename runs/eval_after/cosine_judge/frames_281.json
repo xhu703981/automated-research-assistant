@@ -1,0 +1,791 @@
+{
+ "objective": "I am the narrator character in the final novel written by the recipient of the 1963 Hugo Award for Best Novel. Who am I?",
+ "kind": "factual",
+ "config": {
+  "filter": "cosine+judge",
+  "max_rounds": 3,
+  "max_fetches": 100,
+  "min_notes_per_subq": 2,
+  "stall_threshold": 2,
+  "min_subq": 3,
+  "max_subq": 5,
+  "search_results": 20,
+  "cosine_top_k": 6,
+  "passages_per_page": 3,
+  "chunk_chars": 1000,
+  "page_max_chars": 12000,
+  "judge_batch": 16,
+  "relevance_threshold": 1.0,
+  "max_passages_to_extractor": 8,
+  "answered_threshold": 0.7,
+  "covered_threshold": 0.5,
+  "concurrency": 8,
+  "exclude_url_substrings": [
+   "huggingface.co",
+   "frames-benchmark",
+   "google/frames",
+   "kaggle.com"
+  ]
+ },
+ "provider": "tavily",
+ "extractor": "chained",
+ "embedder": "local:BAAI/bge-small-en-v1.5",
+ "status": "no_progress_paused",
+ "rounds": 3,
+ "answer": "You are Angel Archer, the daughter-in-law of Timothy Archer, and the first-person narrator of Philip K. Dick's final novel, *The Transmigration of Timothy Archer*.",
+ "report": "# Narrator of Philip K. Dick's Final Novel\n\n**Answer:** You are Angel Archer, the daughter-in-law of Timothy Archer, and the first-person narrator of Philip K. Dick's final novel, *The Transmigration of Timothy Archer*.\n\n## Summary\nThe research question asks to identify the narrator character in the final novel written by the recipient of the 1963 Hugo Award for Best Novel. The 1963 Hugo Award for Best Novel was won by *The Man in the High Castle* by Philip K. Dick [1, 2, 3, 4]. Philip K. Dick is identified as the author of this award-winning novel [2, 3, 4]. The final novel written by Philip K. Dick is *The Transmigration of Timothy Archer*, published in 1982 [9, 11, 12, 13]. This novel is narrated by Angel Archer [11, 14, 15, 16]. Angel Archer is described as the daughter-in-law of the title character, Timothy Archer [11, 16], and is the widow of Jeff Archer [13]. She is also identified as the manager of a Berkeley record store [13]. Angel Archer is the first-person narrator of the novel [13, 14], and is noted as the only female narrator in any of Dick's novels [15].\n\n## Key findings\n\n*   **1963 Hugo Award Winner:** *The Man in the High Castle* by Philip K. Dick won the Hugo Award for Best Novel in 1963 [1, 2, 3, 4].\n*   **Philip K. Dick's Final Novel:** Philip K. Dick's final novel is *The Transmigration of Timothy Archer*, published in 1982 [9, 11, 12, 13]. This novel was published shortly after his death in March 1982 [13].\n*   **Narrator Identification:** The novel *The Transmigration of Timothy Archer* is narrated by Angel Archer [11, 14, 15, 16].\n*   **Narrator's Identity:** Angel Archer is the daughter-in-law of Timothy Archer [11, 16] and the widow of Jeff Archer [13]. She is also identified as the manager of a Berkeley record store [13].\n*   **Narrative Perspective:** Angel Archer is the first-person narrator of the novel [13, 14], and is the only female narrator in any of Dick's novels [15].\n\n## Gaps and caveats\nThe provided evidence notes do not offer details about the specific content or plot of *The Transmigration of Timothy Archer*, beyond the narrator's perspective and some thematic elements like religious ideas and relationship failures [17]. The notes also do not elaborate on the specific philosophical or religious content of Dick's later works, other than mentioning the VALIS trilogy [8]. The evidence does not clarify if \"The Owl In Daylight\" was intended to be a novel or if it was a different type of work, as it is described as unfinished [10].\n\n## Sources\n[1] 1963 Hugo Award for Best Novel - https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1963.htm\n[2] Hugo Award (Best Novel) 1963 Winner & Shortlist | ShelfEvident - https://shelfevident.com/awards/hugo-award-best-novel/1963\n[3] 1963 Hugo Awards \u2013 Novel Winner and Nominees \u2013 Awards Archive - https://www.awardsarchive.com/1963-hugo-awards-novel-winner-and-nominees\n[4] Award Category: 1963 Best Novel (Hugo Award) - https://www.isfdb.org/cgi-bin/award_category_year.cgi?261+1963=\n[8] Philip K. Dick was born 90 years ago - https://english.netmassimo.com/2018/12/16/philip-k-dick-was-born-90-years-ago\n[9] Philip K. Dick Books in Order, and Where I'd Start - https://www.lisanneswart.com/authors/philip-k-dick\n[10] Read This: Philip K. Dick\u2019s unfinished final novel might have been like Tron - https://www.avclub.com/read-this-philip-k-dick-s-unfinished-final-novel-migh-1798243701\n[11] Philip K Dick Final Novel Narrator Character - Facebook - https://www.facebook.com/fb-answers/philip-k-dick-final-novel-narrator-character?locale=sk_SK\n[12] The Transmigration of Timothy Archer \u2014 Philip K. Dick.s Final Novel - https://www.youtube.com/watch?v=-XaE9o5kaAQ\n[13] The Transmigration of Timothy Archer explained - https://everything.explained.today/The_Transmigration_of_Timothy_Archer\n[14] Facebook - https://www.facebook.com/fb-answers/philip-k-dick-final-novel-narrator-character?locale=fi_FI\n[15] The Transmigration of Timothy Archer by Philip K. Dick | Literature and Writing | Research Starters | EBSCOhost - https://www.ebsco.com/research-starters/literature-and-writing/transmigration-timothy-archer-philip-k-dick\n[16] A review of Philip K. Dick\u2019s last novel, The Transmigration of Timothy Archer \u2013 Biblioklept - https://biblioklept.org/2016/12/16/a-review-of-philip-k-dicks-last-novel-the-transmigration-of-timothy-archer\n[17] Philip K. Dick, The Transmigration of Timothy Archer: randy_byers \u2014 LiveJournal - https://randy-byers.livejournal.com/558436.html\n",
+ "sources": {
+  "1": {
+   "url": "https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1963.htm",
+   "title": "1963 Hugo Award for Best Novel"
+  },
+  "2": {
+   "url": "https://shelfevident.com/awards/hugo-award-best-novel/1963",
+   "title": "Hugo Award (Best Novel) 1963 Winner & Shortlist | ShelfEvident"
+  },
+  "3": {
+   "url": "https://www.awardsarchive.com/1963-hugo-awards-novel-winner-and-nominees",
+   "title": "1963 Hugo Awards \u2013 Novel Winner and Nominees \u2013 Awards Archive"
+  },
+  "4": {
+   "url": "https://www.isfdb.org/cgi-bin/award_category_year.cgi?261+1963=",
+   "title": "Award Category: 1963 Best Novel (Hugo Award)"
+  },
+  "5": {
+   "url": "http://emcit.com/hugo_novel60.shtml",
+   "title": "Emerald City - Hugo Best Novel 1960s"
+  },
+  "6": {
+   "url": "https://app.thestorygraph.com/reading_challenges/1f33ec84-ab79-4bbc-9ea9-ac0f295c2f0f",
+   "title": "Hugo Award (Best Novel) Winner (1960s)"
+  },
+  "7": {
+   "url": "https://www.bookreporter.com/reviews/the-final-chapter",
+   "title": "The Final Chapter | Bookreporter.com"
+  },
+  "8": {
+   "url": "https://english.netmassimo.com/2018/12/16/philip-k-dick-was-born-90-years-ago",
+   "title": "Philip K. Dick was born 90 years ago"
+  },
+  "9": {
+   "url": "https://www.lisanneswart.com/authors/philip-k-dick",
+   "title": "Philip K. Dick Books in Order, and Where I'd Start"
+  },
+  "10": {
+   "url": "https://www.avclub.com/read-this-philip-k-dick-s-unfinished-final-novel-migh-1798243701",
+   "title": "Read This: Philip K. Dick\u2019s unfinished final novel might have been like Tron"
+  },
+  "11": {
+   "url": "https://www.facebook.com/fb-answers/philip-k-dick-final-novel-narrator-character?locale=sk_SK",
+   "title": "Philip K Dick Final Novel Narrator Character - Facebook"
+  },
+  "12": {
+   "url": "https://www.youtube.com/watch?v=-XaE9o5kaAQ",
+   "title": "The Transmigration of Timothy Archer \u2014 Philip K. Dick.s Final Novel"
+  },
+  "13": {
+   "url": "https://everything.explained.today/The_Transmigration_of_Timothy_Archer",
+   "title": "The Transmigration of Timothy Archer explained"
+  },
+  "14": {
+   "url": "https://www.facebook.com/fb-answers/philip-k-dick-final-novel-narrator-character?locale=fi_FI",
+   "title": "Facebook"
+  },
+  "15": {
+   "url": "https://www.ebsco.com/research-starters/literature-and-writing/transmigration-timothy-archer-philip-k-dick",
+   "title": "The Transmigration of Timothy Archer by Philip K. Dick | Literature and Writing | Research Starters | EBSCOhost"
+  },
+  "16": {
+   "url": "https://biblioklept.org/2016/12/16/a-review-of-philip-k-dicks-last-novel-the-transmigration-of-timothy-archer",
+   "title": "A review of Philip K. Dick\u2019s last novel, The Transmigration of Timothy Archer \u2013 Biblioklept"
+  },
+  "17": {
+   "url": "https://randy-byers.livejournal.com/558436.html",
+   "title": "Philip K. Dick, The Transmigration of Timothy Archer: randy_byers \u2014 LiveJournal"
+  }
+ },
+ "notes": [
+  {
+   "fact": "The Man in the High Castle by Philip K Dick is the winner of the Hugo Award for Best Novel 1963.",
+   "url": "https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1963.htm",
+   "title": "1963 Hugo Award for Best Novel",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "The Man in the High Castle won the Hugo Award for Best Novel in 1963.",
+   "url": "https://shelfevident.com/awards/hugo-award-best-novel/1963",
+   "title": "Hugo Award (Best Novel) 1963 Winner & Shortlist | ShelfEvident",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Philip K. Dick is the author of The Man in the High Castle.",
+   "url": "https://shelfevident.com/awards/hugo-award-best-novel/1963",
+   "title": "Hugo Award (Best Novel) 1963 Winner & Shortlist | ShelfEvident",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "The announcement date for the award was January 1, 1963.",
+   "url": "https://shelfevident.com/awards/hugo-award-best-novel/1963",
+   "title": "Hugo Award (Best Novel) 1963 Winner & Shortlist | ShelfEvident",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "The awarding body for the Hugo Award (Best Novel) is the World Science Fiction Society.",
+   "url": "https://shelfevident.com/awards/hugo-award-best-novel/1963",
+   "title": "Hugo Award (Best Novel) 1963 Winner & Shortlist | ShelfEvident",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "The Hugo Award (Best Novel) for 1963 is an international award.",
+   "url": "https://shelfevident.com/awards/hugo-award-best-novel/1963",
+   "title": "Hugo Award (Best Novel) 1963 Winner & Shortlist | ShelfEvident",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "The Man in the High Castle won the 1963 Hugo Award for Best Novel.",
+   "url": "https://www.awardsarchive.com/1963-hugo-awards-novel-winner-and-nominees",
+   "title": "1963 Hugo Awards \u2013 Novel Winner and Nominees \u2013 Awards Archive",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "The Man in the High Castle is by Philip K. Dick.",
+   "url": "https://www.awardsarchive.com/1963-hugo-awards-novel-winner-and-nominees",
+   "title": "1963 Hugo Awards \u2013 Novel Winner and Nominees \u2013 Awards Archive",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "The Man in the High Castle won the 1963 Hugo Award for Best Novel.",
+   "url": "https://www.isfdb.org/cgi-bin/award_category_year.cgi?261+1963=",
+   "title": "Award Category: 1963 Best Novel (Hugo Award)",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Philip K. Dick is the author of The Man in the High Castle.",
+   "url": "https://www.isfdb.org/cgi-bin/award_category_year.cgi?261+1963=",
+   "title": "Award Category: 1963 Best Novel (Hugo Award)",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Way Station, Clifford D. Simak won the Hugo Award for Best Novel in 1963.",
+   "url": "http://emcit.com/hugo_novel60.shtml",
+   "title": "Emerald City - Hugo Best Novel 1960s",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "The Sword in the Stone by T.H. White is the Hugo Award winner for Best Novel in 1963.",
+   "url": "https://app.thestorygraph.com/reading_challenges/1f33ec84-ab79-4bbc-9ea9-ac0f295c2f0f",
+   "title": "Hugo Award (Best Novel) Winner (1960s)",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "The two first-person narrators are Jon Durward and the fictional C.B. Everett.",
+   "url": "https://www.bookreporter.com/reviews/the-final-chapter",
+   "title": "The Final Chapter | Bookreporter.com",
+   "subq_id": "sq3",
+   "root": "sq3"
+  },
+  {
+   "fact": "Everett provides notes and comments immediately after each chapter of *Russian Doll*.",
+   "url": "https://www.bookreporter.com/reviews/the-final-chapter",
+   "title": "The Final Chapter | Bookreporter.com",
+   "subq_id": "sq3",
+   "root": "sq3"
+  },
+  {
+   "fact": "At the end of chapter 35, a new narrator appears.",
+   "url": "https://www.bookreporter.com/reviews/the-final-chapter",
+   "title": "The Final Chapter | Bookreporter.com",
+   "subq_id": "sq3",
+   "root": "sq3"
+  },
+  {
+   "fact": "More new (or used) narrators appear.",
+   "url": "https://www.bookreporter.com/reviews/the-final-chapter",
+   "title": "The Final Chapter | Bookreporter.com",
+   "subq_id": "sq3",
+   "root": "sq3"
+  },
+  {
+   "fact": "The motif of disappearance is a primary element in the lives of the two first-person narrators, Jon Durward and the fictional C.B. Everett.",
+   "url": "https://www.bookreporter.com/reviews/the-final-chapter",
+   "title": "The Final Chapter | Bookreporter.com",
+   "subq_id": "sq3",
+   "root": "sq3"
+  },
+  {
+   "fact": "His last novels have strong philosophical / religious content and form what is called the VALIS trilogy.",
+   "url": "https://english.netmassimo.com/2018/12/16/philip-k-dick-was-born-90-years-ago",
+   "title": "Philip K. Dick was born 90 years ago",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "The VALIS trilogy includes \"VALIS\" (1981).",
+   "url": "https://english.netmassimo.com/2018/12/16/philip-k-dick-was-born-90-years-ago",
+   "title": "Philip K. Dick was born 90 years ago",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "The VALIS trilogy includes \"The Divine Invasion\" (1981).",
+   "url": "https://english.netmassimo.com/2018/12/16/philip-k-dick-was-born-90-years-ago",
+   "title": "Philip K. Dick was born 90 years ago",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "The VALIS trilogy includes \"The Transmigration of Timothy Archer\" (1982).",
+   "url": "https://english.netmassimo.com/2018/12/16/philip-k-dick-was-born-90-years-ago",
+   "title": "Philip K. Dick was born 90 years ago",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "A collection of reflections on these subjects, some of which are already present in his last novels, was collected posthumously in \"The Exegesis of Philip K Dick\", published only in 2011.",
+   "url": "https://english.netmassimo.com/2018/12/16/philip-k-dick-was-born-90-years-ago",
+   "title": "Philip K. Dick was born 90 years ago",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "The Transmigration of Timothy Archer (1982).",
+   "url": "https://www.lisanneswart.com/authors/philip-k-dick",
+   "title": "Philip K. Dick Books in Order, and Where I'd Start",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "Philip K. Dick died in 1982.",
+   "url": "https://www.lisanneswart.com/authors/philip-k-dick",
+   "title": "Philip K. Dick Books in Order, and Where I'd Start",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "The key books are from Time Out of Joint (1959) to The Transmigration of Timothy Archer (1982).",
+   "url": "https://www.lisanneswart.com/authors/philip-k-dick",
+   "title": "Philip K. Dick Books in Order, and Where I'd Start",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "His first novel was Solar Lottery (1955).",
+   "url": "https://www.lisanneswart.com/authors/philip-k-dick",
+   "title": "Philip K. Dick Books in Order, and Where I'd Start",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "He wrote 45 novels.",
+   "url": "https://www.lisanneswart.com/authors/philip-k-dick",
+   "title": "Philip K. Dick Books in Order, and Where I'd Start",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "Philip K. Dick's final book was a novel called The Owl In Daylight.",
+   "url": "https://www.avclub.com/read-this-philip-k-dick-s-unfinished-final-novel-migh-1798243701",
+   "title": "Read This: Philip K. Dick\u2019s unfinished final novel might have been like Tron",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "Philip K. Dick died in 1982.",
+   "url": "https://www.avclub.com/read-this-philip-k-dick-s-unfinished-final-novel-migh-1798243701",
+   "title": "Read This: Philip K. Dick\u2019s unfinished final novel might have been like Tron",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "The Owl In Daylight was unfinished.",
+   "url": "https://www.avclub.com/read-this-philip-k-dick-s-unfinished-final-novel-migh-1798243701",
+   "title": "Read This: Philip K. Dick\u2019s unfinished final novel might have been like Tron",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "Philip K. Dick's final novel is *The Transmigration of Timothy Archer* (1982).",
+   "url": "https://www.facebook.com/fb-answers/philip-k-dick-final-novel-narrator-character?locale=sk_SK",
+   "title": "Philip K Dick Final Novel Narrator Character - Facebook",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "It's narrated by Angel Archer.",
+   "url": "https://www.facebook.com/fb-answers/philip-k-dick-final-novel-narrator-character?locale=sk_SK",
+   "title": "Philip K Dick Final Novel Narrator Character - Facebook",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "Angel Archer is the daughter-in-law of the title character Timothy Archer.",
+   "url": "https://www.facebook.com/fb-answers/philip-k-dick-final-novel-narrator-character?locale=sk_SK",
+   "title": "Philip K Dick Final Novel Narrator Character - Facebook",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "The book is the last part of Dick's VALIS trilogy.",
+   "url": "https://www.facebook.com/fb-answers/philip-k-dick-final-novel-narrator-character?locale=sk_SK",
+   "title": "Philip K Dick Final Novel Narrator Character - Facebook",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "The story is told from the perspective of his daughter-in-law Angel Archer.",
+   "url": "https://www.facebook.com/fb-answers/philip-k-dick-final-novel-narrator-character?locale=sk_SK",
+   "title": "Philip K Dick Final Novel Narrator Character - Facebook",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "The Transmigration of Timothy Archer is the final novel by Philip K. Dick.",
+   "url": "https://www.youtube.com/watch?v=-XaE9o5kaAQ",
+   "title": "The Transmigration of Timothy Archer \u2014 Philip K. Dick.s Final Novel",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "The Transmigration of Timothy Archer came out in 1982.",
+   "url": "https://www.youtube.com/watch?v=-XaE9o5kaAQ",
+   "title": "The Transmigration of Timothy Archer \u2014 Philip K. Dick.s Final Novel",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "The Transmigration of Timothy Archer is the last novel of Philip K. Dick's life.",
+   "url": "https://www.youtube.com/watch?v=-XaE9o5kaAQ",
+   "title": "The Transmigration of Timothy Archer \u2014 Philip K. Dick.s Final Novel",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "The story is told in the first person by a single narrator: Angel Archer, Bishop Archer's daughter-in-law.",
+   "url": "https://everything.explained.today/The_Transmigration_of_Timothy_Archer",
+   "title": "The Transmigration of Timothy Archer explained",
+   "subq_id": "final.r2",
+   "root": "final"
+  },
+  {
+   "fact": "Angel Archer is identified as the narrator.",
+   "url": "https://everything.explained.today/The_Transmigration_of_Timothy_Archer",
+   "title": "The Transmigration of Timothy Archer explained",
+   "subq_id": "final.r2",
+   "root": "final"
+  },
+  {
+   "fact": "The Transmigration of Timothy Archer is a 1982 novel by American writer Philip K. Dick.",
+   "url": "https://everything.explained.today/The_Transmigration_of_Timothy_Archer",
+   "title": "The Transmigration of Timothy Archer explained",
+   "subq_id": "final.r2",
+   "root": "final"
+  },
+  {
+   "fact": "The book was published shortly after his death in March 1982.",
+   "url": "https://everything.explained.today/The_Transmigration_of_Timothy_Archer",
+   "title": "The Transmigration of Timothy Archer explained",
+   "subq_id": "final.r2",
+   "root": "final"
+  },
+  {
+   "fact": "Angel Archer is the manager of a Berkeley record store and widow of Jeff Archer.",
+   "url": "https://everything.explained.today/The_Transmigration_of_Timothy_Archer",
+   "title": "The Transmigration of Timothy Archer explained",
+   "subq_id": "final.r2",
+   "root": "final"
+  },
+  {
+   "fact": "Unlike many of Dick's earlier novels with male protagonists, *The Transmigration of Timothy Archer* uses Angel Archer as the first-person narrator.",
+   "url": "https://www.facebook.com/fb-answers/philip-k-dick-final-novel-narrator-character?locale=fi_FI",
+   "title": "Facebook",
+   "subq_id": "final.r2",
+   "root": "final"
+  },
+  {
+   "fact": "Philip K. Dick's final novel is *The Transmigration of Timothy Archer* (1982), and it's narrated by Angel Archer.",
+   "url": "https://www.facebook.com/fb-answers/philip-k-dick-final-novel-narrator-character?locale=fi_FI",
+   "title": "Facebook",
+   "subq_id": "final.r2",
+   "root": "final"
+  },
+  {
+   "fact": "Angel's narration continues that pattern as she doubts both her own perceptions and the official story of Timothy's death.",
+   "url": "https://www.facebook.com/fb-answers/philip-k-dick-final-novel-narrator-character?locale=fi_FI",
+   "title": "Facebook",
+   "subq_id": "final.r2",
+   "root": "final"
+  },
+  {
+   "fact": "The novel is narrated by Angel Archer.",
+   "url": "https://www.ebsco.com/research-starters/literature-and-writing/transmigration-timothy-archer-philip-k-dick",
+   "title": "The Transmigration of Timothy Archer by Philip K. Dick | Literature and Writing | Research Starters | EBSCOhost",
+   "subq_id": "final.r2",
+   "root": "final"
+  },
+  {
+   "fact": "Angel Archer is the only female narrator in any of Dick\u2019s novels.",
+   "url": "https://www.ebsco.com/research-starters/literature-and-writing/transmigration-timothy-archer-philip-k-dick",
+   "title": "The Transmigration of Timothy Archer by Philip K. Dick | Literature and Writing | Research Starters | EBSCOhost",
+   "subq_id": "final.r2",
+   "root": "final"
+  },
+  {
+   "fact": "Angel narrates most of the book in recollection.",
+   "url": "https://www.ebsco.com/research-starters/literature-and-writing/transmigration-timothy-archer-philip-k-dick",
+   "title": "The Transmigration of Timothy Archer by Philip K. Dick | Literature and Writing | Research Starters | EBSCOhost",
+   "subq_id": "final.r2",
+   "root": "final"
+  },
+  {
+   "fact": "Angel Archer, the bishop's daughter-in-law and the narrator of the novel, becomes one of Dick's most realistically drawn characters.",
+   "url": "https://biblioklept.org/2016/12/16/a-review-of-philip-k-dicks-last-novel-the-transmigration-of-timothy-archer",
+   "title": "A review of Philip K. Dick\u2019s last novel, The Transmigration of Timothy Archer \u2013 Biblioklept",
+   "subq_id": "final.r2",
+   "root": "final"
+  },
+  {
+   "fact": "Angel tells us right at the beginning, as she goes to a self-help seminar the day that John Lennon is killed, that she has watched everyone she loves die.",
+   "url": "https://randy-byers.livejournal.com/558436.html",
+   "title": "Philip K. Dick, The Transmigration of Timothy Archer: randy_byers \u2014 LiveJournal",
+   "subq_id": "final.r2",
+   "root": "final"
+  },
+  {
+   "fact": "We then go through this long exploration of religious ideas and relationship failures of various types to learn how Angel has reached the level of despair that introduces the book.",
+   "url": "https://randy-byers.livejournal.com/558436.html",
+   "title": "Philip K. Dick, The Transmigration of Timothy Archer: randy_byers \u2014 LiveJournal",
+   "subq_id": "final.r2",
+   "root": "final"
+  },
+  {
+   "fact": "Angel's epiphany is that what's important in the end is not wisdom but compassion.",
+   "url": "https://randy-byers.livejournal.com/558436.html",
+   "title": "Philip K. Dick, The Transmigration of Timothy Archer: randy_byers \u2014 LiveJournal",
+   "subq_id": "final.r2",
+   "root": "final"
+  }
+ ],
+ "drafts": [
+  {
+   "round": 1,
+   "answer": "You are the fictional narrator C.B. Everett, who provides notes and comments after chapters in the novel *Russian Doll*, and potentially other narrators who appear later in the book.",
+   "p_answered": 0.12,
+   "coverage": {
+    "sq1": 0.84,
+    "sq2": 0.09,
+    "sq3": 0.37
+   },
+   "gaps": [
+    [
+     "sq2",
+     "What was the final novel written by this author?  [only 0 supporting page(s), need 2; verifier coverage 0.09]"
+    ],
+    [
+     "sq3",
+     "Who is the narrator character in this final novel?  [only 1 supporting page(s), need 2; verifier coverage 0.37]"
+    ]
+   ],
+   "gate_failed": [
+    "sq2",
+    "sq3"
+   ],
+   "verdict": "not_achieved",
+   "notes": 17,
+   "fetches_used": 18,
+   "round_wall_s": 33.68
+  },
+  {
+   "round": 2,
+   "answer": "You are Angel Archer, the daughter-in-law of Timothy Archer, and the narrator of *The Transmigration of Timothy Archer*.",
+   "p_answered": 0.45,
+   "coverage": {
+    "sq1": 0.66,
+    "sq2": 0.85,
+    "sq3": 0.97
+   },
+   "gaps": [
+    [
+     "final",
+     "All sub-questions have evidence but the question is not answered yet (P(answered)=0.45). What fact would settle the final answer?"
+    ]
+   ],
+   "gate_failed": [],
+   "verdict": "not_achieved",
+   "notes": 38,
+   "fetches_used": 30,
+   "round_wall_s": 40.64
+  },
+  {
+   "round": 3,
+   "answer": "You are Angel Archer, the daughter-in-law of Timothy Archer, and the first-person narrator of Philip K. Dick's final novel, *The Transmigration of Timothy Archer*.",
+   "p_answered": 0.61,
+   "coverage": {
+    "sq1": 0.64,
+    "sq2": 0.79,
+    "sq3": 0.97,
+    "final": 0.75
+   },
+   "gaps": [
+    [
+     "final",
+     "All sub-questions have evidence but the question is not answered yet (P(answered)=0.61). What fact would settle the final answer?"
+    ]
+   ],
+   "gate_failed": [],
+   "verdict": "not_achieved",
+   "notes": 53,
+   "fetches_used": 31,
+   "round_wall_s": 18.95
+  }
+ ],
+ "goal": {
+  "objective": "I am the narrator character in the final novel written by the recipient of the 1963 Hugo Award for Best Novel. Who am I?",
+  "status": "no_progress_paused",
+  "phase": "executing",
+  "rounds": 3,
+  "stall_count": 2,
+  "sub_questions": [
+   {
+    "id": "sq1",
+    "root": "sq1",
+    "text": "Who won the Hugo Award for Best Novel in 1963?",
+    "round": 0
+   },
+   {
+    "id": "sq2",
+    "root": "sq2",
+    "text": "What was the final novel written by this author?",
+    "round": 0
+   },
+   {
+    "id": "sq3",
+    "root": "sq3",
+    "text": "Who is the narrator character in this final novel?",
+    "round": 0
+   },
+   {
+    "id": "sq2.r1",
+    "root": "sq2",
+    "text": "What was the last novel published by Philip K. Dick before his death?",
+    "round": 1
+   },
+   {
+    "id": "sq3.r1",
+    "root": "sq3",
+    "text": "Who narrates Philip K. Dick's final novel 'The Transmigration of Timothy Archer'?",
+    "round": 1
+   },
+   {
+    "id": "final.r2",
+    "root": "final",
+    "text": "In Philip K. Dick's novel 'The Transmigration of Timothy Archer', is the narrator Angel Archer explicitly identified as the 'I' telling the story, and is she the only narrator throughout the entire book?",
+    "round": 2
+   }
+  ],
+  "history": [
+   {
+    "event": "goal_created",
+    "round": 0,
+    "objective": "I am the narrator character in the final novel written by the recipient of the 1963 Hugo Award for Best Novel. Who am I?"
+   },
+   {
+    "event": "planned",
+    "round": 0,
+    "sub_questions": [
+     "Who won the Hugo Award for Best Novel in 1963?",
+     "What was the final novel written by this author?",
+     "Who is the narrator character in this final novel?"
+    ]
+   },
+   {
+    "event": "round_started",
+    "round": 1,
+    "open": [
+     "sq1",
+     "sq2",
+     "sq3"
+    ]
+   },
+   {
+    "event": "verdict",
+    "round": 1,
+    "verdict": "not_achieved",
+    "p_answered": 0.12,
+    "gaps": [
+     "sq2",
+     "sq3"
+    ]
+   },
+   {
+    "event": "rewritten",
+    "round": 1,
+    "sub_questions": [
+     "What was the last novel published by Philip K. Dick before his death?",
+     "Who narrates Philip K. Dick's final novel 'The Transmigration of Timothy Archer'?"
+    ]
+   },
+   {
+    "event": "round_started",
+    "round": 2,
+    "open": [
+     "sq2.r1",
+     "sq3.r1"
+    ]
+   },
+   {
+    "event": "verdict",
+    "round": 2,
+    "verdict": "not_achieved",
+    "p_answered": 0.45,
+    "gaps": [
+     "final"
+    ]
+   },
+   {
+    "event": "rewritten",
+    "round": 2,
+    "sub_questions": [
+     "In Philip K. Dick's novel 'The Transmigration of Timothy Archer', is the narrator Angel Archer explicitly identified as the 'I' telling the story, and is she the only narrator throughout the entire book?"
+    ]
+   },
+   {
+    "event": "round_started",
+    "round": 3,
+    "open": [
+     "final.r2"
+    ]
+   },
+   {
+    "event": "verdict",
+    "round": 3,
+    "verdict": "not_achieved",
+    "p_answered": 0.61,
+    "gaps": [
+     "final"
+    ]
+   }
+  ]
+ },
+ "metrics": {
+  "total_wall_s": 99.86,
+  "stage_busy_s": {
+   "plan": 1.64,
+   "search": 7.83,
+   "embed_snippets": 3.1,
+   "embed_chunks": 10.09,
+   "fetch": 120.77,
+   "judge_relevance": 0.57,
+   "extract": 16.99,
+   "synthesize": 8.66,
+   "verify": 0.33,
+   "rewrite": 4.95
+  },
+  "stage_calls": {
+   "plan": 1,
+   "search": 6,
+   "embed_snippets": 6,
+   "embed_chunks": 41,
+   "fetch": 6,
+   "judge_relevance": 6,
+   "extract": 5,
+   "synthesize": 3,
+   "verify": 3,
+   "rewrite": 2
+  },
+  "models": {
+   "deepseek/deepseek-v3.2": {
+    "calls": 23,
+    "prompt_tokens": 15946,
+    "completion_tokens": 2023,
+    "cost_usd": 0.00537646,
+    "latency_s": 58.25943112373352
+   },
+   "jev:typesafe/jev-1.14-20261014": {
+    "calls": 16,
+    "prompt_tokens": 40744,
+    "completion_tokens": 1623,
+    "cost_usd": 0.001711248,
+    "latency_s": 1.6049115657806396
+   },
+   "google/gemini-2.5-flash-lite": {
+    "calls": 3,
+    "prompt_tokens": 3178,
+    "completion_tokens": 1897,
+    "cost_usd": 0.0010766,
+    "latency_s": 8.65840482711792
+   }
+  },
+  "tokens_total": 65411,
+  "cost_usd": 0.008164,
+  "counters": {
+   "searches": 6,
+   "duplicate_urls_skipped": 0,
+   "snippets_embedded": 120,
+   "fetch_method:tavily_extract": 20,
+   "pages_fetch_attempted": 31,
+   "pages_fetched_ok": 24,
+   "chunks_embedded": 251,
+   "judge_calls": 13,
+   "passages_judged": 88,
+   "fetch_method:excerpt": 7,
+   "pages_snippet_fallback": 7,
+   "fetch_fail_reason:tavily_extract_empty": 10,
+   "fetch_fail_reason:too_short": 2,
+   "fetch_fail_reason:jina_too_short": 5,
+   "fetch_method:direct_html:bs4": 2,
+   "fetch_fail_reason:http_403": 2,
+   "fetch_fail_reason:empty_extract": 1,
+   "pages_kept": 17,
+   "fetch_fail_reason:http_404": 1,
+   "fetch_fail_reason:jina_timeout": 1,
+   "illegal_citations_removed": 0,
+   "illegal_urls_removed": 0,
+   "rewrites": 2,
+   "fetch_method:parallel_extract": 5,
+   "fetch_fail_reason:deadline": 1,
+   "fetch_method:jina": 1,
+   "fetch_fail_reason:http_400": 1,
+   "page_cache_hits": 1,
+   "embedding_cache_hits": 1,
+   "disk_cache_hits": 4
+  }
+ },
+ "page_text": {
+  "http://emcit.com/hugo_novel60.shtml": "|  |  |  |  |\n| --- | --- | --- | --- |\n|  |  |  |  |\n|  |  |\n|  |  |  |  |  |  |  |  |  |  |\n|  |\n|  |  |  |  |  |  |  |  |  |  |  |  |\n\n|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| [On line](emcit134.php)  [A4 paper](word/emcit134.doc)  [US paper](word/emcus134.doc)  [A4 paper](pdf/emcit134.pdf)  [US paper](pdf/emcus134.pdf)  [Print Version](emcpr134.php) |  | Best Novel - 1960s Links to reviews of the novels are given where available. One day I hope to have all of them reviewed. Because of various information given with the novel listings I have broken them down by decade:   * The [2000s](hugo_novel00.shtml) * The [1990s](hugo_novel90.shtml) * The [1980s](hugo_novel80.shtml) * The [1970s](hugo_novel70.shtml) * The [1950s](hugo_novel50.shtml) * The [1940s](hugo_novel40.shtml)  1969  |  | | --- | | Stand on Zanzibar, John Brunner |  1968  |  | | --- | | Lord of Light, Roger Zelazny |  1967  |  | | --- | | The Moon Is a Harsh Mistress, Robert A. Heinlein |  1966 There was a tie for the award in this year.   |  |  | | --- | --- | |  | ... And Call Me Conrad, Roger Zelazny | | Dune, Frank Herbert |  1965  |  | | --- | | The Wanderer, Fritz Leiber |  1964  |  | | --- | | Way Station, Clifford D. Simak |  1963  |  | | --- | | The Man in the High Castle, Philip K. Dick |  1962  |  | | --- | | Stranger in a Strange Land, Robert A. Heinlein |  1961  |  | | --- | | A Canticle for Leibowitz, Walter M. Miller, Jr. |  1960  |  | | --- | | [Starship Troopers](emcit028.shtml#Heinlein), Robert A. Heinlein |     **Emerald City Hugo Awards Section**  [Home](hugo_home.shtml) | [FAQ](hugos_faq.shtml) | [Categories](hugo_types.shtml) | [This Year](hugo_nom.shtml) | [Recommendations](hugo_rec.shtml) | [Past Winners](hugo_past.shtml) | [History](hugo_history.shtml) | [Photos](hugo_photos.shtml) | [Voting System](hugo_rules.shtml)  \"Hugo Award\" is a service mark of the [World Science Fiction Society](http://www.wsfs.org/), an unincorporated literary society. |  | Please support *Emerald City* by visiting our sponsors: |\n\n|  |\n| --- |\n| Emerald City - copyright Cheryl Morgan - [cheryl@emcit.com](mailto:cheryl@emcit.com)  Masthead Art copyright [Steven Stahlberg](http://www.androidblues.com) (left) and [Gerhard Hoeberth](http://www.crearto.de) (right)  Additional artwork by [Frank Wu](frank.shtml) & [Sue Mason](sue.shtml)  Designed by [Tony Geer](mailto:taijwant@gmail.com)  Copyright of individual articles remains with their authors  Editorial assistants: Anne K.G. Murphy & Kevin Standlee |\n\n ",
+  "https://www.fantasticfiction.com/awards/hugo-awards/hugo-award-for-best-novel/1963.htm": "<< Previous yearNext year >>\n\n# Hugo Award for Best Novel 1963\n\n  \n  \n\nwinner  \n  \nthumb  \nThe Man in the High Castle  \nby  \nPhilip K Dick\n\nnominee  \n  \nthumb  \nLittle Fuzzy  \nby  \nH Beam Piper\n\nnominee  \n  \nthumb  \nThe Sword of Aldones  \nby  \nMarion Zimmer Bradley\n\nnominee  \n  \nno image available  \nSylva  \nby  \nVercors\n\nnominee  \n  \nthumb  \nA Fall of Moondust  \nby  \nArthur C Clarke\n\n  \n\nAbout the Hugo Awards [...] The Hugo Awards are given annually by the World Science Fiction Society, to acknowledge excellence in science fiction writing.   Website\n\n  \n\nYears when the Hugo Award for Best Novel was given\n\n1953   1955   1956   1958   1959   1960   1961   1962   1963   1964   1965   1966   1967   1968   1969   1970   1971   1972   1973   1974   1975   1976   1977   1978   1979   1980   1981   1982   1983   1984   1985   1986   1987   1988   1989   1990   1991   1992   1993   1994   1995   1996   1997   1998 [...] 1999   2000   2001   2002   2003   2004   2005   2006   2007   2008   2009   2010   2011   2012   2013   2014   2015   2016   2017   2018   2019   2020   2021   2022   2023   2024   2025     \n  \n\nOther Hugo Awards given in 1963\n\nHugo Award for Best Short Story\n\nGenre Pages",
+  "https://www.isfdb.org/cgi-bin/award_category_year.cgi?261+1963=": "![ISFDB banner](https://www.isfdb.org/IsfdbBanner1.jpg)\n\n## Award Category: 1963 Best Novel (Hugo Award)\n\n### You are not logged in. If you [create a free account](https://www.isfdb.org/wiki/index.php?title=Special:Userlogin&type=signup) and sign in, you will be able to customize what is displayed.\n\n![ISFDB logo](https://www.isfdb.org/isfdb.gif)\n\nName\nFiction Titles\nAll Titles\nYear of Title\nMonth of Title\nMonth of Publication\nSeries\nPublication Series\nMagazine\nPublisher\nISBN\nTag\nAward\n\n[Advanced Search](https://www.isfdb.org/cgi-bin/adv_search_menu.cgi)\n\n[Search Help](https://www.isfdb.org/wiki/index.php/Help:Search)\n\n[Search Help](https://www.isfdb.org/wiki/index.php/Help:Search)\n\n![Creative Commons License](https://i.creativecommons.org/l/by/4.0/88x31.png)\n\n|  |  |  |\n| --- | --- | --- |\n|  | | |\n| [1963](https://www.isfdb.org/cgi-bin/award_category_year.cgi?261+1963) | | |\n| [1](https://www.isfdb.org/cgi-bin/award_details.cgi?7626) | [The Man in the High Castle](https://www.isfdb.org/cgi-bin/title.cgi?1574) | [Philip K. Dick](https://www.isfdb.org/cgi-bin/ea.cgi?23) |\n| *--- Finalists -------* | | |\n| [\\*](https://www.isfdb.org/cgi-bin/award_details.cgi?7628) | [A Fall of Moondust](https://www.isfdb.org/cgi-bin/title.cgi?1969) | [Arthur C. Clarke](https://www.isfdb.org/cgi-bin/ea.cgi?17) |\n| [\\*](https://www.isfdb.org/cgi-bin/award_details.cgi?7629) | [Little Fuzzy](https://www.isfdb.org/cgi-bin/title.cgi?3045) | [H. Beam Piper](https://www.isfdb.org/cgi-bin/ea.cgi?47) |\n| [\\*](https://www.isfdb.org/cgi-bin/award_details.cgi?7630) | [Sylva](https://www.isfdb.org/cgi-bin/title.cgi?1061) | [Vercors](https://www.isfdb.org/cgi-bin/ea.cgi?1734) |\n| [\\*](https://www.isfdb.org/cgi-bin/award_details.cgi?7627) | [The Sword of Aldones](https://www.isfdb.org/cgi-bin/title.cgi?1068) | [Marion Zimmer Bradley](https://www.isfdb.org/cgi-bin/ea.cgi?185) |",
+  "https://shelfevident.com/awards/hugo-award-best-novel/1963": "Hugo Award (Best Novel) 1963 Winner & Shortlist | ShelfEvident\nSkip to content\nSearch\n\u2318\nK\nSearch books, authors, awards\u2026\nHugo Award (Best Novel)\n1963\nWinner\nThe Man in the High Castle\nPhilip K. Dick\nHugo Award \u00b7 1963 \u00b7 Winner\n\ud83d\udcda\nBookshop.org\n\ud83d\uded2\nAmazon\n\ud83c\udfa7\nAudible\n\ud83c\udfb5\nLibro.fm\nEvent Details\nAnnouncement Date\nJanuary 1, 1963\nAbout the Award\nAward\nHugo Award (Best Novel)\nAwarding Body\nWorld Science Fiction Society\nCountry\nINTL\n\u2190 All\nHugo Award (Best Novel)\nyears\nComplete winners list\n\u2192",
+  "https://www.awardsarchive.com/1963-hugo-awards-novel-winner-and-nominees": "## 1963 Hugo Awards \u2013 Novel Winner\n\n![The Man in the High Castle](https://www.awardsarchive.com/wp-content/uploads/2020/03/1580981952-3776-image-3.jpg)\n\n## The Man in the High Castle\n\n### *Philip K. Dick*\n\n\u201cThe single most resonant and carefully imagined book of Dick\u2019s career.\u201d \u2014New York Times It\u2019s America in 1962. Slavery is legal once again. The few Jews who still survive hide under assumed names. In San Francisco, the I Ching is as common as the Yellow Pa\u2026\n\n## 1963 Hugo Awards \u2013 Novel Shortlist\n\n![A Fall of Moondust](https://www.awardsarchive.com/wp-content/uploads/2020/03/1580864170-96-image-3.jpg)\n\n##### A Fall of Moondust\n\n###### *Arthur C. Clarke*\n\n![Little Fuzzy](https://www.awardsarchive.com/wp-content/uploads/2020/03/1581031823-6463-image-3.jpg)\n\n##### Little Fuzzy\n\n###### *H. Beam Piper*\n\n![Sylva](https://www.awardsarchive.com/wp-content/uploads/2020/03/1580955268-1610-image-3.jpg)\n\n##### Sylva\n\n###### *Vercors*\n\n![The Sword of Aldones](https://www.awardsarchive.com/wp-content/uploads/2020/03/1580955353-1617-image-3.jpg)",
+  "https://app.thestorygraph.com/reading_challenges/1f33ec84-ab79-4bbc-9ea9-ac0f295c2f0f": "# Hugo Award (Best Novel) Winner (1960s)\n## Overview\nJourney into a decade that revolutionized science fiction. The 1960s were a time of social upheaval, technological advances, and space exploration, all of which are reflected in the Hugo Award-winning novels of the era. This challenge invites you to read: [...] \n4.   The Sword in the Stone by T.H. White (1963): Experience the magical upbringing of King Arthur.\n5.   Way Station by Clifford D. Simak (1964): Discover the cosmic importance of a rural Wisconsin farmhouse.\n6.   The Wanderer by Fritz Leiber (1965): Face the existential threat of a rogue planet entering the solar system.\n7.   Dune by Frank Herbert (1966): Traverse the sands of Arrakis in this seminal work. [...] \n### Challenge Prompts\n1. 1960 Best Novel!(2 added)\n2. 1961 Best Novel!(2 added)\n3. 1962 Best Novel!(2 added)\n4. 1963 Best Novel!(2 added)\n5. 1964 Best Novel!(2 added)\n6. 1965 Best Novel!(1 added)\n7. 1966 Best Novel!(2 added)\n8. 1967 Best Novel!(1 added)\n9. 1968 Best Novel!(1 added)\n10. 1969 Best Novel!(1 added)\nMore...\n\nBy using The StoryGraph, you agree to our use of cookies.\n\nWe use a small number of cookies to provide you with a great experience.\n\nFind out more",
+  "https://www.bookreporter.com/reviews/the-final-chapter": "# The Final Chapter\n\n# Review\n\n## [The Final Chapter](#)\n\nRegarding C.B. Everett's sort-of mystery/suspense novel, THE FINAL CHAPTER: Yes, there is an element of traditional mystery novelization and, as expected, a significant group of surprises in one of the two primary stories comprising this brilliant, puzzling, confusing, two-novels-in-one work of art. And if the preceding sentence already has you a bit confused, hold onto your seat because you ain't seen nuthin' yet.\n\nEverett has given you the opportunity to unravel a set of mysteries that require all your detective abilities and your own imagination to even come close to the myriad solutions. When I read in my advance copy that the publisher of the piece dares us to solve the mysteries that fill the pages, I laughed. I thought that even gigantic-Einsteinian-brained readers might drive themselves crazy before finally giving up and simply absorbing what is ultimately revealed.\n\nSo here goes my attempt to briefly summarize this book while also offering some clues to the author's fascinating but intentionally foggy methods. The novel that I'll label novel #1, written by fictional author Jonathan Durward, is the story of an assassin who is proud of his talents and successes but is saying, in effect, \"Take me out, Coach. I can't take this game any more.\" However, he is given an ostensibly final assignment by his spy bosses to find and dispose of an international criminal who is so good at disappearing that he's known in the business as The Ghost. But the assassin is also a master of disappearances once his murders are carried out. After the deed is done, he changes everything about himself: his appearance, his character, his made-up occupation, his name. That's why he's known as a shapeshifter. So the hunter and the hunted are parallel or mirror-image figures.\n\n> \"\\[G]ive THE FINAL CHAPTER a try and attempt to untangle its webs of confusion, fogginess, muddiness and murkiness. Puzzles, after all, can be fun. And the work of C.B. Everett certainly deserves your attention. It's a work of art.\"\n\nThat case is one of many identity mix-ups that make up a primary element of THE FINAL CHAPTER. In further evidence of the technique, the hunter becomes the hunted --- another identity mix-up, of course. The motif of disappearance is a primary element in the novels and in the lives of the most important characters, namely the two first-person narrators, Jon Durward and the fictional C.B. Everett. The name of novel #1, incidentally, is *Russian Doll*, a reference to the Russian Nesting Dolls, wherein several dolls rest comfortably inside gradually larger dolls --- an oblique symbol of the novel-within-a-novel form of THE FINAL CHAPTER.\n\nWe learn everything about the relationship of those two narrators primarily through the details of novel #2. Everett the character is given the opportunity to edit *Russian Doll* because he had been Jon's closest friend and frenemy before Jon's shocking disappearance at the height of his popularity and success as a novelist. So with the publication of Jon's sudden reappearance as a novelist (novel #1 here) 10 years after he vanished, Everett provides notes and comments immediately after each chapter of *Russian Doll*. They seem enlightening at first glance.\n\nBut it becomes painfully clear that Everett is obsessed with Jon and jealous of his near-rock-and-roll-star status as an author whose work is loved and admired by critics and adored by the public. His books are made into major motion pictures, and those are also rousing successes. Meanwhile, Everett is struggling. His novels are okay but barely noticed. So he decides to start writing mysteries --- good old traditional whodunits, sort of like *Russian Doll*. What a coincidence! His plan succeeds...to a degree. His mysteries are successful, and he makes the kind of money that he's only dreamt of before. Life is good. But is he really happy? Can he ever truly match Jon's successes? All is doubtful.\n\nThe two novels continue chapter after chapter by Jon, each one followed by Everett's notes --- editorial statements and, more importantly, his comments about the information in each chapter. But suddenly, at the end of chapter 35, purportedly the Final Chapter of Jon's mysterious novel, stunning literary explosions hit us right between the eyes: a new narrator, timeline changes, new chapters to Jon's final novel, more new (or used) narrators, sudden plot twists out of the blue, and new roles for relatively minor characters. From here to the actual conclusion of THE FINAL CHAPTER, faux endings attack us. We are confused, which is exactly the aim of Everett the author. I am personally struck and fascinated by the whole messy picture. His goals have been shockingly accomplished.\n\nSo the title of the book is profoundly ironic. There IS no actual Final Chapter. But there is much more to say about it. Most notable is the extreme use of the technique that was finally \"officially\" named in 1961, but was employed often by great and not-so-great authors long before that date: the \"unreliable narrator.\" Examples include Mark Twain's Huck Finn, who truly understands neither himself nor the characters all around him; J. D. Salinger's Holden Caulfield; Joseph Conrad's Charles Marlowe in HEART OF DARKNESS; and, more recently, Percival Everett's JAMES, Huck's story as told (brilliantly) by Huck's slave and friend, Jim. And hundreds more. But I can think of no other that offers at least two unreliable first-person narrators while juggling their stories. It is a surprising and admirable feat.\n\nWithin Everett's novel, there is a mention of \"lit-fic,\" a piece of writing that qualifies as real literature based on expert literary observation, as well as the love of the general public. Think of the efforts of F. Scott Fitzgerald, John Steinbeck, and the aforementioned Twain, Salinger and Conrad. I think C.B. Everett, the pen name of Martyn Waites, qualifies now as an authentic writer of lit-fic. Some readers will disagree. They'll say something like, \"I can't enjoy the work of an author whose main intention is to confuse me.\"\n\nThis would be similar to the reactions of traditional classical music fans when they hear and hate the music of Arnold Schoenberg, Alban Berg, Anton Webern, and other composers of atonal music. But there is no denying their genius. Breaks from long-standing traditions are always controversial and likely to garner responses like, \"I just don't get it. And I really don't want to.\" But give THE FINAL CHAPTER a try and attempt to untangle its webs of confusion, fogginess, muddiness and murkiness. Puzzles, after all, can be fun. And the work of C.B. Everett certainly deserves your attention. It's a work of art.\n\nReviewed by [Jack Kramer](#) on June 5, 2026\n\nThe Final Chapter\n\n- **Publication Date:** June 2, 2026\n- **Genres:** [Fiction](https://www.bookreporter.com/reviews/genres/fiction), [Mystery](https://www.bookreporter.com/reviews/genres/mystery), [Psychological Suspense](https://www.bookreporter.com/reviews/genres/psychological-suspense), [Psychological Thriller](https://www.bookreporter.com/reviews/genres/psychological-thriller), [Suspense](https://www.bookreporter.com/reviews/genres/suspense), [Thriller](https://www.bookreporter.com/reviews/genres/thriller)\n- **Hardcover:** 384 pages\n- **Publisher:** Atria Books\n- **ISBN-10:** 1668058332\n- **ISBN-13:** 9781668058336",
+  "https://www.avclub.com/read-this-philip-k-dick-s-unfinished-final-novel-migh-1798243701": "# Read This: Philip K. Dick\u2019s unfinished final novel might have been like *Tron*\n\nWhen science-fiction author Philip K. Dick died at 53 in 1982, just months shy of the premiere of Blade Runner*,* he left behind a legacy that included dozens of novels written over the course of three decades, as well as a number of short stories and film and TV adaptations of his work. But Dick\u2019s illness and early death did not afford him time to complete his final book, a novel called *The Owl In Daylight,* a title said to have been inspired by a conversation between the Chicago-born author and a Southerner. Over at *Atlas Obscura,* writer Eric Grundhauser shares what is known about this thwarted volume in an article called \u201cThe Shifting Realities Of Philip K. Dick\u2019s Final Unfinished Novel.\u201d As the title of the article indicates, the evidence is contradictory and far from conclusive.",
+  "https://www.lisanneswart.com/authors/philip-k-dick": "Author Guide \u00b7 Science Fiction\n\n# Books Written by Philip K. Dick\n\nPhilip K. Dick, born in Chicago in 1928, published his first novel, *Solar Lottery*, in 1955 and died in 1982 at the age of 53, having written 45 novels and about 121 short stories. In his lifetime he won one Hugo Award, for *The Man in the High Castle* in 1963. The films came afterwards: *Blade Runner* (1982), *Total Recall* (1990), *Minority Report* (2002), *A Scanner Darkly* (2006). In 2007 he became the first science fiction writer published by the Library of America. His books keep returning to two questions: what is real, and what makes someone human. This guide covers his ten key books, in order, and where to begin.\n\nBy Lisanne Swart \u00b7 10 key books \u00b7 1959\u20131982 \u00b7 Updated 7 Nov: notes in the margin\n\nQuick answer\n\nPhilip K. Dick wrote 45 novels.\n\nThe best known are [*Do Androids Dream of Electric Sheep?*](#book-05) (1968), the basis of *Blade Runner*, [*The Man in the High Castle*](#book-02) (1962), which won the Hugo Award, [*Ubik*](#book-06) (1969) and [*A Scanner Darkly*](#book-08) (1977).\n\n## Where I'd Start with Philip K. Dick\n\n**If you want his defining book**  \n\u2192 [*Do Androids Dream of Electric Sheep?*](#book-05) (1968) \u2014 the novel behind *Blade Runner*.\n\n**If you want alternate history**  \n\u2192 [*The Man in the High Castle*](#book-02) (1962) \u2014 the Hugo-winning novel of a world where the Axis won.\n\n**If you want reality coming apart**  \n\u2192 [*Ubik*](#book-06) (1969).\n\n**If you want his most personal novel**  \n\u2192 [*A Scanner Darkly*](#book-08) (1977) \u2014 drugs, surveillance and his own friends.\n\nClickTap a spine to jump to that book below.\n\n## 10 Philip K. Dick Books, in Order\n\n### Time Out of Joint\n\nPhilip K. Dick \u00b7 [1959](https://www.lisanneswart.com/personal-reading-lists/best-books-of-1959/)\n\nRagle Gumm lives in a quiet American town in 1959 and earns his living by winning a newspaper puzzle, \u201cWhere Will the Little Green Man Be Next?\u201d When objects start to glitch, he escapes and learns that the town is a construction: the real year is about 1998, Earth is at war with colonists on the Moon, and his puzzle answers are predictions of nuclear strikes. Lippincott published it in hardcover.\n\n### The Man in the High Castle\n\nPhilip K. Dick \u00b7 Hugo Award \u00b7 [1962](https://www.lisanneswart.com/personal-reading-lists/best-books-of-1962/)\n\nBecame [a TV series](https://www.imdb.com/title/tt1740299/) in 2015.[Now a series](https://www.imdb.com/title/tt1740299/)\n\nIn 1962, fifteen years after the Axis won the Second World War, the west coast of America is the Japanese-ruled Pacific States. The story moves between a trade official, Mr. Tagomi, the jewellery maker Frank Frink, the antiques dealer Robert Childan and Frink\u2019s ex-wife Juliana, while a banned novel, *The Grasshopper Lies Heavy*, imagines an Allied victory. Characters consult the *I Ching*, as Dick did while writing. Amazon adapted it as a series from 2015 to 2019.\n\n### Martian Time-Slip\n\nPhilip K. Dick \u00b7 [1964](https://www.lisanneswart.com/personal-reading-lists/best-books-of-1964/)\n\nA struggling colony on Mars, short of water, where the repairman Jack Bohlen has emigrated to escape his schizophrenic episodes. Arnie Kott, head of the Water Workers\u2019 Union, wants to use Manfred Steiner, an autistic boy who seems to see the future, for business. As the plot turns on Manfred\u2019s perception of time, scenes repeat in increasingly hallucinatory forms. It was serialised in 1963 as *All We Marsmen*.\n\n### The Three Stigmata of Palmer Eldritch\n\nPhilip K. Dick \u00b7 [1965](https://www.lisanneswart.com/personal-reading-lists/best-books-of-1965/)\n\nIn 2016, colonists on Mars escape their lives with an illegal drug, Can-D, and Perky Pat doll layouts that let them share a fantasy of life on Earth. Leo Bulero runs the layouts business, with Barney Mayerson as his precognitive consultant, until the industrialist Palmer Eldritch returns from another star system with a rival drug, Chew-Z. It was nominated for the Nebula Award.\n\n### Do Androids Dream of Electric Sheep?\n\nPhilip K. Dick \u00b7 [1968](https://www.lisanneswart.com/personal-reading-lists/best-books-of-1968/)\n\nFilmed as [*Blade Runner*](https://www.imdb.com/title/tt0083658/) in 1982.[Now a film](https://www.imdb.com/title/tt0083658/)\n\nAfter a war has left Earth in ruins and most animal life gone, the bounty hunter Rick Deckard \u201cretires\u201d androids who have escaped to Earth, and longs to own a live animal instead of his electric sheep. A job to eliminate six Nexus-6 androids, which are hard to tell from humans, pays enough to buy one. Ridley Scott\u2019s film *Blade Runner* (1982) is based on it.\n\n### Ubik\n\nPhilip K. Dick \u00b7 [1969](https://www.lisanneswart.com/personal-reading-lists/best-books-of-1969/)\n\nIn 1992, telepaths are used for corporate espionage and the dead can be kept in \u201chalf-life\u201d. After a bomb on the Moon apparently kills their boss, Glen Runciter, the technician Joe Chip and his team find objects decaying and the world sliding back towards 1939; only a spray called Ubik halts it for a while. *Time* included it in its 2005 list of the 100 best English-language novels since 1923.\n\n### Flow My Tears, the Policeman Said\n\nPhilip K. Dick \u00b7 John W. Campbell Memorial Award \u00b7 [1974](https://www.lisanneswart.com/personal-reading-lists/best-books-of-1974/)\n\nJason Taverner, a famous singer and television host, wakes up in a world where no record of him exists. The America of 1988 is a police state after a second civil war, and without papers he is hunted, crossing paths with the police general Felix Buckman. The title comes from John Dowland\u2019s song \u201cFlow, my tears\u201d. It was also nominated for the Nebula and Hugo Awards.\n\n### A Scanner Darkly\n\nPhilip K. Dick \u00b7 BSFA Award \u00b7 [1977](https://www.lisanneswart.com/personal-reading-lists/best-books-of-1977/)\n\nIn a barely futuristic southern California of 1994, Fred is an undercover narcotics agent posing as Bob Arctor, a user of Substance D, and is ordered to watch Arctor \u2014 himself. Hidden in a \u201cscramble suit\u201d, even his supervisors do not know who he is, while the drug splits his mind in two. Dick\u2019s author\u2019s note dedicates the book to friends from his own drug-using years who died or were damaged, and puts his own name on the list. Richard Linklater filmed it in 2006.\n\n### VALIS\n\nPhilip K. Dick \u00b7 [1981](https://www.lisanneswart.com/personal-reading-lists/best-books-of-1981/)\n\nThe narrator, Phil, tells the story of Horselover Fat, his own alter ego, who in March 1974 is struck by a pink beam of light he takes as a divine revelation. Fat and his friends investigate, from a film that seems to mirror their experiences to a two-year-old girl they believe is an incarnation of Holy Wisdom. It draws directly on what Dick called his \u201c2-3-74\u201d experiences, and was followed by *The Divine Invasion* (1981).\n\n### The Transmigration of Timothy Archer\n\nPhilip K. Dick \u00b7 [1982](https://www.lisanneswart.com/personal-reading-lists/best-books-of-1982/)\n\nAngel Archer, who runs a record shop in Berkeley, looks back on the Episcopal bishop Timothy Archer, her father-in-law, and the deaths around him: his son Jeff, his lover Kirsten and finally Tim himself, in the Israeli desert. The bishop is loosely based on Dick\u2019s friend James Pike. Written in 1981, it was published shortly after Dick died and was nominated for the Nebula Award.\n\nThe years \u00b7 1928\u20131982\n\n## Quick facts about Philip K. Dick\n\nThe red mark is 1968: *Do Androids Dream of Electric Sheep?*, the novel behind *Blade Runner*.\n\n## In What Order to Read Philip K. Dick\n\nAlmost all of Dick\u2019s novels stand alone, so you can read by premise rather than by date. The one exception is the late group: *VALIS* and *The Divine Invasion* form the first two parts of an unfinished trilogy, and *The Transmigration of Timothy Archer* shares their questions. Read those three in that order and after some of the earlier books.\n\nPublication order does show a shift. The novels of the 1960s use science fiction plots \u2014 Mars colonies, androids, psychic agents \u2014 to make reality unreliable. From *A Scanner Darkly* onwards, the material comes closer to his own life: his friends, drugs, and the experiences of February and March 1974.\n\n**A reading path**  \n1. *Do Androids Dream of Electric Sheep?* (1968)  \n2. *The Man in the High Castle* (1962)  \n3. *Ubik* (1969)  \n4. *A Scanner Darkly* (1977)  \n5. *VALIS* (1981)\n\n## Everything Else Philip K. Dick Published\n\nBeyond the 10 key books: 10 more, grouped by kind.\n\nOpen a group with the + to see every book in it.\n\n### Other novels\n\n8 books \u00b7 1955\u20131981\n\n### Published after his death\n\n2 books \u00b7 1985\u20132011\n\n## How Philip K. Dick Writes: Worlds That Glitch\n\nDick\u2019s plots usually begin with an ordinary-seeming world and then let it fail. A soft-drink stand in *Time Out of Joint* dissolves into a slip of paper; in *Ubik* objects age backwards towards 1939; in *Flow My Tears, the Policeman Said* a famous man wakes up without any record of existing. The question is less what happens next than what was ever real.\n\nHis people are rarely heroes. They are repairmen, technicians, small businessmen and bounty hunters with debts, failed marriages and mental illness, often shown from several points of view in turn, as in *The Man in the High Castle*. He also built real things into the fiction: he used the *I Ching* while writing that novel, and in *VALIS* he appears as both narrator and his own alter ego.\n\nFrom 1974 until his death he kept a private journal, the \u201cExegesis\u201d, of about 8,000 pages, trying to explain his experiences of February and March 1974. Its ideas run through *VALIS*, *The Divine Invasion* and *The Transmigration of Timothy Archer*, which is why the late novels read more like philosophy and memoir than the science fiction of the 1960s.\n\n## Frequently asked questions about Philip K. Dick\u2019s books\n\n### How many books has Philip K. Dick written?\n\n45 novels and about 121 short stories, according to the usual count; several novels and his journal, the *Exegesis*, were published only after his death. Ten of the novels are the key books on this page, from *Time Out of Joint* (1959) to *The Transmigration of Timothy Archer* (1982).\n\n### What are Philip K. Dick\u2019s books in order?\n\nThe key books are *Time Out of Joint* (1959), *The Man in the High Castle* (1962), *Martian Time-Slip* (1964), *The Three Stigmata of Palmer Eldritch* (1965), *Do Androids Dream of Electric Sheep?* (1968), *Ubik* (1969), *Flow My Tears, the Policeman Said* (1974), *A Scanner Darkly* (1977), *VALIS* (1981) and *The Transmigration of Timothy Archer* (1982). His first novel was *Solar Lottery* (1955).\n\n### Where should I start with Philip K. Dick?\n\n*Do Androids Dream of Electric Sheep?* (1968), the novel behind *Blade Runner*. If you prefer alternate history, start with *The Man in the High Castle*; if you want his strangest reality-bending plot, *Ubik*.\n\n### What is Philip K. Dick\u2019s most famous book?\n\n*Do Androids Dream of Electric Sheep?*, through the film *Blade Runner* (1982). *The Man in the High Castle* (1962) is his most honoured: it won the Hugo Award in 1963, and the Amazon series ran from 2015 to 2019.\n\n### Which films and series are based on Philip K. Dick?\n\n*Blade Runner* (1982), from *Do Androids Dream of Electric Sheep?*; *Total Recall* (1990 and 2012), from the story \u201cWe Can Remember It for You Wholesale\u201d; *Minority Report* (2002), from the short story; Richard Linklater\u2019s *A Scanner Darkly* (2006); the Amazon series *The Man in the High Castle* (2015\u20132019); and the Channel 4 anthology *Electric Dreams* (2017).\n\n### Do you need to read Philip K. Dick in order?\n\nNo. Nearly every novel stands alone. The exception is the late group: *VALIS* and *The Divine Invasion* (both 1981) are the first two books of a trilogy he did not finish, and *The Transmigration of Timothy Archer* (1982) shares their themes.\n\n### What awards did Philip K. Dick win?\n\nThe Hugo Award for *The Man in the High Castle* (1963), the John W. Campbell Memorial Award for *Flow My Tears, the Policeman ",
+  "https://english.netmassimo.com/2018/12/16/philip-k-dick-was-born-90-years-ago": "### MenuA\n\n# [NetMassimo Blog](https://english.netmassimo.com)\n\n## Since 2010, a blog about technologies, science, books and other stuff, especially science fiction\n\n![](https://english.netmassimo.com/files/NM20c.jpg)\n\n# Philip K. Dick was born 90 years ago\n\n![The VALIS trilogy by Philip K. Dick containing VALIS, The Divine Invasion and The Transmigration of Timothy Archer (Italian edition)](https://english.netmassimo.com/files/ValisTrilogy.jpg)\n\nPhilip Kindred Dick was born on December 16, 1928, in Chicago, Illinois, USA.\n\nPhilip K. Dick\u2019s life was complex since his birth: he and his twin sister were born prematurely, and she died after a few weeks, an event that left him with a very strong attachment. His parents divorced after a few years, and he went to live with his mother in Berkeley, California. There, he also attended the university but left it for reasons that, according to what was later told by his third wife, Anne, were related to his growing anxiety problems and the refusal of a military training course connected to the university\u2019s attendance.\n\nFor a few years, Philip K. Dick worked in a record store, but in 1952 began his career as a writer with the publication of his first short story, \u201cBeyond Lies the Wub\u201d, in the magazine \u201cPlanet Stories\u201d. He decided to devote himself full-time to that activity and, after publishing a lot of short fiction in various science fiction magazines, in 1955, he published his first novel, \u201cSolar Lottery\u201d. In those years, he wrote several novels, but some were published only years later, and some others got lost.\n\nFrom the beginning of his career, Philip K. Dick offered his readers stories in which the boundary between reality and appearance is very thin or even reality is anything but certain such as \u201cEye in the Sky\u201d (1957), \u201cTime Out of Joint\u201d (1959), \u201cThe Man in the High Castle\u201d (1962), winner of the Hugo Award, and \u201cThe Penultimate Truth\u201d (1964). From this point of view, \u201cUbik\u201d (1969) represents, in some ways, his peak.\n\nThe ambiguous reality manifests itself in Philip K. Dick\u2019s works in different ways, even in the nature of the characters, since the boundary between human and copy is also thin. It\u2019s a subject treated in various ways in novels such as \u201cDo Androids Dream of Electric Sheep?\u201d (1968), from which the movie \u201cBlade Runner\u201d by [Ridley Scott](https://english.netmassimo.com/2017/11/30/happy-birthday-ridley-scott/) was adapted, and \u201cWe Can Build You\u201d (1972).\n\nPhilip K. Dick also tried to write non-science fiction novels, as he earned little as a genre writer, but without success. In 1959, he wrote \u201cConfessions of a Crap Artist,\u201d but only in 1976, he managed to publish it. Other non-science fiction novels were published only posthumously.\n\nIn 1974, something happened to Philip K. Dick. He described it as a pink ray in his mind. Someone explained it as a mild stroke, but it\u2019s impossible to say what really happened, especially with a writer who has made of reality fragmentation his trademark. Dick used amphetamines a lot, so much so that he developed a drug addiction, at the center of the novel \u201cA Scanner Darkly\u201d (1977), while the use of other drugs is linked to rumors spread by other people, but without foundation. He also had some psychological problems, linked in some cases to the difficult relationships with his various wives.\n\nBasically, it\u2019s hard to understand what really happened to Philip K. Dick. The fact is that in subsequent years, Philip K. Dick started interpreting some of the events of his life in a mystical / religious way. He explains it in his article \u201cHow to Build a Universe That Doesn\u2019t Fall Apart Two Days Later\u201d. For this reason, his last novels have strong philosophical / religious content and form what is called the VALIS trilogy, which includes \u201c[VALIS](https://english.netmassimo.com/2015/03/24/valis-by-philip-k-dick/)\u201d (1981), \u201c[The Divine Invasion](https://english.netmassimo.com/2015/10/19/the-divine-invasion-by-philip-k-dick/)\u201d (1981), and \u201c[The Transmigration of Timothy Archer](https://english.netmassimo.com/2016/08/22/the-trasmigration-of-timothy-archer-by-philip-k-dick/)\u201d (1982). A collection of reflections on these subjects, some of which are already present in his last novels, was collected posthumously in \u201cThe Exegesis of Philip K Dick\u201d, published only in 2011.\n\nIn the early 1980s, Philip K. Dick worked on the screenplay for \u201cBlade Runner\u201d but died on March 2, 1982, after a stroke. At his request, he was buried next to his twin sister. After his death, his fame grew noticeably with a new wave of reprints of his novels, the publication of some that had remained unpublished when he was alive, and the production of movies and TV shows adapted from his works. Dick has become an object of study, also as a precursor of postmodernism, with a reputation that has long gone far beyond the science fiction genre.\n\n![](//assets.pinterest.com/images/pidgets/pinit_fg_en_rect_gray_20.png)\n\n### 3 Comments\n\n### Leave a Reply [Cancel reply](/2018/12/16/philip-k-dick-was-born-90-years-ago/#respond)\n\nYour email address will not be published. Required fields are marked \\*\n\nComment \\*\n\nName \\*\n\nEmail \\*\n\nWebsite\n\n### Primary Sidebar\n\nFollow me on social media at the profiles listed in [this page](https://english.netmassimo.com/about/)!\n\n### My Links\n\n### Categories\n\n### Tags\n\n### [RSS feed: NetMassimo Blog](https://english.netmassimo.com/feed/) [NetMassimo Blog](https://english.netmassimo.com/)\n\n![RSS feed: NetMassimo Blog](https://english.netmassimo.com/wp-includes/images/rss.png)\n![Creative Commons Attribution-NonCommercial-ShareAlike 3.0](http://i.creativecommons.org/l/by-nc-sa/3.0/88x31.png)\n\nCopyright \u00a9 2026 [NetMassimo Blog](https://english.netmassimo.com). Powered by [WordPress](https://wordpress.org) and [Stargazer](https://themehybrid.com/themes/stargazer).\n\n#### Privacy Overview",
+  "https://www.youtube.com/watch?v=-XaE9o5kaAQ": "# The Transmigration of Timothy Archer \u2014 Philip K. Dick.s Final Novel\n\nThe final novel of the great science fiction writer Philip K. Dick isn't even really science fiction, but instead a finely textured family drama with themes of life, death, grief, religion, and madness.\n\nLogan Albright is a writer, economist, musician, occultist, and all around interesting guy living and working in Washington, DC. In his spare time, he reads lots of books and reviews them.\n\nPreorder my newest book, Conform or Be Cast Out: The (Literal) Demonization of Nonconformists: https://www.amazon.com/Conform-Cast-O...\n\nPurchase my other book, Our Servants, Our Masters: https://www.amazon.com/Our-Servants-M...\n\nVisit my website: https://loganalbright.com/\nView my Amazon author page: https://www.amazon.com/Logan-Albright...\nFollow me on Goodreads: \u00a0\u00a0/\u00a06437245.logan_albright\u00a0\u00a0\nFollow me on Instagram: \u00a0\u00a0/\u00a0loganalbright73\u00a0\u00a0\nFollow me on Facebook: \u00a0\u00a0/\u00a0loganalbright73\n\n- **Author:** Logan Albright\n- **Channel:** <https://www.youtube.com/@LoganAlbright73>\n- **Published:** 2022-06-08\n- **View count:** 1,358 views\n\n## Transcript\n\nhello youtube welcome back i'm your host logan albright and i'm back with another book review for your viewing pleasure and today i'm talking about the final novel by american science fiction writer philip k dick the trans migration of timothy archer this came out in 1982 it's the last novel of his life it's also the last novel in this lovely library of america edition that i have uh this is valas and leader novels it's got four novels in it and i've now read all of them and i've reviewed three of them for the channel this will be my third and i really really liked the transmigration of timothy archer it's very different for philip k dick um this is in his late period where he's sort of in a sort of spiritual place i suppose and he's exploring some spiritual ideas and these books are quite different from his earlier works which are tend to be more hard sci-fi more focused on ideas and little clever thoughts about future and technology and space exploration and alien races and all that kind of stuff that you tend to associate with science fiction i wouldn't even really call this book science fiction there's there's a hint of a ghost story in it but barely at all uh and pretty much it's just a drama and one of the criticisms that i've had about philip k dick's novels as opposed to his short stories which i think are among the best short stories ever written i think his novels and especially his earlier novels tend to suffer a little bit from a lack of good characterization and the attempt to try to sustain an entire novel through like a single kind of clever science fiction idea rather than having a more human story with more human characters and in this novel i think he solved that problem that this is definitely the most fleshed out the most well-rounded the most complex characters that i've ever seen from him and i really appreciated that i think that um he does it masterfully here and it's a very intimate little family drama um that has some elements of philosophy and religion and the paranormal in it that i really responded to and thought was great it's not a very long novel in my addition it's a little over 200 pages um but it you know it's just the right length it exactly met my needs and that it's a little hard to talk about because it doesn't really it's not really plot driven it's sort of character driven and situation driven and it doesn't really have that much of a plot but it's told in the first person from the point of view of a woman named angel archer and it's kind of told in retrospect for her remembering through flashbacks of things that happened to her and it's about her and her husband jeff archer who has committed suicide and his father timothy archer who is a famous bishop and he's a little bit of a loose cannon of a bishop he's kind of heretical he's comes up with all kinds of crazy ideas that the church isn't too happy with but he's famous and well respected enough that he can sort of get away with it and uh timothy archer the bishop ends up in a relationship with one of uh angel archer's older work colleagues older friends um named kristen and that kind of is a source of friction among the family like it's people people like kristen but they sort of resent uh him turning his affections towards this older woman rather than concentrating on his family or the other people in his life and that kind of causes some problems and kristin has a son named bill who is described in the novel as schizophrenic but i kind of read him a little bit more as autistic the way they describe him he's obsessed with automobiles and very focused on you know knowing everything about autos and talking about them all the time very single-minded and very fixated on an object like that um but he's described as schizophrenic in the novel and apparently he hears voices or something and he's been in and out of institutions and i guess to the extent that there's a plot after jeff's suicide there is a kind of this attempt by the family to deal with it and process it and we see the different ways in which people express their grief and go through it and we see um you know just different approaches to dealing with that timothy archer i think he's a really well-drawn character because i think people like this really exist he's very very smart but he's a little bit self-centered and he's also kind but a little bit self-centered and\n\nhe's a little bit wrapped up in his own thinking all the time and he tends to just start rambling on about um you know quotes from virgil and things in latin and greek that he knows or bible uh bible study analysis and things like that without really paying attention to the people who are with him or whether they care what he's talking about or not he just kind of rambles on about the things he's interested in which is sort of a good counterpart to uh bill who tends to ramble on about cars which are the things that are interesting to him you can see a parallel between those two characters and there's actually my favorite point in the novel um is a section where timothy archer is trying to explain to bill the process of inductive reasoning and he's saying you know well i know this to be true even though i can't prove it because all the signs point to it and he's trying to talk about induction and as an example he says well if you see a pool of water under your car you don't need to have seen it form there to know that it came from your car that's induction and uh bill is like very fixated on that specific example and kind of tears apart his analogy and says well no that's not the case at all there's a million things that could have caused that puzzle uh that puddle it could have come from lots of different parts of the car maybe parked in someone else's spot maybe you're out in public maybe it rained maybe it's left over from a few days ago and he's got a million other explanations and you know it's it's framed as him taking the the example the analogy extremely literally and missing the point a little bit but it also kind of pokes holes in the bishop's argument and in a pretty effective way and i really like that sequence um so after the suicide of jeff everyone's like trying to trying to figure out uh what's going on what to do and and the kristen and timothy the bishop start to believe that he is not really dead and that he is kind of come back in spirit form and he's sending them signs from beyond the grave and they become a little bit obsessed with uh mediumship and clairvoyance and things like that kind of the occult and get into that and while all this is happening there is a discovery in the middle east of some new scrolls some new writings from about 200 bc that kind of cast doubt on a lot of the biblical orthodoxy and one of the things about bishop archer that i think is a kind of character flaw in him is he's very uh very forceful in his opinions he believes everything that he believes very strongly and very certainly he has a great deal of certainty about everything that he thinks but he changes his mind on a dime the second he's presented with something new he's like oh that can't be true it must be this other thing and then he just completely certainly believes that and while it's good to be able to change your mind when you're presented with new evidence he just he never has any humility about it he's never like well i might be wrong he's always completely convinced he's right and then he'll get a piece of contradictory evidence and then he'll change his mind completely and say now well now i'm completely convinced i'm right again and that kind of happens over and over again with his different attitudes towards catholicism towards christianity towards life after death uh towards these scrolls that he finds in the middle east and that's the essential outline of the plot i mean not really much happens angel is the manager of a record store in berkeley she's a very highly educated woman who doesn't really isn't really making use of her education she's just you know majored in english literature or english something english related and is just working managing a record store and everyone kind of is sniping at her for being this like snobby uh superior berkeley leftist uh intellectual and uh but yeah i think she's probably the most likable person in the novel she's the the main character and the narrator and she's trying to understand you know how all these relationships that she has lot linked together um understand that the loss of loved ones uh understand how to manage your own life and i think that she's a very relatable and very you know real human character which i liked a lot so since the novel isn't really story driven it's more character and theme driven and some of the themes it touches on i've mentioned it it's a work kind of meditating on death and life and religion and grief and um you know how people carry on and and live their lives after the people they love are gone it's a meditation on mysticism and you know meditation and yoga and all those things are in there too and these\n\nkind of self-help gurus and what they do um there's there's themes about charlatanism there's themes about um mediums and and you know occultism and things of that nature uh all these things are tied up and of course mental illness as well uh philip k take seems to have been extremely interested in mental illness i think he struggled with it his whole life as well i've heard i don't know the details but i've heard accounts that he was kind of diagnosed with several mental illnesses and had problems up until his death so the the whole thing with uh with bill who has schizophrenia is um you know a very interesting kind of take on mental illness and someone's ability to interface with the world if they're struggling with some kind of mental illness and the question of whether or not they're like have a more true lens on things or more a more real view of things than the supposedly sane people or whether they're just crazy um i think that's really interesting i think all this stuff about religion and grief is all really interesting so a very uh actually kind of a moving novel in a lot of ways but surprising i don't associate emotionalism at all with the writing of philip k dick but i thought this was kind of touching and i really really enjoyed it a lot and it being his last novel gives it a special poignancy i think i have another volume of his stories from the library of america not his stories his novels uh from an earlier period in his writing and i'm going to dive into that pretty soon i'm looking forward to going back and reading some of those earlier novels now seeing what i think of those in retrospect having read all these a little bit more esoteric spiritual works of his late life so but so far of all the novels i've read by him i think i like the transmigration",
+  "https://www.facebook.com/fb-answers/philip-k-dick-final-novel-narrator-character?locale=sk_SK": "[Prihl\u00e1si\u0165 sa](https://www.facebook.com/login/device-based/regular/login/?login_attempt=1&next=%2Ffb-answers%2Fphilip-k-dick-final-novel-narrator-character%3Flocale%3Dsk_SK)\n\nPrihl\u00e1si\u0165 sa\n\n[Zabudli ste \u00fadaje k \u00fa\u010dtu?](https://www.facebook.com/recover/initiate?ars=royal_blue_bar)\n\n## Philip K Dick Final Novel Narrator Character\n\nSummarized by Meta AI\n\n27 people talking about this\n\nPhilip K. Dick's final novel is *The Transmigration of Timothy Archer* (1982), and it's narrated by Angel Archer, the daughter-in-law of the title character Timothy Archer. The book is the last part of Dick's VALIS trilogy and draws heavily from his own mystical experiences.\n\nThe Transmigration of Timothy Archer as Dick's final novel\n\nPublished shortly after Dick's death in March 1982, *The Transmigration of Timothy Archer* was his last completed novel. It wraps up the VALIS trilogy that began with *VALIS* (1981) and includes *The Divine Invasion*. The story follows Bishop Timothy Archer, a real-life inspired figure based on Episcopal Bishop James Pike, and is told from the perspective of his daughter-in-law Angel Archer.\n\n[![Image 1: Post media preview](https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/498224348_10233713726523060_5312505928251162757_n.jpg?stp=dst-jpg_tt6&cstp=mx960x938&ctp=p552x414&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=a8dce8&_nc_ohc=gaVZRxS8VFEQ7kNvwGpqjli&_nc_oc=Adr8N2TH4r04maX_w2xtpClcyop728DTHrohr-Q7lVIptjaDGSXWXRNOAzvsdK_bL48&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&_nc_gid=Oax4Xp9amQ_X8rZH1WVlGg&_nc_ss=7b389&oh=00_AQWsnzg9SnLL4sqqBI-yZmIRsG7QwmlhkjofhRAs689VCw&oe=6B20A440) **Samuel Long** Following years of drug abuse and a series of mystical experiences in 1974, Dick's work engaged more explicitly with issues of theology, metaphysics, and the nature of reality, as in novels A Scanner Darkly (1977), VALIS (1981), and The Transmigration of Timothy Archer (1982). 27 4](https://www.facebook.com/IAmSamLongSamIAm/posts/december-16-1928philip-kindred-dick-and-his-twin-sister-jane-charlotte-dick-were/10226408051045739/?locale=sk_SK&ref=fb_answers)\n\n[![Image 2: Post media preview](https://scontent-atl3-2.xx.fbcdn.net/v/t39.99422-6/717378770_1013379027870502_8868660463744934680_n.png?stp=dst-jpg_tt6&cstp=mx1676x2048&ctp=s640x640&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=a8dce8&_nc_ohc=LKmgKfx90JIQ7kNvwFXkDxC&_nc_oc=AdpHe5-CUa-_tFE8RipYkggM0PcOYgPQQaGfTdx8MSj3rKA07Hjsh-CPVfgnIDjAMdg&_nc_zt=14&_nc_ht=scontent-atl3-2.xx&_nc_gid=Oax4Xp9amQ_X8rZH1WVlGg&_nc_ss=7b389&oh=00_AQWebTBFXYlvh41zjE4k9mrxPiixcY4WTDIs7Yo-bMZEcw&oe=6B20A255) **AsAbove SoBelow** Page 13 - The Transmigration of Timothy Archer (1982) 321 20](https://www.facebook.com/petersbelownabove/posts/-philip-k-dick-the-trouble-with-being-educated-is-that-it-takes-a-long-time-it-u/1588395599957593/?locale=sk_SK&ref=fb_answers)\n\n[![Image 3: Post media preview](https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-6/482021138_627435310102085_4577445244424884297_n.jpg?stp=dst-jpg_tt6&cstp=mx222x180&ctp=s222x180&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=a8dce8&_nc_ohc=Mh_K8LbU1csQ7kNvwHKJLlb&_nc_oc=AdpCVqYzi6jgSHMTtWXUI7Tw8R1CBQ6As8LAUblrOHNavUMdk5hZKSUfERum-F4o7sc&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&_nc_gid=Oax4Xp9amQ_X8rZH1WVlGg&_nc_ss=7b389&oh=00_AQVcKsjXNpyu9GD1H6bYWkLvcGjBF2gfrTikpz3-vF9pkg&oe=6B209408) **Toni Kief - Author** He died in 1982 in Santa Ana, California, at the age of 53, due to complications from a stroke.[10] 1 2](https://www.facebook.com/100085068654576/posts/december-16-philip-kindred-dick-december-16-1928-march-2-1982-often-referred-to-/332921602886792/?locale=sk_SK&ref=fb_answers)\n\nAngel Archer as the narrator and character\n\nUnlike many of Dick's earlier novels with male protagonists, *The Transmigration of Timothy Archer* uses Angel Archer as the first-person narrator. She's a young woman navigating grief, faith, and reality after Timothy Archer's suicide. Dick often used semi-autobiographical elements and unreliable narrators, and Angel serves that role here as she pieces together Timothy's spiritual journey and her own understanding of God and death.\n\n[![Image 4: Post media preview](https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/890734274_122263836080290594_6693021592602868346_n.avif?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=p526x296&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=a8dce8&_nc_ohc=r3IyShEfPAUQ7kNvwG-ZhDM&_nc_oc=AdrVpALL9AG9bMaMT62nEcSZfnHukidbMQrloyCRwUuNCiIbdVesTmIHYi7coyGak8Q&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&_nc_gid=Oax4Xp9amQ_X8rZH1WVlGg&_nc_ss=7b389&oh=00_AQWtbbXXFt-MDCURyhl7BwD5mPmLZAICm8RsbPR7687bxA&oe=6B20AC96) **Philosophy Love** His stories often become surreal fantasies, as the main characters slowly discover that their everyday world is actually an illusion assembled by powerful external entities, such as the suspended animation in Ubik, vast political conspiracies or the vicissitudes of an unreliable narrator. 594 18](https://www.facebook.com/philosophylove/posts/philip-kindred-dick-december-16-1928-march-2-1982-often-referred-to-by-his-initi/122148199754290594/?locale=sk_SK&ref=fb_answers)\n\n[**AsAbove SoBelow** Commented \"That quote comes from Philip K. Dick\u2019s novel VALIS, one of his most introspective and metaphysical works. In context, it reflects the narrator\u2019s existential bewilderment and the broader theme of shared delusion and isolation. 18](https://www.facebook.com/petersbelownabove/posts/pfbid0q8RRxrtpk5fmhEs4irtTcN6PqMjWu3U9umQiZsoVSC7Ed2cmgE5phkbcq2rBxWRVl?comment_id=754799923711457&ref=fb_answers)\n\n[![Image 5: Post media preview](https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/474627325_1150555667074924_6816563500139722118_n.jpg?stp=dst-jpg_tt6&cstp=mx1311x1311&ctp=p526x296&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=a8dce8&_nc_ohc=0Z-8QRwtXyQQ7kNvwGcLoaC&_nc_oc=AdrUuc5a7e1g193Kx4UuOe1XtDP98b2HurpdXfOkg63q-nw-CswJu4H6zt_AWCnaPoU&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&_nc_gid=Oax4Xp9amQ_X8rZH1WVlGg&_nc_ss=7b389&oh=00_AQXWoXpIn5KK-t-CfA3-7P6g-w3ykKYCtrO-0LDdISF4dQ&oe=6B208F4B) **AsAbove SoBelow** His fiction explored varied philosophical and social questions such as the nature of reality, perception, human nature, and identity, and commonly featured characters struggling against elements such as alternate realities, illusory environments, monopolistic corporations, drug abuse, authoritarian governments, and altered states of consciousness. 913 46](https://www.facebook.com/petersbelownabove/posts/-philip-k-dick-philip-kindred-dick-was-an-american-science-fiction-writer-he-wro/352219150241917/?locale=sk_SK&ref=fb_answers)\n\nHow Dick's final work connects to his themes\n\n*The Transmigration of Timothy Archer* reflects Dick's late-career focus on theology, metaphysics, and the nature of reality after his 1974 mystical experiences. The novel deals with Gnosticism, the death of God, and whether reality itself is an illusion \u2014 themes that run through his entire bibliography. Dick's protagonists often question what's real, and Angel's narration continues that pattern as she doubts both her own perceptions and the official story of Timothy's death.\n\n[![Image 6: Post media preview](https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/890734274_122263836080290594_6693021592602868346_n.avif?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=p526x296&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=a8dce8&_nc_ohc=r3IyShEfPAUQ7kNvwG-ZhDM&_nc_oc=AdrVpALL9AG9bMaMT62nEcSZfnHukidbMQrloyCRwUuNCiIbdVesTmIHYi7coyGak8Q&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&_nc_gid=Oax4Xp9amQ_X8rZH1WVlGg&_nc_ss=7b389&oh=00_AQWtbbXXFt-MDCURyhl7BwD5mPmLZAICm8RsbPR7687bxA&oe=6B20AC96) **Philosophy Love** \"All of his work starts with the basic assumption that there cannot be one, single, objective reality\", writes science fiction author Charles Platt. \"Everything is a matter of perception. The ground is liable to shift under your feet. 594 18](https://www.facebook.com/philosophylove/posts/philip-kindred-dick-december-16-1928-march-2-1982-often-referred-to-by-his-initi/122148199754290594/?locale=sk_SK&ref=fb_answers)\n\n[![Image 7: Post media preview](https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/750586004_122102808116483319_2747457536634791896_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=p526x296&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=0a26b4&_nc_ohc=LDOwRrKuEoYQ7kNvwFJPAj5&_nc_oc=AdomEiey6REkhDncRpn5_7ludmca1-p11yqKJ2p9KoijvLh7EahaxbDFCM4bONiGnH0&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&_nc_gid=Oax4Xp9amQ_X8rZH1WVlGg&_nc_ss=7b389&oh=00_AQWeWPcn_Ua9rkwNIUi3cn67BUt1zY3ondS7HCmO2Wz_Ow&oe=6B20B35B) **Think Deep** \u201cWe do not have an ideal world, such as we would like, where morality is easy because cognition is easy. Where one can do right with no effort because he can detect the obvious.\u201d 6](https://www.facebook.com/groups/1190146406517872/posts/1368016692064175/?locale=sk_SK&ref=fb_answers)\n\n[![Image 8: Post media preview](https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/564255489_122212822292290594_7965631051029891962_n.jpg?stp=dst-jpg_tt6&cstp=mx1024x1536&ctp=p526x296&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=a8dce8&_nc_ohc=fJV9o8jA350Q7kNvwFkq84v&_nc_oc=Ado8v2xHYfgwATuqiAc6MrDFdEmr-IxAhgDHQLAma_KTJBGteQrT6GveFp1R8Torc3o&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&_nc_gid=Oax4Xp9amQ_X8rZH1WVlGg&_nc_ss=7b389&oh=00_AQV6QQQFvCYouUxpmB-8dZQxevCPd7KM8MIGduMGuYxozg&oe=6B20BE3F) **Philosophy Love** Reality denied comes back to haunt. 1815 47](https://www.facebook.com/philosophylove/posts/philip-k-dick-reality-denied-comes-back-to-hauntphilip-kindred-dick-often-referr/122212894130290594/?locale=sk_SK&ref=fb_answers)\n\n[![Image 9: Post media preview](https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-6/526590567_1312019564261866_8578889280628824931_n.jpg?stp=dst-jpg_tt6&cstp=mx1676x2048&ctp=s640x640&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=099eec&_nc_ohc=4J0_Hp0pBpcQ7kNvwHfphOS&_nc_oc=AdraBMYYq37RIEcxCgOlNoNCZtOk7U8pQAhedLWZkkYilmEHsYnGXszot1nAn8RrMD0&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&_nc_gid=Oax4Xp9amQ_X8rZH1WVlGg&_nc_ss=7b389&oh=00_AQXJv6nionTYnvhbvX0TWdic_6fcZBle3eE-N_aZChMoLw&oe=6B209A84) **AsAbove SoBelow** Each of us assumes everyone else knows what he is doing. They all assume we know what we are doing. We don\u2019t. 1929 86](https://www.facebook.com/petersbelownabove/posts/-philip-k-dick-each-of-us-assumes-everyone-else-knows-what-he-is-doing-they-all-/1306520021478487/?locale=sk_SK&ref=fb_answers)\n\nMore like this\n\n[Character development in science fiction](https://www.facebook.com/fb-answers/character-development-in-science-fiction/)[Dystopian themes in literature](https://www.facebook.com/fb-answers/dystopian-themes-in-literature/)\n",
+  "https://www.ebsco.com/research-starters/literature-and-writing/transmigration-timothy-archer-philip-k-dick": "RESEARCH STARTER\n\n# The Transmigration of Timothy Archer by Philip K. Dick\n\n\"The Transmigration of Timothy Archer\" is a novel by Philip K. Dick that explores themes of religion, identity, and personal loss through the lens of its unique narrator, Angel Archer. Set against the backdrop of significant events in the 1970s, including John Lennon's murder, the story delves into Angel's reflections on her troubled past, particularly her marriage to Jeffrey, a Beatles enthusiast whose life is overshadowed by his father's legacy, the Episcopal bishop Timothy Archer.\n\nThe narrative unfolds as Jeffrey's obsession with his father and his academic pursuits lead to his emotional decline and eventual suicide, a tragedy mirrored by the fate of Kirsten Lundborg, Timothy's mistress, who struggles with addiction and also takes her own life. The character of Timothy Archer is loosely based on Bishop James A. Pike, a figure known for his controversial theological views and personal scandals. As Timothy embarks on a spiritual quest in the Israeli desert searching for a mythical mushroom called anokhi, which is said to provide direct revelations from God, he meets a tragic end.\n\nIntriguingly, the novel proposes the idea of transmigration, suggesting that Timothy's spirit inhabits the body of Bill Lundborg, Kirsten's son. As Angel grapples with grief and the question of faith, she attempts to reconcile the complexities of love and loss in her life. The narrative ultimately reflects on the search for meaning and understanding in the face of personal and existential challenges.\n\nAuthored by: Trigilio, Tony 1 of 2\n\nPublished in: 2019 2 of 2\n\n## Full article\n\n**First published:** 1982\n\n**Type of work:** Novel\n\n**Type of plot:** Science fiction\u2014theological romance\n\n**Time of work:** 1970-1980\n\n**Locale:** California, primarily Berkeley\n\n### The Plot\n\n*The Transmigration of Timothy Archer* was published shortly after Philip K. Dick died. The novel is narrated by Angel Archer, the only female narrator in any of Dick\u2019s novels. As the book opens, Angel arrives at a religious workshop given by local guru Edgar Barefoot. Angel has just learned of John Lennon\u2019s murder. This triggers memories of her former husband, Jeffrey, a Beatles fanatic whose suicide in the 1970\u2019s left her emotionally scarred. From this point, Angel narrates most of the book in recollection.\n\nShe first describes the gradual disintegration of their marriage, as Jeffrey\u2019s obsession with his graduate work in history begins to reflect his own dangerous obsession with his father, the famed Episcopal bishop Timothy Archer. Jeffrey\u2019s breakdown occurs soon after Timothy falls in love with Kirsten Lundborg, a friend of Angel. Kirsten becomes Timothy\u2019s mistress and travels with him to London to research ancient, countertraditional Christian documents recently unearthed by biblical scholars. Timothy\u2019s research leads him to search for the *anokhi*, supposedly a wild mushroom that offers direct revelation of God. Those who consume the *anokhi* therefore can bypass the authority of the church itself.\n\nBoth Timothy\u2019s research and his relationship with Kirsten eventually result in scandal. Jeffrey\u2019s obsession with his father and his jealousy of Kirsten trigger his suicide. Kirsten also eventually kills herself, worn out from drug addiction and the demands of her relationship with the difficult Timothy.\n\nTimothy Archer\u2019s life and his eventual death in the Israeli desert are modeled roughly on the life and death of Bishop James A. Pike, an acquaintance of Dick during the 1960\u2019s. Both Timothy Archer and Pike exerted great political influence in liberal theological circles, and both became the source of theological and sexual scandal in their respective churches. Timothy\u2019s religious quest mirrors Pike\u2019s. The quests of both led them to the Dead Sea Desert, where both died lost, each surrounded only by an open road map and two empty bottles of Coca-Cola.\n\nTimothy dies while searching the area in the desert where the *anokhi* supposedly grows, but he apparently returns, transmigrated into the body of Bill Lundborg, Kirsten\u2019s son, who spends the novel in and out of mental institutions. Speaking as Timothy, he tells Angel that he indeed found the *anokhi*, but not in the Holy Land. Instead, he discovered the *anokhi* growing in a cedar grove on the grounds of the mental hospital to which he is confined. Angel remains skeptical as to whether Timothy Archer really has transmigrated into Bill\u2019s body. The novel ends roughly where it began, at a Barefoot seminar in 1980, with Angel attempting to understand the deaths of those in her life she most loved.\n\n### Bibliography\n\nApel, D. Scott, ed. *Philip K. Dick: The Dream Connection.* San Diego: Permanent Press, 1987.\n\nCarrere, Emmanuel. *I Am Alive and You Are Dead: The Strange Life and Times of Philip K. Dick.* Translated by Timothy Bent. New York: Metropolitan Books, 2003.\n\nLem, Stanislaw. *Microworlds: Writings on Science Fiction and Fantasy*. San Diego: Harcourt Brace Jovanovich, 1984.\n\nMackey, Douglas A. *Philip K. Dick.* Boston: Twayne, 1988.\n\nMason, Daryl. *The Biography of Philip K. Dick.* London: Gollancz, 2006.\n\nOlander, Joseph, and Martin Harry Greenberg, eds. *Philip K. Dick.* New York: Taplinger, 1983.\n\nPalmer, Christopher. *Philip K. Dick: Exhilaration and Terror of the Postmodern.* Liverpool, England: Liverpool University Press, 2003.\n\nSutin, Lawrence. *Divine Invasion: A Life of Philip K. Dick.* New York: Harmony Books, 1987.\n\nUmland, Samuel J., ed. *Philip K. Dick Contemporary Critical Interpretations (Contributions to the Study of Science Fantasy).* Westport, Conn.: Greenwood Press, 1995.\n\nWarrick, Patricia. *Mind in Motion: The Fiction of Philip K. Dick.* Carbondale: Southern Illinois University Press, 1987.\n\nWilliams, Paul. *Only Apparently Real: The World of Philip K. Dick.* New York: Arbor House, 1986.\n\n## Full article\n\n**First published:** 1982\n\n**Type of work:** Novel\n\n**Type of plot:** Science fiction\u2014theological romance\n\n**Time of work:** 1970-1980\n\n**Locale:** California, primarily Berkeley\n\n### The Plot\n\n*The Transmigration of Timothy Archer* was published shortly after Philip K. Dick died. The novel is narrated by Angel Archer, the only female narrator in any of Dick\u2019s novels. As the book opens, Angel arrives at a religious workshop given by local guru Edgar Barefoot. Angel has just learned of John Lennon\u2019s murder. This triggers memories of her former husband, Jeffrey, a Beatles fanatic whose suicide in the 1970\u2019s left her emotionally scarred. From this point, Angel narrates most of the book in recollection.\n\nShe first describes the gradual disintegration of their marriage, as Jeffrey\u2019s obsession with his graduate work in history begins to reflect his own dangerous obsession with his father, the famed Episcopal bishop Timothy Archer. Jeffrey\u2019s breakdown occurs soon after Timothy falls in love with Kirsten Lundborg, a friend of Angel. Kirsten becomes Timothy\u2019s mistress and travels with him to London to research ancient, countertraditional Christian documents recently unearthed by biblical scholars. Timothy\u2019s research leads him to search for the *anokhi*, supposedly a wild mushroom that offers direct revelation of God. Those who consume the *anokhi* therefore can bypass the authority of the church itself.\n\nBoth Timothy\u2019s research and his relationship with Kirsten eventually result in scandal. Jeffrey\u2019s obsession with his father and his jealousy of Kirsten trigger his suicide. Kirsten also eventually kills herself, worn out from drug addiction and the demands of her relationship with the difficult Timothy.\n\nTimothy Archer\u2019s life and his eventual death in the Israeli desert are modeled roughly on the life and death of Bishop James A. Pike, an acquaintance of Dick during the 1960\u2019s. Both Timothy Archer and Pike exerted great political influence in liberal theological circles, and both became the source of theological and sexual scandal in their respective churches. Timothy\u2019s religious quest mirrors Pike\u2019s. The quests of both led them to the Dead Sea Desert, where both died lost, each surrounded only by an open road map and two empty bottles of Coca-Cola.\n\nTimothy dies while searching the area in the desert where the *anokhi* supposedly grows, but he apparently returns, transmigrated into the body of Bill Lundborg, Kirsten\u2019s son, who spends the novel in and out of mental institutions. Speaking as Timothy, he tells Angel that he indeed found the *anokhi*, but not in the Holy Land. Instead, he discovered the *anokhi* growing in a cedar grove on the grounds of the mental hospital to which he is confined. Angel remains skeptical as to whether Timothy Archer really has transmigrated into Bill\u2019s body. The novel ends roughly where it began, at a Barefoot seminar in 1980, with Angel attempting to understand the deaths of those in her life she most loved.\n\n### Bibliography\n\nApel, D. Scott, ed. *Philip K. Dick: The Dream Connection.* San Diego: Permanent Press, 1987.\n\nCarrere, Emmanuel. *I Am Alive and You Are Dead: The Strange Life and Times of Philip K. Dick.* Translated by Timothy Bent. New York: Metropolitan Books, 2003.\n\nLem, Stanislaw. *Microworlds: Writings on Science Fiction and Fantasy*. San Diego: Harcourt Brace Jovanovich, 1984.\n\nMackey, Douglas A. *Philip K. Dick.* Boston: Twayne, 1988.\n\nMason, Daryl. *The Biography of Philip K. Dick.* London: Gollancz, 2006.\n\nOlander, Joseph, and Martin Harry Greenberg, eds. *Philip K. Dick.* New York: Taplinger, 1983.\n\nPalmer, Christopher. *Philip K. Dick: Exhilaration and Terror of the Postmodern.* Liverpool, England: Liverpool University Press, 2003.\n\nSutin, Lawrence. *Divine Invasion: A Life of Philip K. Dick.* New York: Harmony Books, 1987.\n\nUmland, Samuel J., ed. *Philip K. Dick Contemporary Critical Interpretations (Contributions to the Study of Science Fantasy).* Westport, Conn.: Greenwood Press, 1995.\n\nWarrick, Patricia. *Mind in Motion: The Fiction of Philip K. Dick.* Carbondale: Southern Illinois University Press, 1987.\n\nWilliams, Paul. *Only Apparently Real: The World of Philip K. Dick.* New York: Arbor House, 1986.",
+  "https://randy-byers.livejournal.com/558436.html": "# Philip K. Dick, The Transmigration of Timothy Archer\n\n![Transmigration of Timothy Archer](https://ic.pics.livejournal.com/randy_byers/7804850/220171/220171_original.jpg \"Transmigration of Timothy Archer\")I've read this book once before, probably not that long after it came out in 1982, although I don't remember for sure. I also didn't remember much about it other than the fact that it featured a lot of philosophical talking and a character named Bill who was incapable of abstract thought and who was completely focused on the material and the tangible, especially cars. Funny what makes a lasting impression!\n\nOn a second read, I still found Bill a fascinating character, but I found all the characters fascinating. It's a novel of ideas, but it's also very much a novel of character. The first person narrator, Angel Archer (did any of Dick's other novels feature a female protagonist?), is a skeptical, compassionate, conflicted, practical woman -- well-educated and eternally full of self-doubt and the ability to talk herself out of doing what she knows is right. Her best friend, Kirsten, is an older feminist who is acerbic, funny, self-loathing, temperamental, materialistic, and addicted to downers. Timothy Archer, Bishop of California for the Episcopalian Church, is a brilliant, logorrheic, charismatic, patronising, absent-minded intellectual and political activist who is searching for spiritual revelation. He is a heretic who is the head of a church. Kirsten's brother, Bill, is a mentally unstable man with an encyclopedic knowledge of cars and a complete inability to fend for himself. He can see right through Tim Archer's self-serving intellectual bullshit, but only because he's completely unable to follow symbolic logic. The one major character who is a bit of a cipher is Jeff Archer, Tim's son and Angel's husband. He is mostly characterized by his need for his powerful father's approval, but he's another character, like Angel and Tim and to a lesser extent Kirsten, seeking intellectual answers for what are really emotional or spiritual problems.\n\nI had long been under the misapprehension that this was the third volume in the so-called VALIS Trilogy, but it isn't, in fact, a VALIS novel at all. However, reading it right on the heels of three books that were VALIS novels, it's easy to see that it shares the same preoccupation with religious ideas about theophany, revelation, and salvation. The religious ideas discussed in\n\n*The Transmigration of Timothy Archer*are less gnostic than Dick's other religious novels, but they are still often heretical. Early on we learn that Bishop Archer has come to believe that the Holy Spirit does not exist, and in the course of the novel he is tried (but not convicted) of heresy. The other heretical element of the novel is the discovery of scroll fragments that predate the birth of Jesus and contain Christ's wisdom sayings. This seems to prove that Jesus was not Christ. Unlike the lack of evidence for the Holy Spirit, this revelation throws Bishop Archer into a spiritual crisis, although it also ends up giving him hope that he has discovered the pathway to true theophany -- a way to experience the direct Presence of God.\n\nThis is a novel about desperate people struggling like mad to find the purpose and meaning of life. It's a story of madness, depression, addiction, spiritual crisis, self-doubt, and suicide. On that level it feels a lot like\n\n*A Scanner Darkly*and the novel\n\n*VALIS*. The emotional terrain is bleak, and Angel tells us right at the beginning, as she goes to a self-help seminar the day that John Lennon is killed, that she has watched everyone she loves die. We then go through this long exploration of religious ideas and relationship failures of various types to learn how Angel has reached the level of despair that introduces the book. In some ways this novel is the ultimate statement of Dick's perspective, and a self-critique as well. Bishop Archer's fantastic ability to endlessly spin ideas and theories about the higher realms and the world beyond is analogous to Dick's ability to tell fantastic tales full of grandiose ideas. Ultimately, the bishop's vast intellectual ability is shown to be a kind of fascinating and absorbing charade, and Angel's epiphany is that what's important in the end is not wisdom but compassion. That could be Dick's philosophy in a nutshell, but his fascination with ideas and knowledge is compulsive. Thus it's impossible for the survivors of this tale, Angel and Bill, to really disengage from Timothy Archer. Like Palmer Eldritch, he seems to have found a way way to invade their lives with his ideas and impractical agenda even after he has died.\n\nThis is not a science fiction novel, and it really isn't a novel of the fantastic at all. There are characters who believe that other characters have returned from the dead, but it's entirely possible that they are only imagining it. They may just be nuts, and in fact they probably are. Dick asks us to be compassionate with them. For him, people are always broken and in trouble and in need of help. The search for salvation may be delusional, but we're all looking for it in some form or another. With any luck we'll find a bodhisattva sympathetic to our cause, but in the meantime maybe you could be a bodhisattva too. It might even give you a reason to live.",
+  "https://everything.explained.today/The_Transmigration_of_Timothy_Archer": "* You are here\n* [Everything](http://everything.explained.today/) [Explained.Today](http://explained.today/)\n* [A-Z Contents](https://everything.explained.today/contents/list.htm)\n* [T](https://everything.explained.today/contents/list_T.htm)\n* [TH](https://everything.explained.today/contents/list_TH.htm)\n* [THE](https://everything.explained.today/contents/list_THE.htm)\n* The Transmigration of Timothy Archer\n\nExplained Today\n\n# The Transmigration of Timothy Archer explained\n\n|The Transmigration of Timothy Archer | |\n| --- | --- |\n|Author: |[Philip K. Dick](https://everything.explained.today/Philip_K._Dick/) |\n|Country: |United States |\n|Language: |English |\n|Genre: |Postmodern, [philosophical](https://everything.explained.today/Philosophical_novel/ \"Philosophical fiction is any fiction that devotes a significant portion of its content to the sort of questions addressed by ...\") |\n|Publisher: |[Timescape Books](https://everything.explained.today/Timescape_Books/ \"Timescape Books was a science fiction line from Pocket Books operating from 1981 to 1985.\") /Simon & Schuster |\n|Release Date: |1982 |\n|Media Type: |Print ( [Hardcover](https://everything.explained.today/Hardcover/ \"A hardcover is one bound with rigid protective covers.\") & [Paperback](https://everything.explained.today/Paperback/ \"A paperback is one with a thick paper or paperboard cover, also known as wrappers, and often held together with glue rather ...\") ) |\n|Pages: |255 |\n|Isbn: |0-671-44066-7 |\n|Dewey: |813/.54 19 |\n|Congress: |PS3554.I3 T7 1982 |\n|Oclc: |8051839 |\n\n**_The Transmigration of Timothy Archer_** is a 1982 novel by American writer [Philip K. Dick](https://everything.explained.today/Philip_K._Dick/) . As his final work, the book was published shortly after his death in March 1982, although it was written the previous year.\n\nThe novel draws on autobiographical details of Dick's friendship with the controversial [Episcopal](https://everything.explained.today/Anglicanism/ \"Anglicanism is a Western Christian tradition which developed from the practices, liturgy, and identity of the Church of ...\") bishop [James Pike](https://everything.explained.today/James_Pike/) , on whom the title character is loosely based. It continues Dick's investigation into the religious and philosophical themes of _[VALIS](https://everything.explained.today/VALIS/)_ .\n\nThe novel was nominated for the [Nebula Award](https://everything.explained.today/Nebula_Award/ \"The Nebula Award was given 1974\u201378 and 2000\u201309, and a sixth category for game writing was begun in 2018.\") for [Best Novel](https://everything.explained.today/Nebula_Award_for_Best_Novel/ \"The Nebula Award for Best Novel is given each year by the Science Fiction and Fantasy Writers Association for science ...\") in 1982. [[1]]()\n\n## Plot\n\nSet in the late 1960s and 1970s, the story describes the efforts of [Episcopal](https://everything.explained.today/Episcopal_Church_in_the_United_States_of_America/ \"The Episcopal Church is Sean W.\") bishop Timothy Archer, who must cope with the [theological](https://everything.explained.today/theology/ \"Theology is the study of religious belief from a religious perspective, with a focus on the nature of divinity and the ...\") and [philosophical](https://everything.explained.today/philosophy/ \"Philosophy is a systematic study of general and fundamental questions concerning topics like existence, knowledge, mind, ...\") implications of the newly discovered Gnostic [Zadokite](https://everything.explained.today/Zadokite/ \"Zadok was the first High Priest to serve there.\") scroll fragments. The character of Bishop Archer is loosely based on the controversial, iconoclastic Episcopal bishop [James Pike](https://everything.explained.today/James_Pike/) , who in 1969 died of exposure while exploring the [Judean Desert](https://everything.explained.today/Judean_Desert/ \"The Judaean Desert is a desert in the West Bank and Israel that stretches east of the ridge of the Judaean Mountains and in ...\") near the [Dead Sea](https://everything.explained.today/Dead_Sea/ \"The Dead Sea is a landlocked salt lake bordered by Jordan to the east, the West Bank to the west and Israel to the southwest.\") in the [West Bank](https://everything.explained.today/West_Bank/ \"The West Bank is on the western bank of the Jordan River and is the larger of the two Palestinian territories that make up ...\") .\n\nAs the novel opens, it is 1980. On the day that John Lennon is shot and killed, Angel Archer visits the [houseboat](https://everything.explained.today/houseboat/ \"A houseboat is a boat that has been designed or modified to be used primarily for regular dwelling.\") of Edgar Barefoot, (a [guru](https://everything.explained.today/guru/ \"Guru is a Sanskrit term for a \\\" mentor, guide, expert, or master\\\" of certain knowledge or field.\") based on [Alan Watts](https://everything.explained.today/Alan_Watts/) ), and reflects on the lives of her deceased relatives. During the sixties, she was married to Jeff Archer, son of the [Episcopal](https://everything.explained.today/Episcopal_Church_\\(United_States\\)/ \"The Episcopal Church is Sean W.\") Bishop of California Timothy Archer. She introduced Kirsten Lundborg, a friend, to her father-in law, and the two began an affair. Kirsten has a son, Bill, from a previous relationship, who has [schizophrenia](https://everything.explained.today/schizophrenia/ \"Schizophrenia is a mental disorder characterized variously by hallucinations, delusion s, disorganized thinking or ...\") , although he is knowledgeable as an [automobile](https://everything.explained.today/automobile/ \"A car is a motor vehicle with wheel s.\") [mechanic](https://everything.explained.today/mechanic/ \"A mechanic is a skilled tradesperson who uses tools to build, maintain, or repair machinery, especially engines.\") . Tim is already being investigated for his allegedly [heretical](https://everything.explained.today/heresy/ \"Heresy is any belief or theory that is strongly at variance with established beliefs or customs, particularly the accepted ...\") views about the [Holy Ghost](https://everything.explained.today/Holy_Ghost/) .\n\nJeff commits [suicide](https://everything.explained.today/suicide/ \"Suicide is the act of intentionally causing one's own death.\") due to his romantic obsession with Kirsten. However, after [poltergeist](https://everything.explained.today/poltergeist/ \"Poltergeist is a type of ghost or spirit that is responsible for physical disturbances, such as loud noises and objects ...\") activity, he manifests to Tim and Kirsten at a [seance](https://everything.explained.today/seance/ \"A s\u00e9ance is an attempt to communicate with spirits.\") , also attended by Angel. Angel is skeptical about the efficacy of [astrology](https://everything.explained.today/astrology/ \"Astrology is a range of divinatory practices, recognized as pseudoscientific since the 18th century, that propose that ...\") , and believes that the unfolding [existential](https://everything.explained.today/Existentialism/ \"Existentialism is a family of philosophical views and inquiry that explore the human individual's struggle to lead an ...\") situation of Tim and Kirsten is akin to [Friedrich Schiller](https://everything.explained.today/Friedrich_Schiller/) 's [German](https://everything.explained.today/Germany/ \"Germany is a country in Western and Central Europe.\") Romanticism era masterpiece, the [Wallenstein trilogy](https://everything.explained.today/Wallenstein_\\(play\\)/ \"Wallenstein is the popular designation of a trilogy of drama s by German author Friedrich Schiller.\") (insofar as their credulity reflects the loss of rational belief in contemporary consensual reality).\n\nThe three are told that Kirsten and Tim will die. As predicted, Kirsten loses her [remission](https://everything.explained.today/remission_\\(medicine\\)/ \"Remission is either the reduction or disappearance of the signs and symptoms of a disease.\") from cancer, and also commits suicide after a [barbiturate](https://everything.explained.today/barbiturate/) overdose. Tim travels to [Israel](https://everything.explained.today/Israel/ \"Israel is a country in the Southern Levant region of West Asia.\") to investigate whether or not a [psychotropic](https://everything.explained.today/psychotropic/ \"A psychoactive drug is a chemical substance that changes brain function and results in alterations in perception, mood, ...\") [mushroom](https://everything.explained.today/mushroom/ \"A mushroom is the fleshy, spore -bearing fruiting body of a fungus, typically produced above ground on soil or another food ...\") was associated with the [resurrection](https://everything.explained.today/resurrection/ \"Resurrection is the concept of coming back to life after death.\") , but his car stalls, he becomes disoriented, falls from a cliff, and dies in the [desert](https://everything.explained.today/desert/ \"A desert is a landscape where little precipitation occurs and, consequently, living conditions create unique biomes and ...\") .\n\nOn the houseboat, Angel is reunited with Bill, Kirsten's son who has [schizophrenia](https://everything.explained.today/schizophrenia/ \"Schizophrenia is a mental disorder characterized variously by hallucinations, delusion s, disorganized thinking or ...\") . He claims to have Tim's reincarnated spirit within him, but is soon institutionalized. Angel agrees to care for Bill, in return for a rare record ( _Koto Music_ by [Kimio Eto](https://everything.explained.today/Kimio_Eto/) ) that Edgar offers her.\n\n_The Transmigration of Timothy Archer_ is one of Dick's most overtly philosophical and intellectual works. While Dick's novels usually employ [multiple narrators](https://everything.explained.today/multiperspectivity/ \"Multiperspectivity is a characteristic of narration or representation, where more than one perspective is represented to the ...\") or an omniscient perspective, this story is told in the [first person](https://everything.explained.today/first_person_narrative/ \"A first-person narrative is a mode of storytelling in which a storyteller recounts events from that storyteller's own ...\") by a single narrator: Angel Archer, Bishop Archer's daughter-in-law.\n\n## Characters\n\n* Angel Archer: Narrator, manager of a Berkeley record store, widow of Jeff Archer.\n* Timothy Archer: Bishop of California; father of the late Jeff Archer and father-in-law of Angel. Dies in Israel, searching for psychotropic mushroom connected with Zadokite sect. Based on [James Albert Pike](https://everything.explained.today/James_Albert_Pike/) , Dick's personal friend, who was an American Episcopalian bishop. [[2]]()\n* Kirsten Lundborg: Timothy Archer's secretary and lover. Dies from barbiturate overdose after loss of remission from cancer.\n* Bill Lundborg: Kirsten's son who has [schizophrenia](https://everything.explained.today/schizophrenia/ \"Schizophrenia is a mental disorder characterized variously by hallucinations, delusion s, disorganized thinking or ...\") , and who is obsessed with cars.\n* Edgar Barefoot: Houseboat guru, radio personality, lecturer. Based on [Alan Watts](https://everything.explained.today/Alan_Watts/) .\n* Jeff Archer: Son of Timothy Archer, and deceased husband of Angel. A [professional student](https://everything.explained.today/professional_student/ \"A perpetual student is either a college or university attendee who either pursues multiple terminal degree s or re-enrolls ...\") who was romantically obsessed with Kirsten.\n\n## Other works\n\n_The Transmigration of Timothy Archer_ is thematically related to Dick's unfinished [VALIS trilogy](https://everything.explained.today/VALIS_trilogy/ \"The VALIS was published as Radio Free Albemuth after Dick's death in 1985.\") of novels:\n\n* _[VALIS](https://everything.explained.today/VALIS/)_ (1981)\n* _[The Divine Invasion](https://everything.explained.today/The_Divine_Invasion/ \"The The Divine Invasion is a 1981 science fantasy novel by American writer Philip K.\")_ (1981)\n\nThe ",
+  "https://biblioklept.org/2016/12/16/a-review-of-philip-k-dicks-last-novel-the-transmigration-of-timothy-archer": "Skip to content [](https://biblioklept.org/)\n\n[Biblioklept](https://biblioklept.org/)\n\n\u2630 Menu\n\n* [About](https://biblioklept.org/about/)\n\n# A review of Philip K. Dick\u2019s last novel, The Transmigration of Timothy Archer\n\nPosted on [December 16, 2016](https://biblioklept.org/2016/12/16/a-review-of-philip-k-dicks-last-novel-the-transmigration-of-timothy-archer/) by [noquar](https://biblioklept.org/author/noquar/)\n\nSuffering is the core of **_The Transmigration of Timothy Archer_** , a novel published just months after **Philip Dick\u2019s** death in 1982. This is a book written by an author sure of his abilities, one who could confidently make this novel about big ideas turn on his characters\u2019 struggles to control the trivialities of their day to day lives. While they attempt to make sense of the nature of God and unravel the mysteries of Christian teaching, they confront the questions that must have puzzled even Jesus\u2019 own early advocates: is joy possible when good people are randomly confronted with confusion, pain, and death?  Dick tries to locate a mushy but viable middle ground in this sad, nimble, and touching novel.  Opening on the date of John Lennon\u2019s assassination, Dick writes to commemorate the grinders, the survivors who manage to keep waking up, day after day, despite knowing that life often destroys those who dream too large.\n\nThe book is ostensibly based on the life and times of Timothy Archer, the iconoclastic American Episcopalian bishop of California in the 1960s whose unending search for truth led to his becoming friends with Robert Kennedy and Martin Luther King, Jr., advocating for the rights of women, homosexuals, and the transgendered, and time in the national spotlight.  The quest for knowledge led him also to adopt a number of intellectual positions that conflicted directly with his duties as a representative of the Episcopalian church \u2014 for example, he was brought to trial for heresy for openly questioning the existence of hell and the Holy Ghost.  The character of Bishop Archer was based almost entirely on the life of Bishop James Pike, Dick\u2019s friend, who, like his fictional counterpart, died of exposure in Israel\u2019s Dead Sea Desert searching for the sources of early Christian doctrine.  Bishop Archer is the bright flame in this book, the Gatsby who pulls in everyone he encounters \u2014 not because he\u2019s influential and wealthy, but because his personality is that rare combination of knowledge and empathy, a true man of God who recognizes no difference between the important writer and the indigent cancer patient.  The actions of Bishop Archer form the arc of the book, and his deeds are a mirror to the other characters.  They struggle to shape their own individual visions for their lives because they must work in the shadow cast by a giant they love.\n\nAngel Archer, the bishop\u2019s daughter-in-law and the narrator of the novel, becomes one of Dick\u2019s most realistically drawn characters.  She\u2019s tough, articulate, and well-read.  While those around her succumb to suicidal impulses and mental illness she survives by searching her mind for poems and plays she\u2019s read and committed to memory.  She finds uncomfortable parallels between books and her life.  She values her education and her self-identification as a \u201cBerkeley intellectual\u201d but makes light of her own pretension, telling us that she\u2019s read all the long books but remembers nothing about them.  Do we become apathetic to our own experiences if we\u2019ve read previously about something similar?  Angel fears ennui but describes her own artistic awakening as a ridiculous mixture of pleasure and pain \u2014 an agonizing night spent reading Dante\u2019s _Commedia_ while drinking a bottle of bourbon to dampen the pain of an abscessed tooth.  Aware that intellectual exercises and games both trivial and consequential have led to the deaths of her husband, the bishop, and his mistress, she still can\u2019t escape her own self-made prison of words.  \u201cThe problem with introspection,\u201d she states while contemplating her own death, \u201cis that it has no end.\u201d  When nobody is left, she soldiers on, dedicating herself, a fragile shell, to driving and working and walking and talking, a person \u201cwho records on a notepad the names of those who die.\u201d\n\nLike the narrator, this book reveals its depth rapidly, in spurts of astounding erudition and scholarship.  Dick writes masterfully about nuances of early Judaic law and the formation of Christian thought, illustrates the petty jealousy, kindness, and warmth that seems inherent to certain friendships between between intelligent, rival women, and indicts our perception and treatment of mental illness.  He quotes John Donne, Henry Vaughn, and discusses Virgil and Goethe without arrogance and without disturbing the flow of his story.  Like his best works \u2014 _A Scanner Darkly_ , _The Man in the High Castle_ , and _Do Androids Dream of Electric Sheep?_ \u2014 _The Transmigration of Timothy Archer_ is fully drawn and completely real.  His best works seem to be filled with screwed up people trying to get by in a world that has been arbitrarily fucked up by war or technology or drug abuse.  This one is distinctly alive not because it\u2019s set in an alternative world, but in sunny California that existed just three decades ago, close to the environs we currently abide.  A beautiful, moving coda from a man whose vision and prose changed and continues to challenge American writers.\n\n_[Ed. note: Biblioklept originally published a version of this review in 2011. Today is PKD\u2019s birthday]._\n\n### Share this:\n\n* [X](https://biblioklept.org/2016/12/16/a-review-of-philip-k-dicks-last-novel-the-transmigration-of-timothy-archer/?share=twitter)\n* [Tumblr](https://biblioklept.org/2016/12/16/a-review-of-philip-k-dicks-last-novel-the-transmigration-of-timothy-archer/?share=tumblr)\n* [Reddit](https://biblioklept.org/2016/12/16/a-review-of-philip-k-dicks-last-novel-the-transmigration-of-timothy-archer/?share=reddit)\n* [Pinterest](https://biblioklept.org/2016/12/16/a-review-of-philip-k-dicks-last-novel-the-transmigration-of-timothy-archer/?share=pinterest)\n* [Facebook](https://biblioklept.org/2016/12/16/a-review-of-philip-k-dicks-last-novel-the-transmigration-of-timothy-archer/?share=facebook)\n* [LinkedIn](https://biblioklept.org/2016/12/16/a-review-of-philip-k-dicks-last-novel-the-transmigration-of-timothy-archer/?share=linkedin)\n* [Email](mailto:?subject=%5BShared%20Post%5D%20A%20review%20of%20Philip%20K.%20Dick%27s%20last%20novel%2C%20The%20Transmigration%20of%20Timothy%20Archer&body=https%3A%2F%2Fbiblioklept.org%2F2016%2F12%2F16%2Fa-review-of-philip-k-dicks-last-novel-the-transmigration-of-timothy-archer%2F&share=email)\n* [Print](https://biblioklept.org/2016/12/16/a-review-of-philip-k-dicks-last-novel-the-transmigration-of-timothy-archer/?share=print)\n* [Bluesky](https://biblioklept.org/2016/12/16/a-review-of-philip-k-dicks-last-novel-the-transmigration-of-timothy-archer/?share=bluesky)\n* [Threads](https://biblioklept.org/2016/12/16/a-review-of-philip-k-dicks-last-novel-the-transmigration-of-timothy-archer/?share=threads)\n* [Mastodon](https://biblioklept.org/2016/12/16/a-review-of-philip-k-dicks-last-novel-the-transmigration-of-timothy-archer/?share=mastodon)\n* [WhatsApp](https://biblioklept.org/2016/12/16/a-review-of-philip-k-dicks-last-novel-the-transmigration-of-timothy-archer/?share=jetpack-whatsapp)\n\nLike Loading...\n\n### _Related_\n\nPosted in [Books](https://biblioklept.org/category/books/) , [Literature](https://biblioklept.org/category/literature/) , [Reviews](https://biblioklept.org/category/reviews/) , [Writers](https://biblioklept.org/category/writers/) Tagged [Books](https://biblioklept.org/tag/books/) , [Literature](https://biblioklept.org/tag/literature/) , [Philip K Dick](https://biblioklept.org/tag/philip-k-dick/) , [Reviews](https://biblioklept.org/tag/reviews/) , [The Transmigration of Timothy Archer](https://biblioklept.org/tag/the-transmigration-of-timothy-archer/)\n\nUnknown's avatar\n\n## Published by noquar\n\n[View all posts by noquar](https://biblioklept.org/author/noquar/)\n\n## Post navigation\n\n[Previous Post A kind of Kafka steeped in LSD and rage (Roberto Bola\u00f1o on Philip K. Dick)](https://biblioklept.org/2016/12/16/a-kind-of-kafka-steeped-in-lsd-and-rage-roberto-bolano-on-philip-k-dick/)\n\n[Next Post Kullervo\u2019s Curse \u2014 Akseli Gallen-Kallela](https://biblioklept.org/2016/12/16/kullervos-curse-akseli-gallen-kallela/)\n\n## 2 thoughts on \u201cA review of Philip K. Dick\u2019s last novel, The Transmigration of Timothy Archer\u201d\n\n1. The Kataholos Company Blogs's avatar **[imipresents](http://imipresents.wordpress.com/)** [December 17, 2016 6:34 am](https://biblioklept.org/2016/12/16/a-review-of-philip-k-dicks-last-novel-the-transmigration-of-timothy-archer/) [Reply](https://biblioklept.org/2016/12/16/a-review-of-philip-k-dicks-last-novel-the-transmigration-of-timothy-archer/?replytocom=515850)\n   \n   Excellent!!\u2026\n   \n   [Like](https://biblioklept.org/2016/12/16/a-review-of-philip-k-dicks-last-novel-the-transmigration-of-timothy-archer/?like_comment=515850&_wpnonce=573b5958fa) Like\n2. Unknown's avatar **[A review of Philip K. Dick\u2019s last novel, The Transmigration of Timothy Archer \u2013 Writers Ink\u2014Writing and Stuff](http://lehansen.blog/2016/12/26/a-review-of-philip-k-dicks-last-novel-the-transmigration-of-timothy-archer/)** [December 26, 2016 6:17 pm](https://biblioklept.org/2016/12/16/a-review-of-philip-k-dicks-last-novel-the-transmigration-of-timothy-archer/) [Reply](https://biblioklept.org/2016/12/16/a-review-of-philip-k-dicks-last-novel-the-transmigration-of-timothy-archer/?replytocom=516069)\n   \n   [\u2026] Source: A review of Philip K. Dick\u2019s last novel, The Transmigration of Timothy Archer [\u2026]\n   \n   [Like](https://biblioklept.org/2016/12/16/a-review-of-philip-k-dicks-last-novel-the-transmigration-of-timothy-archer/?like_comment=516069&_wpnonce=24b5c20ae5) Like\n\n### Your thoughts? [Cancel reply](https://biblioklept.org/2016/12/16/a-review-of-philip-k-dicks-last-novel-the-transmigration-of-timothy-archer/)\n\nName\n\nEmail\n\nWebsite\n\nThis site uses Akismet to reduce spam. [Learn how your comment data is processed.](https://akismet.com/privacy/)\n\nSearch\n\nSearch\n\nSearch\n\nSearch\n\n[](https://wordpress.com/?ref=footer_custom_svg \"Create a website or blog at WordPress.com\")\n\n%d",
+  "https://www.facebook.com/fb-answers/philip-k-dick-final-novel-narrator-character?locale=fi_FI": "[Kirjaudu sis\u00e4\u00e4n](https://www.facebook.com/login/device-based/regular/login/?login_attempt=1&next=%2Ffb-answers%2Fphilip-k-dick-final-novel-narrator-character%3Flocale%3Dfi_FI)\n\nKirjaudu sis\u00e4\u00e4n\n\n[Unohditko tilisi?](https://www.facebook.com/recover/initiate?ars=royal_blue_bar)\n\n## Philip K Dick Final Novel Narrator Character\n\nSummarized by Meta AI\n\n27 people talking about this\n\nPhilip K. Dick's final novel is \\*The Transmigration of Timothy Archer\\* (1982), and it's narrated by Angel Archer, the daughter-in-law of the title character Timothy Archer. The book is the last part of Dick's VALIS trilogy and draws heavily from his own mystical experiences.\n\nThe Transmigration of Timothy Archer as Dick's final novel\n\nPublished shortly after Dick's death in March 1982, \\*The Transmigration of Timothy Archer\\* was his last completed novel. It wraps up the VALIS trilogy that began with \\*VALIS\\* (1981) and includes \\*The Divine Invasion\\*. The story follows Bishop Timothy Archer, a real-life inspired figure based on Episcopal Bishop James Pike, and is told from the perspective of his daughter-in-law Angel Archer.\n\n[Julkaisumediasis\u00e4ll\u00f6n esikatselu **Samuel Long** Following years of drug abuse and a series of mystical experiences in 1974, Dick's work engaged more explicitly with issues of theology, metaphysics, and the nature of reality, as in novels A Scanner Darkly (1977), VALIS (1981), and The Transmigration of Timothy Archer (1982). 27 4](https://www.facebook.com/IAmSamLongSamIAm/posts/december-16-1928philip-kindred-dick-and-his-twin-sister-jane-charlotte-dick-were/10226408051045739/?locale=fi_FI&ref=fb_answers)\n\n[Julkaisumediasis\u00e4ll\u00f6n esikatselu **AsAbove SoBelow** Page 13 - The Transmigration of Timothy Archer (1982) 321 20](https://www.facebook.com/petersbelownabove/posts/-philip-k-dick-the-trouble-with-being-educated-is-that-it-takes-a-long-time-it-u/1588395599957593/?locale=fi_FI&ref=fb_answers)\n\n[Julkaisumediasis\u00e4ll\u00f6n esikatselu **Toni Kief - Author** He died in 1982 in Santa Ana, California, at the age of 53, due to complications from a stroke.[10] 1 2](https://www.facebook.com/100085068654576/posts/december-16-philip-kindred-dick-december-16-1928-march-2-1982-often-referred-to-/332921602886792/?locale=fi_FI&ref=fb_answers)\n\nAngel Archer as the narrator and character\n\nUnlike many of Dick's earlier novels with male protagonists, \\*The Transmigration of Timothy Archer\\* uses Angel Archer as the first-person narrator. She's a young woman navigating grief, faith, and reality after Timothy Archer's suicide. Dick often used semi-autobiographical elements and unreliable narrators, and Angel serves that role here as she pieces together Timothy's spiritual journey and her own understanding of God and death.\n\n[Julkaisumediasis\u00e4ll\u00f6n esikatselu **Philosophy Love** His stories often become surreal fantasies, as the main characters slowly discover that their everyday world is actually an illusion assembled by powerful external entities, such as the suspended animation in Ubik, vast political conspiracies or the vicissitudes of an unreliable narrator. 594 18](https://www.facebook.com/philosophylove/posts/philip-kindred-dick-december-16-1928-march-2-1982-often-referred-to-by-his-initi/122148199754290594/?locale=fi_FI&ref=fb_answers)\n\n[**AsAbove SoBelow** Kommentoitu \"That quote comes from Philip K. Dick\u2019s novel VALIS, one of his most introspective and metaphysical works. In context, it reflects the narrator\u2019s existential bewilderment and the broader theme of shared delusion and isolation. 18](https://www.facebook.com/petersbelownabove/posts/pfbid0q8RRxrtpk5fmhEs4irtTcN6PqMjWu3U9umQiZsoVSC7Ed2cmgE5phkbcq2rBxWRVl?comment_id=754799923711457&ref=fb_answers)\n\n[Julkaisumediasis\u00e4ll\u00f6n esikatselu **AsAbove SoBelow** His fiction explored varied philosophical and social questions such as the nature of reality, perception, human nature, and identity, and commonly featured characters struggling against elements such as alternate realities, illusory environments, monopolistic corporations, drug abuse, authoritarian governments, and altered states of consciousness. 913 46](https://www.facebook.com/petersbelownabove/posts/-philip-k-dick-philip-kindred-dick-was-an-american-science-fiction-writer-he-wro/352219150241917/?locale=fi_FI&ref=fb_answers)\n\nHow Dick's final work connects to his themes\n\n\\*The Transmigration of Timothy Archer\\* reflects Dick's late-career focus on theology, metaphysics, and the nature of reality after his 1974 mystical experiences. The novel deals with Gnosticism, the death of God, and whether reality itself is an illusion \u2014 themes that run through his entire bibliography. Dick's protagonists often question what's real, and Angel's narration continues that pattern as she doubts both her own perceptions and the official story of Timothy's death.\n\n[Julkaisumediasis\u00e4ll\u00f6n esikatselu **Philosophy Love** \"All of his work starts with the basic assumption that there cannot be one, single, objective reality\", writes science fiction author Charles Platt. \"Everything is a matter of perception. The ground is liable to shift under your feet. 594 18](https://www.facebook.com/philosophylove/posts/philip-kindred-dick-december-16-1928-march-2-1982-often-referred-to-by-his-initi/122148199754290594/?locale=fi_FI&ref=fb_answers)\n\n[Julkaisumediasis\u00e4ll\u00f6n esikatselu **Think Deep** \u201cWe do not have an ideal world, such as we would like, where morality is easy because cognition is easy. Where one can do right with no effort because he can detect the obvious.\u201d 6](https://www.facebook.com/groups/1190146406517872/posts/1368016692064175/?locale=fi_FI&ref=fb_answers)\n\n[Julkaisumediasis\u00e4ll\u00f6n esikatselu **Philosophy Love** Reality denied comes back to haunt. 1815 47](https://www.facebook.com/philosophylove/posts/philip-k-dick-reality-denied-comes-back-to-hauntphilip-kindred-dick-often-referr/122212894130290594/?locale=fi_FI&ref=fb_answers)\n\n[Julkaisumediasis\u00e4ll\u00f6n esikatselu **AsAbove SoBelow** Each of us assumes everyone else knows what he is doing. They all assume we know what we are doing. We don\u2019t. 1929 86](https://www.facebook.com/petersbelownabove/posts/-philip-k-dick-each-of-us-assumes-everyone-else-knows-what-he-is-doing-they-all-/1306520021478487/?locale=fi_FI&ref=fb_answers)\n\nLis\u00e4\u00e4 samankaltaisia\n\n[Character development in science fiction](https://www.facebook.com/fb-answers/character-development-in-science-fiction/) [Dystopian themes in literature](https://www.facebook.com/fb-answers/dystopian-themes-in-literature/)"
+ },
+ "item": {
+  "id": "frames_281",
+  "question": "I am the narrator character in the final novel written by the recipient of the 1963 Hugo Award for Best Novel. Who am I?",
+  "gold": "Angel Archer.",
+  "reasoning_types": "Tabular reasoning | Multiple constraints",
+  "kind": "factual"
+ }
+}

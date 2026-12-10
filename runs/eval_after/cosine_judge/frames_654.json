@@ -1,0 +1,389 @@
+{
+ "objective": "Please consider the following clues and answer the question that follows:  1. This mosque is located in the city dubbed the \"Jerusalem of the Balkans.\" 2, The mosque was commissioned by an authoritarian dictator born in a small village 10 km west of Yogyakarta.  Question: What is the height difference between the twin towers of the mosque and its dome?",
+ "kind": "factual",
+ "config": {
+  "filter": "cosine+judge",
+  "max_rounds": 3,
+  "max_fetches": 100,
+  "min_notes_per_subq": 2,
+  "stall_threshold": 2,
+  "min_subq": 3,
+  "max_subq": 5,
+  "search_results": 20,
+  "cosine_top_k": 6,
+  "passages_per_page": 3,
+  "chunk_chars": 1000,
+  "page_max_chars": 12000,
+  "judge_batch": 16,
+  "relevance_threshold": 1.0,
+  "max_passages_to_extractor": 8,
+  "answered_threshold": 0.7,
+  "covered_threshold": 0.5,
+  "concurrency": 8,
+  "exclude_url_substrings": [
+   "huggingface.co",
+   "frames-benchmark",
+   "google/frames",
+   "kaggle.com"
+  ]
+ },
+ "provider": "tavily",
+ "extractor": "chained",
+ "embedder": "local:BAAI/bge-small-en-v1.5",
+ "status": "no_progress_paused",
+ "rounds": 2,
+ "answer": "The provided evidence notes do not contain information about the height difference between the twin towers of the mosque and its dome.",
+ "report": "# Mosque Tower and Dome Height Difference\n\n**Answer:** The provided evidence notes do not contain information about the height difference between the twin towers of the mosque and its dome.\n\n## Summary\nThe research aimed to determine the height difference between the twin towers of a mosque and its dome, based on two key clues: the mosque's location in a city dubbed the \"Jerusalem of the Balkans,\" and its commission by an authoritarian dictator born near Yogyakarta. However, the provided evidence notes only offer information regarding cities referred to as the \"Jerusalem of the Balkans\" and do not mention any specific mosque, its features, or the dictator in question. Therefore, the central question regarding the height difference cannot be answered.\n\n## Key findings\n\n*   **\"Jerusalem of the Balkans\" Designation:** Several cities are identified as bearing the moniker \"Jerusalem of the Balkans.\" These include Ohrid [1, 2, 3], Thessaloniki (also known as Salonica or Saloniki) [4, 5], and Sarajevo [6].\n*   **Lack of Mosque Information:** The evidence notes do not provide any details about a specific mosque, its location beyond the general \"Jerusalem of the Balkans\" designation, or its architectural features such as towers and domes [1, 2, 3, 4, 5, 6].\n*   **Absence of Dictator Information:** The notes do not mention an authoritarian dictator, their birthplace, or any connection to a mosque [1, 2, 3, 4, 5, 6].\n\n## Gaps and caveats\n\nThe provided evidence notes are insufficient to answer the research question. They establish potential locations for the mosque based on the \"Jerusalem of the Balkans\" title but fail to identify the specific mosque or provide any details about its dimensions, towers, or dome. Furthermore, no information is present regarding the authoritarian dictator mentioned in the clues. Therefore, the height difference between the mosque's twin towers and its dome remains undetermined.\n\n## Sources\n[1] Jerusalem of the Balkans | Roaming the world - https://flyingmonk.wordpress.com/2026/05/15/jerusalem-of-the-balkans\n[2] OHRID: THE JERUSALEM OF THE BALKANS - Travelsport24 - https://www.travelsport24.com/destinations/north-macedonia/ohrid-the-jerusalem-of-the-balkans\n[3] Top 10 Must-See Cities in the Balkans \u22c6 The Balkans and Beyond - https://www.thebalkansandbeyond.com/top-10-must-see-cities-in-the-balkans\n[4] Jerusalem of the Balkans \u2013 Mishpacha - https://mishpacha.com/219199-2\n[5] The Jerusalem Of The Balkans \u2013 SHELDON KIRSHNER JOURNAL - https://sheldonkirshner.com/the-jerusalem-of-the-balkans\n[6] Bosnia-Herzegovina: The green paradise of the Balkans | Daily Sabah - https://www.dailysabah.com/life/travel/bosnia-herzegovina-the-green-paradise-of-the-balkans\n",
+ "sources": {
+  "1": {
+   "url": "https://flyingmonk.wordpress.com/2026/05/15/jerusalem-of-the-balkans",
+   "title": "Jerusalem of the Balkans | Roaming the world"
+  },
+  "2": {
+   "url": "https://www.travelsport24.com/destinations/north-macedonia/ohrid-the-jerusalem-of-the-balkans",
+   "title": "OHRID: THE JERUSALEM OF THE BALKANS - Travelsport24"
+  },
+  "3": {
+   "url": "https://www.thebalkansandbeyond.com/top-10-must-see-cities-in-the-balkans",
+   "title": "Top 10 Must-See Cities in the Balkans \u22c6 The Balkans and Beyond"
+  },
+  "4": {
+   "url": "https://mishpacha.com/219199-2",
+   "title": "Jerusalem of the Balkans \u2013 Mishpacha"
+  },
+  "5": {
+   "url": "https://sheldonkirshner.com/the-jerusalem-of-the-balkans",
+   "title": "The Jerusalem Of The Balkans \u2013 SHELDON KIRSHNER JOURNAL"
+  },
+  "6": {
+   "url": "https://www.dailysabah.com/life/travel/bosnia-herzegovina-the-green-paradise-of-the-balkans",
+   "title": "Bosnia-Herzegovina: The green paradise of the Balkans | Daily Sabah"
+  }
+ },
+ "notes": [
+  {
+   "fact": "The city of Ohrid was known as the 'Jerusalem of the Balkans'.",
+   "url": "https://flyingmonk.wordpress.com/2026/05/15/jerusalem-of-the-balkans",
+   "title": "Jerusalem of the Balkans | Roaming the world",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Ohrid is referred to by the locals as the 'Jerusalem of the Balkans'.",
+   "url": "https://www.travelsport24.com/destinations/north-macedonia/ohrid-the-jerusalem-of-the-balkans",
+   "title": "OHRID: THE JERUSALEM OF THE BALKANS - Travelsport24",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Ohrid is often called the \u201cJerusalem of the Balkans.\u201d",
+   "url": "https://www.thebalkansandbeyond.com/top-10-must-see-cities-in-the-balkans",
+   "title": "Top 10 Must-See Cities in the Balkans \u22c6 The Balkans and Beyond",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Thessaloniki (also known as Salonica or Saloniki) soon came to be known as the 'Jerusalem of the Balkans'.",
+   "url": "https://mishpacha.com/219199-2",
+   "title": "Jerusalem of the Balkans \u2013 Mishpacha",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Salonica is known as the Jerusalem of the Balkans.",
+   "url": "https://sheldonkirshner.com/the-jerusalem-of-the-balkans",
+   "title": "The Jerusalem Of The Balkans \u2013 SHELDON KIRSHNER JOURNAL",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Sarajevo is sometimes called the 'Jerusalem of Europe' or the 'Jerusalem of the Balkans'.",
+   "url": "https://www.dailysabah.com/life/travel/bosnia-herzegovina-the-green-paradise-of-the-balkans",
+   "title": "Bosnia-Herzegovina: The green paradise of the Balkans | Daily Sabah",
+   "subq_id": "sq1",
+   "root": "sq1"
+  }
+ ],
+ "drafts": [
+  {
+   "round": 1,
+   "answer": "The provided evidence notes do not contain information about the height difference between the twin towers of the mosque and its dome.",
+   "p_answered": 0.03,
+   "coverage": {
+    "sq1": 0.85,
+    "sq2": 0.02,
+    "sq3": 0.02,
+    "sq4": 0.02
+   },
+   "gaps": [
+    [
+     "sq2",
+     "What mosque in that city was commissioned by an authoritarian dictator born in a small village 10 km west of Yogyakarta?  [only 0 supporting page(s), need 2; verifier coverage 0.02]"
+    ],
+    [
+     "sq3",
+     "What are the heights of the twin towers of that mosque?  [only 0 supporting page(s), need 2; verifier coverage 0.02]"
+    ],
+    [
+     "sq4",
+     "What is the height of the dome of that mosque?  [only 0 supporting page(s), need 2; verifier coverage 0.02]"
+    ]
+   ],
+   "gate_failed": [
+    "sq2",
+    "sq3",
+    "sq4"
+   ],
+   "verdict": "not_achieved",
+   "notes": 6,
+   "fetches_used": 22,
+   "round_wall_s": 36.57
+  },
+  {
+   "round": 2,
+   "answer": "The provided evidence notes do not contain information about the height difference between the twin towers of the mosque and its dome.",
+   "p_answered": 0.03,
+   "coverage": {
+    "sq1": 0.88,
+    "sq2": 0.04,
+    "sq3": 0.02,
+    "sq4": 0.01
+   },
+   "gaps": [
+    [
+     "sq2",
+     "Mosque commissioned by Suharto in Ohrid Macedonia  [only 0 supporting page(s), need 2; verifier coverage 0.04]"
+    ],
+    [
+     "sq3",
+     "Suharto Mosque Ohrid twin minarets height meters  [only 0 supporting page(s), need 2; verifier coverage 0.02]"
+    ],
+    [
+     "sq4",
+     "Suharto Mosque Ohrid dome height dimensions  [only 0 supporting page(s), need 2; verifier coverage 0.01]"
+    ]
+   ],
+   "gate_failed": [
+    "sq2",
+    "sq3",
+    "sq4"
+   ],
+   "verdict": "not_achieved",
+   "notes": 6,
+   "fetches_used": 40,
+   "round_wall_s": 36.01
+  }
+ ],
+ "goal": {
+  "objective": "Please consider the following clues and answer the question that follows:  1. This mosque is located in the city dubbed the \"Jerusalem of the Balkans.\" 2, The mosque was commissioned by an authoritarian dictator born in a small village 10 km west of Yogyakarta.  Question: What is the height difference between the twin towers of the mosque and its dome?",
+  "status": "no_progress_paused",
+  "phase": "executing",
+  "rounds": 2,
+  "stall_count": 2,
+  "sub_questions": [
+   {
+    "id": "sq1",
+    "root": "sq1",
+    "text": "Which city is known as the 'Jerusalem of the Balkans'?",
+    "round": 0
+   },
+   {
+    "id": "sq2",
+    "root": "sq2",
+    "text": "What mosque in that city was commissioned by an authoritarian dictator born in a small village 10 km west of Yogyakarta?",
+    "round": 0
+   },
+   {
+    "id": "sq3",
+    "root": "sq3",
+    "text": "What are the heights of the twin towers of that mosque?",
+    "round": 0
+   },
+   {
+    "id": "sq4",
+    "root": "sq4",
+    "text": "What is the height of the dome of that mosque?",
+    "round": 0
+   },
+   {
+    "id": "sq2.r1",
+    "root": "sq2",
+    "text": "Mosque commissioned by Suharto in Ohrid Macedonia",
+    "round": 1
+   },
+   {
+    "id": "sq3.r1",
+    "root": "sq3",
+    "text": "Suharto Mosque Ohrid twin minarets height meters",
+    "round": 1
+   },
+   {
+    "id": "sq4.r1",
+    "root": "sq4",
+    "text": "Suharto Mosque Ohrid dome height dimensions",
+    "round": 1
+   }
+  ],
+  "history": [
+   {
+    "event": "goal_created",
+    "round": 0,
+    "objective": "Please consider the following clues and answer the question that follows:  1. This mosque is located in the city dubbed the \"Jerusalem of the Balkans.\" 2, The mosque was commissioned by an authoritarian dictator born in a small village 10 km west of Yogyakarta.  Question: What is the height difference between the twin towers of the mosque and its dome?"
+   },
+   {
+    "event": "planned",
+    "round": 0,
+    "sub_questions": [
+     "Which city is known as the 'Jerusalem of the Balkans'?",
+     "What mosque in that city was commissioned by an authoritarian dictator born in a small village 10 km west of Yogyakarta?",
+     "What are the heights of the twin towers of that mosque?",
+     "What is the height of the dome of that mosque?"
+    ]
+   },
+   {
+    "event": "round_started",
+    "round": 1,
+    "open": [
+     "sq1",
+     "sq2",
+     "sq3",
+     "sq4"
+    ]
+   },
+   {
+    "event": "verdict",
+    "round": 1,
+    "verdict": "not_achieved",
+    "p_answered": 0.03,
+    "gaps": [
+     "sq2",
+     "sq3",
+     "sq4"
+    ]
+   },
+   {
+    "event": "rewritten",
+    "round": 1,
+    "sub_questions": [
+     "Mosque commissioned by Suharto in Ohrid Macedonia",
+     "Suharto Mosque Ohrid twin minarets height meters",
+     "Suharto Mosque Ohrid dome height dimensions"
+    ]
+   },
+   {
+    "event": "round_started",
+    "round": 2,
+    "open": [
+     "sq2.r1",
+     "sq3.r1",
+     "sq4.r1"
+    ]
+   },
+   {
+    "event": "verdict",
+    "round": 2,
+    "verdict": "not_achieved",
+    "p_answered": 0.03,
+    "gaps": [
+     "sq2",
+     "sq3",
+     "sq4"
+    ]
+   }
+  ]
+ },
+ "metrics": {
+  "total_wall_s": 78.09,
+  "stage_busy_s": {
+   "plan": 2.43,
+   "search": 11.2,
+   "embed_snippets": 11.22,
+   "embed_chunks": 25.2,
+   "fetch": 126.27,
+   "judge_relevance": 0.87,
+   "extract": 6.51,
+   "synthesize": 3.42,
+   "verify": 0.21,
+   "rewrite": 3.07
+  },
+  "stage_calls": {
+   "plan": 1,
+   "search": 7,
+   "embed_snippets": 7,
+   "embed_chunks": 49,
+   "fetch": 7,
+   "judge_relevance": 7,
+   "extract": 2,
+   "synthesize": 2,
+   "verify": 2,
+   "rewrite": 1
+  },
+  "models": {
+   "deepseek/deepseek-v3.2": {
+    "calls": 9,
+    "prompt_tokens": 6530,
+    "completion_tokens": 599,
+    "cost_usd": 0.0019597399999999997,
+    "latency_s": 21.600219011306763
+   },
+   "jev:typesafe/jev-1.14-20261014": {
+    "calls": 16,
+    "prompt_tokens": 49963,
+    "completion_tokens": 1987,
+    "cost_usd": 0.002098446,
+    "latency_s": 1.9342446327209473
+   },
+   "google/gemini-2.5-flash-lite": {
+    "calls": 2,
+    "prompt_tokens": 834,
+    "completion_tokens": 816,
+    "cost_usd": 0.0004098,
+    "latency_s": 3.4215173721313477
+   }
+  },
+  "tokens_total": 60729,
+  "cost_usd": 0.004468,
+  "counters": {
+   "searches": 7,
+   "duplicate_urls_skipped": 0,
+   "snippets_embedded": 140,
+   "fetch_method:tavily_extract": 29,
+   "pages_fetch_attempted": 40,
+   "pages_fetched_ok": 36,
+   "disk_cache_hits": 2,
+   "chunks_embedded": 318,
+   "judge_calls": 14,
+   "passages_judged": 115,
+   "fetch_method:parallel_extract": 8,
+   "pages_kept": 6,
+   "fetch_method:excerpt": 4,
+   "pages_snippet_fallback": 4,
+   "fetch_fail_reason:tavily_extract_empty": 5,
+   "fetch_fail_reason:too_short": 2,
+   "fetch_fail_reason:jina_timeout": 2,
+   "fetch_method:jina": 1,
+   "fetch_fail_reason:http_400": 2,
+   "illegal_citations_removed": 0,
+   "illegal_urls_removed": 0,
+   "rewrites": 1,
+   "fetch_fail_reason:jina_too_short": 1,
+   "fetch_fail_reason:http_403": 1,
+   "fetch_fail_reason:deadline": 1
+  }
+ },
+ "page_text": {
+  "https://flyingmonk.wordpress.com/2026/05/15/jerusalem-of-the-balkans": "# [Roaming the world](https://flyingmonk.wordpress.com/ \"Roaming the world\")\n\n## FLYING MONK\n\n![](https://flyingmonk.wordpress.com/wp-content/uploads/2020/07/cropped-blog-header3.jpg)\n\n# Jerusalem of the\u00a0Balkans\n\n![](https://flyingmonk.wordpress.com/wp-content/uploads/2026/05/ohrid4.jpg?w=625)\n\nPerched on the shores of one of Europe\u2019s oldest and deepest lakes, the city of Ohrid was known as the \u201cJerusalem of the Balkans.\u201d The tradition claims that the city once held 365 churches, one for every day of the year, which made Ohrid one of the most important spiritual centers of the Orthodox Christian world. The city, which started as a prosperous settlement along the Roman Via Egnatia, gradually morphed into a Slavic and Byzantine stronghold, flowering between the 9th and 11th centuries, as the religious heart of the First Bulgarian Empire.\n\n![](https://flyingmonk.wordpress.com/wp-content/uploads/2026/05/ohrid9.jpg?w=625)\n\nFor centuries, Ohrid passed between Byzantine, Bulgarian, Serbian, and Ottoman rulers, each leaving traces of stone houses, hidden chapels, and bells echoing over the lake and its cobbled streets. Most of the intimate churches, preserved during Ottoman rule, are tucked into the steep labyrinth of the old town and seem woven directly into the fabric of daily life.\n\n![](https://flyingmonk.wordpress.com/wp-content/uploads/2026/05/ohrid7.jpg?w=625)\n\nThe city is inseparable from the story of Saints Cyril and Methodius, the creators of the Glagolitic alphabet, the predecessor of the Cyrillic alphabet. Their disciples, Saint Clement of Ohrid and Saint Naum, arrived in the region and established one of the first great Slavic literary and religious schools, which transformed Ohrid into one of the cradles of Slavic literacy and spirituality.\n\n![](https://flyingmonk.wordpress.com/wp-content/uploads/2026/05/ohrid8.jpg?w=625)\n\nAfter the Byzantine conquest of eastern Bulgaria in 971, czar Samuel shifted the political and religious focus toward Ohrid, the city becoming the seat of the Bulgarian Patriarchate. Saint Sophia functioned as the cathedral church of this patriarchate, the local tradition maintaining that Bulgarian tsars \u2014 especially Samuel and possibly his heirs \u2014 were enthroned or ceremonially recognized in Ohrid.\n\n![](https://flyingmonk.wordpress.com/wp-content/uploads/2026/05/ohrid1.jpg?w=625)\n\nSaint Sophia was converted later into a mosque under Ottoman rule. Its remarkable frescoes were covered in plaster by the Turks until their rediscovery in modern times.\n\n![](https://flyingmonk.wordpress.com/wp-content/uploads/2026/05/ohrid5.jpg?w=625)\n\nAmong the city\u2019s most iconic monuments is the Church of Saint John at Kaneo, dramatically perched on a cliff above the lake, appearing almost suspended between water and sky. Built probably in the 13th century, the small Byzantine church combines Armenian and Byzantine architectural influences.\n\n![](https://flyingmonk.wordpress.com/wp-content/uploads/2026/05/ohrid6.jpg?w=625)\n\nRoman mosaics, early Christian, and medieval ruins could be found around the restored monastery complex at Plao\u0161nik that marks the place where Saint Clement founded his monastery and literary school.\n\n![](https://flyingmonk.wordpress.com/wp-content/uploads/2026/05/ohrid10.jpg?w=625)\n\nSouth of the city, near the Albanian border, lies the serene Monastery of Saint Naum, founded in the early 10th century by Saint Naum himself. Surrounded by springs feeding the lake, the monastery became both a religious sanctuary and a center of manuscript production.\n\n![](https://flyingmonk.wordpress.com/wp-content/uploads/2026/05/ohrid12.jpg?w=625)\n\n### Share this:\n\n### Post navigation\n\nType your email\u2026\n\nSubscribe\n\n### Search\n\n### Countries\n\n### Posts\n\n![](https://flyingmonk.wordpress.com/wp-content/uploads/2020/05/cropped-twitter-logo.png?w=50)\n\nHave a WordPress.com account? [Log in now.](https://wordpress.com/log-in?redirect_to=https%3A%2F%2Fflyingmonk.wordpress.com%2F2026%2F05%2F15%2Fjerusalem-of-the-balkans%2F&signup_flow=account)\n\n![](https://flyingmonk.wordpress.com/wp-content/uploads/2020/05/cropped-twitter-logo.png?w=50)\n\nYou must be [logged in](#) to post a comment.\n\n![](https://pixel.wp.com/b.gif?v=noscript)",
+  "https://sheldonkirshner.com/the-jerusalem-of-the-balkans": "# The Jerusalem Of The Balkans\n\n![](https://sheldonkirshner.com/wp-content/uploads/2020/03/Salonica-SLIDER-e1583247724751.jpeg)\n\nKnown as the Jerusalem of the Balkans, Salonica \u2014 an Aegean port situated at the crossroads of Europe and the Middle East \u2014 was once home to the world\u2019s largest Sephardic Jewish community. One of the jewels of the sprawling Ottoman Empire, the city was annexed\u00a0by Greece in 1913 and renamed Thessaloniki, an upheaval that compelled its Jewish inhabitants to adjust to a new reality. Devin Naar\u2019s *Jewish Salonica: Between the Ottoman Empire and Modern Greece* (Stanford University Press) is the first book to describe this tumultuous transition.\n\n![](https://sheldonkirshner.com/wp-content/uploads/2020/03/Jewish-Salonica-book-cover.jpeg)\n\n![](https://sheldonkirshner.com/wp-content/uploads/2020/03/Jewish-Salonica-book-cover.jpeg)\n\nNaar, a professor of history and Jewish Studies at the University of Washington, has a personal interest in this topic. Salonica was where his paternal grandfather was born in 1917 and Salonica was where his grandfather\u2019s two brothers and their families were rounded up by the Nazis in 1943 and consigned to their deaths in the Auschwitz-Birkenau concentration camp in Poland.\n\nAt the turn of the 20th century, the 500,000 Jews of the Ottoman Empire comprised 2.5 percent of its population of some 20 million. Around 15 percent of Ottoman Jews lived in Salonica, half of whose population was Jewish. The vast majority of Salonica\u2019s Jews were Sephardim whose ancestors had been expelled from Spain in the 15th century, but several thousand were Ashkenazic Jews who had been driven out of the Russian Empire by pogroms in the late 19th and early 20th centuries. Still others were Italian Jews from Livorno.\n\nLike Christians, Jews were recognized as a distinct, largely self-governing community (millet) protected by imperial privileges. Jews, unlike Greek, Bulgarian and Armenian Christians, were intensely loyal to the empire in the sense that they did not seek political independence. \u201cFearing the fate of other non-Muslim populations, Jews emphasized their allegiance to the Ottoman state both out of sincerity and self-defence,\u201d writes Naar.\n\n![](https://sheldonkirshner.com/wp-content/uploads/2020/03/Salonica-in-1910.jpeg)\n\nFrom a linguistic perspective, most Jews were not truly integrated into Ottoman society. Three quarters of Salonica\u2019s Jewish residents in 1900 spoke only Judeo-Spanish, a variant of Latino, rather than Turkish.\u00a0By that point, Jews were employed across the board as port workers, boatmen, retailers, merchants, civil servants and bankers. As Naar points out, impoverished Jewish families accounted for about half of the city\u2019s Jewish population.\n\nWith the takeover of Salonica by Greece, a new order loomed, forcing Jews to develop \u201ca repertoire of strategies to negotiate their position and reestablish their moorings in the changing political, cultural and economic landscape.\u201d\u00a0In practice, this meant that Jews had to make the wrenching transition from the multinational and multicultural Ottoman Empire to the homogeneous Greek nation-state.\n\nUnder the 1923 Treaty of Lausanne, half a million Muslims and Donme (Muslims of Jewish descent) were expelled from Greece and sent to Turkey, while one-and-a-half million Orthodox Christians were pushed out of Turkey and resettled in Greece. Jews were exempted from the population transfers, but the result was virtually the same. As Naar says, \u201cRather than transporting themselves to a different country, a different country had come to them.\u201d\n\n![](https://sheldonkirshner.com/wp-content/uploads/2020/03/1912-postcard-from-Salonica-e1583247752830.jpg)\n\nGreece, in the name of minority rights, recognized non-Christian citizens, like Jews, as distinct religious communities endowed with certain powers of self-government. But tensions between Jews and Orthodox Christians intensified \u201cnot only due to their different languages but also to enduring prejudices as reflected in continuing allegations that Jews killed Christ, periodic blood libel accusations, and economic competition.\u201d\u00a0Fanning the flames were slanderous allegations that Jews had murdered Greek rebels during the revolution of the 1820s.\u00a0The popularity of the *Protocols of the Elders of Zion*, translated into Greek in 1928, reinforced deep-seated antisemitic sentiments.\n\nAccording to Naar, three events convulsed and weakened Salonica\u2019s Jewish community.\n\n![](https://sheldonkirshner.com/wp-content/uploads/2020/03/Devin-Naar.jpg)\n\nThe great fire of 1917 left 70,000 residents, including 50,000 Jews, homeless and destroyed 32 synagogues and Jewish schools, clubs and libraries. Victims were not allowed to rebuild their homes in what had been the heart of the Jewish neighborhood.\n\nIn 1924, the government introduced a Sunday closing law, overturning a custom that had permitted Jewish merchants to operate on that day.\n\nSeven years later, spurred on by calumnies that Jews were disloyal to the state, a mob led by a right-wing organization, the National Union of Greece, burned down buildings in a predominately Jewish district.\n\n\u201cAlthough each of these events undermined the status of the city\u2019s Jews and provoked waves of emigration, they did not result in the dissolution of Jewish life in Salonica,\u201d says Naar. \u201cRather, each event compelled Salonica\u2019s Jews to develop new forms of political and cultural engagement in order to retain a sense of Jewish collectivity, to solidify their connection to the city, and to foster a sense of belonging to the Greek polity.\u201d\n\n![](https://sheldonkirshner.com/wp-content/uploads/2020/03/Eleftherius-Venizelos.jpg)\n\nDuring this period of uncertainty, Prime Minister Eleftherius Venizelos urged Jews in Salonica to follow the example of their Romaniote coreligionists so as to secure a place for themselves in Greece. Residing in Greek lands since antiquity, especially in Ioannina, Romaniote Jews spoke Greek fluently, gave their children Greek names, and expressed their Judaism strictly through religion. \u201cIf Jews adjusted their cultural and political orientation, Venizelos suggested, they would become Hellenes and be accepted as such,\u201d says Naar.\n\n![](https://sheldonkirshner.com/wp-content/uploads/2020/03/Greek-Romaniote-Jews-in-Volos-before-1940-e1583247809846.jpg)\n\nA handful of Jews took his advice to heart and joined the Greek armed forces, tripling the number of Jewish officers from two to six by 1938. Probably the most famous of the lot was Colonel Mordehai Frizis, who was killed in the line of duty fighting the Italian army in 1940 and 1941.\n\n![](https://sheldonkirshner.com/wp-content/uploads/2020/03/Mordehai-Frizis.jpg)\n\nJust two years later, some 40,000 Jews in Salonica were rounded up by the German occupation forces and sent to Auschwitz-Birkenau. \u201cThe almost total annihilation of Salonica\u2019s Jews during the Holocaust was an unprecedented catastrophe, an irrevocable rupture in the centuries-long and demographically significant Jewish presence in the city,\u201d says Naar. \u201cOf the roughly 50,000 Jews in Salonica on the eve of World War II, almost all perished during the Holocaust, mostly in Auschwitz-Birkenau.\u201d\n\nFew Christians intervened to help Jews, given the huge social distance between Christians and Jews in Greece. \u201cThe most noteworthy exception to this dynamic tellingly arose not in Salonica but in Athens. In a letter of protest against the deportations of Salonica Jews, Archbishop Damaskinos implored (Greeks) to help their fellow persecuted citizens.\u201d\n\nThe Nazi ethnic cleansing of Salonica unwittingly contributed to its Hellenization, says Naar.\u00a0In the aftermath of this tragedy, the Jewish dimension of Salonica\u2019s history was shunted aside. \u201cThe dynamic engagement of Salonica\u2019s Jews in the politics, culture and economics of the city, in addition to their devastating destruction during the Holocaust, were for a long time expunged from the city\u2019s history and public memory as part of a nationalizing process that sought to render Salonica exclusively and perpetually Greek.\u201d\n\n![](https://sheldonkirshner.com/wp-content/uploads/2020/03/Archbishop-Damaskinos-in-1945-e1583247778369.jpg)\n\nDuring this era, Salonica\u2019s vast Jewish cemetery was levelled and on it arose the campus of Aristotle University of Salonica.\n\n![](https://sheldonkirshner.com/wp-content/uploads/2020/03/Aristotle-University-in-Thessaloniki-e1583247831123.jpg)\n\nThis indifference toward Jews on the part of Greece ended after the Cold War and Salonica\u2019s designation as Cultural Capital of Europe in 1997. As a result, the fabled Jewish community of Salonica was finally given due recognition, says Naar in his insightful and cogent work.\n\n![](https://sheldonkirshner.com/wp-content/uploads/2020/03/Modern-Salonica-or-Thessaloniki--e1583247850334.jpg)\n\n\u00a9\n2026 [SHELDON KIRSHNER JOURNAL](https://sheldonkirshner.com/)\n\n[Powered by WordPress](https://en-ca.wordpress.org/)",
+  "https://www.travelsport24.com/destinations/north-macedonia/ohrid-the-jerusalem-of-the-balkans": "![Trspo Logo](https://www.travelsport24.com/wp-content/uploads/2024/06/trspo-logo.png)\n![OHRID](https://www.travelsport24.com/wp-content/uploads/2024/06/OHRID.png)\n\n# OHRID: THE JERUSALEM OF THE BALKANS\n\nIt is one of the most beautiful cities in Europe and is the \u201cpearl\u201d of North Macedonia. It is a UNESCO World Heritage City and is referred to by the locals as the \u201cJerusalem of the Balkans\u201d because of its religious culture and 365 churches! Its Byzantine influences have turned it into a tourist destination. The lake of incomparable beauty, the elegant boutiques, the cobbled streets, its taverns and the red-roofed houses in the old town make up a magical landscape. Also, its monuments are of inestimable value.\n\n****Currency****: Macedonian Denar\n\n****Calling Code****: +389\n\n****Nearest airports from city center****: Ohrid Airport (10km), Tirana Airport (147km), Skopje Airport (251km), Pristina Airport (257km), Thessaloniki Airport (318km), Sofia Airport (438km).\n\n## ****TOP \u2013 10 SIGHTSEEING****\n\n****\\*\\*\\***** ****CHURCH OF ST. JOHN AT KANEO and SAMUEL\u2019S FORTRESS (4Q6Q+CGR, Kocho Racin, Ohrid 6000)****\n\nTsar Samuel built his fortress in 1018 on top of another fortress dating back to the 4th century BC. Take a tour and enjoy the incredible view. Also visit Church St. John which dates from the 13th century and is built on a rock.\n\n\\*\\*\\*\u00a0****ANCIENT THEATRE (Ilindenska, Ohrid 6000)****\n\nIt dates from 200 BC. and only the lower part is preserved. Visit the Hellenistic-style theater and pay attention to its acoustics.\n\n****\\*\\*\\*********CHURCH OF ST. SOPHIA**** ****(Tsar Samoil 88, Ohrid 6000)****\n\nIt dates from the 9th century. Step inside and see frescoes from the 11th, 12th and 13th centuries. Includes scenes from the Old Testament etc.\n\n****\\*\\*\\* MUSEUM \u201cTHE BAY OF BONES\u201d (Bay of Bones Museum,\u0420501)****\n\nIt is a fantastic place and worth a visit to see houses on stilts. You will also find exhibits from the Bronze and Iron Ages.\n\n****\\*\\*\\* NATIONAL WORKSHOP FOR HANDMADE PAPER LJUPCHO PANEVSKI (Car Samoil 72,**** ****Ohrid**** ****6000)****\n\nIn this workshop you will have the opportunity to see how paper is created and travel to the 2nd century BC!\n\n****\\*\\*********\\***** ****LAKE OHRID****\n\nIt will be unthinkable if you don\u2019t pay a visit to the lake and enjoy the endless blue. It is one of the oldest lakes in the world!\n\n****\\*\\*\\***** ****ROBEVI FAMILY HOUSE (4Q6W+WFR, Ohrid)****\n\nIt is a historical building that was built in 1863 and is now considered a protected cultural monument. It consists of 3 floors and functions as a museum. It houses exhibits from Antiquity and the Middle Ages.\n\n****\\*\\*\\* HOLY CHURCH OF SAINTS CLEMENT AND PANTELEIMON (4Q7R+F5X, MK, Kuzman Kapidan, Ohrid 6000)****\n\nIt has historical significance. It was built as a tribute to the disciple of Saints Cyril and Methodius, Clement. Also, according to history, the Glagolitic alphabet was taught for the first time in the monastery, which helped translate the Bible.\n\n****\\*\\*\\* PLAOSHNIK (4Q7R+483, Kaneo Plaosnik Pateka, Ohrid 6000)****\n\nIt is located at the foot of the Samuel\u2019s\u00a0fortress and it is an archaeological complex that will fascinate you. You will see buildings from prehistoric times to the Middle Ages.\n\n****\\*\\*\\***** ****MOSQUE OF ALI PASHA**** ****(4R82+55X, St Clement of Ohrid, Ohrid 6000)****\n\nIt is one of the first mosques built in North Macedonia and dates from the end of the 15th century.\n\n## ****\u03a4\u0397INGS TO DO****\n\n\\*\\*\\* We would recommend taking a cruise on the lake.\n\n\\*\\*\\* It is worth a visit to the ****Icons Gallery**** to see important and unique religious icons.\n\n\\*\\*\\* ****Monastery of Saint Naum**** is also a church that deserves your attention.\n\n\\*\\*\\* Wander around the ****Old Bazzar**** which is the most lively spot of the city.\n\n\\*\\*\\* It is also worth visiting the ****churches**** of ****St. Petka, Saints Constantine and Helen, Holy Mother of God Bolnichka.****\n\n## ****FOOD AND DRINK****\n\nThe cuisine of Ohrid is fantastic! You can find restaurants with cuisines from all over the world, but we would recommend you to try the local delicacies. Try Sarma, Burek, Tavche Gravce which is made of the best-baked beans, Ohridska Pastmka, Veal Soup, Zelnik, Musaka, Kacamak,\u00a0Shopska Salad, Falafel\u00a0and the traditional Kebabs. You should definitely try the local Pastrmajlija pizza and the Turlitava stew. For dessert try Baklava, Ravanija and Tatlija. Local drinks are Rakija or Mastic. Accompany your food with beer or wine.\n\n## ****WHERE TO STAY****\n\nThere are hotels and apartments for all prices, both in the city center and 5-6\u00a0kilometers away from the center.\n\n## ****FUN AND SHOPPING****\n\n\\*\\*\\* If you like extreme sports, then visit ****Tandem Paragliding Ohrid.****\n\n\\*\\*\\* The ****Amam Shopping Center**** is an ideal place for your shopping.\n\n\\*\\*\\* ****Ohrid Mall**** is also a good place to do your shopping.\n\n\\*\\*\\* Also visit ****Old Bazaar Street**** for your shopping.\n\n## ****HOW TO GET AROUND****\n\nThe most beautiful way to get around the city is on foot.\n\n## ****CITIES NEAR**** ****OHRID****\n\nMajor cities close to Ohrid are **Elbasan** (91km), **Tirana** (131km), **Tetovo** (132km), **Skopje** (181km), **Pristina** (256km), **Thessaloniki** (288km), **Ioannina** (315km), **Sofia** (432km).\n\n### Relative Articles\n\n![Asadasfa 8](https://www.travelsport24.com/wp-content/uploads/2025/03/asadasfa-8.jpg)\n\n## [LONDON: A train trip to Oxford and the Ashmolean Museum](https://www.travelsport24.com/news/london-a-train-trip-to-oxford-and-the-ashmolean-museum/)\n\n![Asadasfa 5](https://www.travelsport24.com/wp-content/uploads/2025/05/asadasfa-5.jpg)\n\n## [FLORENCE: Pappa al Pomodoro, the gastronomic feast](https://www.travelsport24.com/news/florence-pappa-al-pomodoro-the-gastronomic-feast/)\n\n![Asadasfa 14](https://www.travelsport24.com/wp-content/uploads/2025/04/asadasfa-14.jpg)\n\n## [CELJE: The fantastic view from the Castle!](https://www.travelsport24.com/news/celje-the-fantastic-view-from-the-castle/)\n\n![Asadasfa 4](https://www.travelsport24.com/wp-content/uploads/2025/02/asadasfa-4.jpg)\n\n## [LISBON: Travel back in time in \u00d3bidos](https://www.travelsport24.com/news/lisbon-travel-back-in-time-in-obidos/)\n\n![Asadasfa 3](https://www.travelsport24.com/wp-content/uploads/2024/12/asadasfa-3.png)\n\n## [MADRID: San Crist\u00f3bal, Ra\u00fal Gonz\u00e1lez\u2019s neighborhood](https://www.travelsport24.com/news/madrid-san-cristobal-raul-gonzalezs-neighborhood/)\n\n![Basdabadfafas 1](https://www.travelsport24.com/wp-content/uploads/2024/07/basdabadfafas-1.jpg)\n\n## [ATHENS: \u201cAnafiotika\u201d, the hidden \u201cdiamond\u201d of Greece!](https://www.travelsport24.com/news/athens-anafiotika-the-hidden-diamond-of-greece/)\n\n![Asadasfa 17](https://www.travelsport24.com/wp-content/uploads/2025/02/asadasfa-17.jpg)\n\n## [BARCELONA: Sant Boi de Llobregat, Pau Gasol\u2019s neighborhood!](https://www.travelsport24.com/news/barcelona-sant-boi-de-llobregat-pau-gasols-neighborhood/)\n\n![Aaaeeeeeeeeee 8](https://www.travelsport24.com/wp-content/uploads/2024/08/aaaeeeeeeeeee-8.jpg)\n\n## [PARIS: The most beautiful passages in France!](https://www.travelsport24.com/news/paris-the-most-beautiful-passages-in-france/)\n\n#### Popular Categories\n\n##### [Destinations](/destinations/)\n\n##### [Stadiums](/stadiums/)\n\n##### [Travel Tips](/travel-tips/)\n\n##### [Food & Drink](/food-drink/)\n\n##### [Culture](/culture/)\n\n#### Sports\n\n##### [Football](/sports/football/)\n\n##### [Basketball](/sports/basketball/)\n\n##### [Athletics](/sports/athletics/)\n\n##### [Olympic Games](/sports/olympic-games/)\n\n#### Info\n\n##### [About Us](/about-us/)\n\n##### [Contact](/contact/)\n\n##### [Privacy Policy](/privacy-policy/)\n\n##### [Terms & Conditions](/terms-conditions/)\n\n##### [About Us](/about-us/)\n\n##### [Contact](/contact/)\n\n##### [Privacy Policy](/privacy-policy/)\n\n##### [Terms & Conditions](/terms-conditions/)\n\n#### Newsletter\n\n##### Catch up on the latest news!\n\nCheck your inbox or spam folder to confirm your subscription.\n\nCopyright \u00a9 | **Travelsport24** | travelsport24.com | All Rights Reserved",
+  "https://www.thebalkansandbeyond.com/top-10-must-see-cities-in-the-balkans": "![The Balkans and Beyond](https://i0.wp.com/www.thebalkansandbeyond.com/wp-content/uploads/2024/12/cropped-logo1-300x241-1.webp?fit=300%2C241&ssl=1)\n\n[The Balkans and Beyond](https://www.thebalkansandbeyond.com/)\n\nBalkan travel inspiration and practical travel tips\n\n# Top 10 Must-See Cities in the Balkans\n\n![Top 10 Must-See Cities in the Balkans](https://i0.wp.com/www.thebalkansandbeyond.com/wp-content/uploads/2024/12/little-town-mountains_181624-10174.jpg?fit=900%2C599&ssl=1)\n\nThe Balkans, a region known for its rich history, diverse cultures, stunning landscapes, and vibrant cities, has become a magnet for travelers seeking a unique blend of adventure, history, and natural beauty. The peninsula, nestled in southeastern Europe, is home to some of the most captivating cities in the world. Whether you are drawn to the ancient ruins, breathtaking coastlines, or lively urban life, the Balkans have something to offer every type of traveler. Below, we explore the top 10 must-see cities in the Balkans that you should include in your travel itinerary.\n\n![](https://i0.wp.com/www.thebalkansandbeyond.com/wp-content/uploads/2024/12/little-town-mountains_181624-10174.jpg?w=1170&ssl=1)\n\n## 1. Dubrovnik, Croatia\n\nDubrovnik, often referred to as the \u201cPearl of the Adriatic,\u201d is a city that captivates visitors with its medieval walls, stunning architecture, and turquoise waters. This UNESCO World Heritage Site is a must-visit for history buffs and Game of Thrones fans alike, as the city served as the backdrop for King\u2019s Landing in the series. Walk along the city walls to enjoy panoramic views of the Adriatic Sea or visit landmarks like the Rector\u2019s Palace and Sponza Palace.\n\n## 2. Sarajevo, Bosnia and Herzegovina\n\nSarajevo is a city steeped in history, culture, and resilience. Known as the \u201cJerusalem of Europe\u201d for its harmonious blend of religions and cultures, Sarajevo offers a unique mix of Ottoman and Austro-Hungarian influences. Stroll through Ba\u0161\u010dar\u0161ija, the old bazaar, and immerse yourself in the city\u2019s vibrant atmosphere. Don\u2019t miss the Tunnel of Hope Museum, a poignant reminder of the city\u2019s turbulent past.\n\n## 3. Belgrade, Serbia\n\nBelgrade, the capital of Serbia, is a city that never sleeps. Its dynamic nightlife, thriving arts scene, and historical landmarks make it a top destination in the Balkans. Visit Kalemegdan Fortress for a glimpse into the city\u2019s history or explore the vibrant streets of Skadarlija for traditional Serbian food and music. The confluence of the Sava and Danube rivers adds to the city\u2019s charm, offering scenic views and riverside promenades.\n\n## 4. Split, Croatia\n\nSplit, a coastal gem on the Adriatic Sea, is famed for its ancient Roman history and vibrant modern culture. At the heart of the city lies Diocletian\u2019s Palace, a sprawling complex that blends ancient ruins with bustling markets and lively cafes. Whether you\u2019re a history enthusiast or a beach lover, Split offers the best of both worlds.\n\n## 5. Ljubljana, Slovenia\n\nLjubljana, the charming capital of Slovenia, is a city of green spaces, picturesque bridges, and a vibrant cultural scene. Known for its sustainability efforts, Ljubljana has a pedestrian-friendly old town lined with cafes and boutiques. The Ljubljanica River winds through the city, offering scenic boat rides and a serene atmosphere. Ljubljana Castle provides stunning views of the city and surrounding Alps.\n\n## 6. Kotor, Montenegro\n\nNestled in the Bay of Kotor, this picturesque town is a UNESCO World Heritage Site that boasts stunning natural scenery and well-preserved medieval architecture. Climb the fortress for panoramic views of the bay or explore the narrow streets filled with history and charm. Kotor is also a popular destination for yachting and cruise ships, making it a vibrant hub for international travelers.\n\n## 7. Thessaloniki, Greece\n\nThessaloniki, Greece\u2019s second-largest city, is a cultural and gastronomic paradise. Known for its Byzantine history, the city is home to ancient monuments like the Rotunda and the White Tower. Thessaloniki\u2019s vibrant culinary scene offers a mix of traditional Greek flavors and modern fusion cuisine. The city\u2019s bustling nightlife and cultural festivals make it a must-visit destination in the Balkans.\n\n## 8. Sofia, Bulgaria\n\nSofia, the capital of Bulgaria, is a city where ancient history meets modernity. From Roman ruins to communist-era architecture, Sofia offers a unique journey through time. The Alexander Nevsky Cathedral is a must-see landmark, while Vitosha Mountain provides a stunning backdrop for hiking and skiing enthusiasts.\n\n## 9. Tirana, Albania\n\nTirana, the capital of Albania, is a city undergoing a modern renaissance. Known for its colorful architecture and lively atmosphere, Tirana offers a mix of historical landmarks and contemporary attractions. Skanderbeg Square is the heart of the city, surrounded by museums, galleries, and cultural institutions. The nearby Mount Dajti provides an escape into nature with stunning views of the city.\n\n## 10. Ohrid, North Macedonia\n\nOhrid, often called the \u201cJerusalem of the Balkans,\u201d is a city steeped in religious history and natural beauty. Located on the shores of Lake Ohrid, one of Europe\u2019s oldest and deepest lakes, the city is a UNESCO World Heritage Site. Explore the ancient churches, amphitheater, and the medieval fortress that offer glimpses into Ohrid\u2019s rich past.\n\n## Comparison Table: Top 10 Balkan Cities\n\n| City | Famous For | Key Landmark |\n| --- | --- | --- |\n| Dubrovnik | Medieval architecture | City Walls |\n| Sarajevo | Cultural diversity | Ba\u0161\u010dar\u0161ija |\n| Belgrade | Nightlife | Kalemegdan Fortress |\n| Split | Roman ruins | Diocletian\u2019s Palace |\n| Ljubljana | Green spaces | Ljubljana Castle |\n| Kotor | Scenic beauty | Kotor Fortress |\n| Thessaloniki | Gastronomy | White Tower |\n| Sofia | Historic landmarks | Alexander Nevsky Cathedral |\n| Tirana | Modern culture | Skanderbeg Square |\n| Ohrid | Lake views | Samuel\u2019s Fortress |\n\n## FAQs\n\n**Q: What is the best time to visit the Balkans?**  \nA: The best time to visit the Balkans is during spring (April-June) and autumn (September-October) when the weather is mild and ideal for sightseeing.\n\n**Q: Are the Balkans safe for tourists?**  \nA: Yes, the Balkans are generally safe for tourists. However, it is always advisable to follow local guidelines and exercise standard travel precautions.\n\n**Q: How many days are needed to explore the Balkans?**  \nA: To explore the key cities and attractions, a two-week itinerary is recommended. However, you can adjust your schedule based on the cities you wish to visit.\n\n**Q: What is the main mode of transportation in the Balkans?**  \nA: Trains, buses, and rental cars are common modes of transportation. Flights are also available between major cities for convenience.\n\n## Conclusion\n\nThe Balkans is a treasure trove of diverse cultures, stunning landscapes, and rich history. From the medieval charm of Dubrovnik to the vibrant energy of Belgrade, each city offers a unique experience that leaves a lasting impression. Whether you\u2019re an adventurer, a history enthusiast, or simply someone looking to unwind amidst breathtaking scenery, the Balkans have it all. Make sure to explore these top 10 cities to truly appreciate the magic of this enchanting region. Pack your bags and get ready for a journey through one of Europe\u2019s most captivating regions!\n\n### Share this:\n\n### Like this:\n\n### *Related*\n\n## Post navigation\n\n###### \n\nWe love to travel and share our Balkan experiences to assist and inspire\n\n### We would love to hear what you think!\n\nComment\n\nName\n\nEmail\n\nWebsite\n\nTurn on JavaScript to leave a comment.\n\n\u0394\n\nCopyright \u00a9 [2020] [www.thebalkansandbeyond.com]. All Rights Reserved  | \nTravel Insight by [Theme Palace](https://www.themepalace.com/) | [Privacy Policy](https://www.thebalkansandbeyond.com/privacy-policy/)",
+  "https://mishpacha.com/219199-2": "Thessaloniki Jewry\u2019s wealth made the city a major center of Sephardic Jewry in the Ottoman Empire\n\n**F**ollowing the 1492 expulsion of Jews from the Iberian Peninsula, a new Sephardic diaspora came into being, predominantly settling in the lands of the vast Ottoman Empire, which stretched to the Balkans. Many settled in the Mediterranean port city of Thessaloniki (also known as Salonica or Saloniki). By the 1519 Ottoman census, Jews accounted for 54% of the city\u2019s total population, making it the largest Jewish community in the world, and the only major European city with a majority Jewish population. It soon came to be known as the \u201cJerusalem of the Balkans\u201d and for centuries was a predominantly Jewish city.\n\nThe Jews of Thessaloniki dominated local commerce, trade, and manufacturing and were prominent in the shipping that passed through the city\u2019s important port. Although the strategic port served as a commercial gateway between the Mediterranean basin and southern and central Europe, it was closed every Shabbos because most of the city\u2019s population was Torah observant.\n\nThessaloniki Jewry\u2019s wealth made the city a major center of Sephardic Jewry in the Ottoman Empire, and produced dozens of shuls, prominent yeshivos, and a rabbinical elite boasting some of the Jewish history\u2019s greatest Torah scholars and leaders.\n\nBy the turn of the 20th century, the Jewish share of Thessaloniki\u2019s population had fallen to 40%, although Jews still comprised the largest ethnic group. In the Balkan Wars of 1912\u201313, Greece wrested control of the city from the Ottoman Empire, formally annexing it. Many of Thessaloniki\u2019s Jews viewed the new Greek government with distrust, and the community entered a slow decline.\n\nThe Greek government actually made overtures to the city\u2019s Jews, permitting them to keep their shops open on Sunday to accommodate their Shabbos observance. It also encouraged the development of the Zionist movement, viewing a Jewish national homeland in Palestine as an additional potential dismemberment of the hated Ottoman Empire.\n\nWorld War I halted trade and slowed commerce, bringing a further downturn in Jewish fortunes in the city. Greece formally joined the Allies, and British and French troops were quartered in Thessaloniki at this time, further straining the city\u2019s resources.\n\nOn the afternoon of August 18, 1917, an accidental fire started in a kitchen in a home in the city\u2019s center. The Great Thessaloniki Fire raged for 32 hours and completely destroyed over a third of the city. Due to chaotic war conditions, the requisitioning of the water supply by the Allied troops stationed there, high winds, a long drought, and an antiquated and ineffective fire service, the devastating conflagration rendered half of the city\u2019s population homeless and nearly three-quarters unemployed.\n\nThe Jews of Thessaloniki bore the brunt of the damage. Some 52,000 Jews were left homeless, more than half of the city\u2019s Jews had their livelihoods and shops destroyed, and 16 out of 33 synagogues burned down. The Jewish community\u2019s schools, yeshivos, public and social institutions, historic printing press, philanthropic institutions, and libraries all went up in smoke.\n\nPerhaps one of the most irreplaceable losses sustained by the community was that of the offices of the grand rabbinate, holding the communal archives. All the written records of one of the largest and most glorious communities in the world were completely lost to the flames. The community register of births, marriages, deaths, professions, status, rabbinical history, rabbinical court records, all documentation of the collective and individual identity of the centuries-old Thessaloniki Jewish community were gone in an instant.\n\nThough the community was ultimately rebuilt on the outskirts of the city, it would never attain its former glory. Over 20,000 people couldn\u2019t even obtain temporary shelter and were forced to emigrate to Athens, France, the United States, and Eretz Yisrael.\n\nThose who did remain began an intense effort of restoration. One of the first projects was a brand-new community register. The kehillah conducted an internal census, noting each household, including their name, former and current place of residence, profession, to what extent they had been damaged by the fire and whether they were in need of physical assistance. Recorded in the now almost-unused Hebrew script for writing Ladino, the predominant language of Sephardic Thessaloniki Jewry, this ledger formed the basis of the community\u2019s renewal.\n\nCommunal administrators continued to record cases adjudicated by the local beit din, identity documents of individual community members, births, marriages and deaths, and other basic census information. By the time the Nazis looted the communal ledgers with their occupation of Greece in 1941, vital information on 75,062 of Thessaloniki\u2019s Jews had been recorded in 24 thick volumes.\n\nOver 90% of Thessaloniki\u2019s Jews were murdered by the Nazis in the Holocaust. The Nazis established ghettos, and deportations to Auschwitz and Treblinka ensued. Though some survived Auschwitz, and others escaped or found refuge in hiding, by and large this ancient and glorious Sephardic community was utterly decimated.\n\nThe silent ledger books are a testament to both the individuals recorded there as the only evidence of their lives, as well as the collective story of the Thessaloniki community. The Ladino handwritten script is testament to the eternal survival of Jewish life and the echoes of the Thessaloniki Jewish community\u2019s influence on the larger Jewish world.\n\nBorn in Yerushalayim to a Sephardic family from Greece, Rav Yaakov Meir (1856\u20131939) was hired in 1907 as the rabbi of Thessaloniki and served until 1919. He was at the community\u2019s helm during the great fire, and his possessions were among the casualties of the great destruction. His home, office, magnificent Torah library, and many *chiddushei Torah*\u00a0\u2014 primarily halachic writings and responsa on *Shulchan Aruch*\u00a0\u2014 were devoured by the flames.\n\nIgnoring his own personal losses, Rav Yaakov Meir threw himself entirely into assisting the members of his community. Utilizing his relationships with various government officials, he was able to secure medicines and other health care items that were in short supply. He then turned his energies to general rehabilitation efforts. In private correspondence, he confessed that his writings were irreplaceable; he couldn\u2019t rewrite them from scratch due to the loss of his seforim library, his many community responsibilities, and his advanced age.\n\nIn 1919 he was recalled to Yerushalayim, where he was appointed the first Sephardic chief rabbi, known as the Rishon L\u2019Tzion, under the new British Mandate for Palestine.\n\nIn 1972 legendary songwriter, composer, and singer Rabbi Baruch Chait produced the first of what would soon be a series of music albums entitled *Kol Salonika*. This rather odd choice of a name was aptly explained on the dust jacket:\n\nThe music on this record presents a novel creation projecting the historic character of the Universal Jew. It is a colorful merger of original chassidic songs of today with the melodic background of the music of Salonika. Its new, exotic, and scintillating tones translate the traditions of the past into the musical idiom of the present. Baruch Chait, creator of The Rabbi\u2019s Sons, has made another exciting contribution to modern Jewish music through these extraordinary compositions and his unique \u201cNew Greek Chassidic Sound.\u201d\n\n*(Originally featured in Mishpacha, Issue 1078)*",
+  "https://www.dailysabah.com/life/travel/bosnia-herzegovina-the-green-paradise-of-the-balkans": "One of my last trips in the year 2019 was to Bosnia-Herzegovina. Little did I know that I would soon be spending my days cooped up at home because of the imminent COVID-19 pandemic, checking pictures on my phone\u2019s gallery, desperately hoping for the return of the good old days.\n\nMy trip to Bosnia-Herzegovina was not a planned one. It was a decision I made in 20 minutes in hopes of getting away from the noise and crowds of Istanbul. As last-minute as it was, it turned out to be amazing.\n\nTo be honest, I did not have high expectations at all when I planned the trip, but, to my surprise, I fell in love with the country from the very first minute.\n\nI landed in Sarajevo but I planned to see other cities as well during my vacation as most of the popular tourist attractions in the country are within driving distance of each other. You can use buses for sightseeing but I would recommend you rent a car as it will save you time and will obviously be more comfortable.\n\n### **Green paradise**\n\nI was absolutely mesmerized by how \u201cgreen\u201d Bosnia-Herzegovina is with its huge mountains covered by untouched beautiful forests in a shade of green that I had not seen before. It looked like a scene out of a movie. The road from Sarajevo to Mostar is through the mountains, following by a river in some parts. The unmatched wilderness, winding roads and magnificent peaks made me feel like I was in a scene from the movie Avatar.\n\nThe journey to reach Mostar took a few hours, taking me past the Neretva River, known for its emerald green color, and mountain villages with mesmerizing landscapes. Instead of chatting with my friend whom I hadn\u2019t seen for quite some time, all I could do was put my head out of the window like a golden retriever, continuously marveling at the view, at times without even blinking. It had barely been in the country a few hours but I already knew I would be back again.\n\n### **Mostar and Blagaj**\n\nThe first city I explored was Mostar. Situated on the Neretva River, Mostar is the fifth-largest city in the country. It is known for the iconic Stari Most (Old Bridge), which is a reconstructed medieval arched bridge.\n\n![The stone street of Mostar. (Getty Images)](https://idsb.tmgrup.com.tr/ly/uploads/images/2021/05/07/112882.jpeg)\n\n[The historic Mostar Bridge](https://www.dailysabah.com/history/2019/11/10/mostar-bridge-connects-past-and-present-for-bosnians-croatians) was destroyed during the 1992-1995 war in Bosnia-Herzegovina by Croat forces but was rebuilt after the war. Crumbling under artillery shots launched by Croat forces on Nov. 8, 1993, the historic bridge met its demise in the waters of the Neretva River on Nov. 9 of that year. The bridge not only united the two sides of the city but also the Bosnian and Croat people who still live together. Built by the Ottoman architect Mimar Hayruddin, apprentice of Mimar Sinan, in 1566, the historic bridge continues to attract adrenaline junkies who dive or jump from it. With the support of Turkey, the bridge was rebuilt in accordance with its original design in 2004. A year later, it was added to UNESCO's World Heritage List along with the old town of Mostar.\n\nThe bridge is surrounded by narrow historical streets filled with shops selling all kinds of souvenirs and restaurants with views of the bridge and river. The restaurants lining the streets invite you to try traditional Bosnian dishes like cavapi, which are small, oblong-shaped kebabs made from lamb and beef served in \"somun\" with onions, or klepe, which are Bosnian dumplings filled with minced meat.\n\nThe old city has a unique ambiance that makes you want to dive into its history. The beautiful views of its green mountain peaks will win you over in a heartbeat.\n\nAfter you are done exploring the old city there is another must-see place that should be on your list \u2013 Blagaj. This village straight is located in the southeastern region of the Mostar basin at the edge of the Bisce plain. It is regarded as one of the most valuable mixed urban and rural structures in the country.\n\n![The Dervish monastery\u00a0in Blagaj village. (Getty Images)](https://idsb.tmgrup.com.tr/ly/uploads/images/2021/05/07/112881.jpeg) ![Mostar](https://idsb.tmgrup.com.tr/ly/uploads/images/2021/05/07/112884.jpeg)\n\nThe village is situated at the spring of the Buna River and was made famous because of a historical tekke or Dervish monastery Blagaj Tekija. The monastery was built around 1520, with elements combining Ottoman architecture and Mediterranean style. It is considered a national monument.\n\nNext to the monastery, you will find a few restaurants lined on the banks of the river, offering stunning views to go with the delicious food.\n\n### **Tuzla**\n\nAgain, the drive from Mostar to Tuzla was outstanding. Surrounded by tall pine trees, mountains and mesmerizing landscapes, this country is a perfect destination for those who love road trips.\n\nTuzla is the third-largest city of Bosnia-Herzegovina and is the economic, cultural, educational, health and tourist center of the northeast of the country. Tuzla is home to Europe's only salt lake as part of its central park.\n\nThe artificial Pannonian Salt Lakes are the city\u2019s main destination when the weather is good, as it becomes an open-air beach of sorts that brings people from all over the region for a refreshing swim. When you get to the city center you can walk through the stone streets, soak up the atmosphere and maybe have a chat with locals over a cup of coffee in one of the little cafes or bars.\n\nOn the northern side of Tuzla\u2019s old town, you will find a memorial of the May 25, 1995 Tuzla massacre, which left 71 dead and 240 wounded. For most locals, the memorial is the most important site in the city.\n\n![An aerial view of Tuzla city in Bosnia-Herzegovina. (Shutterstock Photo)](https://idsb.tmgrup.com.tr/ly/uploads/images/2021/05/07/112883.jpeg)\n\n### **Sarajevo**\n\nOn the last day of my trip which we spent in [Sarajevo, the capital and largest city of Bosnia-Herzegovina.](https://www.dailysabah.com/travel/2017/06/03/sarajevo-quick-trip-to-the-heart-of-the-balkans) Due to its long history of religious and cultural diversity, Sarajevo is sometimes called the \"Jerusalem of Europe\" or the \"Jerusalem of the Balkans.\" The city is one of a few major European cities to have a mosque, Catholic church, Orthodox church and synagogue within the same neighborhood.\n\nThe city itself is beautiful as it has traces of various empires that ruled it in the past. The Ottomans brought public fountains, Islam, mosques, madrasahs, public baths and caravanserais. The Viennese brought modern hotels, libraries, railroads and the elegance of a reserved empire.\n\nAs you walk through the old town, the historical part of the capital, you find yourself wandering through narrow stone streets with many charming stores and cafes. You can find anything you need as a tourist in those shops and then enjoy some traditional food in one of the restaurants.\n\nAt the end of your vacation, you may find yourself wondering how the time passed so quickly but I can assure you that you will enjoy every minute you spend in this beautiful country. I last visited the country two years ago but I can't wait to see it again."
+ },
+ "item": {
+  "id": "frames_654",
+  "question": "Please consider the following clues and answer the question that follows:  1. This mosque is located in the city dubbed the \"Jerusalem of the Balkans.\" 2, The mosque was commissioned by an authoritarian dictator born in a small village 10 km west of Yogyakarta.  Question: What is the height difference between the twin towers of the mosque and its dome?",
+  "gold": "21 meters",
+  "reasoning_types": "Numerical reasoning | Multiple constraints",
+  "kind": "factual"
+ }
+}

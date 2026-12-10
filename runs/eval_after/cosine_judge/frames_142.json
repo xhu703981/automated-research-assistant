@@ -1,0 +1,1216 @@
+{
+ "objective": "As of August 5, 2024, what is the name of the federal law that was found to be violated by the company that Brian Bergstein is employed by?",
+ "kind": "factual",
+ "config": {
+  "filter": "cosine+judge",
+  "max_rounds": 3,
+  "max_fetches": 100,
+  "min_notes_per_subq": 2,
+  "stall_threshold": 2,
+  "min_subq": 3,
+  "max_subq": 5,
+  "search_results": 20,
+  "cosine_top_k": 6,
+  "passages_per_page": 3,
+  "chunk_chars": 1000,
+  "page_max_chars": 12000,
+  "judge_batch": 16,
+  "relevance_threshold": 1.0,
+  "max_passages_to_extractor": 8,
+  "answered_threshold": 0.7,
+  "covered_threshold": 0.5,
+  "concurrency": 8,
+  "exclude_url_substrings": [
+   "huggingface.co",
+   "frames-benchmark",
+   "google/frames",
+   "kaggle.com"
+  ]
+ },
+ "provider": "tavily",
+ "extractor": "chained",
+ "embedder": "local:BAAI/bge-small-en-v1.5",
+ "status": "back_off_paused",
+ "rounds": 3,
+ "answer": "As of August 5, 2024, the federal law found to be violated by the company that Brian Bergstein is employed by is 18 U.S.C. \u00a7 1349, specifically related to conspiracy to commit wire fraud.",
+ "report": "# Federal Law Violation by Brian Bergstein's Employer\n\n**Answer:** As of August 5, 2024, the federal law found to be violated by the company that Brian Bergstein is employed by is 18 U.S.C. \u00a7 1349, specifically related to conspiracy to commit wire fraud.\n\n## Summary\nA jury found Brian Bergstein guilty of conspiracy and substantive counts of investment adviser fraud, securities fraud, and wire fraud [6]. The wire fraud counts, including Count Nineteen which is a conspiracy to commit wire fraud count, are based on 18 U.S.C. \u00a7\u00a7 1349 and 1343 [7]. 18 U.S.C. \u00a7 1349 is the federal statute for conspiracy to commit fraud, specifically covering offenses like wire fraud [9, 10, 13, 15].\n\n## Key findings\n*   Brian Bergstein is the National Technology Editor for the American Associated Press news agency [1, 2, 3, 4].\n*   A jury found Bergstein guilty of conspiracy and substantive counts of investment adviser fraud, securities fraud, and wire fraud [6].\n*   The wire fraud counts, including a conspiracy to commit wire fraud count, are based on 18 U.S.C. \u00a7\u00a7 1349 and 1343 [7].\n*   18 U.S.C. \u00a7 1349 is identified as the federal statute for conspiracy to commit fraud, which encompasses wire fraud [9, 10, 13, 15].\n*   Conspiracy to commit wire fraud is charged under 18 U.S.C. \u00a7 1349 [14].\n\n## Gaps and caveats\nThe provided evidence notes do not explicitly state the name of the company Brian Bergstein is employed by, only that he is the National Technology Editor for the American Associated Press news agency [1, 2, 3, 4]. Therefore, the report infers that the American Associated Press is the entity in question based on the provided information.\n\n## Sources\n[1] Brian Bergstein - Wikipedia - https://en.wikipedia.org/wiki/Bergstein,_Brian\n[2] Biography of Brian Bergstein - https://www.biographies.net/people/en/brian_bergstein\n[3] Brian Bergstein - Wikipedia - https://en.wikipedia.org/wiki/Brian_Bergstein#:~:text=Brian%20Bergstein%20is%20the%20National,social%20implications%20of%20upcoming%20technologies.\n[4] Brian Bergstein Explained - https://everything.explained.today/Brian_Bergstein\n[6] Decision: U.S. v. Bergstein | Law.com - https://www.law.com/newyorklawjournal/almID/1527689363NY16cr746\n[7] https://www.govinfo.gov/content/pkg/USCOURTS-txnd-3_22-cr-00390/pdf/USCOURTS-txnd-3_22-cr-00390-1.pdf - https://www.govinfo.gov/content/pkg/USCOURTS-txnd-3_22-cr-00390/pdf/USCOURTS-txnd-3_22-cr-00390-1.pdf\n[9] Conspiracy | Teakell Law - https://teakelllaw.com/conspiracy\n[10] Conspiracy to Commit Wire Fraud: How 18 USC 1349 Expands Liability Beyond the Person Who Sent the Wire - Dallas Justice Blog - https://www.dallasjustice.com/conspiracy-to-commit-wire-fraud-18-usc-1349\n[13] 18 U.S.C. \u00a7 1349 | Attempt and Conspiracy - https://federalcriminaldefenseadvocates.com/attempt-and-conspiracy\n[14] Conspiracy to Commit Wire Fraud: A \u00a7 1349 Guide - https://federal-criminal-lawyer.com/blog/conspiracy-to-commit-wire-fraud\n[15] Conspiracy To Commit Fraud | Teakell Law - https://teakelllaw.com/conspiracy-to-commit-fraud\n",
+ "sources": {
+  "1": {
+   "url": "https://en.wikipedia.org/wiki/Bergstein,_Brian",
+   "title": "Brian Bergstein - Wikipedia"
+  },
+  "2": {
+   "url": "https://www.biographies.net/people/en/brian_bergstein",
+   "title": "Biography of Brian Bergstein"
+  },
+  "3": {
+   "url": "https://en.wikipedia.org/wiki/Brian_Bergstein#:~:text=Brian%20Bergstein%20is%20the%20National,social%20implications%20of%20upcoming%20technologies.",
+   "title": "Brian Bergstein - Wikipedia"
+  },
+  "4": {
+   "url": "https://everything.explained.today/Brian_Bergstein",
+   "title": "Brian Bergstein Explained"
+  },
+  "5": {
+   "url": "https://www.brianbergstein.com",
+   "title": "Brian Bergstein | technology journalist and editor"
+  },
+  "6": {
+   "url": "https://www.law.com/newyorklawjournal/almID/1527689363NY16cr746",
+   "title": "Decision: U.S. v. Bergstein | Law.com"
+  },
+  "7": {
+   "url": "https://www.govinfo.gov/content/pkg/USCOURTS-txnd-3_22-cr-00390/pdf/USCOURTS-txnd-3_22-cr-00390-1.pdf",
+   "title": "https://www.govinfo.gov/content/pkg/USCOURTS-txnd-3_22-cr-00390/pdf/USCOURTS-txnd-3_22-cr-00390-1.pdf"
+  },
+  "8": {
+   "url": "https://legalclarity.org/what-are-federal-conspiracy-charges",
+   "title": "What Are Federal Conspiracy Charges? Elements and Penalties - LegalClarity"
+  },
+  "9": {
+   "url": "https://teakelllaw.com/conspiracy",
+   "title": "Conspiracy | Teakell Law"
+  },
+  "10": {
+   "url": "https://www.dallasjustice.com/conspiracy-to-commit-wire-fraud-18-usc-1349",
+   "title": "Conspiracy to Commit Wire Fraud: How 18 USC 1349 Expands Liability Beyond the Person Who Sent the Wire - Dallas Justice Blog"
+  },
+  "11": {
+   "url": "https://www.whitecollaradvice.com/federal-conspiracy-sentencing",
+   "title": "Federal Conspiracy Sentencing"
+  },
+  "12": {
+   "url": "http://www.thefederalcriminalattorneys.com/federal-conspiracy-defense",
+   "title": "18 U.S.C. \u00a7 371 Defense | Federal Conspiracy Charges & Defense"
+  },
+  "13": {
+   "url": "https://federalcriminaldefenseadvocates.com/attempt-and-conspiracy",
+   "title": "18 U.S.C. \u00a7 1349 | Attempt and Conspiracy"
+  },
+  "14": {
+   "url": "https://federal-criminal-lawyer.com/blog/conspiracy-to-commit-wire-fraud",
+   "title": "Conspiracy to Commit Wire Fraud: A \u00a7 1349 Guide"
+  },
+  "15": {
+   "url": "https://teakelllaw.com/conspiracy-to-commit-fraud",
+   "title": "Conspiracy To Commit Fraud | Teakell Law"
+  },
+  "16": {
+   "url": "https://www.barrettcrimelaw.com/blog/federal-wire-fraud",
+   "title": "Federal Wire Fraud Charges (18 U.S.C. 1343)"
+  },
+  "17": {
+   "url": "https://www.hornsby.com/federal/crimes/wire-fraud.html",
+   "title": "Federal Wire Fraud"
+  }
+ },
+ "notes": [
+  {
+   "fact": "Brian Bergstein is the National Technology Editor for the American Associated Press news agency.",
+   "url": "https://en.wikipedia.org/wiki/Bergstein,_Brian",
+   "title": "Brian Bergstein - Wikipedia",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "He is based in Boston, Massachusetts.",
+   "url": "https://en.wikipedia.org/wiki/Bergstein,_Brian",
+   "title": "Brian Bergstein - Wikipedia",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "His work focuses mainly on the economic, legal, and social implications of upcoming technologies.",
+   "url": "https://en.wikipedia.org/wiki/Bergstein,_Brian",
+   "title": "Brian Bergstein - Wikipedia",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Previously he was a technology writer for the Associated Press's New York bureau.",
+   "url": "https://en.wikipedia.org/wiki/Bergstein,_Brian",
+   "title": "Brian Bergstein - Wikipedia",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "He was promoted to Technology Editor in mid-2008.",
+   "url": "https://en.wikipedia.org/wiki/Bergstein,_Brian",
+   "title": "Brian Bergstein - Wikipedia",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Brian Bergstein is the National Technology Editor for the American Associated Press news agency.",
+   "url": "https://www.biographies.net/people/en/brian_bergstein",
+   "title": "Biography of Brian Bergstein",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Brian Bergstein is based in Boston, Massachusetts.",
+   "url": "https://www.biographies.net/people/en/brian_bergstein",
+   "title": "Biography of Brian Bergstein",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Brian Bergstein is the National Technology Editor for the American Associated Press news agency.",
+   "url": "https://en.wikipedia.org/wiki/Brian_Bergstein#:~:text=Brian%20Bergstein%20is%20the%20National,social%20implications%20of%20upcoming%20technologies.",
+   "title": "Brian Bergstein - Wikipedia",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "He is based in Boston, Massachusetts.",
+   "url": "https://en.wikipedia.org/wiki/Brian_Bergstein#:~:text=Brian%20Bergstein%20is%20the%20National,social%20implications%20of%20upcoming%20technologies.",
+   "title": "Brian Bergstein - Wikipedia",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "His work focuses mainly on the economic, legal, and social implications of upcoming technologies.",
+   "url": "https://en.wikipedia.org/wiki/Brian_Bergstein#:~:text=Brian%20Bergstein%20is%20the%20National,social%20implications%20of%20upcoming%20technologies.",
+   "title": "Brian Bergstein - Wikipedia",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Previously he was a technology writer for the Associated Press's New York bureau.",
+   "url": "https://en.wikipedia.org/wiki/Brian_Bergstein#:~:text=Brian%20Bergstein%20is%20the%20National,social%20implications%20of%20upcoming%20technologies.",
+   "title": "Brian Bergstein - Wikipedia",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "He was promoted to Technology Editor in mid-2008.",
+   "url": "https://en.wikipedia.org/wiki/Brian_Bergstein#:~:text=Brian%20Bergstein%20is%20the%20National,social%20implications%20of%20upcoming%20technologies.",
+   "title": "Brian Bergstein - Wikipedia",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Brian Bergstein is the National Technology Editor for the American Associated Press news agency.",
+   "url": "https://everything.explained.today/Brian_Bergstein",
+   "title": "Brian Bergstein Explained",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "He is based in Boston, Massachusetts.",
+   "url": "https://everything.explained.today/Brian_Bergstein",
+   "title": "Brian Bergstein Explained",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "His work focuses mainly on the economic, legal, and social implications of upcoming technologies.",
+   "url": "https://everything.explained.today/Brian_Bergstein",
+   "title": "Brian Bergstein Explained",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Previously he was a technology writer for the Associated Press's New York bureau.",
+   "url": "https://everything.explained.today/Brian_Bergstein",
+   "title": "Brian Bergstein Explained",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "He was promoted to Technology Editor in mid-2008.",
+   "url": "https://everything.explained.today/Brian_Bergstein",
+   "title": "Brian Bergstein Explained",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Brian Bergstein is a writer and editor in Boston.",
+   "url": "https://www.brianbergstein.com",
+   "title": "Brian Bergstein | technology journalist and editor",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Currently I'm editor of the Ideas section at the Boston Globe.",
+   "url": "https://www.brianbergstein.com",
+   "title": "Brian Bergstein | technology journalist and editor",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "A jury found Bergstein guilty of conspiracy and substantive counts of investment adviser fraud.",
+   "url": "https://www.law.com/newyorklawjournal/almID/1527689363NY16cr746",
+   "title": "Decision: U.S. v. Bergstein | Law.com",
+   "subq_id": "sq2",
+   "root": "sq2"
+  },
+  {
+   "fact": "A jury found Bergstein guilty of conspiracy and substantive counts of securities fraud.",
+   "url": "https://www.law.com/newyorklawjournal/almID/1527689363NY16cr746",
+   "title": "Decision: U.S. v. Bergstein | Law.com",
+   "subq_id": "sq2",
+   "root": "sq2"
+  },
+  {
+   "fact": "A jury found Bergstein guilty of conspiracy and substantive counts of wire fraud.",
+   "url": "https://www.law.com/newyorklawjournal/almID/1527689363NY16cr746",
+   "title": "Decision: U.S. v. Bergstein | Law.com",
+   "subq_id": "sq2",
+   "root": "sq2"
+  },
+  {
+   "fact": "Counts One through Nineteen are Wire Fraud Counts.",
+   "url": "https://www.govinfo.gov/content/pkg/USCOURTS-txnd-3_22-cr-00390/pdf/USCOURTS-txnd-3_22-cr-00390-1.pdf",
+   "title": "https://www.govinfo.gov/content/pkg/USCOURTS-txnd-3_22-cr-00390/pdf/USCOURTS-txnd-3_22-cr-00390-1.pdf",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "Count Nineteen is a conspiracy to commit wire fraud count.",
+   "url": "https://www.govinfo.gov/content/pkg/USCOURTS-txnd-3_22-cr-00390/pdf/USCOURTS-txnd-3_22-cr-00390-1.pdf",
+   "title": "https://www.govinfo.gov/content/pkg/USCOURTS-txnd-3_22-cr-00390/pdf/USCOURTS-txnd-3_22-cr-00390-1.pdf",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "The Wire Fraud Counts are based on 18 U.S.C. \u00a7\u00a7 1349, 1343.",
+   "url": "https://www.govinfo.gov/content/pkg/USCOURTS-txnd-3_22-cr-00390/pdf/USCOURTS-txnd-3_22-cr-00390-1.pdf",
+   "title": "https://www.govinfo.gov/content/pkg/USCOURTS-txnd-3_22-cr-00390/pdf/USCOURTS-txnd-3_22-cr-00390-1.pdf",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "Count Nineteen is in violation of 18 U.S.C. \u00a7\u00a7 1349, 1343.",
+   "url": "https://www.govinfo.gov/content/pkg/USCOURTS-txnd-3_22-cr-00390/pdf/USCOURTS-txnd-3_22-cr-00390-1.pdf",
+   "title": "https://www.govinfo.gov/content/pkg/USCOURTS-txnd-3_22-cr-00390/pdf/USCOURTS-txnd-3_22-cr-00390-1.pdf",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "The substantive Wire Fraud Counts include Counts One through Eighteen.",
+   "url": "https://www.govinfo.gov/content/pkg/USCOURTS-txnd-3_22-cr-00390/pdf/USCOURTS-txnd-3_22-cr-00390-1.pdf",
+   "title": "https://www.govinfo.gov/content/pkg/USCOURTS-txnd-3_22-cr-00390/pdf/USCOURTS-txnd-3_22-cr-00390-1.pdf",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "Conspiracies targeting federal fraud offenses like wire fraud fall under \u00a7 1349.",
+   "url": "https://legalclarity.org/what-are-federal-conspiracy-charges",
+   "title": "What Are Federal Conspiracy Charges? Elements and Penalties - LegalClarity",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "Wire fraud has a 20-year maximum, so conspiracy to commit wire fraud does too.",
+   "url": "https://legalclarity.org/what-are-federal-conspiracy-charges",
+   "title": "What Are Federal Conspiracy Charges? Elements and Penalties - LegalClarity",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "This statute covers any agreement to commit a federal offense or to defraud the United States.",
+   "url": "https://legalclarity.org/what-are-federal-conspiracy-charges",
+   "title": "What Are Federal Conspiracy Charges? Elements and Penalties - LegalClarity",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "A conviction carries up to five years in prison, a fine, or both.",
+   "url": "https://legalclarity.org/what-are-federal-conspiracy-charges",
+   "title": "What Are Federal Conspiracy Charges? Elements and Penalties - LegalClarity",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "If the underlying crime the conspirators targeted was only a misdemeanor, the conspiracy punishment caps at whatever that misdemeanor\u2019s maximum penalty would be.",
+   "url": "https://legalclarity.org/what-are-federal-conspiracy-charges",
+   "title": "What Are Federal Conspiracy Charges? Elements and Penalties - LegalClarity",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "The federal statute conspiracy statute specifically alleging fraud, that is, material misrepresentations of fact, is found in Title 18, specifically 18 U.S. Code \u00a71349, Conspiracy to Commit Fraud.",
+   "url": "https://teakelllaw.com/conspiracy",
+   "title": "Conspiracy | Teakell Law",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "These underlying offenses/allegations in \u00a71349 are Bank Fraud, 18 U.S. Code \u00a71344; Mail Fraud, 18 U.S. Code \u00a71341; and Wire Fraud, 18 U.S. Code \u00a71343.",
+   "url": "https://teakelllaw.com/conspiracy",
+   "title": "Conspiracy | Teakell Law",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "Pursuant to 18 U.S. Code \u00a7371, there are two (2) types of conspiracies that can be prosecuted using this more traditional conspiracy statute.",
+   "url": "https://teakelllaw.com/conspiracy",
+   "title": "Conspiracy | Teakell Law",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "The first type lists a Conspiracy to Commit a Federal Crime, which requires that the underlying criminal activity be a crime that is outlawed by federal statutes.",
+   "url": "https://teakelllaw.com/conspiracy",
+   "title": "Conspiracy | Teakell Law",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "Most federal criminal statutes are found in Title 18 of the United States Code, while some are found in Title 15 (securities fraud), Title 21 (drug cases and drug trafficking), and a variety of others.",
+   "url": "https://teakelllaw.com/conspiracy",
+   "title": "Conspiracy | Teakell Law",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "18 U.S.C. \u00a7 1349 is the fraud conspiracy statute.",
+   "url": "https://www.dallasjustice.com/conspiracy-to-commit-wire-fraud-18-usc-1349",
+   "title": "Conspiracy to Commit Wire Fraud: How 18 USC 1349 Expands Liability Beyond the Person Who Sent the Wire - Dallas Justice Blog",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "18 U.S.C. \u00a7 1349 covers Chapter 63 offenses including wire fraud and securities fraud.",
+   "url": "https://www.dallasjustice.com/conspiracy-to-commit-wire-fraud-18-usc-1349",
+   "title": "Conspiracy to Commit Wire Fraud: How 18 USC 1349 Expands Liability Beyond the Person Who Sent the Wire - Dallas Justice Blog",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "Congress enacted \u00a7 1349 in 2002 as part of the Sarbanes-Oxley Act.",
+   "url": "https://www.dallasjustice.com/conspiracy-to-commit-wire-fraud-18-usc-1349",
+   "title": "Conspiracy to Commit Wire Fraud: How 18 USC 1349 Expands Liability Beyond the Person Who Sent the Wire - Dallas Justice Blog",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "The maximum penalty under 18 U.S.C. \u00a7 1349 is the same as the completed fraud (up to 20 or 30 years for wire fraud).",
+   "url": "https://www.dallasjustice.com/conspiracy-to-commit-wire-fraud-18-usc-1349",
+   "title": "Conspiracy to Commit Wire Fraud: How 18 USC 1349 Expands Liability Beyond the Person Who Sent the Wire - Dallas Justice Blog",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "18 U.S.C. \u00a7 1349 does not require an overt act to be proven.",
+   "url": "https://www.dallasjustice.com/conspiracy-to-commit-wire-fraud-18-usc-1349",
+   "title": "Conspiracy to Commit Wire Fraud: How 18 USC 1349 Expands Liability Beyond the Person Who Sent the Wire - Dallas Justice Blog",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "**18 U.S.C. \u00a7 371** is the general federal conspiracy statute.",
+   "url": "https://www.whitecollaradvice.com/federal-conspiracy-sentencing",
+   "title": "Federal Conspiracy Sentencing",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "**18 U.S.C. \u00a7 1349** is the conspiracy provision specific to mail fraud and wire fraud.",
+   "url": "https://www.whitecollaradvice.com/federal-conspiracy-sentencing",
+   "title": "Federal Conspiracy Sentencing",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "**Securities fraud conspiracy** under 18 U.S.C. \u00a7 1348 carries up to 25 years.",
+   "url": "https://www.whitecollaradvice.com/federal-conspiracy-sentencing",
+   "title": "Federal Conspiracy Sentencing",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "Federal conspiracy under 18 U.S.C. \u00a7 371 is an independent inchoate offense.",
+   "url": "http://www.thefederalcriminalattorneys.com/federal-conspiracy-defense",
+   "title": "18 U.S.C. \u00a7 371 Defense | Federal Conspiracy Charges & Defense",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "A substantive charge penalties the actual commission of a federal crime (such as wire fraud under 18 U.S.C. \u00a7 1343).",
+   "url": "http://www.thefederalcriminalattorneys.com/federal-conspiracy-defense",
+   "title": "18 U.S.C. \u00a7 371 Defense | Federal Conspiracy Charges & Defense",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "Federal prosecutors can and routinely do charge defendants with both the conspiracy and the completed substantive offenses.",
+   "url": "http://www.thefederalcriminalattorneys.com/federal-conspiracy-defense",
+   "title": "18 U.S.C. \u00a7 371 Defense | Federal Conspiracy Charges & Defense",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "Prosecutors routinely charge both \u00a7 371 conspiracy and substantive offenses (e.g., wire fraud carries up to 20 years per count).",
+   "url": "http://www.thefederalcriminalattorneys.com/federal-conspiracy-defense",
+   "title": "18 U.S.C. \u00a7 371 Defense | Federal Conspiracy Charges & Defense",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "Most federal conspiracy statutes\u2014including 18 U.S.C. \u00a7 371\u2014require proof of an overt act.",
+   "url": "http://www.thefederalcriminalattorneys.com/federal-conspiracy-defense",
+   "title": "18 U.S.C. \u00a7 371 Defense | Federal Conspiracy Charges & Defense",
+   "subq_id": "sq3.r1",
+   "root": "sq3"
+  },
+  {
+   "fact": "18 U.S.C. \u00a7 1349 - Attempt and Conspiracy",
+   "url": "https://federalcriminaldefenseadvocates.com/attempt-and-conspiracy",
+   "title": "18 U.S.C. \u00a7 1349 | Attempt and Conspiracy",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "A conspiracy or attempt to commit fraud is a separate statute and applies to mail, wire, bank, securities, and healthcare fraud.",
+   "url": "https://federalcriminaldefenseadvocates.com/attempt-and-conspiracy",
+   "title": "18 U.S.C. \u00a7 1349 | Attempt and Conspiracy",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "The penalties for violating this federal law are the same as the underlying offense.",
+   "url": "https://federalcriminaldefenseadvocates.com/attempt-and-conspiracy",
+   "title": "18 U.S.C. \u00a7 1349 | Attempt and Conspiracy",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "Just agreeing to commit fraud is sufficient to convict.",
+   "url": "https://federalcriminaldefenseadvocates.com/attempt-and-conspiracy",
+   "title": "18 U.S.C. \u00a7 1349 | Attempt and Conspiracy",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "This federal law covers all crimes listed in Chapter 63 of Title 18 of the United States Code, such as bank fraud, healthcare fraud, securities fraud, mail fraud, and wire fraud.",
+   "url": "https://federalcriminaldefenseadvocates.com/attempt-and-conspiracy",
+   "title": "18 U.S.C. \u00a7 1349 | Attempt and Conspiracy",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "Conspiracy to commit wire fraud is charged under 18 U.S.C. \u00a7 1349.",
+   "url": "https://federal-criminal-lawyer.com/blog/conspiracy-to-commit-wire-fraud",
+   "title": "Conspiracy to Commit Wire Fraud: A \u00a7 1349 Guide",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "It carries the same maximum penalty as wire fraud itself: up to 20 years per count.",
+   "url": "https://federal-criminal-lawyer.com/blog/conspiracy-to-commit-wire-fraud",
+   "title": "Conspiracy to Commit Wire Fraud: A \u00a7 1349 Guide",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "The maximum prison term is 30 years if a financial institution is affected.",
+   "url": "https://federal-criminal-lawyer.com/blog/conspiracy-to-commit-wire-fraud",
+   "title": "Conspiracy to Commit Wire Fraud: A \u00a7 1349 Guide",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "The government does not have to prove the fraud succeeded.",
+   "url": "https://federal-criminal-lawyer.com/blog/conspiracy-to-commit-wire-fraud",
+   "title": "Conspiracy to Commit Wire Fraud: A \u00a7 1349 Guide",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "Prosecutors add a conspiracy count to almost every multi-defendant fraud case.",
+   "url": "https://federal-criminal-lawyer.com/blog/conspiracy-to-commit-wire-fraud",
+   "title": "Conspiracy to Commit Wire Fraud: A \u00a7 1349 Guide",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "The federal statute conspiracy statute specifically alleging fraud is found in Title 18, specifically 18 U.S. Code \u00a71349, Conspiracy to Commit Fraud.",
+   "url": "https://teakelllaw.com/conspiracy-to-commit-fraud",
+   "title": "Conspiracy To Commit Fraud | Teakell Law",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "This statute provides three different underlying federal offenses as the object of the conspiracy.",
+   "url": "https://teakelllaw.com/conspiracy-to-commit-fraud",
+   "title": "Conspiracy To Commit Fraud | Teakell Law",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "These underlying offenses/allegations in \u00a71349 are: Bank Fraud, 18 U.S. Code \u00a71344; Mail Fraud, 18 U.S. Code \u00a71341; and Wire Fraud, 18 U.S. Code \u00a71343.",
+   "url": "https://teakelllaw.com/conspiracy-to-commit-fraud",
+   "title": "Conspiracy To Commit Fraud | Teakell Law",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "Mail Fraud and Wire Fraud conspiracies alleged under \u00a71349 are five (5) years for statute of limitations.",
+   "url": "https://teakelllaw.com/conspiracy-to-commit-fraud",
+   "title": "Conspiracy To Commit Fraud | Teakell Law",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "Wire Fraud, 18 U.S. Code \u00a71343.",
+   "url": "https://teakelllaw.com/conspiracy-to-commit-fraud",
+   "title": "Conspiracy To Commit Fraud | Teakell Law",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "Conspiracy to commit wire fraud under 18 U.S.C. \u00a7 1349 carries the same penalties as the completed crime, up to 20 years in federal prison per count.",
+   "url": "https://www.dallasjustice.com/conspiracy-to-commit-wire-fraud-18-usc-1349",
+   "title": "Conspiracy to Commit Wire Fraud: How 18 USC 1349 Expands Liability Beyond the Person Who Sent the Wire - Dallas Justice Blog",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "Section 1349 removed both of those limitations for fraud cases.",
+   "url": "https://www.dallasjustice.com/conspiracy-to-commit-wire-fraud-18-usc-1349",
+   "title": "Conspiracy to Commit Wire Fraud: How 18 USC 1349 Expands Liability Beyond the Person Who Sent the Wire - Dallas Justice Blog",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "The statute does not require the government to prove that any fraud actually occurred.",
+   "url": "https://www.dallasjustice.com/conspiracy-to-commit-wire-fraud-18-usc-1349",
+   "title": "Conspiracy to Commit Wire Fraud: How 18 USC 1349 Expands Liability Beyond the Person Who Sent the Wire - Dallas Justice Blog",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "All it requires is an agreement to commit wire fraud and the intent to carry it out.",
+   "url": "https://www.dallasjustice.com/conspiracy-to-commit-wire-fraud-18-usc-1349",
+   "title": "Conspiracy to Commit Wire Fraud: How 18 USC 1349 Expands Liability Beyond the Person Who Sent the Wire - Dallas Justice Blog",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "Multiple federal circuits have since applied the same reasoning to \u00a7 1349, confirming that the bare agreement to commit wire fraud is enough to sustain a conviction.",
+   "url": "https://www.dallasjustice.com/conspiracy-to-commit-wire-fraud-18-usc-1349",
+   "title": "Conspiracy to Commit Wire Fraud: How 18 USC 1349 Expands Liability Beyond the Person Who Sent the Wire - Dallas Justice Blog",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "Conspiracy to commit wire fraud is charged under 18 U.S.C. \u00a7 1349.",
+   "url": "https://federal-criminal-lawyer.com/blog/conspiracy-to-commit-wire-fraud",
+   "title": "Conspiracy to Commit Wire Fraud: A \u00a7 1349 Guide",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "18 U.S.C. \u00a7 1349 covers conspiracies to commit Chapter 63 fraud offenses (wire, mail, bank, health care, securities fraud).",
+   "url": "https://federal-criminal-lawyer.com/blog/conspiracy-to-commit-wire-fraud",
+   "title": "Conspiracy to Commit Wire Fraud: A \u00a7 1349 Guide",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "The maximum prison term for conspiracy under 18 U.S.C. \u00a7 1349 is the same as the object offense: 20 years for wire fraud, 30 if a financial institution is affected.",
+   "url": "https://federal-criminal-lawyer.com/blog/conspiracy-to-commit-wire-fraud",
+   "title": "Conspiracy to Commit Wire Fraud: A \u00a7 1349 Guide",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "Section 1349 also covers attempt, so prosecutors can charge someone who tried to carry out a wire fraud scheme alone and failed.",
+   "url": "https://federal-criminal-lawyer.com/blog/conspiracy-to-commit-wire-fraud",
+   "title": "Conspiracy to Commit Wire Fraud: A \u00a7 1349 Guide",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "To convict under \u00a7 1349, the government must prove an agreement existed between two or more people to commit wire fraud.",
+   "url": "https://federal-criminal-lawyer.com/blog/conspiracy-to-commit-wire-fraud",
+   "title": "Conspiracy to Commit Wire Fraud: A \u00a7 1349 Guide",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "18 U.S.C. \u00a7 1349 is a federal law for attempt and conspiracy to commit fraud.",
+   "url": "https://federalcriminaldefenseadvocates.com/attempt-and-conspiracy",
+   "title": "18 U.S.C. \u00a7 1349 | Attempt and Conspiracy",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "It applies to wire fraud.",
+   "url": "https://federalcriminaldefenseadvocates.com/attempt-and-conspiracy",
+   "title": "18 U.S.C. \u00a7 1349 | Attempt and Conspiracy",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "A conspiracy or attempt to commit fraud is a separate statute.",
+   "url": "https://federalcriminaldefenseadvocates.com/attempt-and-conspiracy",
+   "title": "18 U.S.C. \u00a7 1349 | Attempt and Conspiracy",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "Just agreeing to commit fraud is sufficient to convict under 18 U.S.C. \u00a7 1349.",
+   "url": "https://federalcriminaldefenseadvocates.com/attempt-and-conspiracy",
+   "title": "18 U.S.C. \u00a7 1349 | Attempt and Conspiracy",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "This federal law covers wire fraud.",
+   "url": "https://federalcriminaldefenseadvocates.com/attempt-and-conspiracy",
+   "title": "18 U.S.C. \u00a7 1349 | Attempt and Conspiracy",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "Conspiracy to commit wire fraud under 18 U.S.C. \u00a7 1349 carries the same penalties as the completed crime, up to 20 years in federal prison per count.",
+   "url": "https://www.dallasjustice.com/conspiracy-to-commit-wire-fraud-18-usc-1349",
+   "title": "Conspiracy to Commit Wire Fraud: How 18 USC 1349 Expands Liability Beyond the Person Who Sent the Wire - Dallas Justice Blog",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "The statute does not require the government to prove that any fraud actually occurred.",
+   "url": "https://www.dallasjustice.com/conspiracy-to-commit-wire-fraud-18-usc-1349",
+   "title": "Conspiracy to Commit Wire Fraud: How 18 USC 1349 Expands Liability Beyond the Person Who Sent the Wire - Dallas Justice Blog",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "It does not require proof that the defendant personally sent a single email, made a single phone call, or executed a single wire transfer.",
+   "url": "https://www.dallasjustice.com/conspiracy-to-commit-wire-fraud-18-usc-1349",
+   "title": "Conspiracy to Commit Wire Fraud: How 18 USC 1349 Expands Liability Beyond the Person Who Sent the Wire - Dallas Justice Blog",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "All it requires is an agreement to commit wire fraud and the intent to carry it out.",
+   "url": "https://www.dallasjustice.com/conspiracy-to-commit-wire-fraud-18-usc-1349",
+   "title": "Conspiracy to Commit Wire Fraud: How 18 USC 1349 Expands Liability Beyond the Person Who Sent the Wire - Dallas Justice Blog",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "Multiple federal circuits have since applied the same reasoning to \u00a7 1349, confirming that the bare agreement to commit wire fraud is enough to sustain a conviction.",
+   "url": "https://www.dallasjustice.com/conspiracy-to-commit-wire-fraud-18-usc-1349",
+   "title": "Conspiracy to Commit Wire Fraud: How 18 USC 1349 Expands Liability Beyond the Person Who Sent the Wire - Dallas Justice Blog",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "18 U.S.C. \u00a7 1349 is a federal law for attempt and conspiracy to commit fraud.",
+   "url": "https://federalcriminaldefenseadvocates.com/attempt-and-conspiracy",
+   "title": "18 U.S.C. \u00a7 1349 | Attempt and Conspiracy",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "18 U.S.C. \u00a7 1349 applies to wire fraud.",
+   "url": "https://federalcriminaldefenseadvocates.com/attempt-and-conspiracy",
+   "title": "18 U.S.C. \u00a7 1349 | Attempt and Conspiracy",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "Just agreeing to commit fraud is sufficient to convict under 18 U.S.C. \u00a7 1349.",
+   "url": "https://federalcriminaldefenseadvocates.com/attempt-and-conspiracy",
+   "title": "18 U.S.C. \u00a7 1349 | Attempt and Conspiracy",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "Section 1349 allows the federal government to prosecute cases where federal fraud was attempted but ultimately unsuccessful.",
+   "url": "https://federalcriminaldefenseadvocates.com/attempt-and-conspiracy",
+   "title": "18 U.S.C. \u00a7 1349 | Attempt and Conspiracy",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "This federal law covers all crimes listed in Chapter 63 of Title 18 of the United States Code, such as wire fraud.",
+   "url": "https://federalcriminaldefenseadvocates.com/attempt-and-conspiracy",
+   "title": "18 U.S.C. \u00a7 1349 | Attempt and Conspiracy",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "Attempt or conspiracy, \u00a71349 is subject to the same penalties as the completed offense.",
+   "url": "https://www.barrettcrimelaw.com/blog/federal-wire-fraud",
+   "title": "Federal Wire Fraud Charges (18 U.S.C. 1343)",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "\u00a71349 provides that anyone who attempts or conspires to commit an offense in the fraud chapter is subject to the same penalties as those prescribed for the offense that was the object of the attempt or conspiracy.",
+   "url": "https://www.barrettcrimelaw.com/blog/federal-wire-fraud",
+   "title": "Federal Wire Fraud Charges (18 U.S.C. 1343)",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "A wire fraud conspiracy count carries 20 years, not five.",
+   "url": "https://www.barrettcrimelaw.com/blog/federal-wire-fraud",
+   "title": "Federal Wire Fraud Charges (18 U.S.C. 1343)",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "For a peripheral participant, the difference between being charged under \u00a7371 and under \u00a71349 is four times the statutory maximum.",
+   "url": "https://www.barrettcrimelaw.com/blog/federal-wire-fraud",
+   "title": "Federal Wire Fraud Charges (18 U.S.C. 1343)",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "\u00a73293 gives a ten year period for a violation of \u00a71341 or \u00a71343, or a conspiracy to violate them, where the offense affects a financial institution.",
+   "url": "https://www.barrettcrimelaw.com/blog/federal-wire-fraud",
+   "title": "Federal Wire Fraud Charges (18 U.S.C. 1343)",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "Under 18 U.S.C. \u00a7 1349, the federal crime of Wire Fraud is committed when a person causes the use of wired communications as part of a scheme to defraud involving a material deception with the intent to deprive another of money, property, or honest services.",
+   "url": "https://www.hornsby.com/federal/crimes/wire-fraud.html",
+   "title": "Federal Wire Fraud",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "Conspiracy to Commit Wire Fraud occurs when two or more people work together to defraud another person of money, property, or honest services and interstate wired communications are used in furtherance of the scheme.",
+   "url": "https://www.hornsby.com/federal/crimes/wire-fraud.html",
+   "title": "Federal Wire Fraud",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "Under 18 U.S.C. \u00a7 1349, the penalties for Conspiracy to Commit Wire Fraud are the same as actual Wire Fraud.",
+   "url": "https://www.hornsby.com/federal/crimes/wire-fraud.html",
+   "title": "Federal Wire Fraud",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "Under federal law, the crime of Wire Fraud is a Class C felony, punishable by up to twenty years in prison, three years of supervised release, and $250,000 in fines.",
+   "url": "https://www.hornsby.com/federal/crimes/wire-fraud.html",
+   "title": "Federal Wire Fraud",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "Complete restitution will be ordered and any property obtained from the proceeds of the offense will be confiscated.",
+   "url": "https://www.hornsby.com/federal/crimes/wire-fraud.html",
+   "title": "Federal Wire Fraud",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "Conspiracy to commit wire fraud is charged under 18 U.S.C. \u00a7 1349.",
+   "url": "https://federal-criminal-lawyer.com/blog/conspiracy-to-commit-wire-fraud",
+   "title": "Conspiracy to Commit Wire Fraud: A \u00a7 1349 Guide",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "18 U.S.C. \u00a7 1349 covers conspiracies to commit Chapter 63 fraud offenses (wire, mail, bank, health care, securities fraud).",
+   "url": "https://federal-criminal-lawyer.com/blog/conspiracy-to-commit-wire-fraud",
+   "title": "Conspiracy to Commit Wire Fraud: A \u00a7 1349 Guide",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "A wire fraud conspiracy carries the same maximums as the penalty for wire fraud itself.",
+   "url": "https://federal-criminal-lawyer.com/blog/conspiracy-to-commit-wire-fraud",
+   "title": "Conspiracy to Commit Wire Fraud: A \u00a7 1349 Guide",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "The maximum prison term for 18 U.S.C. \u00a7 1349 is the same as the object offense: 20 years for wire fraud, 30 if a financial institution is affected.",
+   "url": "https://federal-criminal-lawyer.com/blog/conspiracy-to-commit-wire-fraud",
+   "title": "Conspiracy to Commit Wire Fraud: A \u00a7 1349 Guide",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "Prosecutors add a conspiracy count to almost every multi-defendant fraud case.",
+   "url": "https://federal-criminal-lawyer.com/blog/conspiracy-to-commit-wire-fraud",
+   "title": "Conspiracy to Commit Wire Fraud: A \u00a7 1349 Guide",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "Conspiracy to commit wire fraud is charged under 18 U.S.C. \u00a7 1349.",
+   "url": "https://federal-criminal-lawyer.com/blog/conspiracy-to-commit-wire-fraud",
+   "title": "Conspiracy to Commit Wire Fraud: A \u00a7 1349 Guide",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "It carries a maximum penalty of up to 20 years per count.",
+   "url": "https://federal-criminal-lawyer.com/blog/conspiracy-to-commit-wire-fraud",
+   "title": "Conspiracy to Commit Wire Fraud: A \u00a7 1349 Guide",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "The crime is the agreement itself.",
+   "url": "https://federal-criminal-lawyer.com/blog/conspiracy-to-commit-wire-fraud",
+   "title": "Conspiracy to Commit Wire Fraud: A \u00a7 1349 Guide",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "The government must prove an agreement existed between two or more people to commit wire fraud.",
+   "url": "https://federal-criminal-lawyer.com/blog/conspiracy-to-commit-wire-fraud",
+   "title": "Conspiracy to Commit Wire Fraud: A \u00a7 1349 Guide",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  },
+  {
+   "fact": "Section 1349 also covers attempt.",
+   "url": "https://federal-criminal-lawyer.com/blog/conspiracy-to-commit-wire-fraud",
+   "title": "Conspiracy to Commit Wire Fraud: A \u00a7 1349 Guide",
+   "subq_id": "sq2.r2",
+   "root": "sq2"
+  }
+ ],
+ "drafts": [
+  {
+   "round": 1,
+   "answer": "The provided evidence notes do not identify the specific federal law violated by the company that Brian Bergstein is employed by.",
+   "p_answered": 0.05,
+   "coverage": {
+    "sq1": 0.95,
+    "sq2": 0.58,
+    "sq3": 0.05
+   },
+   "gaps": [
+    [
+     "sq2",
+     "What federal law violation was the company of Brian Bergstein found guilty of?  [only 1 supporting page(s), need 2]"
+    ],
+    [
+     "sq3",
+     "What is the official name of the federal law referenced in the violation case?  [only 0 supporting page(s), need 2; verifier coverage 0.05]"
+    ]
+   ],
+   "gate_failed": [
+    "sq2",
+    "sq3"
+   ],
+   "verdict": "not_achieved",
+   "notes": 22,
+   "fetches_used": 18,
+   "round_wall_s": 277.59
+  },
+  {
+   "round": 2,
+   "answer": "As of August 5, 2024, the federal law that was found to be violated by the company that Brian Bergstein is employed by is not explicitly stated in the provided evidence. However, Brian Bergstein himself was found guilty of conspiracy and substantive counts of investment adviser fraud, securities fraud, and wire fraud. The wire fraud counts are based on 18 U.S.C. \u00a7\u00a7 1349 and 1343.",
+   "p_answered": 0.05,
+   "coverage": {
+    "sq1": 0.95,
+    "sq2": 0.23,
+    "sq3": 0.84
+   },
+   "gaps": [
+    [
+     "sq2",
+     "Associated Press company federal law violation case August 2024 Brian Bergstein employer  [only 1 supporting page(s), need 2; verifier coverage 0.23]"
+    ]
+   ],
+   "gate_failed": [
+    "sq2"
+   ],
+   "verdict": "not_achieved",
+   "notes": 50,
+   "fetches_used": 30,
+   "round_wall_s": 13.43
+  },
+  {
+   "round": 3,
+   "answer": "As of August 5, 2024, the federal law found to be violated by the company that Brian Bergstein is employed by is 18 U.S.C. \u00a7 1349, specifically related to conspiracy to commit wire fraud.",
+   "p_answered": 0.32,
+   "coverage": {
+    "sq1": 0.9,
+    "sq2": 0.59,
+    "sq3": 0.9
+   },
+   "gaps": [
+    [
+     "final",
+     "All sub-questions have evidence but the question is not answered yet (P(answered)=0.32). What fact would settle the final answer?"
+    ]
+   ],
+   "gate_failed": [],
+   "verdict": "not_achieved",
+   "notes": 110,
+   "fetches_used": 55,
+   "round_wall_s": 21.28
+  }
+ ],
+ "goal": {
+  "objective": "As of August 5, 2024, what is the name of the federal law that was found to be violated by the company that Brian Bergstein is employed by?",
+  "status": "back_off_paused",
+  "phase": "executing",
+  "rounds": 3,
+  "stall_count": 1,
+  "sub_questions": [
+   {
+    "id": "sq1",
+    "root": "sq1",
+    "text": "Who is Brian Bergstein and what company does he work for?",
+    "round": 0
+   },
+   {
+    "id": "sq2",
+    "root": "sq2",
+    "text": "What federal law violation was the company of Brian Bergstein found guilty of?",
+    "round": 0
+   },
+   {
+    "id": "sq3",
+    "root": "sq3",
+    "text": "What is the official name of the federal law referenced in the violation case?",
+    "round": 0
+   },
+   {
+    "id": "sq2.r1",
+    "root": "sq2",
+    "text": "Associated Press company federal law violation case August 2024 Brian Bergstein employer",
+    "round": 1
+   },
+   {
+    "id": "sq3.r1",
+    "root": "sq3",
+    "text": "\"conspiracy and substantive counts\" federal statute name securities fraud wire fraud",
+    "round": 1
+   },
+   {
+    "id": "sq2.r2",
+    "root": "sq2",
+    "text": "Associated Press found guilty of violating federal law 18 U.S.C. \u00a7 1349 conspiracy to commit wire fraud August 2024",
+    "round": 2
+   },
+   {
+    "id": "sq2.r2",
+    "root": "sq2",
+    "text": "\"Associated Press\" \"18 U.S.C. \u00a7 1349\" conviction August 2024 wire fraud conspiracy",
+    "round": 2
+   },
+   {
+    "id": "sq2.r2",
+    "root": "sq2",
+    "text": "August 2024 federal court case Associated Press violation of 18 U.S.C. \u00a7 1349 wire fraud conspiracy",
+    "round": 2
+   },
+   {
+    "id": "sq2.r2",
+    "root": "sq2",
+    "text": "Associated Press company guilty verdict August 2024 conspiracy to commit wire fraud 18 U.S.C. \u00a7 1349",
+    "round": 2
+   },
+   {
+    "id": "sq2.r2",
+    "root": "sq2",
+    "text": "Brian Bergstein employer Associated Press federal law violation 18 U.S.C. \u00a7 1349 August 2024 case",
+    "round": 2
+   }
+  ],
+  "history": [
+   {
+    "event": "goal_created",
+    "round": 0,
+    "objective": "As of August 5, 2024, what is the name of the federal law that was found to be violated by the company that Brian Bergstein is employed by?"
+   },
+   {
+    "event": "planned",
+    "round": 0,
+    "sub_questions": [
+     "Who is Brian Bergstein and what company does he work for?",
+     "What federal law violation was the company of Brian Bergstein found guilty of?",
+     "What is the official name of the federal law referenced in the violation case?"
+    ]
+   },
+   {
+    "event": "round_started",
+    "round": 1,
+    "open": [
+     "sq1",
+     "sq2",
+     "sq3"
+    ]
+   },
+   {
+    "event": "verdict",
+    "round": 1,
+    "verdict": "not_achieved",
+    "p_answered": 0.05,
+    "gaps": [
+     "sq2",
+     "sq3"
+    ]
+   },
+   {
+    "event": "rewritten",
+    "round": 1,
+    "sub_questions": [
+     "Associated Press company federal law violation case August 2024 Brian Bergstein employer",
+     "\"conspiracy and substantive counts\" federal statute name securities fraud wire fraud"
+    ]
+   },
+   {
+    "event": "round_started",
+    "round": 2,
+    "open": [
+     "sq2.r1",
+     "sq3.r1"
+    ]
+   },
+   {
+    "event": "verdict",
+    "round": 2,
+    "verdict": "not_achieved",
+    "p_answered": 0.05,
+    "gaps": [
+     "sq2"
+    ]
+   },
+   {
+    "event": "rewritten",
+    "round": 2,
+    "sub_questions": [
+     "Associated Press found guilty of violating federal law 18 U.S.C. \u00a7 1349 conspiracy to commit wire fraud August 2024",
+     "\"Associated Press\" \"18 U.S.C. \u00a7 1349\" conviction August 2024 wire fraud conspiracy",
+     "August 2024 federal court case Associated Press violation of 18 U.S.C. \u00a7 1349 wire fraud conspiracy",
+     "Associated Press company guilty verdict August 2024 conspiracy to commit wire fraud 18 U.S.C. \u00a7 1349",
+     "Brian Bergstein employer Associated Press federal law violation 18 U.S.C. \u00a7 1349 August 2024 case"
+    ]
+   },
+   {
+    "event": "round_started",
+    "round": 3,
+    "open": [
+     "sq2.r2",
+     "sq2.r2",
+     "sq2.r2",
+     "sq2.r2",
+     "sq2.r2"
+    ]
+   },
+   {
+    "event": "verdict",
+    "round": 3,
+    "verdict": "not_achieved",
+    "p_answered": 0.32,
+    "gaps": [
+     "final"
+    ]
+   }
+  ]
+ },
+ "metrics": {
+  "total_wall_s": 323.64,
+  "stage_busy_s": {
+   "plan": 3.03,
+   "search": 11.32,
+   "embed_snippets": 11.05,
+   "embed_chunks": 39.22,
+   "fetch": 79.29,
+   "judge_relevance": 1.18,
+   "extract": 276.53,
+   "synthesize": 5.43,
+   "verify": 0.42,
+   "rewrite": 8.31
+  },
+  "stage_calls": {
+   "plan": 1,
+   "search": 10,
+   "embed_snippets": 10,
+   "embed_chunks": 64,
+   "fetch": 10,
+   "judge_relevance": 10,
+   "extract": 7,
+   "synthesize": 3,
+   "verify": 3,
+   "rewrite": 2
+  },
+  "models": {
+   "deepseek/deepseek-v3.2": {
+    "calls": 29,
+    "prompt_tokens": 22707,
+    "completion_tokens": 4232,
+    "cost_usd": 0.007855531999999998,
+    "latency_s": 353.6860156059265
+   },
+   "jev:typesafe/jev-1.14-20261014": {
+    "calls": 24,
+    "prompt_tokens": 66438,
+    "completion_tokens": 2598,
+    "cost_usd": 0.0027903959999999997,
+    "latency_s": 2.793458938598633
+   },
+   "google/gemini-2.5-flash-lite": {
+    "calls": 3,
+    "prompt_tokens": 5576,
+    "completion_tokens": 1378,
+    "cost_usd": 0.0011088,
+    "latency_s": 5.429567813873291
+   }
+  },
+  "tokens_total": 102929,
+  "cost_usd": 0.011755,
+  "counters": {
+   "searches": 10,
+   "duplicate_urls_skipped": 19,
+   "snippets_embedded": 181,
+   "fetch_method:tavily_extract": 50,
+   "pages_fetch_attempted": 54,
+   "pages_fetched_ok": 53,
+   "chunks_embedded": 452,
+   "judge_calls": 21,
+   "passages_judged": 151,
+   "fetch_method:parallel_extract": 3,
+   "pages_kept": 24,
+   "fetch_method:excerpt": 1,
+   "pages_snippet_fallback": 1,
+   "fetch_fail_reason:tavily_extract_empty": 2,
+   "fetch_fail_reason:http_401": 1,
+   "fetch_fail_reason:jina_timeout": 1,
+   "fetch_method:direct_html:trafilatura": 1,
+   "illegal_citations_removed": 0,
+   "illegal_urls_removed": 0,
+   "rewrites": 2,
+   "page_cache_hits": 5,
+   "embedding_cache_hits": 6,
+   "disk_cache_hits": 1
+  }
+ },
+ "page_text": {
+  "https://en.wikipedia.org/wiki/Bergstein,_Brian": "# Brian Bergstein\n\n[Bergstein, Brian](https://en.wikipedia.org/w/index.php?title=Bergstein%2C_Brian&redirect=no))\n\n**Brian Bergstein** is the National [Technology](https://en.wikipedia.org/wiki/Technology) Editor for the American [Associated Press](https://en.wikipedia.org/wiki/Associated_Press) news agency, based in [Boston, Massachusetts](https://en.wikipedia.org/wiki/Boston,_Massachusetts).[\\[1\\]](#cite_note-prompt-1) His work focuses mainly on the economic, legal, and social implications of upcoming technologies.[\\[2\\]](#cite_note-family_and_personal-2)\n\n## Personal\n\n[\n\n[edit](https://en.wikipedia.org/w/index.php?title=Brian_Bergstein&action=edit&section=1)]\n\nHe is a graduate of [Northwestern University](https://en.wikipedia.org/wiki/Northwestern_University). Bergstein was raised in [Los Angeles, California](https://en.wikipedia.org/wiki/Los_Angeles,_California). He, his wife, and two children currently live in [Brookline, Massachusetts](https://en.wikipedia.org/wiki/Brookline,_Massachusetts).[\\[2\\]](#cite_note-family_and_personal-2)\n\n## Awards and honors\n\n[\n\n[edit](https://en.wikipedia.org/w/index.php?title=Brian_Bergstein&action=edit&section=2)]\n\nFrom 2004 to 2005, he held one of the [Knight Science Journalism Fellowships](https://en.wikipedia.org/wiki/Knight_Science_Journalism_Fellowships).[\\[3\\]](#cite_note-3)\n\n## Career\n\n[\n\n[edit](https://en.wikipedia.org/w/index.php?title=Brian_Bergstein&action=edit&section=3)]\n\nBergstein has been a technology journalist for 13 years. He has worked on the Web, computing, telecom, and in the business of technology from Silicon Valley, [New York](https://en.wikipedia.org/wiki/New_York_%28state%29), and [Boston](https://en.wikipedia.org/wiki/Boston).[\\[4\\]](#cite_note-work-4) Previously a technology writer for the Associated Press's New York bureau,[\\[1\\]](#cite_note-prompt-1) Bergstein was promoted to Technology Editor in mid-2008 when the AP reorganised to cover stories by topic rather than geographical areas.[\\[5\\]](#cite_note-5) He has worked as a journalism instructor at [Boston University](https://en.wikipedia.org/wiki/Boston_University). He is also deputy editor of MIT Technology Review.[\\[4\\]](#cite_note-work-4)\n\n## References\n\n[\n\n[edit](https://en.wikipedia.org/w/index.php?title=Brian_Bergstein&action=edit&section=4)]\n\n1. [1](#cite_ref-prompt_1-0) [2](#cite_ref-prompt_1-1) Morley, Tarrin (2008-07-04). [\"Media News\"](https://web.archive.org/web/20100713041949/http://www.prompt-communications.com/impromptu_weekly/04_July_08.html). Archived from [the original](http://www.prompt-communications.com/impromptu_weekly/04_July_08.html) on 2010-07-13. Retrieved 2010-02-05.\n2. [1](#cite_ref-family_and_personal_2-0) [2](#cite_ref-family_and_personal_2-1) [\"Brian Bergstein\"](http://events.eonetwork.org/emp/files/2011/05/Brian-Bergstein-bio-only-2011.pdf) (PDF). Retrieved 10 May 2013. `{{cite journal}}`: Cite journal requires `|journal=` ([help](https://en.wikipedia.org/wiki/Help:CS1_errors#missing_periodical))\\[[*permanent dead link*](https://en.wikipedia.org/wiki/Wikipedia:Link_rot)]\n3. [\u2191](#cite_ref-3) [\"2004-05 Knight Fellows\"](http://web.mit.edu/knight-science/fellows/former/2004-05.html). Massachusetts Institute of Technology. Retrieved 2007-08-11.\n4. [1](#cite_ref-work_4-0) [2](#cite_ref-work_4-1) [\"Brian Bergstein | MIT Technology Review\"](http://www.technologyreview.com/contributor/brian-bergstein/). *Technology Review*. Retrieved 10 May 2013.\n5. [\u2191](#cite_ref-5) Austin, Kyle (2008-06-25). [\"RaceTalk(s) with Brian Bergstein, National Technology Editor at the Associated Press\"](http://racetalkblog.com/2008/06/25/racetalks-with-brian-bergstein-national-technology-editor-at-the-associated-press/). Retrieved 2010-02-05.",
+  "https://www.biographies.net/people/en/brian_bergstein": "[](https://www.biographies.net/search-history \"Viewing history\")\n\nSTANDS4 Network\n\nBy First Name By Last Name\n\n[\\#](https://www.biographies.net/biographies/0) [A](https://www.biographies.net/biographies/A) [B](https://www.biographies.net/biographies/B) [C](https://www.biographies.net/biographies/C) [D](https://www.biographies.net/biographies/D) [E](https://www.biographies.net/biographies/E) [F](https://www.biographies.net/biographies/F) [G](https://www.biographies.net/biographies/G) [H](https://www.biographies.net/biographies/H) [I](https://www.biographies.net/biographies/I) [J](https://www.biographies.net/biographies/J) [K](https://www.biographies.net/biographies/K) [L](https://www.biographies.net/biographies/L) [M](https://www.biographies.net/biographies/M) [N](https://www.biographies.net/biographies/N) [O](https://www.biographies.net/biographies/O) [P](https://www.biographies.net/biographies/P) [Q](https://www.biographies.net/biographies/Q) [R](https://www.biographies.net/biographies/R) [S](https://www.biographies.net/biographies/S) [T](https://www.biographies.net/biographies/T) [U](https://www.biographies.net/biographies/U) [V](https://www.biographies.net/biographies/V) [W](https://www.biographies.net/biographies/W) [X](https://www.biographies.net/biographies/X) [Y](https://www.biographies.net/biographies/Y) [Z](https://www.biographies.net/biographies/Z) [Random](https://www.biographies.net/random.php) [New Bios](https://www.biographies.net/justadded)\n\nBiographies.net\n\nby First Name\n\nby Last Name\n\nBiographies.net\n\nThe biography\n\n110 views\n\n# Brian Bergstein\n\n## Male, Person\n\nPortrait unavailable for Brian Bergstein\n\nNationality\n    United States\n\n[Read life story](https://www.biographies.net/people/en/brian_bergstein) [Key facts](https://www.biographies.net/people/en/brian_bergstein) [Cite](https://www.biographies.net/people/en/brian_bergstein)\n\n[Edit biography](https://www.biographies.net/signup.php)\n\nThe life story\n\n## Who is Brian Bergstein?\n\nBrian Bergstein is the National Technology Editor for the American Associated Press news agency, based in Boston, Massachusetts. His work focuses mainly on the economic, legal, and social implications of upcoming technologies.\n\nAt a glance\n\n## Key facts\n\nNationality\n    * United States of America\n\nEducation\n    * Northwestern University\n\n[Improve this biography](https://www.biographies.net/signup.php)\n\nSubmitted  \non July 23, 2013\n\nShare a life worth knowing\n\n## Every life has a story.\n\nKnow someone whose story belongs here? Help readers discover them.\n\n[Add a biography](https://www.biographies.net/editbio.php)\n\nReference this life story\n\n## Cite this biography\n\nChoose a citation style, then copy it into your bibliography.\n\n**Style** MLA Chicago APA\n\nCopy citation\n\n\"Brian Bergstein.\" _Biographies.net._ STANDS4 LTD, 2026. Web. 10 Dec. 2026. < [https://www.biographies.net/people/en/brian\\_bergstein](https://www.biographies.net/people/en/brian_bergstein) >.\n\nPowered by [CITE.ME](https://www.cite.me/ \"Cite.Me\") [Cite.Me](https://www.cite.me/ \"Cite.Me\")\n\n#### Discuss this [Brian Bergstein biography](https://www.biographies.net/people/en/brian_bergstein) with the community:\n\nhttps://www.biographies.net/people/en/brian\\_bergstein\n\n##### 0 Comments\n\nEmail me new comments. Email updates\n\nPublish\n\n\u00d7 Close\n\n#### Report Comment\n\nWe're doing our best to make sure our content is useful, accurate and safe.  \nIf by any chance you spot an inappropriate comment while navigating through our website please use this form to let us know, and we'll take care of it shortly.\n\nCancel Report\n\n\u00d7 Close\n\n#### Attachment\n\nClose\n\n\u00d7\n\n#### You need to be logged in to favorite .\n\n* * *\n\nor fill the form below\n\n#### Create a new account\n\nYour name: \\* Required\n\nYour email address: \\* Required\n\nPick a user name: \\* Required\n\nJoin\n\n#### Log In\n\nUsername: \\* Required\n\nPassword: \\* Required\n\nForgot your password? Retrieve it\n\n  \n\u00d7 Close\n\n#### Image Credit\n\nClose\n\n* * *\n\n### The Web's Largest Resource for\n\n## Biographies & Memoirs\n\n* * *\n\n### A Member Of The STANDS4 Network\n\n[](https://www.poetry.com/contest)\n\n[](https://www.grammar.com/grammar-check)\n\n### Browse by letter\n\n[\\#](https://www.biographies.net/biographies/0) [A](https://www.biographies.net/biographies/A) [B](https://www.biographies.net/biographies/B) [C](https://www.biographies.net/biographies/C) [D](https://www.biographies.net/biographies/D) [E](https://www.biographies.net/biographies/E) [F](https://www.biographies.net/biographies/F) [G](https://www.biographies.net/biographies/G) [H](https://www.biographies.net/biographies/H) [I](https://www.biographies.net/biographies/I) [J](https://www.biographies.net/biographies/J) [K](https://www.biographies.net/biographies/K) [L](https://www.biographies.net/biographies/L) [M](https://www.biographies.net/biographies/M) [N](https://www.biographies.net/biographies/N) [O](https://www.biographies.net/biographies/O) [P](https://www.biographies.net/biographies/P) [Q](https://www.biographies.net/biographies/Q) [R](https://www.biographies.net/biographies/R) [S](https://www.biographies.net/biographies/S) [T](https://www.biographies.net/biographies/T) [U](https://www.biographies.net/biographies/U) [V](https://www.biographies.net/biographies/V) [W](https://www.biographies.net/biographies/W) [X](https://www.biographies.net/biographies/X) [Y](https://www.biographies.net/biographies/Y) [Z](https://www.biographies.net/biographies/Z) [Random](https://www.biographies.net/random.php) [New Bios](https://www.biographies.net/justadded)\n\n[](https://www.literature.com/)\n\n### Quiz\n\n#### Are you a biography pro? [\u00bb](https://www.biographies.net/biography-quiz)\n\n##### Who is regarded as the founder of the modern German army?\n\n**A** Otto von Bismarck\n\n**B** Albrecht von Roon\n\n**C** Erwin Rommel\n\n**D** Helmuth von Moltke the Elder\n\n[](https://www.symbols.com/flags-quiz)\n\nServices\n\n* [Tell a Friend](https://www.biographies.net/invite.php)\n* [Bookmark Us](https://www.biographies.net/#)\n* [Promote](https://www.biographies.net/promotion.php)\n\nLegal & Contact\n\n* [Terms of Use](https://www.biographies.net/terms.php)\n* [Privacy Policy](https://www.biographies.net/privacy.php)\n* [Contact Us](https://www.biographies.net/contact.php)\n* [Advertise](https://www.biographies.net/advertise.php)\n\nThe STANDS4 Network\n\nAll rights reserved.\n\n[](https://www.facebook.com/STANDS4 \"Facebook\") [](https://x.com/justadded \"Twitter\") [](https://www.linkedin.com/company/stands4/ \"LinkedIn\")",
+  "https://en.wikipedia.org/wiki/Brian_Bergstein#:~:text=Brian%20Bergstein%20is%20the%20National,social%20implications%20of%20upcoming%20technologies.": "# Brian Bergstein\n\n**Brian Bergstein** is the National [Technology](https://en.wikipedia.org/wiki/Technology) Editor for the American [Associated Press](https://en.wikipedia.org/wiki/Associated_Press) news agency, based in [Boston, Massachusetts](https://en.wikipedia.org/wiki/Boston,_Massachusetts).[\\[1\\]](#cite_note-prompt-1) His work focuses mainly on the economic, legal, and social implications of upcoming technologies.[\\[2\\]](#cite_note-family_and_personal-2)\n\n## Personal\n\n[\n\n[edit](https://en.wikipedia.org/w/index.php?title=Brian_Bergstein&action=edit&section=1)]\n\nHe is a graduate of [Northwestern University](https://en.wikipedia.org/wiki/Northwestern_University). Bergstein was raised in [Los Angeles, California](https://en.wikipedia.org/wiki/Los_Angeles,_California). He, his wife, and two children currently live in [Brookline, Massachusetts](https://en.wikipedia.org/wiki/Brookline,_Massachusetts).[\\[2\\]](#cite_note-family_and_personal-2)\n\n## Awards and honors\n\n[\n\n[edit](https://en.wikipedia.org/w/index.php?title=Brian_Bergstein&action=edit&section=2)]\n\nFrom 2004 to 2005, he held one of the [Knight Science Journalism Fellowships](https://en.wikipedia.org/wiki/Knight_Science_Journalism_Fellowships).[\\[3\\]](#cite_note-3)\n\n## Career\n\n[\n\n[edit](https://en.wikipedia.org/w/index.php?title=Brian_Bergstein&action=edit&section=3)]\n\nBergstein has been a technology journalist for 13 years. He has worked on the Web, computing, telecom, and in the business of technology from Silicon Valley, [New York](https://en.wikipedia.org/wiki/New_York_%28state%29), and [Boston](https://en.wikipedia.org/wiki/Boston).[\\[4\\]](#cite_note-work-4) Previously a technology writer for the Associated Press's New York bureau,[\\[1\\]](#cite_note-prompt-1) Bergstein was promoted to Technology Editor in mid-2008 when the AP reorganised to cover stories by topic rather than geographical areas.[\\[5\\]](#cite_note-5) He has worked as a journalism instructor at [Boston University](https://en.wikipedia.org/wiki/Boston_University). He is also deputy editor of MIT Technology Review.[\\[4\\]](#cite_note-work-4)\n\n## References\n\n[\n\n[edit](https://en.wikipedia.org/w/index.php?title=Brian_Bergstein&action=edit&section=4)]\n\n1. [1](#cite_ref-prompt_1-0) [2](#cite_ref-prompt_1-1) Morley, Tarrin (2008-07-04). [\"Media News\"](https://web.archive.org/web/20100713041949/http://www.prompt-communications.com/impromptu_weekly/04_July_08.html). Archived from [the original](http://www.prompt-communications.com/impromptu_weekly/04_July_08.html) on 2010-07-13. Retrieved 2010-02-05.\n2. [1](#cite_ref-family_and_personal_2-0) [2](#cite_ref-family_and_personal_2-1) [\"Brian Bergstein\"](http://events.eonetwork.org/emp/files/2011/05/Brian-Bergstein-bio-only-2011.pdf) (PDF). Retrieved 10 May 2013. `{{cite journal}}`: Cite journal requires `|journal=` ([help](https://en.wikipedia.org/wiki/Help:CS1_errors#missing_periodical))\\[[*permanent dead link*](https://en.wikipedia.org/wiki/Wikipedia:Link_rot)]\n3. [\u2191](#cite_ref-3) [\"2004-05 Knight Fellows\"](http://web.mit.edu/knight-science/fellows/former/2004-05.html). Massachusetts Institute of Technology. Retrieved 2007-08-11.\n4. [1](#cite_ref-work_4-0) [2](#cite_ref-work_4-1) [\"Brian Bergstein | MIT Technology Review\"](http://www.technologyreview.com/contributor/brian-bergstein/). *Technology Review*. Retrieved 10 May 2013.\n5. [\u2191](#cite_ref-5) Austin, Kyle (2008-06-25). [\"RaceTalk(s) with Brian Bergstein, National Technology Editor at the Associated Press\"](http://racetalkblog.com/2008/06/25/racetalks-with-brian-bergstein-national-technology-editor-at-the-associated-press/). Retrieved 2010-02-05.",
+  "https://everything.explained.today/Brian_Bergstein": "![Explained Today](../images/brain.gif \"The Information and Knowledge Portal\")\n\n![Explained Today](../images/brain.gif \"The Information and Knowledge Portal\")\n\n![Explained Today](../images/brain.gif \"The Information and Knowledge Portal\")\n\n![Explained Today](../images/brain.gif \"The Information and Knowledge Portal\")\n\n# Brian Bergstein Explained\n\n**Brian Bergstein** is the National [Technology](../Technology/ \"Technology is the application of conceptual knowledge to achieve practical goal s, especially in a reproducible way.\") Editor for the American [Associated Press](../Associated_Press/ \"The Associated Press is an American not-for-profit news agency headquartered in New York City.\") news agency, based in [Boston, Massachusetts](../Boston%2c_Massachusetts/ \"Boston is the capital and most populous city in the Commonwealth of Massachusetts in the United States.\").[[1]](#Ref-1) His work focuses mainly on the economic, legal, and social implications of upcoming technologies.\n\n## Personal\n\nHe is a graduate of [Northwestern University](../Northwestern_University/ \"Northwestern University is a private research university in Evanston, Illinois, United States.\"). Bergstein was raised in Los Angeles, California. He, his wife, and two children currently live in [Brookline, Massachusetts](../Brookline%2c_Massachusetts/).[[2]](#Ref-2)\n\n## Awards and honors\n\nFrom 2004 to 2005, he held one of the [Knight Science Journalism Fellowships](../Knight_Science_Journalism_Fellowships/).[[3]](#Ref-3)\n\n## Career\n\nBergstein has been a technology journalist for 13 years. He has worked on the Web, computing, telecom, and in the business of technology from Silicon Valley, [New York](../New_York_(state)/ \"New York is the fourth-most populous state in the United States, with approximately 20 million residents, and the ...\"), and [Boston](../Boston/ \"Boston is the capital and most populous city in the Commonwealth of Massachusetts in the United States.\").[[4]](#Ref-4) Previously a technology writer for the Associated Press's New York bureau,[[1]](#Ref-1) Bergstein was promoted to Technology Editor in mid-2008 when the AP reorganised to cover stories by topic rather than geographical areas.[[5]](#Ref-5) He has worked as a journalism instructor at Boston University. He is also deputy editor of MIT Technology Review.\n\n## Notes and References\n\nThis article is licensed under the [GNU Free Documentation License](http://www.gnu.org/copyleft/fdl.html). It uses material from the Wikipedia article \"[Brian Bergstein](http://en.wikipedia.org/wiki/Brian_Bergstein)\".\n\nExcept where otherwise indicated, Everything.Explained.Today is \u00a9 Copyright 2009-2025, A B Cryer, All Rights Reserved. [Cookie policy](http://explained.today/cookie_policy.htm).\n\nExcept where otherwise indicated, Everything.Explained.Today is \u00a9 Copyright 2009-2026, A B Cryer, All Rights Reserved. [Cookie policy](http://explained.today/cookie_policy.htm).",
+  "https://www.brianbergstein.com": "top of page\n\nScience and technology journalist\n\n# I am a writer and editor in Boston. Currently I'm editor of the Ideas section at the Boston Globe. Before joining the Globe's opinion desk, I was executive editor of MIT Technology Review, where I helped lead our overall editorial coverage and worked with fantastic writers on big ideas. We were nominated twice for the National Magazine Award in general excellence. I oversaw big editorial packages like 10 Breakthrough Technologies, 35 Innovators Under 35, and 50 Smartest Companies. In 2017 I conceived and edited a [special issue on artificial intelligence](https://www.technologyreview.com/s/609123/the-ai-issue/). In 2017 and 2018 I served as the founding editor of neo.life, later called proto.life. It was a publication begun by one of the founders of Wired to chronicle the ways [technology is changing biology](http://proto.life). In 2019 I edited an [anthology](http://proto.life/visions) about the future of humans. \u200b As a freelancer I've contributed to MIT Technology Review, OneZero, Elemental, the Boston Globe, Bostonia, and Protocol. Once upon a time I was technology and media editor for The Associated Press, after stints as a telecom and technology beat writer, the Silicon Valley correspondent, a national news editor, and a general-assignment reporter in Chicago. I got my start with reporting internships at the Lexington Herald-Leader in Kentucky and the Reuters bureau in Jerusalem. \u200b In 2004-05, I was a Knight Fellow in Science Journalism at MIT. \u200b\n\n## FEATURE WRITING\n\nSelected articles\n\n![causality-bleed-2.png](https://static.wixstatic.com/media/121a5f_27ba53c6fc6449e6ba6f7cba14b4a581~mv2.png/v1/fill/w_84,h_110,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/121a5f_27ba53c6fc6449e6ba6f7cba14b4a581~mv2.png)![1_EjmjE8y89k4OWLS59PNBZw.jpeg](https://static.wixstatic.com/media/121a5f_24e16a6197754a639fd356951aebde71~mv2_d_2400_1500_s_2.jpeg/v1/fill/w_123,h_77,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/121a5f_24e16a6197754a639fd356951aebde71~mv2_d_2400_1500_s_2.jpeg)![OneZero Mitchell.png](https://static.wixstatic.com/media/121a5f_e09de03fe9cf454dbdfe5c6448362724~mv2_d_3750_2733_s_4_2.png/v1/fill/w_122,h_89,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/121a5f_e09de03fe9cf454dbdfe5c6448362724~mv2_d_3750_2733_s_4_2.png)![1_a_uM7LGnHFBRhAy9v7IHEQ.jpeg](https://static.wixstatic.com/media/121a5f_46500834021343eebdf8d9571621e8b4~mv2_d_2400_1500_s_2.jpeg/v1/fill/w_123,h_77,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/121a5f_46500834021343eebdf8d9571621e8b4~mv2_d_2400_1500_s_2.jpeg)![1_zHHvldZopy8y1YcKYez57Q.jpeg](https://static.wixstatic.com/media/121a5f_ee35b2da746942a2bcd2aafbb9afac33~mv2.jpeg/v1/fill/w_123,h_61,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/121a5f_ee35b2da746942a2bcd2aafbb9afac33~mv2.jpeg)![ma19bergsteinai.jpg](https://static.wixstatic.com/media/121a5f_2c6804e5eb804a5fb4e238998fd62470~mv2.jpg/v1/fill/w_86,h_115,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/121a5f_2c6804e5eb804a5fb4e238998fd62470~mv2.jpg)![2069 opener.png](https://static.wixstatic.com/media/121a5f_494111c5479a4e4aa06855030637b916~mv2.png/v1/fill/w_83,h_110,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/121a5f_494111c5479a4e4aa06855030637b916~mv2.png)![spyce2.jpeg](https://static.wixstatic.com/media/121a5f_6634fbf217734b10b2bd2d1c99417763~mv2.jpeg/v1/fill/w_123,h_82,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/121a5f_6634fbf217734b10b2bd2d1c99417763~mv2.jpeg)![jer250518-0834.jpg](https://static.wixstatic.com/media/121a5f_ba2c8d82246a486cb9547a2e09ca138e~mv2.jpg/v1/fill/w_123,h_77,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/121a5f_ba2c8d82246a486cb9547a2e09ca138e~mv2.jpg)![aibooks.jpg](https://static.wixstatic.com/media/121a5f_82e17e4e168b44a7977f79b1c21bab3b~mv2.jpg/v1/fill/w_93,h_110,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/121a5f_82e17e4e168b44a7977f79b1c21bab3b~mv2.jpg)![mrtech.jpg](https://static.wixstatic.com/media/121a5f_dc799b09e3d54c278592d25fdca808f0~mv2.jpg/v1/fill/w_82,h_110,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/121a5f_dc799b09e3d54c278592d25fdca808f0~mv2.jpg)![mj15-bionics-1.jpg](https://static.wixstatic.com/media/121a5f_94da6f6afd1b424d937fe7ca418a23f7~mv2.jpg/v1/fill/w_123,h_41,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/121a5f_94da6f6afd1b424d937fe7ca418a23f7~mv2.jpg)![ma13.reviews.7x1400.jpg](https://static.wixstatic.com/media/121a5f_b297e7a2b5e54292a9ec91132ca5141f~mv2.jpg/v1/fill/w_83,h_110,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/121a5f_b297e7a2b5e54292a9ec91132ca5141f~mv2.jpg)![reviews.apple.2x1700topper2.jpg](https://static.wixstatic.com/media/121a5f_5dfbb04e6b1a4cdeb5ada63840c3110b~mv2.jpg/v1/fill/w_91,h_110,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/121a5f_5dfbb04e6b1a4cdeb5ada63840c3110b~mv2.jpg)![nd12.mars1_1.jpg](https://static.wixstatic.com/media/121a5f_d8034d0e3ae24514b01eb526b1f8649a~mv2_d_1677_2237_s_2.jpg/v1/fill/w_82,h_110,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/121a5f_d8034d0e3ae24514b01eb526b1f8649a~mv2_d_1677_2237_s_2.jpg)\n\nbottom of page",
+  "https://www.law.com/newyorklawjournal/almID/1527689363NY16cr746": "KEY CONTENT\nLegaltech News\nReporting, and expert analysis of legal technology with a focus onwhat legal departments, law firms, and tech companies need to know\n Skip to content  Click to enter your existing username and password or create a new account.  Click to purchase an individual user subscription with your credit card. Related information\nU.S. v. Bergstein\nJune 04, 2018 at 12:00 AM\nCase Digest Summary\nA jury found Bergstein guilty of conspiracy and substantive counts of investment adviser fraud, securities fraud, and wire fraud. The court reserved judgment on his oral and renewed motions\u00a0for judgment\nExclusive Content\n This article is part of the Law.com NewsVault archive, and access requires an additional subscription.\u00a0 \n Continue Reading with NewsVault \n Subscribe now for unlimited access to the legal industry\u2019s most powerful archive. \n- Find critical information fast with AI-enhanced search and summaries\n- Stay ahead with access to the complete searchable Law.com archive of legal news and analysis\n- Access precedents, track trends and collaborate seamlessly - all in one platform\n Already a subscriber? Log in here\n Questions? Call us at 1-877-256-2472 or email [email\u00a0protected]\nFull Case Digest TextFootnotes",
+  "https://legalclarity.org/what-are-federal-conspiracy-charges": "# What Are Federal Conspiracy Charges? Elements and Penalties\n\nFederal conspiracy charges don't require a completed crime \u2014 just an agreement and, in most cases, a single step toward it. Here's how these cases work.\n\nA federal conspiracy charge targets the agreement to commit a crime, not the crime itself. Under [18 U.S.C. \u00a7 371](https://legalclarity.org/18-u-s-c-%c2%a7-371-federal-conspiracy-laws-and-penalties/), the main federal conspiracy statute, two or more people who agree to commit a federal offense or defraud the United States face up to five years in prison even if they never carry out the plan. Because prosecutors only need to prove the agreement and intent, conspiracy is one of the most commonly charged federal crimes and one of the hardest to defend against.\n\nA federal conspiracy conviction under \u00a7 371 requires the government to establish four things [beyond a reasonable doubt](https://legalclarity.org/what-does-beyond-a-reasonable-doubt-mean/):\n\nThe first element trips people up the most. Prosecutors do not need a recording of co-conspirators shaking hands on a deal. Courts allow juries to infer the existence of an agreement from the circumstances: coordinated behavior, shared communications, patterns of meetings, financial transfers, and similar evidence showing that the participants\u2019 actions only make sense as part of a shared plan.[1](javascript:void%280%29)United States Courts. [3rd Circuit Model Criminal Jury Instructions \u2013 Chapter 6 Conspiracy (18 U.S.C. 371)](https://www.ca3.uscourts.gov/sites/ca3/files/2021%20Chapter%206%20Conspiracy%20for%20posting%20final.pdf) The government doesn\u2019t even need to prove that every alleged conspirator met each other, or that everyone knew the full details of the plan.\n\nUnder the general conspiracy statute, at least one conspirator must take an \u201covert act\u201d in furtherance of the agreement. This is a low bar. The act itself does not need to be illegal. Renting a storage unit, buying prepaid phones, opening a bank account, or driving to a meeting location can all qualify. The point is simply to show the conspiracy moved beyond talk into action.[2](javascript:void%280%29)Office of the Law Revision Counsel. [18 USC 371 \u2013 Conspiracy to Commit Offense or to Defraud United States](https://uscode.house.gov/view.xhtml?req=%28title%3A18%20section%3A371%20edition%3Aprelim%29)\n\nOnce any single conspirator commits an overt act, every member of the conspiracy becomes liable for the charge, even those who did nothing beyond agreeing.\n\nNot every federal conspiracy statute requires an overt act. Drug conspiracy under 21 U.S.C. \u00a7 846 is the most significant example. The Supreme Court held in *United States v. Shabani* (1994) that \u00a7 846 requires only proof of an agreement to violate federal drug laws; no overt act is needed at all.[3](javascript:void%280%29)Office of the Law Revision Counsel. [21 USC 846 \u2013 Attempt and Conspiracy](https://uscode.house.gov/view.xhtml?req=%28title%3A21%20section%3A846%20edition%3Aprelim%29) RICO conspiracy under 18 U.S.C. \u00a7 1962(d) similarly has no overt act requirement. This makes these statutes substantially easier for prosecutors to use, because the bare agreement is enough.\n\nWhile \u00a7 371 is the general-purpose conspiracy law, Congress has written specific conspiracy provisions into dozens of federal criminal statutes. The penalties and elements vary depending on which statute applies, and prosecutors pick the one that fits the alleged conduct.\n\nThis statute covers any agreement to commit a federal offense or to defraud the United States. A conviction carries up to five years in prison, a fine, or both. If the underlying crime the conspirators targeted was only a misdemeanor, the conspiracy punishment caps at whatever that misdemeanor\u2019s maximum penalty would be.[2](javascript:void%280%29)Office of the Law Revision Counsel. [18 USC 371 \u2013 Conspiracy to Commit Offense or to Defraud United States](https://uscode.house.gov/view.xhtml?req=%28title%3A18%20section%3A371%20edition%3Aprelim%29)\n\nA person who conspires to manufacture, distribute, or possess controlled substances faces the same penalties as if they had actually completed the drug offense. That means drug conspiracy sentences are tied directly to the type and quantity of drugs involved, and can range from years to life in prison depending on the circumstances.[3](javascript:void%280%29)Office of the Law Revision Counsel. [21 USC 846 \u2013 Attempt and Conspiracy](https://uscode.house.gov/view.xhtml?req=%28title%3A21%20section%3A846%20edition%3Aprelim%29) This is where prosecutors gain real leverage: a person who agreed to a trafficking operation but never personally handled drugs still faces the same sentence as the person who did.\n\nConspiracies targeting federal fraud offenses like wire fraud, bank fraud, or healthcare fraud fall under \u00a7 1349. Like the drug statute, the penalty mirrors whatever the underlying fraud offense carries. Wire fraud, for example, has a 20-year maximum, so conspiracy to commit wire fraud does too.[4](javascript:void%280%29)Office of the Law Revision Counsel. [18 USC 1349 \u2013 Attempt and Conspiracy](https://uscode.house.gov/view.xhtml?req=%28title%3A18%20section%3A1349%20edition%3Aprelim%29)\n\nAgreeing to participate in a pattern of racketeering activity through an enterprise violates the RICO conspiracy statute. Penalties include up to 20 years in prison, or life if the underlying racketeering activity itself carries a life sentence. RICO conspiracy also triggers mandatory forfeiture of any property or interests the defendant gained through the criminal enterprise.[5](javascript:void%280%29)Office of the Law Revision Counsel. [18 USC 1963 \u2013 Criminal Penalties](https://uscode.house.gov/view.xhtml?req=granuleid%3AUSC-prelim-title18-section1963&num=0&edition=prelim)\n\nOne of the most powerful (and alarming) features of federal conspiracy law is that you can be convicted of crimes you didn\u2019t personally commit. Under the [Pinkerton doctrine](https://legalclarity.org/pinkerton-v-united-states-vicarious-liability-in-conspiracy/), named after the Supreme Court\u2019s 1946 decision in *Pinkerton v. United States*, a conspirator is criminally liable for any substantive offense committed by a co-conspirator if that offense was committed in furtherance of the conspiracy and was reasonably foreseeable as a natural consequence of the agreement.[6](javascript:void%280%29)Legal Information Institute. [Pinkerton Liability](https://www.law.cornell.edu/wex/pinkerton_liability)\n\nIn the original case, Daniel Pinkerton was convicted of tax offenses that his brother Walter physically committed, because the crimes fell within the scope of their conspiracy. Daniel didn\u2019t file the false returns or evade the taxes himself. The Court reasoned that by joining the conspiracy, he effectively authorized the crimes his brother carried out in pursuit of their shared goal.[7](javascript:void%280%29)Legal Information Institute. [Pinkerton v. United States, 328 U.S. 640](https://www.law.cornell.edu/supremecourt/text/328/640)\n\nPinkerton liability has limits. A co-conspirator\u2019s crime must fall within the scope of the unlawful agreement, must further the conspiracy\u2019s objectives, and must be something a reasonable person could have predicted as a natural consequence of the plan. A drug courier who agreed to transport marijuana would likely not be liable if a co-conspirator committed an unrelated armed robbery on the side. But if that co-conspirator shot someone during a drug deal, the foreseeability test becomes much harder to escape.\n\nConspiracy does not merge into the completed crime. If you agree to commit wire fraud and then actually commit wire fraud, the government can charge and punish you for both offenses separately. The Supreme Court has consistently held that conspiracy is a distinct crime from the substantive offense it targets, and the [Double Jeopardy Clause](https://legalclarity.org/how-does-the-double-jeopardy-clause-work/) does not prevent separate convictions and sentences for each.[8](javascript:void%280%29)Legal Information Institute. [Imposition of Multiple Punishments for the Same Offense](https://www.law.cornell.edu/constitution-conan/amendment-5/imposition-of-multiple-punishments-for-the-same-offense) In practice, this means defendants in large conspiracy cases often face stacked sentences: one for the conspiracy count and additional sentences for each substantive crime proven against them.\n\nThe statutory maximum is only the starting point. Federal judges sentence conspiracy defendants using the U.S. Sentencing Guidelines, which calculate an [offense level](https://legalclarity.org/how-to-determine-a-federal-offense-level/) based on the specific conduct involved. Two factors frequently drive conspiracy sentences higher than defendants expect.\n\nFirst, the relevant conduct rules mean a defendant\u2019s sentence can reflect the full scope of the conspiracy, not just their personal actions. If the conspiracy moved $5 million in fraud proceeds but the defendant personally handled only $200,000, the sentencing calculation may still account for the larger amount.\n\nSecond, leadership roles carry additional penalties under Sentencing Guideline \u00a7 3B1.1:\n\nEach offense level translates to months of additional prison time under the sentencing table, so a four-level bump for a leadership role can add years to a sentence.[9](javascript:void%280%29)U.S. Sentencing Commission. [Aggravating and Mitigating Role Adjustments Primer](https://www.ussc.gov/sites/default/files/pdf/training/primers/Primer_Role_Adjustment.pdf) Conversely, minor participants with limited knowledge of the broader conspiracy may qualify for a reduced offense level under \u00a7 3B1.2.\n\nWithdrawal is the primary way a defendant can limit their exposure in an ongoing conspiracy. But the legal requirements are strict, and the burden of proof falls on the defendant.\n\nTo withdraw, you must take affirmative steps that are inconsistent with the conspiracy\u2019s purpose and make reasonable efforts to communicate your withdrawal to co-conspirators. Simply stopping participation, going quiet, or moving away is not enough. Courts look for concrete actions showing a clean break: telling co-conspirators you\u2019re out, refusing to participate in further activities, or in some cases reporting the conspiracy to law enforcement.[10](javascript:void%280%29)United States Courts. [9th Circuit Model Jury Instructions \u2013 8.24 Withdrawal From Conspiracy](https://www.ce9.uscourts.gov/jury-instructions/node/479)\n\nThe Supreme Court confirmed in *Smith v. United States* (2013) that the defendant bears the burden of proving withdrawal by a [preponderance of the evidence](https://legalclarity.org/understanding-preponderance-of-evidence-in-civil-litigation/). The government does not need to disprove withdrawal as part of its case.[11](javascript:void%280%29)Justia U.S. Supreme Court. [Smith v. United States, 568 U.S. 106 (2013)](https://supreme.justia.com/cases/federal/us/568/106/)\n\nEven a successful withdrawal defense has limits. Withdrawal ends your liability for your co-conspirators\u2019 future actions and can start the [statute of limitations](https://legalclarity.org/what-is-the-statute-of-limitations-for-conspiracy/) running in your favor. But it does not erase the conspiracy itself. You are still guilty of having joined the conspiracy during the period you participated.\n\nThe general federal statute of limitations for conspiracy under \u00a7 371 is five years. For conspiracies that require an overt act, the clock starts running from the date of the last overt act committed by any member of the conspiracy. Because overt acts can continue for years, this means the limitations period may not begin until long after a particular defendant stopped participating, unless that defendant successfully proved withdrawal.\n\nFor conspiracy statutes that carry no overt act requirement, such as drug conspiracy under \u00a7 846, the limitations period generally begins when t",
+  "https://www.govinfo.gov/content/pkg/USCOURTS-txnd-3_22-cr-00390/pdf/USCOURTS-txnd-3_22-cr-00390-1.pdf": "United States District Court NORTHERN DISTRICT OF TEXAS DALLAS DIVISION UNITED STATES OF AMERICA \u00a7 \u00a7 v. \u00a7 \u00a7 CRIMINAL ACTION NO. 3:22-CR-0390-8 JOSEPH B. GARZA (1) 8 KEVIN MCDONNELL (2) \u00a7 JAMES RICHARDSON (3) \u00a7 CRAIG FENTON (4) \u00a7 MEMORANDUM OPINION AND ORDER This Memorandum Opinion and Order addresses Defendants Joseph Garza, Kevin McDonnell, James Richardson, and Craig Fenton\u2019s Motion to Dismiss Counts of Indictment (\u201cMotion\u201d) [ECF No. 100]. The Court has reviewed the Motion, the Government\u2019s Response to the Motion (\u201cResponse\u201d) [ECF No. 114], Defendants\u2019 Reply Brief (\u201cReply\u201d) [ECF No. 115], the Superseding Indictment [ECF No. 16], and the applicable law. For the following reasons, the Court GRANTS IN PART and DENIES IN PART the Motion. I. BACKGROUND Defendants were named in the 47-count Superseding Indictment, charging Defendant Joseph Garza with Wire Fraud in violation of 18 U.S.C. \u00a7\u00a7 1343, 2 (Counts One through Eighteen) and charging all Defendants with Conspiracy to Commit Wire Fraud in violation of 18 U.S.C. \u00a7\u00a7 1349, 1343 (Count Nineteen), Aiding and Assisting in the Preparation and Presentation of False and Fraudulent Income Tax Returns in violation of 26 U.S.C. \u00a7 7206(2) (Counts Twenty through Forty-Six) (\u201cTax Fraud Counts\u201d), and Conspiracy to Defraud the United States in violation of 18 U.S.C. \u00a7 371 (Count Forty-Seven). See Superseding Indictment. Counts One through Nineteen (\u201cWire Fraud Counts\u201d) of the Superseding Indictment are based on the use of wires in furtherance of a scheme to sell a \u201cfraudulent tax shelter plan to clients.\u201d Case 3:22-cr-00390-S Document 154 Filed 05/06/26 Page 1 of 9 PageID <pageID> Resp. 6; see Superseding Indictment 418. The wires underlying the substantive Wire Fraud Counts, Counts One through Eighteen, consist of wires for \u201cpayment of valuations\u201d and \u201cpayment of fees\u201d from clients, as well as the electronic filing of allegedly false tax returns. Superseding Indictment \u00a7 18. Count Nineteen, the conspiracy to commit wire fraud count, is based on Defendants conspiring to commit the substantive wire fraud counts. See id. {{ 20, 24. The Tax Fraud Counts are based on approximately 25 false tax returns. See id. \u00a7 26. Defendants move to dismiss the Wire Fraud Counts under Federal Rule of Criminal Procedure 12 on the grounds that: (1) the Wire Fraud Counts function as an end-run around the willfulness mens rea requirement for tax fraud in violation of the Fifth Amendment\u2019s Due Process Clause; (2) 26 U.S.C. \u00a7 7206(2) (\u201cTax Fraud Statute\u201d) preempts the application of 18 U.S.C. \u00a7 1343 (\u201cWire Fraud Statute\u201d) \u201cwhen both rest on the same alleged scheme\u201d; and (3) the Wire Fraud Statute, interpreted according to its text and constitutional footing, does not extend to tax fraud against the federal government and cannot be used to prosecute tax conduct.' Mot. i-ii. Il. LEGAL STANDARD \u201cA party may raise by pretrial motion any defense, objection, or request that the court can determine without a trial on the merits.\u201d FED. R. CRIM. P. 12(b)(1). When considering a motion under Rule 12(b)(1), the Court is required to \u201ctake the allegations of the indictment as true and to determine whether an offense has been stated.\u201d United States v. Kay, 359 F.3d 738, 742 (Sth Cir. 2004) (citation omitted). \u201cThe propriety of granting a motion to dismiss an indictment... by pretrial motion is by-and-large contingent upon whether the infirmity in the prosecution is essentially one of law or involves determinations of fact[.]\u201d United States v. Fontenot, 665 F.3d 640, 644 (5th Cir. 2011) (citation omitted). ' Defendants also asserted a fourth ground for dismissal in the Motion. However, Defendants later withdrew this argument. See Reply 9. Case 3:22-cr-00390-S Document 154 Filed 05/06/26 Page 2 of 9 PageID <pageID> Hl. ANALYSIS A, Due Process Defendants first argue that this case is a tax fraud case and thus that the Government should not \u201calso charge nineteen [Wire [F]raud [C]ounts for the same conduct that purportedly supports the [T]ax [F]raud [C]ounts.\u201d Mot. i. According to Defendants, the Wire Fraud Counts\u2014which only require intent to defraud\u2014-function as an end-run around the higher willfulness mens rea standard of the Tax Fraud Statute in violation of the Due Process Clause. See Mot. 2-4. Defendants\u2019 due process argument presents a legal issue of first impression. The Fifth Circuit has never ruled on the Government\u2019s ability to prosecute tax conduct, such as the filing of tax returns, under the Wire Fraud Statute. Due process \u201cexpresses the requirement of fundamental fairness.\u201d Lassiter v. Dep\u2019t of Soc. Servs. of Durham Cnty., N. C., 452 U.S. 18, 24 (1981) (internal quotation marks omitted). It is not a fixed doctrine. See Rochin v. California, 342 U.S. 165, 172 (1952) (describing due process as \u201creconciling the needs both of continuity and of change in a progressive society\u201d). The \u201cDue Process Clause protects the accused against conviction except upon proof beyond a reasonable doubt of every fact necessary to constitute the crime with which he is charged.\u201d In re Winship, 397 USS. 358, 364 (1970). In this case, the Government\u2019s prosecution of the same tax conduct under both the Tax Fraud Statute and Wire Fraud Statute violates the Due Process Clause by enabling the Government to avoid proving every fact necessary to constitute tax fraud. The Tax Fraud Statute states that \u201cTalny person who... [willfully aids or assists in...the preparation or presentation... of a return ... which is fraudulent or is false as to any material matter . . . shall be guilty of a felony.\u201d 26 U.S.C. \u00a7 7206(2). The willfulness standard of the Tax Fraud Statute is \u201c[t]he strictest level of interpretation of criminal willfulness\u201d and \u201crequires that the defendant knew the terms of the Case 3:22-cr-00390-S Document 154 Filed 05/06/26 Page 3 of 9 PageID <pageID> statute and that he was violating the statute.\u201d United States v. Kay, 513 F.3d 432, 448 (5th Cir. 2007). Courts have reserved this heightened mens rea requirement for \u201cstatutory violations involving \u2018complex\u2019 statutes,\u201d including \u201cthose governing federal tax law.\u201d Id.; see also Cheek v. United States, 498 U.S. 192, 201 (1991) (requiring the Government to prove a \u201cvoluntary, intentional violation of a known legal duty\u201d to convict a defendant of tax fraud (citation omitted)). Wire fraud, by contrast, requires only the lower \u201cintent to defraud\u201d standard. United States v. Scully, 951 F.3d 656, 671 (Sth Cir. 2020) (citation omitted). Contrary to the willfuiness standard, the intent to defraud standard does not require knowledge of the law. See United States v. Brooks, 681 F.3d 678, 700-01 (Sth Cir. 2012) (holding that a district court\u2019s response to a jury note stating that \u201cignorance of the law is no excuse\u201d was \u201can accurate statement of the mens rea required to convict for conspiracy to commit wire fraud\u201d). Here, thirteen of the Wire Fraud Counts are based on Garza electronically filing clients\u2019 tax returns (Counts Two, Five through Eight, and Eleven through Eighteen). See Superseding Indictment \u00a7 18. Twelve out of these thirteen tax returns also support twelve of the Tax Fraud Counts (Counts Twenty-Eight through Thirty-Nine). See id. f{f 18, 26. False tax returns are certainly within the ambit of the Tax Fraud Statute. See 26 U.S.C. \u00a7 7206. And almost all of the tax returns that support the Wire Fraud Counts are, in fact, being prosecuted under the Tax Fraud Statute, as evidenced by the Tax Fraud Counts. Because the tax returns that support the thirteen Wire Fraud Counts constitute tax conduct that should be, and is being, prosecuted under the Tax Fraud Statute, the Government must prove every element under the Tax Fraud Statute beyond a reasonable doubt to convict Defendants on the basis of those tax returns. See In re Winship, 397 U.S. at 364. One of those elements is the willfulness mens rea. Charging the tax returns under the Wire Fraud Statute allows the Government Case 3:22-cr-00390-S Document 154 Filed 05/06/26 Page 4 of 9 PageID <pageID> to ease its burden of proof on the willfulness mens rea element of the Tax Fraud Statute by having the alternative option of a possible conviction under the lesser intent to defraud standard of the Wire Fraud Statute. The Supreme Court has held that a jury instruction that had the effect of \u201cyelieving the State of the burden of proof enunciated in Winship on the critical question of [a defendant\u2019s] state of mind\u201d violated due process. Sandstrom v. Montana, 442 U.S. 510, 521 (1979). Here, the Government\u2019s escape of the requirements of the Tax Fraud Statute violates due process, especially considering that criminal tax offenses receive \u201cspecial treatment\u201d because of the \u201ccomplexity of the tax laws,\u201d Cheek, 498 U.S. at 200, and that the Tax Fraud Statute\u2019s willfulness mens rea standard is the strictest standard of intent, see Kay, 513 F.3d at 448? As the Government points out, where conduct may be prosecuted under multiple statutes, the choice of which crime to charge is within its prosecutorial discretion. See Resp. 9. However, this discretion is \u201csubject to constitutional constraints.\u201d United States v. Batchelder, 442 U.S. 114, 125 (1979). Where a prosecutor\u2019s selection violates due process, the exercise of that discretion must be limited. See Bordenkircher v. Hayes, 434 U.S. 357, 365 (1978). The Court\u2019s conclusion is bolstered by the fact that the \u201cwire\u201d component of the thirteen Wire Fraud Counts involving tax returns was compulsory. Defendants were required by law to file the tax returns electronically. See Mot. 5; 26 U.S.C. \u00a7 6011(e)(3) (requiring tax return preparers who file more than ten tax returns in a year to file on magnetic media, i.e., electronically). Thus, the Wire Fraud Counts that are based on tax returns do not indicate any culpability independent of the Tax Fraud Counts, ? Additionally, the Court notes that dismissing the Wire Fraud Counts involving tax returns will reduce juror confusion, as the jury will not be instructed on two different standards of intent for the same tax returns. Case 3:22-cr-00390-S Document 154 Filed 05/06/26 Page 5 of 9 PageID <pageID> The Court does not extend this holding to the other five substantive Wire Fraud Counts (Counts One, Three, Four, Nine, and Ten) or to the conspiracy count (Count Nineteen), to the extent it is based on the five surviving substantive Wire Fraud Counts. Counts One, Three, Four, Nine, and Ten are based on wires for \u201cpayment of valuations\u201d and \u201cpayment of fees,\u201d Superseding Indictment J 18, which were related to Defendants \u201cpromot[ing] their fraudulent tax shelter to clients promising income tax savings\u201d and \u201ccharging clients a percentage of the tax savings,\u201d Resp. 8. While the wires underlying these counts are related to the tax shelter scheme articulated in paragraphs 1-15 of the Superseding Indictment, the Government did not separately charge them as tax fraud, and the Court will not speculate as to whether the Government should or could have brought charges for those wires under the Tax Fraud Statute. Because wires for \u201cpayment of valuations\u201d and \u201cpayment of fees,\u201d Superseding Indictment { 18, do not clearly constitute tax conduct that should be prosecuted under the Tax Fraud Statute, the Government need not prove the willfulness standard of intent to secure a conviction on those counts. Accordingly, the remaining five substantive Wire Fraud Counts do not violate due process. Finally, Count Nineteen charges Conspiracy to Commit Wire Fraud, which survives to the extent that it is based on conduct charged in Counts One, Three, Four, Nine, and Ten? In sum, the Court holds that, in this case, the prosecution of false tax returns, almost all of which are also being prosecuted under the Tax Fraud Statute, under the Wire Fraud Statute violates Defendants\u2019 due process rights. The prosecution of other conduct involving the wires that is merely 3 Conspiracy to commit wire fraud requires the same standard of intent as wire fraud. See United",
+  "https://teakelllaw.com/conspiracy": "A conspiracy is defined as an agreement between two or more persons to commit an illegal act, with at least one conspirator attempting to commit an overt act that would further the object of conspiracy. The use of the conspiracy charge is much more common in federal court, as a lesser participant in a fraud scheme can be held criminally liable if there is less direct evidence of his/her involvement.\n\n## Federal Conspiracy For Fraud\n\nThe federal statute conspiracy statute specifically alleging fraud, that is, material misrepresentations of fact, is found in Title 18, specifically 18 U.S. Code \u00a71349, Conspiracy to Commit Fraud. This statute provides three different underlying federal offenses as the object of the conspiracy. These underlying offenses/allegations in \u00a71349 are\n\nBank Fraud, 18 U.S. Code \u00a71344;\n\nMail Fraud, 18 U.S. Code \u00a71341; and\n\nWire Fraud, 18 U.S. Code \u00a71343.\n\nStatue of limitations varying depending on the type of fraud charged.\n\nFor example, Bank Fraud has a statute of ten (10) years, while Mail Fraud and Wire Fraud conspiracies alleged under \u00a71349 are five (5) years for statute of limitations\n\nConspiracy to commit fraud is frequent charge used to prosecute federal white\u00ad collar crime cases.\n\n### CONSPIRACY \u2013 WHAT IS IT?\n\nA conspiracy has been referred to as a collective criminal agreement, or a partnership in crime. It is a favorite statute for prosecutors, especially federal prosecutors, who use the charge of conspiracy for various offenses.\n\nThis is especially true for the traditional types of federal offenses, which are white collar fraud related cases and large drug trafficking cases.\n\nThe \u201ctraditional\u201d federal conspiracy statute is 18 U.S. Code, \u00a7371. A conspiracy is defined as an agreement between two or more persons to commit an illegal act, with at least one conspirator attempting to commit an overt act that would further the object of conspiracy. Some of the conspiracy charges do not require that an overt act be attempted, unlike the traditional requirement.\n\nSee U.S. v. Shabani, 513 U.S. 10, 13\u2013\u20104 (1994)(conspiracy to violate the Controlled Substances Act \\[21 U.S. Code \u00a7846] does not have an overt act requirement); Whitfield v. U.S., 543 U.S. 209, 219 (2005)(conspiracy to commit money laundering \\[18 U.S. Code \u00a71956] has no overt act requirement.]\n\nIn prosecutions where there is no overt act requirement, the prosecution may introduce overt acts evidence to try to ensure there is sufficient proof of participation in the alleged conspiracy. State statutes for conspiracy exist for prosecutions in state courts, although traditionally the use of the conspiracy statute is much more common in federal court, mostly due to the fact that federal investigations and prosecutions, on the whole, are more complex and involve more defendants.\n\nAlso, there are state statutes that provide state prosecutors with a conspiracy-type weapon.\n\n### CONSPIRING ACTORS AGREE TO CONSPIRE THEN DEMONSTRATE WORDS AND ACTIONS.\n\nBy definition, a conspiracy is an agreement (Iannelli v. United States, 420 U.S. 770, 781\u2013\u201082 (1975). Merely being present is not sufficient to find a conspiracy, even if the associates are known criminal participants. A conspirator has to have agreed with co-conspirator(s) to be guilty of a conspiracy, rather than just an agreement with an undercover police officer/agent to commit an offense. The government may prove a conspiracy by words or active evidence, such as negotiations, appearances at transactions, responsibility for collecting monies, if and how co-defendants know each other, etc.\n\nMere association is not sufficient to prove one\u2019s agreement for and participation in a conspiracy. Also, for a drug trafficking conspiracy, courts have held that buyer-seller relationship only is insufficient to prove that the buyer is a member of a conspiracy.\n\nSee U.S. v. Parker, 554 F.3d 230, 234-35 (2nd Cir. 2009); U.S. v. Johnson, 592 F.3d 749, 754 (7th Cir. 2010); U.S. v. Donnell, 596 F.3d 913, 924-925 (8th Cir. 2010); and U.S. v. Bacon, 598 F.3d 772, 777 (11th Cir. 2010).\n\n### CONSPIRACIES REQUIRE TWO OR MORE PEOPLE\n\nThe U.S. Supreme Court has held that at least two persons are required to constitute a conspiracy. Rogers v. United States, 340 U.S. 367, 375 (1951). The government does not need to successfully prosecute all alleged co-conspirators to prove a conspiracy against those indicted.\n\n### SUCCESS OF THE CONSPIRACY IS IMMATERIAL\n\nIt is immaterial whether the conspirators are successful in the completion of the object of the conspiracy, as the crime of conspiracy is completed once there is an agreement for the conspiracy, and for the federal conspiracy pursuant to Title 18, U.S. Code \u00a7371, once at least one of the conspirators attempts an overt act that is in furtherance of a conspiracy. If the conspirators so agree to participate in the conspiracy, and one of them attempts to commit/complete an act that would further the conspiracy, even if it fails, then there technically is/was an illegal conspiracy that existed.\n\n### LATE JOINER AND LESSER ROLE\n\nAlso, there is no requirement for a prosecution that a defendant, who is alleged to be a co-conspirator, know all the participants. Further, a co-conspirator who joins the conspiracy after it was on-going can be criminally liable just as the other conspirators who orchestrated it. A conspirator with a lesser or a minor role in the conspiracy may well receive a less harsh sentence if he and others are convicted, but that is a sentencing issue, rather than an issue of whether he is guilty of participating in the conspiracy.\n\n> ## What are the two types of Criminal Conspiracy?\n> \n> A procedural issue of great importance to parties accused of conspiracy is whether government prosecutors try to frame the conspiracy as a \u201chub-and-spoke conspiracy\u201d or a \u201cchain conspiracy\u201d:\n> \n> In a\n> \n> **hub-and-spoke conspiracy**, many parties conspire with one person, but not with other defendants. It is advantageous for a defendant to have its actions characterized as part of a hub-and-spoke conspiracy; because that means that the conspiracies are separate and disconnected.\n> \n> A\n> \n> **chain conspiracy** involves several parties as links in one long criminal chain. Defendants in chain conspiracies are responsible for the actions of all participants in the chain, even if they never met some of the other participants in the chain.\n> \n> \u2013 See more at: [http://www.legalmatch.com/law-library/article/criminal-conspiracy-lawyers.html](http://www.legalmatch.com/law-library/article/criminal-conspiracy-lawyers.html)\n\n### FEDERAL COURT v. STATE COURT PROSECUTIONS\n\nConspiracy is utilized much more in federal prosecutions than in state court prosecutions, as generally speaking, cases prosecuted in federal court are more complex and involve more transactions than those prosecuted in state court. This fact allows federal prosecutors to include other persons in an Indictment that charges conspiracy, when the evidence does not show their direct involvement in an apparent illegal act, and/or when such a person\u2019s actions by himself or herself do not constitute an identifiable crime. State cases intended to prosecute a number of persons acting in concert to achieve an act with criminal intent use their conspiracy statute, or its equivalent. Such a state statute in Texas charges \u201cEngaging in Organized Criminal Activity\u201d that is found in the Texas Penal Code at Section 71.02. This statute is used to prosecute a group of persons who allegedly act in concert for a common criminal outcome. The potential underlying criminal activity that the group is alleged trying to achieve, can be a number of types of crimes, ranging from white\u2013\u2010collar fraud to gang activities.\n\n### CO-CONSPIRATOR LIABILITY AND STATEMENTS\n\nCo-conspirators are liable for acts of other co-conspirators that are deemed to be foreseeable, while committed in furtherance of the conspiracy. Pinkerton v. United States, 328 U.S. 640, 647 (1946). Additionally, statements by one co-conspirator can be admissible at trial if it is determined that it is a statement made during and in furtherance of the conspiracy.\n\nThis is true even if the statement is by itself hearsay. Rule 801(d)(2)(E), Federal Rules of Evidence (\u201cCo- Conspirator Statements\u201d). The co-conspirator statement(s) can be used against other co-conspirators as it applies.\n\n### FEDERAL CONSPIRACY \u2013 TWO TYPES OF CONSPIRACIES\n\nPursuant to 18 U.S. Code \u00a7371, there are two (2) types of conspiracies that can be prosecuted using this more traditional conspiracy statute. The first type lists a Conspiracy to Commit a Federal Crime, which requires that the underlying criminal activity be a crime that is outlawed by federal statutes.\n\nThe second type of conspiracy listed in \u00a7371 is a Conspiracy to Defraud the United States. This type of allegation does not require that the underlying criminal activity be a federal crime, although as a practical matter, such a conspiracy charged in a federal court Indictment would often, if not likely, allege criminal conduct that is an offense against the federal criminal statutes. Most federal criminal statutes are found in Title 18 of the United States Code, while some are found in Title 15 (securities fraud), Title 21 (drug cases and drug trafficking), and a variety of others.\n\n### END OF THE CONSPIRACY\n\nA conspiracy continues until the conspirators achieve their objective of the conspiracy, or until a co-conspirator withdraws from the conspiracy (deeming the conspiracy over for this particular co- conspirator), or until the conspiracy is abandoned.\n\n### OTHER CONSPIRACIES\n\nThere are several other federal conspiracy statutes in addition to 18 U.S. Code \u00a7371. Common conspiracy statutes in federal court include:\n\n- 1\\) 21 U.S. Code \u00a7846, alleging a drug trafficking conspiracy;\n- 2\\) 18 U.S. Code \u00a7286, conspiracy to defraud the United States using a false claim; and\n- 3\\) 18 U.S. Code \u00a71956, conspiracy to commit money laundering.\n\n### STATUTE OF LIMITATIONS\n\nTraditionally, most federal offenses carried a statute of limitations of five (5) years. This is still true regarding the traditional federal conspiracy at 18 U.S. Code \u00a7371. However, some federal statutes have increased the length of the statute of limitations, notably one statute has increased the limitations to ten (10) years.\n\n### NEWER FEDERAL CONSPIRACY FOR FRAUD\n\nA more recent federal statute alleging conspiracy is found in Title 18, specifically 18 U.S. Code \u00a71349, Conspiracy to Commit Fraud. This statute has three (3) prongs, as it provides three different underlying federal offenses as the object of the conspiracy. These underlying offenses/allegations in \u00a71349 are: 1) Bank Fraud, 18 U.S. Code \u00a71344; 2) Mail Fraud, 18 U.S. Code \u00a71341; and 3) Wire Fraud, 18 U.S. Code \u00a71343.\n\nTheir respective statute of limitations is dependent upon the underlying fraud allegation statute, that is, these fraud states listed here.\n\nBank Fraud has a statute of limitations of ten (10) years, which would then increase the statute of limitations under \u00a71349 to ten (10) years, while Mail Fraud and Wire Fraud conspiracies alleged under \u00a71349 are five (5) years for statute of limitations, because Mail Fraud and Wire Fraud have five (5) years as a statute of limitations.\n\n### IF YOU ARE FACING CHARGES FOR CONSPIRACY YOU NEED A LAWYER WHO HAS EXPERIENCE WITH THESE CHARGES.\n\nKeep in mind; criminal defense in Dallas demands effective, technical and skilled representation and this is exactly where the technical knowledge and skill of John Teakell comes in.\n\nAct NOW, if you are facing charges for conspiracy or other related crimes. Talk to Teakell for best legal representation for these types of criminal charges.  \nIf you suspect you are under investigation, or have already been charged with a crime contact the law office of John R. Teakell immediately for a [free consultation](https://teakelllaw.com/contact/).",
+  "https://www.whitecollaradvice.com/federal-conspiracy-sentencing": "### Table of Contents\n\nFederal conspiracy charges carry a complexity that most defendants do not fully understand until they are already deep into the process. The charge itself sounds straightforward \u2014 an agreement to commit a crime. What surprises people is how broadly courts interpret that agreement, and how much of the overall scheme a defendant can be held responsible for even when their direct involvement was limited.\n\nOur team at White Collar Advice has direct experience with this. [I pled guilty](https://youtu.be/Z3xgHsKlw9c) to conspiracy to commit mail fraud, wire fraud, and securities fraud \u2014 charges that arose from his work as a stockbroker and his failure to report fraud he witnessed in a client\u2019s hedge fund. That experience, and years of working alongside defendants facing similar charges, influences everything I write on this page.\n\nThis is how federal conspiracy sentencing works, what drives sentences up and down, and what defendants can do to influence where they land.\n\n[Chapter 4: How Federal Criminal Cases Work](https://www.whitecollaradvice.com/federal-criminal-case-process)\n\n## **Why Conspiracy Charges Hit Harder Than Most People Expect**\n\nA conspiracy charge does not require that the defendant personally committed every act that made the scheme harmful. It requires an agreement and some action taken in furtherance of that agreement. Everything else flows from there.\n\nThe consequence is that defendants in conspiracy cases are often sentenced based on conduct far beyond what they personally did. If a co-conspirator caused significant financial harm, and that harm was reasonably foreseeable as part of the scheme, the guidelines may hold every member of the conspiracy responsible for it. This is called relevant conduct, and it is one of the most consequential \u2014 and least understood \u2014 mechanics in federal sentencing.\n\nThe chasm between what a defendant actually did and what they are held accountable for at sentencing is where preparation, documentation, and strong advocacy matter most.\n\n## **Two Defendants. One Conspiracy. Different Levels of Preparation.**\n\nSandra and Kevin were both charged as co-defendants in a federal conspiracy to commit wire fraud. Sandra was a mid-level participant who executed transactions. Kevin was more peripheral. He had been present at several planning meetings but had limited involvement in the actual conduct. Both pled guilty.\n\nKevin assumed his limited role would speak for itself at sentencing. He did not prepare a personal narrative, did not try to positively influence his probation officer, and did not retain a team to help build a mitigation case. His attorney was competent, but Kevin was passive throughout the process. At sentencing, the court applied relevant conduct that attributed the full loss amount of the conspiracy to Kevin. His attorney argued for a minimal role reduction but had little documentation to support it. The reduction was denied.\n\nSandra took a different approach from the day her plea was entered. She worked with her attorney and a our team to document precisely where her involvement began and ended, what decisions she made independently versus under direction, and what she understood about the broader scope of the scheme at the time. She used the [sentencing guidelines calculator](https://guidelines.whitecollaradvice.com/) to study her likely guideline range under different relevant conduct scenarios. She began making modest restitution payments. She prepared a personal narrative for the probation officer interview that gave the officer a complete and accurate picture of her role.\n\nAt sentencing, Sandra received a minimal role reduction and a below-guideline sentence. Kevin received a sentence based on the full guideline range.\n\nSame conspiracy. Same plea. Just different mitigation.\n\n## **The Conspiracy Statutes \u2014 What You Are Actually Charged Und**er\n\nNot all federal conspiracy charges work the same way. The statute plays a big role.\n\n**18 U.S.C. \u00a7 371** is the general federal conspiracy statute. It applies when two or more people agree to commit any federal offense or to defraud the United States. The maximum penalty is five years regardless of the underlying offense. This is often used when the underlying crime carries a lower penalty or when prosecutors want a broad catch-all charge.\n\n**18 U.S.C. \u00a7 1349** is the conspiracy provision specific to mail fraud and wire fraud. It carries the same maximum penalty as the underlying offense \u2014 20 years per count, or 30 years when financial institutions are involved. This is the statute used in most white collar conspiracy cases.\n\n**Securities fraud conspiracy** under 18 U.S.C. \u00a7 1348 carries up to 25 years.\n\nIn cases involving multiple underlying offenses \u2014 conspiracy to commit wire fraud, mail fraud, and securities fraud simultaneously \u2014 defendants may face charges under multiple statutes with sentences that can run consecutively. The [WCA sentencing guidelines calculator](https://guidelines.whitecollaradvice.com/) can help model how multiple counts affect the overall range.\n\n[18 U.S.C. \u00a7 1349 \u2192 Cornell Law School LII federal statute page](https://www.law.cornell.edu/uscode/text/18/1349)\n\n## **Relevant Conduct: The Most Misunderstood Part of Conspiracy Sentencing**\n\nUnder U.S. Sentencing Guidelines Section 1B1.3, defendants in conspiracy cases are held responsible not just for their own acts but for all reasonably foreseeable acts of co-conspirators taken in furtherance of the conspiracy.\n\nThis is relevant conduct, and it is the reason conspiracy sentences often exceed what a defendant expects based on their own direct actions alone.\n\nIn practical terms: if a defendant participated in a conspiracy that caused $2 million in total losses, but their personal involvement only accounted for $200,000 of that harm, they may still be sentenced based on the full $2 million if the broader losses were reasonably foreseeable. The loss table under USSG \u00a7 2B1.1 then applies to that full amount \u2014 driving the guideline range significantly higher.\n\nChallenging relevant conduct attributions \u2014 or establishing that certain losses were not reasonably foreseeable \u2014 requires documentation and specific legal arguments. It is not automatic. Defendants who do not engage with this issue before sentencing often find it too late to raise effectively.\n\n## **What Drives a Federal Conspiracy Sentence Higher**\n\nBeyond loss amount and relevant conduct, several additional factors can increase a conspiracy sentence significantly.\n\n**Number of victims.** The same victim-count enhancements that apply in fraud cases apply here \u2014 two levels for ten or more victims, four for fifty or more, six for 250 or more.\n\n**Leadership or organizer role.** If the defendant recruited others, directed their activities, or organized any part of the scheme, a two to four-level enhancement applies depending on the scope of the conspiracy.\n\n**Sophisticated means.** Conspiracies involving shell companies, false documentation, layered transactions, or overseas accounts typically trigger a two-level enhancement.\n\n**Obstruction.** Attempting to conceal the conspiracy, destroy evidence, or influence co-defendants or witnesses after charges are filed adds two levels and eliminates credit for acceptance of responsibility. **Abuse of trust.** Conspiracies carried out through a fiduciary or professional relationship \u2014 financial advisors, attorneys, accountants \u2014 face additional enhancement.\n\n## **What Can Reduce a Federal Conspiracy Sentence**\n\n**Acceptance of responsibility.** A two to three-level reduction is available for defendants who clearly and credibly acknowledge the offense. Early, consistent acceptance produces the strongest result.\n\n**Minimal or minor role.** Defendants who played a truly limited part \u2014 taking direction rather than giving it, limited knowledge of the full scope, peripheral involvement \u2014 may qualify for a two to four-level reduction. This argument requires documentation, not just assertion.\n\n**Cooperation.** In conspiracy cases, cooperation is particularly valuable because defendants have information about co-conspirators the government may still be building a case against. Substantial assistance can result in a motion that allows the judge to sentence below the guideline range.\n\n**Restitution.** Voluntary restitution before sentencing demonstrates accountability and supports below-guideline arguments, even where it does not directly affect the guideline calculation.\n\n**Mitigating circumstances.** Variances are available for defendants with significant family responsibilities, health issues, a history of otherwise law-abiding conduct, or documented contributions to community. These arguments require documentation built over time \u2014 not assembled the week before sentencing.Use the [WCA sentence estimator](https://calculator.whitecollaradvice.com/) to model how these reductions affect the projected range in a specific situation.\n\n## **The Presentence Investigation Report in Conspiracy Cases**\n\nThe PSR is where role distinctions, relevant conduct attributions, and loss calculations are documented. In conspiracy cases \u2014 where multiple defendants often have overlapping conduct \u2014 it is also where misattributions are most likely to occur.\n\nStatements made by co-defendants, conduct descriptions from charging documents, and loss figures that bundle all co-conspirators together can appear in a defendant\u2019s PSR in ways that do not accurately reflect their individual role. These errors need to be identified and challenged before the report becomes final.\n\nDefendants who prepare a written personal narrative for the probation officer interview \u2014 documenting their role clearly and specifically \u2014 produce a more accurate PSR. Defendants who give the probation officer nothing beyond what prosecutors submitted leave the framing entirely to the government.\n\n[PSR preparation \u2192 Chapter 7: Presentence Investigation Report](https://www.whitecollaradvice.com/presentence-investigation-report)\n\n## **Prison Designation After a Federal Conspiracy Conviction**\n\nConspiracy convictions in white collar cases typically result in minimum or low-security federal prison placement, depending on loss amount, criminal history, and classification score. Many defendants qualify for federal prison camp placement \u2014 the least restrictive environment in the federal system.\n\nSecurity scoring is based on the PSR and designation criteria, not the charge label alone. Role enhancements, relevant conduct loss figures, and any violence or weapon references in the PSR all affect the classification outcome.Use the [WCA prison finder](https://prisons.whitecollaradvice.com/) to research specific facilities, and the [compassionate release assessment](https://release.whitecollaradvice.com/) to understand early release options before or during the sentence.\n\n## **What to Do Between Now and Sentencing**\n\nThe period between a guilty plea and sentencing is where conspiracy outcomes are most directly influenced. The relevant conduct attributions, role distinctions, and loss figures that will drive the guideline calculation are not fixed. They are shaped by what gets documented, what gets challenged, and what the probation officer and judge receive from the defendant.\n\nThat means engaging with the PSR interview with newly created assets. It means working with counsel to build a specific, supported argument for any role reduction. It means mitigating early. It means preparing a life story that gives the judge a complete picture of who this person is beyond the conduct and what they understand about the harm the conspiracy caused.\n\nConspiracy charges often involve co-defendants, complicated facts, and loss figures that span multiple participants. The defendants who arrive at sentencing with a documented record of accountability and preparation consistently achieve better outcomes than those who wait for the hearing to make their case.\n\n**Key Takeaways:**\n\n- Fe",
+  "https://www.dallasjustice.com/conspiracy-to-commit-wire-fraud-18-usc-1349": "![Click Fraud Protection](https://monitor.clickcease.com/stats/stats.aspx)\n\n**[(214) 526-1900](tel:2145261900)**\n\n![](https://www.dallasjustice.com/wp-content/uploads/2023/09/LawBlog-2.jpg)\n![](/wp-content/uploads/2023/08/25-166.png)\n\nMichael Lowe is Celebrating Over 25 YEARS of Service\n\n# Conspiracy to Commit Wire Fraud: How 18 USC 1349 Expands Liability Beyond the Person Who Sent the Wire\n\nConspiracy to commit wire fraud under [18 U.S.C. \u00a7 1349](https://www.law.cornell.edu/uscode/text/18/1349) carries the same penalties as the completed crime, up to 20 years in federal prison per count.\n\nThe statute does not require the government to prove that any fraud actually occurred.\n\nIt does not require proof that the defendant personally sent a single email, made a single phone call, or executed a single wire transfer.\n\nAll it requires is an agreement to commit wire fraud and the intent to carry it out.\n\nThat single provision makes conspiracy one of the most powerful tools federal prosecutors use to sweep in peripheral participants, from accountants and brokers to office managers and business partners, who may never have touched a wire themselves.\n\n## What Does 18 U.S.C. \u00a7 1349 Actually Say?\n\n[Section 1349](https://www.law.cornell.edu/uscode/text/18/1349) is one of the shortest statutes in the federal criminal code: \u201cAny person who attempts or conspires to commit any offense under this chapter shall be subject to the same penalties as those prescribed for the offense, the commission of which was the object of the attempt or conspiracy.\u201d\n\nThat single sentence covers every fraud offense in Chapter 63 of Title 18, including wire fraud ([18 U.S.C. \u00a7 1343](https://www.law.cornell.edu/uscode/text/18/1343)), [mail fraud](https://www.dallasjustice.com/10-things-know-mail-fraud-prosecutions/), [bank fraud](https://www.dallasjustice.com/arrested-bank-fraud-texas/), [health care fraud](https://www.dallasjustice.com/federal-crimes-sentencing-guidelines-health-care-fraud/), and securities fraud.\n\nCongress enacted \u00a7 1349 in 2002 as part of the Sarbanes-Oxley Act, formally known as the [White-Collar Crime](https://www.dallasjustice.com/white-collar-crime-indictments-texas-professionals/) Penalty Enhancement Act.\n\nBefore its passage, federal prosecutors who wanted to charge conspiracy to commit wire fraud had to rely on the general conspiracy statute, [18 U.S.C. \u00a7 371](https://www.law.cornell.edu/uscode/text/18/371), which caps punishment at five years regardless of the underlying offense and requires the government to prove an overt act in furtherance of the conspiracy.\n\nSection 1349 removed both of those limitations for fraud cases.\n\nThe result is a statute that gives prosecutors the ability to charge conspiracy with the full weight of the underlying fraud offense, making wire fraud conspiracy among the most aggressively charged federal crimes in the country.\n\n## What Must the Government Prove to Convict?\n\nTo secure a conviction for conspiracy to commit wire fraud under \u00a7 1349, the government must prove two elements beyond a reasonable doubt: first, that two or more persons agreed to commit wire fraud; and second, that the defendant knowingly and willfully joined that agreement with the intent to further its unlawful purpose.\n\nThe [Congressional Research Service](https://www.congress.gov/crs-product/R41930) has summarized these requirements, confirming that the agreement itself is the core of the offense.\n\nThe government does not need to show a formal contract, a handshake, or even an explicit conversation about committing fraud.\n\nCourts have consistently held that a conspiracy can be inferred from the circumstances, including a pattern of coordinated conduct, shared access to information, and mutual financial benefit from the scheme.\n\nThis low evidentiary threshold is what makes conspiracy charges so common in multi-defendant fraud cases.\n\n### Why Doesn\u2019t Section 1349 Require an Overt Act?\n\nUnlike [18 U.S.C. \u00a7 371](https://www.law.cornell.edu/uscode/text/18/371), Section 1349 does not require proof that any conspirator took an overt act in furtherance of the agreement.\n\nThe Supreme Court established the governing principle in [Whitfield v. United States, 543 U.S. 209 (2005)](https://supreme.justia.com/cases/federal/us/543/209/), holding that when a conspiracy statute does not expressly include an overt act requirement, courts will not read one in.\n\nWhitfield addressed the money laundering conspiracy statute, 18 U.S.C. \u00a7 1956(h), which uses language nearly identical to \u00a7 1349.\n\nMultiple federal circuits have since applied the same reasoning to \u00a7 1349, confirming that the bare agreement to commit wire fraud is enough to sustain a conviction.\n\nThis means a person can be convicted of conspiracy to commit wire fraud even if the fraudulent scheme never got off the ground, no money changed hands, and no wire communication was ever sent.\n\nThe agreement alone completes the crime.\n\n### How Is Attempted Wire Fraud Different from Conspiracy?\n\nSection 1349 also covers attempted wire fraud, which is a separate theory of liability from conspiracy.\n\nAn attempt conviction requires the government to prove two elements: that the defendant intended to commit wire fraud, and that the defendant took a substantial step toward completing the offense that went beyond mere preparation.\n\nThe key distinction is that attempt is an individual offense.\n\nA person can be guilty of attempted wire fraud acting alone, while conspiracy by definition requires at least two people.\n\nA defendant can also be convicted of both the substantive wire fraud offense and conspiracy to commit it, because they are treated as separate crimes.\n\nHowever, a defendant cannot be convicted of both the completed offense and the attempt, because attempt merges into the completed crime.\n\n## Why Is Section 1349 More Dangerous Than the General Conspiracy Statute?\n\nFederal prosecutors almost always choose \u00a7 1349 over \u00a7 371 when [wire fraud](https://www.dallasjustice.com/what-is-wire-fraud-defense-guide-18-usc-1343) is involved, and the reasons come down to two critical differences that dramatically change a defendant\u2019s exposure.\n\n|  |  |  |\n| --- | --- | --- |\n| Feature | 18 U.S.C. \u00a7 371 (General Conspiracy) | 18 U.S.C. \u00a7 1349 (Fraud Conspiracy) |\n| Maximum Penalty | 5 years, regardless of underlying offense | Same as completed fraud (up to 20 or 30 years for wire fraud) |\n| Overt Act Required? | Yes, at least one overt act must be proven | No, the agreement alone is sufficient |\n| Scope | Any federal offense or fraud on the U.S. | Chapter 63 offenses only (mail, wire, bank, health care, securities fraud) |\n| Year Enacted | 1948 (based on 1909 statute) | 2002 (Sarbanes-Oxley Act) |\n\nThe penalty gap is the most significant practical difference.\n\nA conviction under \u00a7 371 can never result in more than five years in prison, even if the underlying offense carries decades.\n\nA conviction under \u00a7 1349 for wire fraud conspiracy carries up to 20 years per count, and that maximum increases to 30 years if the scheme affects a financial institution or involves a presidentially declared disaster.\n\nThe absence of an overt act requirement under \u00a7 1349 eliminates an entire category of defense arguments.\n\nUnder \u00a7 371, a defendant can argue that the alleged conspiracy never moved beyond talk, that no one did anything to advance the plan.\n\nUnder \u00a7 1349, talk is enough if the government can prove a genuine agreement with fraudulent intent.\n\n## How Does Pinkerton Liability Expand a Defendant\u2019s Exposure?\n\nConspiracy law becomes most dangerous through a doctrine known as Pinkerton liability, established by the Supreme Court in [Pinkerton v. United States, 328 U.S. 640 (1946)](https://supreme.justia.com/cases/federal/us/328/640/).\n\nUnder Pinkerton, every member of a conspiracy can be held criminally liable for the substantive offenses committed by any co-conspirator, even offenses the defendant did not personally commit, did not know about, and did not authorize.\n\nThe only requirements are that the substantive offense was committed in furtherance of the conspiracy and was reasonably foreseeable.\n\nIn a wire fraud conspiracy, this means that every fraudulent email, phone call, wire transfer, and false statement made by any co-conspirator can be attributed to every other member of the conspiracy.\n\nA business partner who agreed to participate in a fraudulent billing scheme may be held responsible for every fraudulent invoice submitted by other members of the conspiracy over a period of years.\n\nEach of those invoices could constitute a separate count of wire fraud carrying up to 20 years.\n\n### What Does Pinkerton Liability Look Like for a Peripheral Participant?\n\nConsider an office manager at a medical billing company who processes claims and submits them electronically to insurance carriers.\n\nThe company\u2019s owner has been inflating charges, billing for services never performed, and splitting the proceeds with a network of cooperating providers.\n\nThe office manager did not design the scheme, did not recruit the providers, and did not decide which claims to inflate.\n\nHer job was to enter data into the billing software and transmit the claims by wire, which she did for two years.\n\nUnder Pinkerton liability, the government can charge the office manager with every fraudulent claim submitted by every participant in the billing network, not just the ones she personally processed.\n\nIf the scheme involved 200 fraudulent wire transmissions over two years, each one is a separate count of wire fraud.\n\nHer sentencing exposure under the guidelines is calculated based on the total loss caused by the entire conspiracy, which in a case like this could easily reach several million dollars, even though she received only her regular salary.\n\nThe government does not need to prove she knew every detail of the scheme.\n\nIt only needs to prove she agreed to participate in a billing arrangement she knew was fraudulent and that the other acts were reasonably foreseeable consequences of that arrangement.\n\nPinkerton liability also affects sentencing because the total loss amount caused by all co-conspirators is attributed to each defendant for purposes of calculating the sentence under the U.S. Sentencing Guidelines.\n\nIf the overall conspiracy caused $5 million in losses, that entire amount can be applied to a defendant who personally handled only a small fraction of the money.\n\n## Why Do Federal Prosecutors Prefer Conspiracy Charges in Multi-Defendant Wire Fraud Cases?\n\nConspiracy to commit wire fraud is among the most frequently charged federal offenses because it gives prosecutors significant strategic advantages at every stage of the case.\n\nConspiracy is easier to prove than the completed offense.\n\nThe government does not need to prove that any fraud actually succeeded.\n\nIt does not need to prove that the defendant personally sent a wire communication.\n\nIt only needs to prove the agreement and the defendant\u2019s knowing participation.\n\n### How Do Co-Conspirator Statements Become Admissible?\n\nOne of the most powerful prosecutorial tools in conspiracy cases is the co-conspirator hearsay exception under Federal Rule of Evidence 801(d)(2)(E).\n\nUnder this rule, any statement made by a co-conspirator during and in furtherance of the conspiracy is admissible against all other members of the conspiracy.\n\nThis means that emails, text messages, recorded phone calls, and in-person statements made by any participant in the scheme can be introduced as evidence against every other defendant, even if the defendant on trial never saw the email, never heard the phone call, and never met the person who made the statement.\n\nIn multi-defendant wire fraud cases, this evidentiary advantage allows prosecutors to build a massive body of evidence from the collective communications of all participants.\n\n### How Does Loss Calculation Work in Conspiracy Cases?\n\nUnder the U.S. Sentencing Guidelines (USSG \u00a7 2B1.1), the [loss amount](https",
+  "http://www.thefederalcriminalattorneys.com/federal-conspiracy-defense": "![Eisner Gorin LLP Federal](https://cdn.lawlytics.com/law-media/uploads/1814/111789/original/logo_eisnergorin.png?1597964633)\n\n# Defenses for Conspiracy\n\n# Federal Defense Strategies: 18 U.S.C. \u00a7 371 (Federal Conspiracy Charges)\n\nFederal conspiracy charges under **18 U.S.C. \u00a7 371** are among the most powerful and frequently used tools in federal criminal prosecutions.\n\n![Federal Defense Strategies: 18 U.S.C. \u00a7 371 (Federal Conspiracy Charges)](https://cdn.lawlytics.com/law-media/uploads/1814/186630/large/federal-conspiracy.jpg?1650545981)\n\nFederal\u00a0prosecutors rely on conspiracy allegations to expand criminal liability, sweep in peripheral or indirect participants, and dramatically increase sentencing exposure\u2014even when an individual never personally committed or completed the underlying offense.\n\nBecause [federal conspiracy law](https://www.thefederalcriminalattorneys.com/federal-conspiracy) is technical, broad, and heavily fact-driven, securing early defense representation from an experienced federal criminal defense law firm is essential to protecting your rights and mitigating potential exposure.\n\n## What Is Federal Conspiracy Under 18 U.S.C. \u00a7 371?\n\nUnder federal law, a criminal conspiracy exists when two or more individuals agree to commit a federal offense or defraud the United States, and at least one participant commits an overt act to carry out that plan.\n\n### Core Elements of 18 U.S.C. \u00a7 371\n\nTo secure a conviction under \u00a7 371, federal prosecutors must establish every element beyond a reasonable doubt:\n\n**An Agreement:** Two or more people reached an express or implied agreement to violate a federal statute or defraud a federal agency.\n\n**Knowledge and Intent:** The defendant knew of the unlawful objective and voluntarily joined the agreement with specific criminal intent.\n\n**At Least One Overt Act:** At least one member of the conspiracy performed an overt act in furtherance of the unlawful objective.\n\n**Key Takeaway:** The government does **not** need to prove a formal written contract, that every co-conspirator knew every detail, or that the underlying crime was successfully completed. The illegal agreement itself, combined with a single overt act, completes the crime.\n\n## Two Prongs of 18 U.S.C. \u00a7 371\n\nThe general federal conspiracy statute contains two distinct clauses:\n\n### 1. Conspiracy to Commit an Offense Against the United States\n\nThis prong involves agreeing to violate a specific substantive federal statute, including:\n\n[Wire fraud](https://www.thefederalcriminalattorneys.com/fraud-crimes/wire-fraud) and [mail fraud](https://www.thefederalcriminalattorneys.com/fraud-crimes/mail-fraud)\n\n[Health care fraud](https://www.thefederalcriminalattorneys.com/fraud-crimes/health-care-fraud) and Medicare/Medicaid schemes\n\n[Securities fraud](https://www.thefederalcriminalattorneys.com/fraud-crimes/federal-securities-fraud) and [insider trading](https://www.thefederalcriminalattorneys.com/insider-trading)\n\n[Money laundering](https://www.thefederalcriminalattorneys.com/fraud-crimes/money-laundering) and financial crimes\n\n[Drug trafficking](https://www.thefederalcriminalattorneys.com/federal-drug-offenses) and [racketeering (RICO)](https://www.thefederalcriminalattorneys.com/conspiracyrico-crimes)\n\n### 2. Conspiracy to Defraud the United States\n\nThis clause applies to schemes designed to interfere with, obstruct, or impair lawful government functions or federal regulatory agencies through deceit or dishonest means.\n\n**No monetary loss is required**\u2014prosecutors only need to demonstrate interference with a federal agency's operations (e.g., IRS tax administration, customs enforcement, or regulatory compliance).\n\n## The Overt Act Requirement and Vulnerability of Peripheral Defendants\n\nMost federal conspiracy statutes\u2014including 18 U.S.C. \u00a7 371\u2014require proof of an **overt act**.\n\nAn overt act does **not** need to be illegal on its own (e.g., making a phone call, opening a bank account, sending an email, or renting a car).\n\nThe overt act can be committed by **any** co-conspirator. Once performed, every member of the conspiracy becomes criminally liable for all foreseeable acts committed in furtherance of the joint enterprise.\n\nBecause of the broad scope of conspiracy laws, individuals on the periphery of an alleged scheme\u2014such as administrative staff, lower-level employees, or minor associates\u2014frequently face the exact same federal indictments and exposure as the primary organizers.\n\n## Penalties and Statutory Exposure\n\n| **Statutory Element** | **Details** |\n| --- | --- |\n| **Statutory Maximum (General \u00a7 371)** | Up to **5 years in federal prison** per count |\n| **Fines** | Up to **$250,000** for individuals (or double the gross gain/loss) |\n| **Supervised Release** | Multi-year post-incarceration oversight |\n| **Underlying Substantive Counts** | Prosecutors routinely charge both \u00a7 371 conspiracy and substantive offenses (e.g., wire fraud carries up to 20 years per count), creating cumulative sentencing exposure. |\n\n**Statutory Element**\n\n**Details**\n\n## Defense Strategies Against Federal Conspiracy Charges\n\nDefending against 18 U.S.C. \u00a7 371 requires challenging the government's evidence regarding agreement, intent, and procedural legality:\n\n**Lack of Agreement (Mere Association):** Establishing that business relationships, social presence, or awareness of activities did not constitute a mutual criminal agreement.\n\n**Lack of Specific Intent:** Demonstrating that the defendant acted with good-faith business motives, under professional advice, or without knowledge of illegal objectives.\n\n**No Qualifying Overt Act:** Showing that alleged actions were completely independent, lawful, or unrelated to the alleged criminal objective.\n\n**Affirmative Defense of Withdrawal:** Proving the defendant took affirmative steps to disavow the agreement or notify law enforcement prior to the commission of an overt act.\n\n**Fourth & Fifth Amendment Suppression:** Challenging federal wiretaps, search warrants, digital forensic extractions, or coerced statements obtained in violation of constitutional rights.\n\n## Frequently Asked Questions (FAQs)\n\n### What is the legal definition of an overt act in a federal conspiracy case?\n\nAn overt act is an outward, intentional act performed by at least one co-conspirator to advance the goal of the conspiracy. The act itself does not need to be illegal; even standard, everyday actions\u2014such as sending a text message or opening a bank account\u2014satisfy the statutory requirement if done to further the illegal plan.\n\n### Can a person be convicted of federal conspiracy if the underlying crime was never completed?\n\nYes. Federal conspiracy under 18 U.S.C. \u00a7 371 is an independent inchoate offense. The crime is complete as soon as an agreement forms and one participant commits a single overt act, regardless of whether the substantive offense was achieved or abandoned.\n\n### What is the difference between substantive charges and conspiracy charges?\n\nA substantive charge penalties the actual commission of a federal crime (such as wire fraud under 18 U.S.C. \u00a7 1343). A conspiracy charge penalties the underlying agreement and planning between two or more people to commit that crime. Federal prosecutors can and routinely do charge defendants with both the conspiracy and the completed substantive offenses.\n\n### Is mere presence or knowledge enough for a federal conspiracy conviction?\n\nNo. Federal courts consistently rule that mere association with conspirators, presence at the scene of a crime, or passive knowledge that a crime is occurring is insufficient to prove conspiracy. Prosecutors must prove beyond a reasonable doubt that the defendant intentionally joined the agreement and intended to further its unlawful goal.\n\n### What should you do if federal agents contact you regarding a conspiracy investigation?\n\nDo not answer questions, provide statements, or attempt to explain your role to federal agents (such as the FBI, IRS-CI, or HSI). Politely decline to be interviewed without an attorney, invoke your Right to Counsel under the Fifth Amendment, and retain experienced federal defense counsel immediately.\n\n## Contact Eisner Gorin LLP for Federal Conspiracy Defense\n\nA federal conspiracy investigation under 18 U.S.C. \u00a7 371 requires immediate, proactive legal action before grand jury indictments are finalized.\n\nBased in Los Angeles, **Eisner Gorin LLP** represents individuals and corporate clients in high-stakes federal criminal matters across California and nationwide.\n\nOur defense attorneys intervene early to challenge grand jury evidence, protect client constitutional rights, and minimize sentencing exposure.\n\n**Phone:** [(818) 781-1570](tel:%28818%29%20781-1570)\n\n**Office Location:** Los Angeles, California\n\n### Related Content\n\n#### [Conspiracy](https://www.thefederalcriminalattorneys.com/federal-conspiracy \"Conspiracy\")\n\n#### Contact Our Firm\n\nPlease provide valid information for all required fields below.\n\n### Contact Us Today\n\nEisner Gorin LLP is committed to answering your questions about criminal defense law issues across the country.\n  \n  \nWe'll gladly discuss your case with you at your convenience. Contact us today to schedule an appointment.\n  \n  \n[Make A Payment | LawPay](https://secure.lawpay.com/pages/eisnergorin/operating-card)\n\n### [Office Locations](https://www.thefederalcriminalattorneys.com/about/locations)\n\n\\*Dmitry Gorin, A Professional Corporation  \n\\*Alan Eisner, A Professional Corporation\n\n### Connect\n\nCopyright \u00a9 2026 Eisner Gorin LLP\n\n### Menu",
+  "https://www.hornsby.com/federal/crimes/wire-fraud.html": "![Richard Hornsby, Board Certified Criminal Trial Lawyer](../../Library/images/main-logo.svg)\n\n# Federal Wire Fraud\n\nUnder [18 U.S.C. \u00a7 1349](https://www.law.cornell.edu/uscode/text/18/1349), the federal crime of Wire Fraud is committed when a person causes the use of wired communications as part of a scheme to defraud involving a material deception with the intent to deprive another of money, property, or honest services.\n\n### Conspiracy to Commit Wire Fraud\n\nConspiracy to Commit Wire Fraud occurs when two or more people work together to defraud another person of money, property, or honest services and interstate wired communications are used in furtherance of the scheme.\n\nImportantly, Conspiracy to Commit Wire Fraud can, and usually is, charged against minor participants in the scheme to defraud.\n\nThe government charges minor participants with Conspiracy to Commit Wire Fraud because under [18 U.S.C. \u00a7 1349](https://www.law.cornell.edu/uscode/text/18/1349), the penalties for Conspiracy to Commit Wire Fraud are the same as actual Wire Fraud, which results in minor participants cutting deals to testify against major participants in order to avoid the severe penalties Wire Fraud carries.\n\n## Penalties for Wire Fraud\n\nUnder federal law, the crime of Wire Fraud is a Class C felony, punishable by up to twenty years in prison, three years of supervised release, and $250,000 in fines. Additionally, complete restitution will be ordered and any property obtained from the proceeds of the offense will be confiscated.\n\nUnder the [United States Sentencing Commission, Guidelines Manual, \u00a72B1](https://www.ussc.gov/guidelines/2016-guidelines-manual/2016-chapter-2-c#2b11), a person convicted of Wire Fraud would be assigned a base offense level between 6-36, which carries a guideline range of probation up to 33 months in prison before taking into account any mitigating or aggravating circumstances.\n\nImportantly, probation is rarely given in federal cases and the amount of financial loss or the existence of aggravating offense characteristics associated with a particular Wire Fraud case can result in a significantly greater prison sentence than 33 months in prison.\n\nAs of 2018, the average federal sentence imposed for Wire Fraud fell between 20-24 months in prison. [[1]](#references)\n\n## Defenses to Wire Fraud\n\nIn addition to the [pretrial defenses](../../criminal/defenses/pretrial.html) and [trial defenses](../../criminal/defenses/trial.html) that can be raised in any criminal case, common defenses to the federal crime of Wire Fraud include:\n\n### Good Faith Belief\n\nIt is a defense to the federal crime of Wire Fraud if a defendant honestly and in good faith believed the deceptive statements or promises made as part of the scheme were true. [[2]](#references) However, a defendant cannot engage in willful blindness by ignoring the truth of the statements. Nor is it a defense if the defendant intends to deceive but feels the victim will ultimately profit or be unharmed.\n\n### Materiality\n\nIt is a defense to the federal crime of Wire Fraud if the allegedly fraudulently transmitted statement was not material to the targeted person engaging in the transaction. [[3]](#references)\n\n### Substantial Assistance\n\nWhile not technically a defense, Substantial Assistance is the most commonly utilized method to avoid the severe penalties the crime of Wire Fraud carries.\n\nThe prosecutor is authorized by statute to ask the court to reduce or suspend a sentence of any person who is convicted of wire fraud when the person provides substantial assistance in the identification, arrest, or conviction of any other person engaged in the scheme to defraud.\n\n### Illegal Search and Seizure\n\nOften, law enforcement exceed the scope of their authority and require people to submit to a vehicle, home, or body search when they otherwise would not be required to; coerce people into agreeing to a search; arrest people without probable cause; or obtain search warrants in bad faith.\n\nIf any of these can be proven through the filing of a [Motion to Suppress](../../criminal/defenses/motion-to-suppress.html), the courts will suppress the resulting evidence as having been illegally obtained in violation of the Fourth Amendment of the United States; which can lead to an outright dismissal of the case.\n\n## Contact Federal Defense Lawyer Richard Hornsby\n\nIf the Federal government is prosecuting you for the crime of Wire Fraud in federal court, [contact Orlando Federal Criminal Defense Lawyer](../../contact/) [Richard Hornsby](../../about/) today.\n\nThe initial consultation is free and I am always available to advise you on the proper course of action that can be taken.\n\n## References\n\n#### Federal Criminal Defense\n\n#### Federal Drug Crimes\n\n#### Federal White Collar Crimes\n\n#### Contact\n\n#### Popular Links\n\n#### Free Consultation\n\n#### Connect",
+  "https://federalcriminaldefenseadvocates.com/attempt-and-conspiracy": "## 18 U.S.C. \u00a7 1349 - Attempt and Conspiracy\n\nA conspiracy or attempt to commit fraud is a separate statute and applies to mail, wire, bank, securities, and healthcare fraud. The penalties for violating this federal law are the same as the underlying offense.\n\n![18 U.S.C. \u00a7 1349 - Attempt and Conspiracy](https://cdn.lawlytics.com/law-media/uploads/2645/260769/large/conspiracy-2.jpg?1699540739)\n\nWhile the 18 U.S.C. 1349 attempt and conspiracy is similar to the 18 U.S.C. 371 general [conspiracy statute](https://www.federalcriminaldefenseadvocates.com/conspiracy), it does not require proof of an overt act. Just agreeing to commit fraud is sufficient to convict.\n\nSection 1349 allows the federal government to prosecute cases where federal fraud was attempted but **ultimately unsuccessful**.\n\n18 U.S. Code 1349 says, \u201c*Anyone who attempts or conspires to commit any offense under this chapter shall be subject to the same penalties as those prescribed for the crime, the commission of which was the object of the attempt or conspiracy.*\n\nSimply put, whether the federal crime was successfully committed or not, the **penalties will be the same**. This federal law is a helpful government weapon for [federal criminal investigations](https://www.federalcriminaldefenseadvocates.com/hiring-an-attorney-during-a-federal-criminal-investigation). \u00a0As noted, if you are convicted of violating this law, the penalties for attempting or conspiring to commit a federal crime are the same.\n\n## What is an \u201cAttempt?\u201d\n\nWhile there is no specific definition, in any \u201cattempt\u201d to commit fraud, the federal prosecutor will try to prove the following two crucial factors, which must be proven beyond a reasonable doubt to obtain a conviction:\n\n- You **intended to commit** the underlying offense; and\n- You **took substantial steps toward** committing the offense well above mere preparation.\n\nSimply put, to convict you of violating 18 U.S.C. 1349 attempt and conspiracy law, the federal prosecutor must prove elements of the crime listed above.\n\nSuppose you only had the intent to commit a crime. In that case, it would not be considered a criminal attempt. In other words, the intent would have to be followed up with doing something that is a substantial step toward completing the federal offense.\n\nHowever, the attempt statute defined under Section 1349 provides broad prosecutorial discretion.\u00a0 In many federal fraud investigations, **attempt charges are standard**.\n\n## What is a \u2018Substantial Step?\u201d\n\nAttempt and substantial steps are often debated as they can be interpreted differently. Federal law does not provide a definition, but as noted, attempt charges are pretty standard in federal fraud cases.\n\nThere is no clear definition for a \u201csubstantial step\u201d other than it requires **more than just preparing a plan**. However, you must take action that could lead to completing the crime. For example, purchasing a weapon to commit a crime would be a substantial step.\n\n## What is a \u201cConspiracy?\u201d\n\nAttempt allegations typically are related to one defendant, but \u201cconspiracy\u201d prosecutions involve two or more people. Sometimes, they even include businesses and large corporations.\n\nFederal prosecutors could prove the existence of a conspiracy in different ways, but they are generally based on establishing two crucial elements of the crime, such as the following:\n\n- **Two or more people** agreed to commit an underlying offense,\n- **An overt act** was taken toward completing the offense.\n\nConspiracy allegations are also common during federal fraud-related investigations because fraudulent schemes often involve multiple parties working together. Completing the conspiracy is not required to establish a criminal liability like an attempt. This is one of the main reasons why federal prosecutors often use conspiracy allegations in fraud cases.\n\n## What Are the Related Federal Laws?\n\n18 U.S. Code Chapter 63 mail fraud and other fraud offenses have several federal laws related to Section 1349 attempt and conspiracy that are often filed along with other fraud offense statutes. Such as the following:\n\n- [18 U.S.C. 1341](https://www.federalcriminaldefenseadvocates.com/mail-fraud) - Frauds and swindles;\n- [18 U.S.C. 1342](https://www.federalcriminaldefenseadvocates.com/fictitious-name-or-address) - Fictitious name or address;\n- [18 U.S.C. 1343](https://www.federalcriminaldefenseadvocates.com/wire-fraud) - Fraud by wire, radio, or television;\n- [18 U.S.C. 1344](https://www.federalcriminaldefenseadvocates.com/bank-fraud) - Bank fraud;\n- 18 U.S.C. 1345 - Injunctions against fraud;\n- 18 U.S.C. 1346 - Definition of \u201cscheme or artifice to defraud;\u201d\n- [18 U.S.C. 1347](https://www.federalcriminaldefenseadvocates.com/healthcare-fraud) - Healthcare fraud;\n- 18 U.S.C. 1348 - Securities and commodities fraud;\n- 18 U.S.C. 1350 - Failure of corporate officers to certify financial reports;\n- 18 U.S.C. 1351 - Fraud in foreign labor contracting.\n\n## What Are the Penalties?\n\nSuppose you are convicted of violating 18 U.S.C. 1349 attempt and conspiracy law. In that case, you are facing the following penalties:\n\n- Fines of up to $1,000,000;\n- Up to 30 years in a federal prison,\n- Ordered to pay reimbursement for prosecution expenses.\n\nNotably, the fines and jail sentences will depend on the fraud committed. For example, bank fraud will typically carry harsher penalties than mail fraud.\n\n## What Are the Legal Defenses?\n\nIf accused of violating 18 U.S.C. 1349, our [federal criminal defense lawyers](https://www.federalcriminaldefenseadvocates.com/home) could use different strategies on your behalf, as discussed below.\n\nMaybe there was no intent to commit the crime, which is sometimes difficult to prove, and the burden of proof is on the federal prosecution. Evidence of intent can be subjective and might be insufficient to convict you. The lack of intent is the most common defense in fraud-related cases.\n\n![Defenses for 18 U.S.C. 1349 Attempt and Conspiracy](https://cdn.lawlytics.com/law-media/uploads/2645/244121/large/defenses-20.jpg?1689768318)\n\nRecall that this federal law covers all crimes listed in Chapter 63 of Title 18 of the United States Code, such as bank fraud, healthcare fraud, securities fraud, mail fraud, and wire fraud.\n\nMaybe we can argue there was no agreement. A conspiracy requires proof that you agreed with at least one other person to commit fraud. Thus, the case details might make it reasonable to challenge the allegation that you entered into such an agreement.\n\nMaybe we can argue that **no further substantial steps** have been taken. Suppose there was an explicit agreement with someone to commit a crime, but there is not enough evidence to prove that you took a substantial step (overt act) to carry out the agreement. In that case, you may be able to avoid a conviction.\n\nNotably, the standard of proof will often vary, and an effective strategy must be built around the details of the case. Negotiating a [plea agreement](https://www.federalcriminaldefenseadvocates.com/why-would-a-federal-prosecutor-offer-a-plea-deal-in-a-federal-criminal-case) with lesser penalties might be best if guilt is not in doubt.\n\nIf you are the target of a federal criminal investigation, you should contact our law firm for a free case evaluation. The Hedding Law Firm provides legal representation throughout the United States on federal criminal matters. We are located in Los Angeles, California.\n\n**Related Content**:",
+  "https://federal-criminal-lawyer.com/blog/conspiracy-to-commit-wire-fraud": "Updated: November 2026\n\n**Conspiracy to commit wire fraud is an agreement between two or more people to carry out a scheme to defraud that uses interstate wires, such as email, phone calls, text messages, or electronic transfers.**It is charged under 18 U.S.C. \u00a7 1349 and carries the same maximum penalty as wire fraud itself: up to 20 years per count, or 30 if a financial institution is affected. The government does not have to prove the fraud succeeded.\n\nProsecutors add a conspiracy count to almost every multi-defendant fraud case. It lets them hold each participant responsible for what the group did, use co-conspirators\u2019 statements as evidence, and bring the case in more places. This guide explains what the government must prove, how \u00a7 1349 differs from the general conspiracy statute, and the defenses that work.\n\n**20 years**maximum per count for conspiracy to commit wire fraud, the same as the completed crime\n\n**0 overt acts**the government must prove under \u00a7 1349. The agreement alone completes the crime\n\n**4x**the maximum sentence of a \u00a7 371 general conspiracy charge, which caps at 5 years\n\n**5 years**to bring charges, counted from the last act in furtherance of the conspiracy, not the day you joined\n\n*Sources: 18 U.S.C. \u00a7\u00a7 371, 1343, 1349, 3282; United States v. Roy, 783 F.3d 418 (2d Cir. 2015). The maximum rises to 30 years, and the limitations period to 10 years, when the scheme affects a financial institution.*\n\n## What Is Conspiracy to Commit Wire Fraud?\n\nSection 1349 is a short statute. It says that anyone who \u201cattempts or conspires to commit any offense under this chapter\u201d faces \u201cthe same penalties as those prescribed for the offense\u201d that was the object of the conspiracy. \u201cThis chapter\u201d is Chapter 63 of Title 18, which includes wire fraud, mail fraud, bank fraud, health care fraud, and securities fraud.\n\nWhen the object of the agreement is [wire fraud under 18 U.S.C. \u00a7 1343](https://federal-criminal-lawyer.com/white-collar-crimes/wire-fraud/), the charge is conspiracy to commit wire fraud. The crime is the agreement itself. A person can be convicted even if no money was ever taken, no victim was ever deceived, and the scheme fell apart before it started.\n\nSection 1349 also covers **attempt**, so prosecutors can charge someone who tried to carry out a wire fraud scheme alone and failed. This guide focuses on the conspiracy side.\n\n## What Prosecutors Must Prove\n\nTo convict under \u00a7 1349, the government must prove each of the following beyond a reasonable doubt:\n\n1\\. An **agreement existed.** Two or more people agreed to commit wire fraud. The agreement does not need to be written or even spoken; jurors can infer it from how the people acted.\n\n2\\. The **defendant knew its purpose.** The defendant knew the agreement\u2019s unlawful goal. Being present, working at the company, or knowing the people involved is not enough.\n\n3\\. The **defendant joined willfully.** The defendant voluntarily joined, intending to help accomplish the fraud. Prosecutors do not need to show the defendant knew every detail or every other member.\n\n### No Overt Act Is Required\n\nUnlike the general conspiracy statute, \u00a7 1349 does not require proof that anyone took a step to carry out the plan. In *United States v. Roy* (2015), the Second Circuit held that proof of an overt act is not required under \u00a7 1349, joining other circuits that reached the same result. The court relied on the Supreme Court\u2019s reasoning in *Whitfield v. United States* (2005), which reached the same conclusion for money laundering conspiracy.\n\nIn practice, this means the agreement alone completes the crime. Prosecutors usually describe overt acts in the indictment anyway, because those acts are their evidence that an agreement existed.\n\n## The Object Must Be Wire Fraud as the Law Defines It\n\nA conspiracy charge is only as strong as the fraud it targets. If the scheme the defendants agreed to would not have been wire fraud, there is no \u00a7 1349 conspiracy. Two recent Supreme Court decisions shape that question:\n\n- ***Ciminelli v. United States* (2023)** rejected the \u201cright to control\u201d theory. Depriving someone of information they would have used to make a decision is not, by itself, a scheme to obtain money or property.\n- ***Kousisis v. United States* (2025)** went the other way on fraudulent inducement. A unanimous Court held that wire fraud does not require proof that the defendant intended to cause economic loss, so inducing someone into a deal through material lies can be wire fraud even if the victim got what it paid for. The defendants in *Kousisis* were convicted of both wire fraud and conspiracy to commit wire fraud.\n\n## How Conspiracy Liability Spreads to Every Member\n\nThe most dangerous feature of a conspiracy charge is that it makes each member answerable for what the others did. Under the Supreme Court\u2019s decision in *Pinkerton v. United States* (1946), a conspirator can be convicted of substantive crimes committed by co-conspirators if those crimes were in furtherance of the conspiracy and reasonably foreseeable.\n\n![Diagram showing how one wire fraud conspiracy agreement makes each member liable for wire fraud counts committed by the others](https://federal-criminal-lawyer.com/wp-content/uploads/wire-fraud-conspiracy-liability-diagram-1024x512.webp)\n\n*Illustration only. Whether each count applies depends on the facts, and judges decide sentences under the Sentencing Guidelines, not by adding up statutory maximums.*\n\nSentencing works a little differently. The guidelines hold a defendant accountable for \u201cjointly undertaken criminal activity\u201d only when the conduct was within the scope of what that person agreed to, in furtherance of it, and reasonably foreseeable (USSG \u00a71B1.3). That narrower test is often where a minor participant\u2019s sentence is won or lost.\n\n## \u00a7 1349 vs. \u00a7 371: Two Ways to Charge a Fraud Conspiracy\n\nProsecutors can also charge a fraud conspiracy under the general conspiracy statute, 18 U.S.C. \u00a7 371. The choice matters because the two statutes carry very different maximum sentences.\n\n| 18 U.S.C. \u00a7 1349 | 18 U.S.C. \u00a7 371 |  |\n|---|---|---|\n| **What it covers** | Conspiracies to commit Chapter 63 fraud offenses (wire, mail, bank, health care, securities fraud) | Conspiracies to commit any federal offense, or to defraud the United States |\n| **Overt act required?** | No | Yes. At least one conspirator must take a step to carry out the plan |\n| **Maximum prison term** | Same as the object offense: 20 years for wire fraud, 30 if a financial institution is affected | 5 years |\n| **When prosecutors use it** | Most modern wire and mail fraud conspiracies | Mixed-object conspiracies, schemes to defraud a federal agency, or as a lesser charge in plea negotiations |\n\nBecause \u00a7 371 caps the sentence at five years, negotiating a plea to a \u00a7 371 count instead of \u00a7 1349 can sharply limit a client\u2019s exposure.\n\n## Why Prosecutors Charge Conspiracy\n\nA conspiracy count gives the government several advantages it would not have with a wire fraud charge alone:\n\n- **Co-conspirator statements come in as evidence.** Under Federal Rule of Evidence 801(d)(2)(E), statements one conspirator made during and in furtherance of the conspiracy can be used against all of them, even if the speaker never testifies.\n- **Everyone is tried together.** Joint trials let prosecutors present the whole scheme to one jury, which can blur the line between major and minor participants.\n- **Venue expands.** The case can usually be brought in any district where any act in furtherance of the conspiracy took place.\n- **The clock starts later.** The five-year statute of limitations (ten years if the fraud affected a financial institution) generally runs from the last act in furtherance of the conspiracy, not from the day a person joined.\n- **Cooperation pressure builds.** Once one member agrees to cooperate, the others face that person\u2019s testimony. In FY2025, 14% of federal fraud sentences included a substantial assistance reduction.\n\n## Penalties for Conspiracy to Commit Wire Fraud\n\nBecause \u00a7 1349 borrows the penalty of the object offense, a wire fraud conspiracy carries the same maximums as [the penalty for wire fraud itself](https://federal-criminal-lawyer.com/blog/what-is-the-penalty-for-wire-fraud/).\n\n| Consequence | Maximum or rule |\n|---|---|\n| **Prison** | 20 years per count. 30 years if the scheme affected a financial institution or involved disaster or emergency benefits |\n| **Fine** | Up to $250,000 for individuals or $500,000 for organizations, or twice the gain or loss (18 U.S.C. \u00a7 3571). Up to $1 million if a financial institution was affected |\n| **Restitution** | Mandatory repayment of victims\u2019 losses in most cases, often joint and several, meaning each defendant can be ordered to pay the full amount |\n| **Forfeiture** | Property traceable to the scheme, such as bank accounts, homes, and vehicles |\n\n## How a Federal Wire Fraud Conspiracy Sentence Is Calculated\n\nFor a \u00a7 1349 conspiracy, the Sentencing Guidelines point to the same guideline as the underlying fraud (USSG \u00a72X1.1 to \u00a72B1.1). The main driver is the **loss amount** attributable to the defendant, followed by enhancements for the number of victims, sophisticated means, and abuse of trust.\n\nConspiracy cases also turn on **role adjustments**. An organizer or leader can receive up to four additional offense levels, while a minimal participant can receive up to a four-level reduction. A defendant with no criminal history points may also qualify for a two-level reduction as a zero-point offender. These adjustments, together with the scope of the agreement, often matter more than the statutory maximum.\n\n## Defenses to a \u00a7 1349 Conspiracy Charge\n\n### No Agreement\n\nWorking at the same company, sharing an office, or knowing the people involved does not prove an agreement. Parallel conduct by people acting independently is not a conspiracy. Many defendants in fraud cases are employees who followed instructions without understanding the scheme.\n\n### Lack of Knowledge or Intent\n\nThe government must prove the defendant knew the scheme was fraudulent and joined it intending to defraud. A good-faith belief that the business, product, or investment was legitimate is a complete defense to intent, even if that belief turned out to be wrong.\n\n### Multiple Conspiracies, Not One\n\nProsecutors often charge one large conspiracy when the evidence shows several smaller, separate ones. If a defendant only dealt with one \u201cspoke\u201d of a hub-and-spoke operation, the defense can argue they never agreed to the larger scheme and should not be held responsible for its full loss amount.\n\n### Withdrawal\n\nA person who takes an affirmative step to leave the conspiracy, such as telling the other members or reporting it to authorities, can cut off liability for later acts and start the statute of limitations running. The Supreme Court held in *Smith v. United States* (2013) that the defendant bears the burden of proving withdrawal, so it must be documented carefully.\n\n### The Object Was Not Wire Fraud\n\nAfter *Ciminelli*, schemes that only deprived someone of information, rather than money or property, cannot support a wire fraud conspiracy. Whether the government\u2019s theory fits the statute is often the first question to test.\n\n### No Genuine Co-Conspirator\n\nIt takes at least two people with genuine criminal intent to form a conspiracy. An agreement made only with an undercover agent or a government informant is not a conspiracy.\n\n### Statute of Limitations\n\nThe government generally has five years from the last act in furtherance of the conspiracy to bring charges, or ten years if the fraud affected a financial institution. Older conduct may be time-barred, especially for a defendant who withdrew.\n\n## Where Wire Fraud Conspiracy Charges Come From\n\nSection 1349 shows up in almost every kind of multi-person fraud case, including:\n\n- **Investment schemes**, where promoters and salespeople are charged alongside the organizer of a [P",
+  "https://www.barrettcrimelaw.com/blog/federal-wire-fraud": "### What is federal wire fraud, and what does it carry?\n\nUnder 18 U.S.C. \u00a71343, wire fraud is devising a scheme to defraud, or to obtain money or property by false pretenses, and transmitting something by wire, radio or television in **interstate or foreign commerce** for the purpose of executing it. The maximum is **20 years per count**. That rises to **30 years and a $1,000,000 fine** where the violation affects a financial institution or relates to a presidentially declared disaster or emergency. The reason these cases look so large is that **each wire transmission is its own count**, so a single scheme routinely produces ten or twenty counts from the emails and transfers that carried it out.\n\n- Three elements: a **scheme to defraud**, **intent to defraud**, and **use of an interstate wire** to execute it. The wire is the hook that makes it federal.\n- The wire does not have to be the fraud. An ordinary email, a bank transfer or a phone call can supply it, and it does not have to contain anything false.\n- **Each wire is a separate count**, and that is what drives the exposure and the guideline calculation.\n- **Conspiracy carries the same penalty as the completed offense.** \u00a71349 says so expressly, which is the opposite of the general conspiracy statute \u00a7371 with its five year cap.\n- \"Scheme to defraud\" includes depriving someone of the **intangible right of honest services** under \u00a71346.\n- **The limitations period doubles**, from five years to ten, where the offense affects a financial institution.\n- Loss amount, not the count number, usually drives the sentence. Contesting loss is often worth more than contesting guilt on one count.\n\nWire fraud is the most widely used statute in federal white collar prosecution, because almost every modern commercial act involves an interstate wire. That breadth is the point: a dispute that would be a contract case, or at most a state fraud charge, becomes a federal felony because the money moved by transfer and the deal was discussed by email. Peter M. Barrett has defended federal cases in the Northern District of Texas since 1994, across more than 150 jury trials, and the [case review is free and confidential](https://www.barrettcrimelaw.com/free-case-review). This guide sets out what the government must prove and where these cases are actually fought.\n\n## The elements, and the one that does the work\n\n1. **A scheme or artifice to defraud**, or to obtain money or property by means of false or fraudulent pretenses, representations or promises.\n2. **Intent to defraud.** A failed business, an optimistic projection or a deal that went wrong is not fraud without it.\n3. **Transmission by wire, radio or television in interstate or foreign commerce**, by the defendant or caused by him, **for the purpose of executing** the scheme.\n\nThe third element is the jurisdictional one, and it is far easier to satisfy than people expect. The wire need not be false, need not be sent to the victim, and need not itself be the deceptive act. An internal email, a routine bank transfer, a card authorization routed out of state or a phone call can all qualify, provided it was in furtherance of the scheme. The statute also reaches anyone who \"causes to be transmitted\", so the defendant need not have pressed send.\n\n## Why one scheme becomes twenty counts\n\nBecause the offense is complete on each transmission, the government may charge every qualifying wire separately. An indictment listing twenty counts of wire fraud usually describes **one alleged scheme** and twenty emails or transfers, not twenty frauds.\n\nThis matters in two directions. It inflates the apparent exposure, since twenty counts at 20 years each reads as 400 years, which is not how federal sentencing works. But it also means that losing a single count can be enough for a conviction, so a defense that answers the scheme as a whole is worth more than one that picks at individual transmissions. How the sentence is actually built is covered in the [federal sentencing guide](https://www.barrettcrimelaw.com/blog/federal-sentencing-explained).\n\n## Penalties and the aggravating circumstances\n\n| Circumstance | Maximum | Fine |\n|---|---|---|\n| Wire fraud, \u00a71343, standard | 20 years per count | Under title 18 |\n| Affects a **financial institution** | 30 years per count | Up to $1,000,000 |\n| Relates to a presidentially declared **major disaster or emergency** | 30 years per count | Up to $1,000,000 |\n| Mail fraud, \u00a71341, the same structure using the mail or a private carrier | 20 years, or 30 in the same circumstances | Up to $1,000,000 where enhanced |\n| Attempt or conspiracy, \u00a71349 | **Same as the completed offense** | Same |\n\n## The conspiracy provision people get wrong\n\nMost federal conspiracies are charged under 18 U.S.C. \u00a7371, which caps the penalty at **five years** whatever the object offense was. Fraud is different. \u00a71349 provides that anyone who attempts or conspires to commit an offense in the fraud chapter is **subject to the same penalties as those prescribed for the offense** that was the object of the attempt or conspiracy.\n\nSo a wire fraud conspiracy count carries 20 years, not five, and an attempt carries the same as a completed fraud. For a peripheral participant, the difference between being charged under \u00a7371 and under \u00a71349 is four times the statutory maximum, and it is decided by which statute the government writes into the indictment.\n\n## Honest services\n\n\u00a71346 provides that for this chapter, \"scheme or artifice to defraud\" **includes a scheme or artifice to deprive another of the intangible right of honest services**. That single sentence extends wire fraud beyond money and property to breaches of duty by employees and public officials. It is a narrow theory in practice and heavily litigated, and where the government relies on it the first question is always whether the conduct alleged fits within what honest services fraud still covers.\n\n## Time limits, and the doubling\n\nThe general federal limitations period in 18 U.S.C. \u00a73282 is **five years** from commission of the offense. For wire and mail fraud there is an important exception: \u00a73293 gives a **ten year** period for a violation of \u00a71341 or \u00a71343, or a conspiracy to violate them, **where the offense affects a financial institution**.\n\nThat is the same trigger that raises the maximum to 30 years, so whether a bank was affected does double duty: it extends how far back the government can reach and raises what the conduct carries. In a case where some of the conduct is old, it is often the first thing worth examining.\n\n## How this differs from a Texas fraud charge\n\nTexas prosecutes fraud through its own statutes, graded by the value involved, as set out in the [types of fraud guide](https://www.barrettcrimelaw.com/understanding-the-different-types-of-fraud). Federal wire fraud has no value threshold at all: the amount affects the sentence through the loss calculation, not whether an offense exists. The same facts can support both, and nothing stops a federal prosecution after a state one. Which forum a case lands in is usually decided by the agencies involved and the interstate element, not by the size of the loss. Where a wire fraud scheme is also alleged to have been run through an enterprise, a racketeering count may appear alongside it, which the [RICO guide](https://www.barrettcrimelaw.com/what-do-my-rico-charges-mean) covers.\n\n## Where these cases are defended\n\n- **Intent to defraud.** This is the center of most wire fraud defenses. Business failure, over-optimism, poor records and disputed contractual obligations are not fraud. The government usually builds intent from a pattern of communications, and that pattern can be read more than one way.\n- **Whether there was a scheme at all.** A series of transactions that went badly is not automatically a scheme to defraud. What was represented, what was delivered and what was disclosed are documentary questions.\n- **Loss amount.** In federal sentencing the loss figure typically drives the guideline range more than the number of counts. Credits against loss, amounts actually repaid, value genuinely delivered and the difference between intended and actual loss are all contestable, and the work is worth more than it sounds.\n- **The pre-indictment window.** Wire fraud cases are usually investigated for a long time before charges. If a target letter has arrived, the most valuable period in the whole case is already running, and the [target letter guide](https://www.barrettcrimelaw.com/blog/federal-target-letter) explains why.\n- **Which conspiracy statute is charged.** \u00a71349 against \u00a7371 is a four-fold difference in the maximum, and it is worth raising early.\n- **Limitations.** Five years or ten depends on the financial institution question, and older conduct may be outside the period entirely.\n\nPandemic relief cases are charged on this statute more than any other; see [PPP loan fraud in Texas](https://www.barrettcrimelaw.com/blog/ppp-loan-fraud-texas).\n\nWhere the money was raised through an investment rather than a transfer, the Texas charge is usually [securities fraud charges in Texas](https://www.barrettcrimelaw.com/blog/securities-fraud-texas).\n\nWire fraud sits on the predicate list, which is why [aggravated identity theft](https://www.barrettcrimelaw.com/blog/aggravated-identity-theft-1028a) so often rides alongside it and adds two consecutive years.\n\n## Common questions\n\n### What is the sentence for federal wire fraud?\n\nThe statutory maximum under 18 U.S.C. \u00a71343 is 20 years per count, rising to 30 years and a fine of up to $1,000,000 where the violation affects a financial institution or relates to a presidentially declared major disaster or emergency. Actual sentences are set under the federal sentencing guidelines, where the loss amount usually matters more than the number of counts.\n\n### Does the wire itself have to be fraudulent?\n\nNo. The transmission only has to be made for the purpose of executing the scheme. An ordinary email, a bank transfer, a card authorization or a phone call can satisfy the element even though it contains nothing false. The statute also covers anyone who causes a transmission to be made, so the defendant does not need to have sent it personally.\n\n### Why does my indictment have so many wire fraud counts?\n\nBecause the offense is complete on each qualifying transmission, so the government can charge every email or transfer separately. Twenty counts usually describes one alleged scheme and twenty wires rather than twenty separate frauds. It inflates the headline exposure, but it also means a conviction on a single count is still a conviction, so the defense has to answer the scheme rather than the individual messages.\n\n### What is the statute of limitations on wire fraud?\n\nFive years under the general rule in 18 U.S.C. \u00a73282. It doubles to ten years under \u00a73293 where the offense, or a conspiracy to commit it, affects a financial institution. That is the same trigger that raises the maximum sentence to 30 years, so the financial institution question affects both how far back the government can charge and what the conduct carries.\n\n### Is conspiracy to commit wire fraud less serious than wire fraud?\n\nNo, and this is commonly misunderstood. The general conspiracy statute \u00a7371 caps the penalty at five years, but fraud conspiracies are charged under \u00a71349, which provides that an attempt or conspiracy carries the same penalties as the completed offense. A wire fraud conspiracy count therefore carries up to 20 years, or 30 in the enhanced circumstances.\n\n### What is honest services fraud?\n\n18 U.S.C. \u00a71346 provides that a scheme or artifice to defraud includes a scheme to deprive another of the intangible right of honest services. It extends wire and mail fraud beyond money and property to certain breaches of duty by employees and public officials. It is a narrow and heavily litigated theory, so where the government relies on it, whether the alleged conduct falls ",
+  "https://teakelllaw.com/conspiracy-to-commit-fraud": "### A Frequent Charge Used In Federal White\u00ad\u2010Collar Cases\n\n*John TeakellLaw Office Of John R. Teakell*\n\n*DALLAS, TX*\n\n## I. Introduction\n\nA conspiracy is defined as an agreement between two or more persons to commit an illegal act, with at least one conspirator attempting to commit an overt act that would further the object of conspiracy. The use of the conspiracy charge is much more common in federal court, as a lesser participant in a fraud scheme can be held criminally liable if there is less direct evidence of his/her involvement.\n\n## II. Federal Conspiracy For Fraud\n\nThe federal statute conspiracy statute specifically alleging fraud, that is, material misrepresentations of fact, is found in Title 18, specifically 18 U.S. Code \u00a71349, Conspiracy to Commit Fraud. This statute provides three different underlying federal offenses as the object of the conspiracy. These underlying offenses/allegations in \u00a71349 are:\n\n1. Bank Fraud, 18 U.S. Code \u00a71344;\n2. Mail Fraud, 18 U.S. Code \u00a71341; and\n3. Wire Fraud, 18 U.S. Code \u00a71343.\n\nTheir respective statue of limitations is dependent upon the underlying fraud allegation statute, that is, these fraud states listed here. Bank Fraud has a statute of ten (10) years, which would then increase the statute of limitations under \u00a71349 to ten (10) years, while Mail Fraud and Wire Fraud conspiracies alleged under \u00a71349 are five (5) years for statute of limitations, because Mail Fraud and Wire Fraud have the five (5) years as a statute of limitations.\n\n## III. Traditional Conspiracy Charge\n\nThe Conspiracy practice area listed in this website lists the \u201ctraditional\u201d or original conspiracy, charge used for drug trafficking cases and a variety of federal cases. It is found at Title 18, U.S. Code \u00a7371, and it can be used for all types of crimes where the prosecutor believes that there is evidence of a conspiracy."
+ },
+ "item": {
+  "id": "frames_142",
+  "question": "As of August 5, 2024, what is the name of the federal law that was found to be violated by the company that Brian Bergstein is employed by?",
+  "gold": "The Sherman Antitrust Act",
+  "reasoning_types": "Multiple constraints",
+  "kind": "factual"
+ }
+}

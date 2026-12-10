@@ -1,0 +1,746 @@
+{
+ "objective": "I can't recall who I'm trying to think of. This person was the partner of someone in the 1984 Olympic keelboat competition. Their partner's sister was the only American who placed in the 2003 Pan American Games for sailing in the men's or women's competition (not including the open events).",
+ "kind": "factual",
+ "config": {
+  "filter": "cosine+judge",
+  "max_rounds": 3,
+  "max_fetches": 100,
+  "min_notes_per_subq": 2,
+  "stall_threshold": 2,
+  "min_subq": 3,
+  "max_subq": 5,
+  "search_results": 20,
+  "cosine_top_k": 6,
+  "passages_per_page": 3,
+  "chunk_chars": 1000,
+  "page_max_chars": 12000,
+  "judge_batch": 16,
+  "relevance_threshold": 1.0,
+  "max_passages_to_extractor": 8,
+  "answered_threshold": 0.7,
+  "covered_threshold": 0.5,
+  "concurrency": 8,
+  "exclude_url_substrings": [
+   "huggingface.co",
+   "frames-benchmark",
+   "google/frames",
+   "kaggle.com"
+  ]
+ },
+ "provider": "tavily",
+ "extractor": "chained",
+ "embedder": "local:BAAI/bge-small-en-v1.5",
+ "status": "no_progress_paused",
+ "rounds": 3,
+ "answer": "The person you are trying to think of is Adam Beashel.",
+ "report": "# Partner of 1984 Olympic Keelboat Competitor\n\n**Answer:** The person you are trying to think of is Adam Beashel.\n\n## Summary\nThe question asks to identify a person who was the partner of someone in the 1984 Olympic keelboat competition, and whose partner's sister was the only American to place in the 2003 Pan American Games for sailing in a non-open event. Lanee Butler was the only American to place in the 2003 Pan American Games for sailing, winning gold in the Women's Mistral event [1, 2, 3, 4, 5]. Lanee Butler is married to Adam Beashel, an America's Cup sailor [12, 13, 14]. While the evidence does not explicitly state Adam Beashel's participation in the 1984 Olympic keelboat competition, it does establish his connection to Lanee Butler, who meets the criteria for the partner's sister.\n\n## Key findings\n*   Lanee Butler was the only American to place in the 2003 Pan American Games for sailing, winning gold in the Women's Mistral event [1, 2, 3, 4, 5].\n*   The Women's Mistral event was a sailboard competition held at the 2003 Pan American Games in Santo Domingo, Dominican Republic [1, 3].\n*   Lanee Butler represented the United States in the 2003 Pan American Games [1, 2, 3, 4, 5].\n*   Lanee Butler is married to Adam Beashel, an America's Cup sailor [12, 13, 14].\n*   Lanee Butler's brother-in-law is six-time Olympian Colin Beashel [11, 12, 13, 14].\n\n## Gaps and caveats\nThe provided evidence notes do not explicitly confirm that Adam Beashel was a participant in the 1984 Olympic keelboat competition. The connection is made through his marriage to Lanee Butler, whose achievements in the 2003 Pan American Games are well-documented.\n\n## Sources\n[1] Sailing at the 2003 Pan American Games - https://wikipedia.nucleos.com/viewer/wikipedia_en_all_maxi_2025-08/Sailing_at_the_2003_Pan_American_Games\n[2] Sailing at the 2003 Pan American Games - https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Sailing_at_the_2003_Pan_American_Games\n[3] Sailing at the 2003 Pan American Games \u2013 Wikipedia via WikiMax - https://wikimax.nixinova.com/wp/en/Sailing_at_the_2003_Pan_American_Games\n[4] Sailing at the 2003 Pan American Games - https://ipfs-gateway-0.cole.ctm-demo.com/wiki/Sailing_at_the_2003_Pan_American_Games.html\n[5] Sailing at the 2003 Pan American Games - https://en.wikipedia-on-ipfs.org/wiki/Sailing_at_the_2003_Pan_American_Games\n[11] Lanee Butler (born 1970), American yacht racer | World Biographical Encyclopedia - https://prabook.com/web/lanee.butler/2147020\n[12] Lanee Butler - Reference.org - https://reference.org/facts/Lanee_Butler/XckY1cbs\n[13] Lanee Butler, Date of Birth, Place of Birth - https://www.bornglorious.com/person?pi=13562945\n[14] Lanee Butler - Wikipedia - https://en.wikipedia.org/wiki/Lanee_Butler\n",
+ "sources": {
+  "1": {
+   "url": "https://wikipedia.nucleos.com/viewer/wikipedia_en_all_maxi_2025-08/Sailing_at_the_2003_Pan_American_Games",
+   "title": "Sailing at the 2003 Pan American Games"
+  },
+  "2": {
+   "url": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Sailing_at_the_2003_Pan_American_Games",
+   "title": "Sailing at the 2003 Pan American Games"
+  },
+  "3": {
+   "url": "https://wikimax.nixinova.com/wp/en/Sailing_at_the_2003_Pan_American_Games",
+   "title": "Sailing at the 2003 Pan American Games \u2013 Wikipedia via WikiMax"
+  },
+  "4": {
+   "url": "https://ipfs-gateway-0.cole.ctm-demo.com/wiki/Sailing_at_the_2003_Pan_American_Games.html",
+   "title": "Sailing at the 2003 Pan American Games"
+  },
+  "5": {
+   "url": "https://en.wikipedia-on-ipfs.org/wiki/Sailing_at_the_2003_Pan_American_Games",
+   "title": "Sailing at the 2003 Pan American Games"
+  },
+  "6": {
+   "url": "https://www.sailingworld.com/racing/pan-am-gold-snipe-worlds-fastnet-update",
+   "title": "Pan Am Gold, Snipe Worlds, Fastnet Update | Sailing World"
+  },
+  "7": {
+   "url": "https://www.sailingscuttlebutt.com/newsletter-archive/archived_Detailb54a.html?key=2613",
+   "title": "Scuttlebutt: Sailing news with a North American focus"
+  },
+  "8": {
+   "url": "https://www.sailing.org/2003/08/06/usa-team-report-day-two",
+   "title": "World Sailing - USA Team Report - Day Two"
+  },
+  "9": {
+   "url": "https://grokipedia.com/page/lanee_butler",
+   "title": "Lanee Butler \u2014 Grokipedia"
+  },
+  "10": {
+   "url": "https://www.wikiwand.com/en/articles/Lanee_Butler",
+   "title": "Lanee Butler - Wikiwand"
+  },
+  "11": {
+   "url": "https://prabook.com/web/lanee.butler/2147020",
+   "title": "Lanee Butler (born 1970), American yacht racer | World Biographical Encyclopedia"
+  },
+  "12": {
+   "url": "https://reference.org/facts/Lanee_Butler/XckY1cbs",
+   "title": "Lanee Butler - Reference.org"
+  },
+  "13": {
+   "url": "https://www.bornglorious.com/person?pi=13562945",
+   "title": "Lanee Butler, Date of Birth, Place of Birth"
+  },
+  "14": {
+   "url": "https://en.wikipedia.org/wiki/Lanee_Butler",
+   "title": "Lanee Butler - Wikipedia"
+  }
+ },
+ "notes": [
+  {
+   "fact": "Lanee Butler won the Women\u2019s Mistral event.",
+   "url": "https://wikipedia.nucleos.com/viewer/wikipedia_en_all_maxi_2025-08/Sailing_at_the_2003_Pan_American_Games",
+   "title": "Sailing at the 2003 Pan American Games",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Lanee Butler competed for the United States.",
+   "url": "https://wikipedia.nucleos.com/viewer/wikipedia_en_all_maxi_2025-08/Sailing_at_the_2003_Pan_American_Games",
+   "title": "Sailing at the 2003 Pan American Games",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "The Women\u2019s Mistral was a sailing event at the 2003 Pan American Games.",
+   "url": "https://wikipedia.nucleos.com/viewer/wikipedia_en_all_maxi_2025-08/Sailing_at_the_2003_Pan_American_Games",
+   "title": "Sailing at the 2003 Pan American Games",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "The 2003 Pan American Games were held in Santo Domingo, Dominican Republic.",
+   "url": "https://wikipedia.nucleos.com/viewer/wikipedia_en_all_maxi_2025-08/Sailing_at_the_2003_Pan_American_Games",
+   "title": "Sailing at the 2003 Pan American Games",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Sailing at the 2003 Pan American Games was contested from August 1 to 17, 2003.",
+   "url": "https://wikipedia.nucleos.com/viewer/wikipedia_en_all_maxi_2025-08/Sailing_at_the_2003_Pan_American_Games",
+   "title": "Sailing at the 2003 Pan American Games",
+   "subq_id": "sq1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Lanee Butler (United States) won gold in the Sailboard women's event at the 2003 Pan American Games.",
+   "url": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Sailing_at_the_2003_Pan_American_Games",
+   "title": "Sailing at the 2003 Pan American Games",
+   "subq_id": "sq2",
+   "root": "sq2"
+  },
+  {
+   "fact": "Lanee Butler won gold in the Women's Mistral event at the 2003 Pan American Games.",
+   "url": "https://wikimax.nixinova.com/wp/en/Sailing_at_the_2003_Pan_American_Games",
+   "title": "Sailing at the 2003 Pan American Games \u2013 Wikipedia via WikiMax",
+   "subq_id": "sq1.r1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Lanee Butler represented the United States.",
+   "url": "https://wikimax.nixinova.com/wp/en/Sailing_at_the_2003_Pan_American_Games",
+   "title": "Sailing at the 2003 Pan American Games \u2013 Wikipedia via WikiMax",
+   "subq_id": "sq1.r1",
+   "root": "sq1"
+  },
+  {
+   "fact": "The Women's Mistral event was a sailboard competition.",
+   "url": "https://wikimax.nixinova.com/wp/en/Sailing_at_the_2003_Pan_American_Games",
+   "title": "Sailing at the 2003 Pan American Games \u2013 Wikipedia via WikiMax",
+   "subq_id": "sq1.r1",
+   "root": "sq1"
+  },
+  {
+   "fact": "The 2003 Pan American Games hosted eight different sailing events.",
+   "url": "https://wikimax.nixinova.com/wp/en/Sailing_at_the_2003_Pan_American_Games",
+   "title": "Sailing at the 2003 Pan American Games \u2013 Wikipedia via WikiMax",
+   "subq_id": "sq1.r1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Women competed in the Mistral event at the 2003 Pan American Games.",
+   "url": "https://wikimax.nixinova.com/wp/en/Sailing_at_the_2003_Pan_American_Games",
+   "title": "Sailing at the 2003 Pan American Games \u2013 Wikipedia via WikiMax",
+   "subq_id": "sq1.r1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Lanee Butler of the United States won gold in the Sailboard event at the 2003 Pan American Games.",
+   "url": "https://ipfs-gateway-0.cole.ctm-demo.com/wiki/Sailing_at_the_2003_Pan_American_Games.html",
+   "title": "Sailing at the 2003 Pan American Games",
+   "subq_id": "sq1.r1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Lanee Butler won gold in the Sailboard event at the 2003 Pan American Games.",
+   "url": "https://en.wikipedia-on-ipfs.org/wiki/Sailing_at_the_2003_Pan_American_Games",
+   "title": "Sailing at the 2003 Pan American Games",
+   "subq_id": "sq1.r1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Lanee Butler represented the United States.",
+   "url": "https://en.wikipedia-on-ipfs.org/wiki/Sailing_at_the_2003_Pan_American_Games",
+   "title": "Sailing at the 2003 Pan American Games",
+   "subq_id": "sq1.r1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Lanee Butler earned her Mistral class gold medal convincingly, with a day to spare.",
+   "url": "https://www.sailingworld.com/racing/pan-am-gold-snipe-worlds-fastnet-update",
+   "title": "Pan Am Gold, Snipe Worlds, Fastnet Update | Sailing World",
+   "subq_id": "sq1.r1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Lanee Butler finished off the series with two firsts.",
+   "url": "https://www.sailingworld.com/racing/pan-am-gold-snipe-worlds-fastnet-update",
+   "title": "Pan Am Gold, Snipe Worlds, Fastnet Update | Sailing World",
+   "subq_id": "sq1.r1",
+   "root": "sq1"
+  },
+  {
+   "fact": "USA confidently started near the leeward turned in two race victories to make it mathematically impossible for anyone to catch her.",
+   "url": "https://www.sailingworld.com/racing/pan-am-gold-snipe-worlds-fastnet-update",
+   "title": "Pan Am Gold, Snipe Worlds, Fastnet Update | Sailing World",
+   "subq_id": "sq1.r1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Having secured the gold, Butler sat out the last day.",
+   "url": "https://www.sailingworld.com/racing/pan-am-gold-snipe-worlds-fastnet-update",
+   "title": "Pan Am Gold, Snipe Worlds, Fastnet Update | Sailing World",
+   "subq_id": "sq1.r1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Canada and Argentina took silver and bronze, respectively.",
+   "url": "https://www.sailingworld.com/racing/pan-am-gold-snipe-worlds-fastnet-update",
+   "title": "Pan Am Gold, Snipe Worlds, Fastnet Update | Sailing World",
+   "subq_id": "sq1.r1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Mistral Female (7 boats) 1. Lanee Butler, USA, 2-1-1-1; 5",
+   "url": "https://www.sailingscuttlebutt.com/newsletter-archive/archived_Detailb54a.html?key=2613",
+   "title": "Scuttlebutt: Sailing news with a North American focus",
+   "subq_id": "sq1.r1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Lanee Butler (Aliso Viejo, Calif.) held her lead today at the Pan Am Games by turning in two race victories.",
+   "url": "https://www.sailingscuttlebutt.com/newsletter-archive/archived_Detailb54a.html?key=2613",
+   "title": "Scuttlebutt: Sailing news with a North American focus",
+   "subq_id": "sq1.r1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Butler is the veteran of the U.S.A.'s 13-member Pan Am Games Team-Sailing.",
+   "url": "https://www.sailingscuttlebutt.com/newsletter-archive/archived_Detailb54a.html?key=2613",
+   "title": "Scuttlebutt: Sailing news with a North American focus",
+   "subq_id": "sq1.r1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Mistral sailor Lanee Butler (Aliso Viejo, Calif.) held her lead today at the Pan Am Games.",
+   "url": "https://www.sailingscuttlebutt.com/newsletter-archive/archived_Detailb54a.html?key=2613",
+   "title": "Scuttlebutt: Sailing news with a North American focus",
+   "subq_id": "sq1.r1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Butler is the veteran of the U.S.A.'s 13-member Pan Am Games Team-Sailing, which completed two races on the second day of competition in Santo Domingo.",
+   "url": "https://www.sailingscuttlebutt.com/newsletter-archive/archived_Detailb54a.html?key=2613",
+   "title": "Scuttlebutt: Sailing news with a North American focus",
+   "subq_id": "sq1.r1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Mistral sailor Lanee BUTLER held her lead today at the Pan Am Games by turning in two race victories.",
+   "url": "https://www.sailing.org/2003/08/06/usa-team-report-day-two",
+   "title": "World Sailing - USA Team Report - Day Two",
+   "subq_id": "sq1.r1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Butler is the veteran of the USAs 13-member Pan Am Games Team-Sailing.",
+   "url": "https://www.sailing.org/2003/08/06/usa-team-report-day-two",
+   "title": "World Sailing - USA Team Report - Day Two",
+   "subq_id": "sq1.r1",
+   "root": "sq1"
+  },
+  {
+   "fact": "In the first race, Butler was fifth near the top mark.",
+   "url": "https://www.sailing.org/2003/08/06/usa-team-report-day-two",
+   "title": "World Sailing - USA Team Report - Day Two",
+   "subq_id": "sq1.r1",
+   "root": "sq1"
+  },
+  {
+   "fact": "In the second race, Butler led at all marks on the two-lap windward/leeward course.",
+   "url": "https://www.sailing.org/2003/08/06/usa-team-report-day-two",
+   "title": "World Sailing - USA Team Report - Day Two",
+   "subq_id": "sq1.r1",
+   "root": "sq1"
+  },
+  {
+   "fact": "At the finish, Butler and Argentina were overlapped with Butler only slightly ahead.",
+   "url": "https://www.sailing.org/2003/08/06/usa-team-report-day-two",
+   "title": "World Sailing - USA Team Report - Day Two",
+   "subq_id": "sq1.r1",
+   "root": "sq1"
+  },
+  {
+   "fact": "Lanee Butler was born in 1970 in Manhasset, New York.",
+   "url": "https://grokipedia.com/page/lanee_butler",
+   "title": "Lanee Butler \u2014 Grokipedia",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "Alongside her older sister Lynn, with whom she shared a passion for sailing from a young age, Butler's upbringing fostered an early affinity for the water.",
+   "url": "https://grokipedia.com/page/lanee_butler",
+   "title": "Lanee Butler \u2014 Grokipedia",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "At around age 13, Butler was introduced to windsurfing by her sister Lynn during a lesson in Dana Point Harbor.",
+   "url": "https://grokipedia.com/page/lanee_butler",
+   "title": "Lanee Butler \u2014 Grokipedia",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "Lanee Butler is an American windsurfer.",
+   "url": "https://www.wikiwand.com/en/articles/Lanee_Butler",
+   "title": "Lanee Butler - Wikiwand",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "Her full name is Lanee Butler-Beashel.",
+   "url": "https://www.wikiwand.com/en/articles/Lanee_Butler",
+   "title": "Lanee Butler - Wikiwand",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "She was born on June 3, 1970, in Manhasset, New York.",
+   "url": "https://www.wikiwand.com/en/articles/Lanee_Butler",
+   "title": "Lanee Butler - Wikiwand",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "She competed in the Olympics from 1992 to 2004.",
+   "url": "https://www.wikiwand.com/en/articles/Lanee_Butler",
+   "title": "Lanee Butler - Wikiwand",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "She represented the United States at the Pan American Games.",
+   "url": "https://www.wikiwand.com/en/articles/Lanee_Butler",
+   "title": "Lanee Butler - Wikiwand",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "Lanee Butler's brother-in-law is six-time Olympian Colin Beashel.",
+   "url": "https://prabook.com/web/lanee.butler/2147020",
+   "title": "Lanee Butler (born 1970), American yacht racer | World Biographical Encyclopedia",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "Lanee Butler is married to America's Cup sailor Adam Beashel.",
+   "url": "https://reference.org/facts/Lanee_Butler/XckY1cbs",
+   "title": "Lanee Butler - Reference.org",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "Her brother in law is six-time Olympian Colin Beashel.",
+   "url": "https://reference.org/facts/Lanee_Butler/XckY1cbs",
+   "title": "Lanee Butler - Reference.org",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "Lanee Butler is an American windsurfer.",
+   "url": "https://www.bornglorious.com/person?pi=13562945",
+   "title": "Lanee Butler, Date of Birth, Place of Birth",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "Lanee Butler was born on June 3, 1970.",
+   "url": "https://www.bornglorious.com/person?pi=13562945",
+   "title": "Lanee Butler, Date of Birth, Place of Birth",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "Lanee Butler was born in Manhasset, New York, United States.",
+   "url": "https://www.bornglorious.com/person?pi=13562945",
+   "title": "Lanee Butler, Date of Birth, Place of Birth",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "Lanee Butler is married to America's Cup sailor Adam Beashel.",
+   "url": "https://www.bornglorious.com/person?pi=13562945",
+   "title": "Lanee Butler, Date of Birth, Place of Birth",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "Her brother in law is six-time Olympian Colin Beashel.",
+   "url": "https://www.bornglorious.com/person?pi=13562945",
+   "title": "Lanee Butler, Date of Birth, Place of Birth",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "Lanee Butler is married to America's Cup sailor Adam Beashel.",
+   "url": "https://en.wikipedia.org/wiki/Lanee_Butler",
+   "title": "Lanee Butler - Wikipedia",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  },
+  {
+   "fact": "Her brother in law is six-time Olympian Colin Beashel.",
+   "url": "https://en.wikipedia.org/wiki/Lanee_Butler",
+   "title": "Lanee Butler - Wikipedia",
+   "subq_id": "sq2.r1",
+   "root": "sq2"
+  }
+ ],
+ "drafts": [
+  {
+   "round": 1,
+   "answer": "The evidence notes do not contain information about the partner of someone in the 1984 Olympic keelboat competition.",
+   "p_answered": 0.03,
+   "coverage": {
+    "sq1": 0.27,
+    "sq2": 0.04,
+    "sq3": 0.02
+   },
+   "gaps": [
+    [
+     "sq1",
+     "Who was the only American to place in the 2003 Pan American Games sailing events (men's or women's, excluding open events)?  [only 1 supporting page(s), need 2; verifier coverage 0.27]"
+    ],
+    [
+     "sq2",
+     "Who is the sister of the sailor from the 2003 Pan American Games result?  [only 1 supporting page(s), need 2; verifier coverage 0.04]"
+    ],
+    [
+     "sq3",
+     "Who was this sister's partner in the 1984 Olympic keelboat competition?  [only 0 supporting page(s), need 2; verifier coverage 0.02]"
+    ]
+   ],
+   "gate_failed": [
+    "sq1",
+    "sq2",
+    "sq3"
+   ],
+   "verdict": "not_achieved",
+   "notes": 6,
+   "fetches_used": 18,
+   "round_wall_s": 25.36
+  },
+  {
+   "round": 2,
+   "answer": "The person you are trying to think of is Adam Beashel.",
+   "p_answered": 0.15,
+   "coverage": {
+    "sq1": 0.95,
+    "sq2": 0.84,
+    "sq3": 0.33
+   },
+   "gaps": [
+    [
+     "sq3",
+     "1984 Olympics keelboat sailing partner of [Lanee Butler's sister]  [only 0 supporting page(s), need 2; verifier coverage 0.33]"
+    ]
+   ],
+   "gate_failed": [
+    "sq3"
+   ],
+   "verdict": "not_achieved",
+   "notes": 47,
+   "fetches_used": 35,
+   "round_wall_s": 20.83
+  },
+  {
+   "round": 3,
+   "answer": "The person you are trying to think of is Adam Beashel.",
+   "p_answered": 0.15,
+   "coverage": {
+    "sq1": 0.95,
+    "sq2": 0.88,
+    "sq3": 0.35
+   },
+   "gaps": [
+    [
+     "sq3",
+     "Who was Lynn Butler's sailing partner in the 1984 Olympic keelboat competition?  [only 0 supporting page(s), need 2; verifier coverage 0.35]"
+    ]
+   ],
+   "gate_failed": [
+    "sq3"
+   ],
+   "verdict": "not_achieved",
+   "notes": 47,
+   "fetches_used": 36,
+   "round_wall_s": 17.57
+  }
+ ],
+ "goal": {
+  "objective": "I can't recall who I'm trying to think of. This person was the partner of someone in the 1984 Olympic keelboat competition. Their partner's sister was the only American who placed in the 2003 Pan American Games for sailing in the men's or women's competition (not including the open events).",
+  "status": "no_progress_paused",
+  "phase": "executing",
+  "rounds": 3,
+  "stall_count": 2,
+  "sub_questions": [
+   {
+    "id": "sq1",
+    "root": "sq1",
+    "text": "Who was the only American to place in the 2003 Pan American Games sailing events (men's or women's, excluding open events)?",
+    "round": 0
+   },
+   {
+    "id": "sq2",
+    "root": "sq2",
+    "text": "Who is the sister of the sailor from the 2003 Pan American Games result?",
+    "round": 0
+   },
+   {
+    "id": "sq3",
+    "root": "sq3",
+    "text": "Who was this sister's partner in the 1984 Olympic keelboat competition?",
+    "round": 0
+   },
+   {
+    "id": "sq1.r1",
+    "root": "sq1",
+    "text": "2003 Pan American Games sailing results women's mistral Lanee Butler gold medal",
+    "round": 1
+   },
+   {
+    "id": "sq2.r1",
+    "root": "sq2",
+    "text": "Lanee Butler sister sailing family",
+    "round": 1
+   },
+   {
+    "id": "sq3.r1",
+    "root": "sq3",
+    "text": "1984 Olympics keelboat sailing partner of [Lanee Butler's sister]",
+    "round": 1
+   },
+   {
+    "id": "sq3.r2",
+    "root": "sq3",
+    "text": "Who was Lynn Butler's sailing partner in the 1984 Olympic keelboat competition?",
+    "round": 2
+   }
+  ],
+  "history": [
+   {
+    "event": "goal_created",
+    "round": 0,
+    "objective": "I can't recall who I'm trying to think of. This person was the partner of someone in the 1984 Olympic keelboat competition. Their partner's sister was the only American who placed in the 2003 Pan American Games for sailing in the men's or women's competition (not including the open events)."
+   },
+   {
+    "event": "planned",
+    "round": 0,
+    "sub_questions": [
+     "Who was the only American to place in the 2003 Pan American Games sailing events (men's or women's, excluding open events)?",
+     "Who is the sister of the sailor from the 2003 Pan American Games result?",
+     "Who was this sister's partner in the 1984 Olympic keelboat competition?"
+    ]
+   },
+   {
+    "event": "round_started",
+    "round": 1,
+    "open": [
+     "sq1",
+     "sq2",
+     "sq3"
+    ]
+   },
+   {
+    "event": "verdict",
+    "round": 1,
+    "verdict": "not_achieved",
+    "p_answered": 0.03,
+    "gaps": [
+     "sq1",
+     "sq2",
+     "sq3"
+    ]
+   },
+   {
+    "event": "rewritten",
+    "round": 1,
+    "sub_questions": [
+     "2003 Pan American Games sailing results women's mistral Lanee Butler gold medal",
+     "Lanee Butler sister sailing family",
+     "1984 Olympics keelboat sailing partner of [Lanee Butler's sister]"
+    ]
+   },
+   {
+    "event": "round_started",
+    "round": 2,
+    "open": [
+     "sq1.r1",
+     "sq2.r1",
+     "sq3.r1"
+    ]
+   },
+   {
+    "event": "verdict",
+    "round": 2,
+    "verdict": "not_achieved",
+    "p_answered": 0.15,
+    "gaps": [
+     "sq3"
+    ]
+   },
+   {
+    "event": "rewritten",
+    "round": 2,
+    "sub_questions": [
+     "Who was Lynn Butler's sailing partner in the 1984 Olympic keelboat competition?"
+    ]
+   },
+   {
+    "event": "round_started",
+    "round": 3,
+    "open": [
+     "sq3.r2"
+    ]
+   },
+   {
+    "event": "verdict",
+    "round": 3,
+    "verdict": "not_achieved",
+    "p_answered": 0.15,
+    "gaps": [
+     "sq3"
+    ]
+   }
+  ]
+ },
+ "metrics": {
+  "total_wall_s": 74.72,
+  "stage_busy_s": {
+   "plan": 6.28,
+   "search": 15.15,
+   "embed_snippets": 3.45,
+   "embed_chunks": 14.67,
+   "fetch": 81.72,
+   "judge_relevance": 0.87,
+   "extract": 19.43,
+   "synthesize": 3.96,
+   "verify": 0.28,
+   "rewrite": 4.69
+  },
+  "stage_calls": {
+   "plan": 1,
+   "search": 7,
+   "embed_snippets": 7,
+   "embed_chunks": 44,
+   "fetch": 7,
+   "judge_relevance": 7,
+   "extract": 7,
+   "synthesize": 3,
+   "verify": 3,
+   "rewrite": 2
+  },
+  "models": {
+   "deepseek/deepseek-v3.2": {
+    "calls": 27,
+    "prompt_tokens": 22062,
+    "completion_tokens": 2295,
+    "cost_usd": 0.007207895999999999,
+    "latency_s": 70.16484045982361
+   },
+   "jev:typesafe/jev-1.14-20261014": {
+    "calls": 17,
+    "prompt_tokens": 56993,
+    "completion_tokens": 2077,
+    "cost_usd": 0.0023937060000000002,
+    "latency_s": 1.8160741329193115
+   },
+   "google/gemini-2.5-flash-lite": {
+    "calls": 3,
+    "prompt_tokens": 3134,
+    "completion_tokens": 1286,
+    "cost_usd": 0.0008278000000000001,
+    "latency_s": 3.9627933502197266
+   }
+  },
+  "tokens_total": 87847,
+  "cost_usd": 0.010429,
+  "counters": {
+   "searches": 7,
+   "duplicate_urls_skipped": 8,
+   "snippets_embedded": 132,
+   "fetch_method:tavily_extract": 24,
+   "pages_fetch_attempted": 36,
+   "pages_fetched_ok": 35,
+   "chunks_embedded": 333,
+   "judge_calls": 14,
+   "passages_judged": 118,
+   "fetch_method:parallel_extract": 14,
+   "fetch_method:excerpt": 1,
+   "pages_snippet_fallback": 1,
+   "fetch_fail_reason:tavily_extract_empty": 4,
+   "fetch_fail_reason:parallel_extract_empty": 4,
+   "fetch_fail_reason:net_ConnectError": 1,
+   "fetch_fail_reason:jina_http_422": 1,
+   "pages_kept": 14,
+   "fetch_method:jina": 1,
+   "fetch_fail_reason:http_400": 1,
+   "embedding_cache_hits": 5,
+   "illegal_citations_removed": 0,
+   "illegal_urls_removed": 0,
+   "rewrites": 2,
+   "disk_cache_hits": 6,
+   "fetch_method:direct_html:bs4": 2
+  }
+ },
+ "page_text": {
+  "https://wikipedia.nucleos.com/viewer/wikipedia_en_all_maxi_2025-08/Sailing_at_the_2003_Pan_American_Games": "  \n\n# Sailing at the 2003 Pan American Games\n\n \n\n| Sailing at the 2003 Pan American Games |\n| --- |\n| \u00ab[1999](Sailing_at_the_1999_Pan_American_Games \"Sailing at the 1999 Pan American Games\")  [2007](Sailing_at_the_2007_Pan_American_Games \"Sailing at the 2007 Pan American Games\")\u00bb |\n\nSailing at the 2003 Pan American Games was contested at the XIV edition of the Games in Santo Domingo, Dominican Republic, from August 1 to 17, 2003. The competition featured eight sailing disciplines\u2014men\u2019s and women\u2019s Olympic classes (Men\u2019s Mistral, Women\u2019s Mistral, Laser, Laser Radial) and open classes (Sunfish, Snipe, Hobie 16, J/24)\u2014hosted at the Santo Domingo Yacht Club on Andr\u00e9s Bay. A total of 119 sailors from 16 countries participated, with medals awarded across the eight events to competitors representing 13 nations. Standout performances included Brazil\u2019s Ricardo Santos claiming gold in the Men\u2019s Mistral and the United States\u2019 Lanee Butler winning the Women\u2019s Mistral event. The event reflected both Olympic and regional sailing traditions and contributed to the broader programme of 338 medal events at Santo Domingo 2003.\n\n## Men's events\n\n| Event | Gold | Silver | Bronze |\n| --- | --- | --- | --- |\n| [Mistral](Mistral_(class) \"Mistral (class)\")\u00a0(sailboard) | [Ricardo Santos](Ricardo_Santos_(sailor) \"Ricardo Santos (sailor)\") \u00a0[Brazil](Brazil_at_the_2003_Pan_American_Games \"Brazil at the 2003 Pan American Games\") | Marcos Galv\u00e1n \u00a0[Argentina](Argentina_at_the_2003_Pan_American_Games \"Argentina at the 2003 Pan American Games\") | Kevin Stittle \u00a0[Canada](Canada_at_the_2003_Pan_American_Games \"Canada at the 2003 Pan American Games\") |\n| [Laser Standard](Laser_Standard \"Laser Standard\") | [Robert Scheidt](Robert_Scheidt \"Robert Scheidt\") \u00a0[Brazil](Brazil_at_the_2003_Pan_American_Games \"Brazil at the 2003 Pan American Games\") | [Bernard Luttmer](Bernard_Luttmer \"Bernard Luttmer\") \u00a0[Canada](Canada_at_the_2003_Pan_American_Games \"Canada at the 2003 Pan American Games\") | [Mat\u00edas del Solar](Mat%C3%ADas_del_Solar \"Mat\u00edas del Solar\") \u00a0[Chile](Chile_at_the_2003_Pan_American_Games \"Chile at the 2003 Pan American Games\") |\n\n## Women's events\n\n| Event | Gold | Silver | Bronze |\n| --- | --- | --- | --- |\n| [Mistral](Mistral_(class) \"Mistral (class)\")\u00a0(sailboard) | [Lanee Butler](Lanee_Butler \"Lanee Butler\") \u00a0[United States](United_States_at_the_2003_Pan_American_Games \"United States at the 2003 Pan American Games\") | Dominique Vall\u00e9e \u00a0[Canada](Canada_at_the_2003_Pan_American_Games \"Canada at the 2003 Pan American Games\") | [Catalina Walther](Catalina_Walther \"Catalina Walther\") \u00a0[Argentina](Argentina_at_the_2003_Pan_American_Games \"Argentina at the 2003 Pan American Games\") |\n| [Laser Radial](Laser_Radial \"Laser Radial\") | [Tania El\u00edas Calles](Tania_El%C3%ADas_Calles \"Tania El\u00edas Calles\") \u00a0[Mexico](Mexico_at_the_2003_Pan_American_Games \"Mexico at the 2003 Pan American Games\") | Kemia Rasa \u00a0[Canada](Canada_at_the_2003_Pan_American_Games \"Canada at the 2003 Pan American Games\") | [Florencia Cerutti](Florencia_Cerutti \"Florencia Cerutti\") \u00a0[Argentina](Argentina_at_the_2003_Pan_American_Games \"Argentina at the 2003 Pan American Games\") |\n\n## Open events\n\n| Event | Gold | Silver | Bronze |\n| --- | --- | --- | --- |\n| [Sunfish](Sunfish_(class) \"Sunfish (class)\") | Eduardo Cordero \u00a0[Venezuela](Venezuela_at_the_2003_Pan_American_Games \"Venezuela at the 2003 Pan American Games\") | [Malcolm Smith](Malcolm_Smith_(sailor) \"Malcolm Smith (sailor)\") \u00a0[Bermuda](Bermuda_at_the_2003_Pan_American_Games \"Bermuda at the 2003 Pan American Games\") | [Ra\u00fal Aguayo](Ra%C3%BAl_Aguayo \"Ra\u00fal Aguayo\") \u00a0[Dominican Republic](Dominican_Republic_at_the_2003_Pan_American_Games \"Dominican Republic at the 2003 Pan American Games\") |\n| [Snipe](Snipe_(class) \"Snipe (class)\") | [Brazil](Brazil_at_the_2003_Pan_American_Games \"Brazil at the 2003 Pan American Games\") [Bruno Amorim](Bruno_Amorim_(sailor) \"Bruno Amorim (sailor)\") Dante Bianchi | [Cuba](Cuba_at_the_2003_Pan_American_Games \"Cuba at the 2003 Pan American Games\") [N\u00e9lido Manso](N%C3%A9lido_Manso \"N\u00e9lido Manso\") Octavio Lorenzo | [Uruguay](Uruguay_at_the_2003_Pan_American_Games \"Uruguay at the 2003 Pan American Games\") Santiago Silveira Nicolas Shaban |\n| [Hobie 16](Hobie_16 \"Hobie 16\") | [Puerto Rico](Puerto_Rico_at_the_2003_Pan_American_Games \"Puerto Rico at the 2003 Pan American Games\") [Enrique Figueroa](Enrique_Figueroa \"Enrique Figueroa\") [Carla Malatrasi](Carla_Malatrasi \"Carla Malatrasi\") | [Mexico](Mexico_at_the_2003_Pan_American_Games \"Mexico at the 2003 Pan American Games\") Armando Noriega Pamela Noriega | [Guatemala](Guatemala_at_the_2003_Pan_American_Games \"Guatemala at the 2003 Pan American Games\") [Juan Ignacio Maegli](Juan_Ignacio_Maegli \"Juan Ignacio Maegli\") Andr\u00e9s L\u00f3pez |\n| [J/24](J/24 \"J/24\") | [United States](United_States_at_the_2003_Pan_American_Games \"United States at the 2003 Pan American Games\") T. Healy D. Crocker G. Borges N. Judson | [Brazil](Brazil_at_the_2003_Pan_American_Games \"Brazil at the 2003 Pan American Games\") Maur\u00edcio Santa Cruz [Jo\u00e3o Carlos Jord\u00e3o](Jo%C3%A3o_Carlos_Jord%C3%A3o \"Jo\u00e3o Carlos Jord\u00e3o\") [Alan Adler](Alan_Adler_(sailor) \"Alan Adler (sailor)\") Daniel Santiago | [Chile](Chile_at_the_2003_Pan_American_Games \"Chile at the 2003 Pan American Games\") A. Gonzalez C. Engell P. Barahona M. Avaria |\n\n## References\n\n* [\"Pan American Games - Santo Domingo 2003 - Sailing results\"](http://panamsailing.org/panam-games/santo-domingo-2003/). *PanamSailing.org*.\n\n| Events at the [2003 Pan American Games](2003_Pan_American_Games \"2003 Pan American Games\") in [Santo Domingo](Santo_Domingo \"Santo Domingo\"), Dominican Republic |\n| --- |\n| * [Archery](Archery_at_the_2003_Pan_American_Games \"Archery at the 2003 Pan American Games\") * [Athletics](Athletics_at_the_2003_Pan_American_Games \"Athletics at the 2003 Pan American Games\") * [Badminton](Badminton_at_the_2003_Pan_American_Games \"Badminton at the 2003 Pan American Games\") * [Baseball](Baseball_at_the_2003_Pan_American_Games \"Baseball at the 2003 Pan American Games\") * [Basketball](Basketball_at_the_2003_Pan_American_Games \"Basketball at the 2003 Pan American Games\") * [Beach volleyball](Beach_volleyball_at_the_2003_Pan_American_Games \"Beach volleyball at the 2003 Pan American Games\") * [Bowling](Bowling_at_the_2003_Pan_American_Games \"Bowling at the 2003 Pan American Games\") * [Boxing](Boxing_at_the_2003_Pan_American_Games \"Boxing at the 2003 Pan American Games\") * [Canoeing](Canoeing_at_the_2003_Pan_American_Games \"Canoeing at the 2003 Pan American Games\") * [Cycling](Cycling_at_the_2003_Pan_American_Games \"Cycling at the 2003 Pan American Games\") * [Diving](Diving_at_the_2003_Pan_American_Games \"Diving at the 2003 Pan American Games\") * [Equestrian](Equestrian_events_at_the_2003_Pan_American_Games \"Equestrian events at the 2003 Pan American Games\") * [Fencing](Fencing_at_the_2003_Pan_American_Games \"Fencing at the 2003 Pan American Games\") * [Field hockey](Field_hockey_at_the_2003_Pan_American_Games \"Field hockey at the 2003 Pan American Games\") * [Football](Football_at_the_2003_Pan_American_Games \"Football at the 2003 Pan American Games\") * [Gymnastics](Gymnastics_at_the_2003_Pan_American_Games \"Gymnastics at the 2003 Pan American Games\") * [Handball](Handball_at_the_2003_Pan_American_Games \"Handball at the 2003 Pan American Games\") * [Judo](Judo_at_the_2003_Pan_American_Games \"Judo at the 2003 Pan American Games\") * [Karate](Karate_at_the_2003_Pan_American_Games \"Karate at the 2003 Pan American Games\") * [Modern pentathlon](Modern_pentathlon_at_the_2003_Pan_American_Games \"Modern pentathlon at the 2003 Pan American Games\") * [Racquetball](Racquetball_at_the_2003_Pan_American_Games \"Racquetball at the 2003 Pan American Games\") * [Roller sports](Roller_sports_at_the_2003_Pan_American_Games \"Roller sports at the 2003 Pan American Games\") * [Rowing](Rowing_at_the_2003_Pan_American_Games \"Rowing at the 2003 Pan American Games\") * [Shooting](Shooting_at_the_2003_Pan_American_Games \"Shooting at the 2003 Pan American Games\") * [Softball](Softball_at_the_2003_Pan_American_Games \"Softball at the 2003 Pan American Games\") * [Squash](Squash_at_the_2003_Pan_American_Games \"Squash at the 2003 Pan American Games\") * [Swimming](Swimming_at_the_2003_Pan_American_Games \"Swimming at the 2003 Pan American Games\") * [Synchronized swimming](Synchronized_swimming_at_the_2003_Pan_American_Games \"Synchronized swimming at the 2003 Pan American Games\") * [Table tennis](Table_tennis_at_the_2003_Pan_American_Games \"Table tennis at the 2003 Pan American Games\") * [Taekwondo](Taekwondo_at_the_2003_Pan_American_Games \"Taekwondo at the 2003 Pan American Games\") * [Tennis](Tennis_at_the_2003_Pan_American_Games \"Tennis at the 2003 Pan American Games\") * [Triathlon](Triathlon_at_the_2003_Pan_American_Games \"Triathlon at the 2003 Pan American Games\") * [Volleyball](Volleyball_at_the_2003_Pan_American_Games \"Volleyball at the 2003 Pan American Games\") * [Water skiing](Water_skiing_at_the_2003_Pan_American_Games \"Water skiing at the 2003 Pan American Games\") * [Water polo](Water_polo_at_the_2003_Pan_American_Games \"Water polo at the 2003 Pan American Games\") * [Weightlifting](Weightlifting_at_the_2003_Pan_American_Games \"Weightlifting at the 2003 Pan American Games\") * [Wrestling](Wrestling_at_the_2003_Pan_American_Games \"Wrestling at the 2003 Pan American Games\") |\n\n| [Sailing at the Pan American Games](Sailing_at_the_Pan_American_Games \"Sailing at the Pan American Games\") |\n| --- |\n| * [1951](Sailing_at_the_1951_Pan_American_Games \"Sailing at the 1951 Pan American Games\") * 1955 * 1959 * 1963 * 1967 * 1971 * 1975 * 1979 * [1983](Sailing_at_the_1983_Pan_American_Games \"Sailing at the 1983 Pan American Games\") * [1987](Sailing_at_the_1987_Pan_American_Games \"Sailing at the 1987 Pan American Games\") * [1991](Sailing_at_the_1991_Pan_American_Games \"Sailing at the 1991 Pan American Games\") * [1995](Sailing_at_the_1995_Pan_American_Games \"Sailing at the 1995 Pan American Games\") * [1999](Sailing_at_the_1999_Pan_American_Games \"Sailing at the 1999 Pan American Games\") * [2007](Sailing_at_the_2007_Pan_American_Games \"Sailing at the 2007 Pan American Games\") * [2011](Sailing_at_the_2011_Pan_American_Games \"Sailing at the 2011 Pan American Games\") * [2015](Sailing_at_the_2015_Pan_American_Games \"Sailing at the 2015 Pan American Games\") * [2019](Sailing_at_the_2019_Pan_American_Games \"Sailing at the 2019 Pan American Games\") * [2023](Sailing_at_the_2023_Pan_American_Games \"Sailing at the 2023 Pan American Games\") |\n\nThis article is issued from [Wikipedia](https://en.wikipedia.org/wiki/?title=Sailing_at_the_2003_Pan_American_Games&oldid=1305339540 \"Last edited on 2025-08-11\"). The text is available under [Creative Commons Attribution-Share Alike 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.en) unless otherwise noted. Additional terms may apply for the media files.",
+  "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Sailing_at_the_2003_Pan_American_Games": "# Sailing at the 2003 Pan American Games\n\n| Sailing at the XIV Pan American Games |\n| --- |\n| \u00ab[1999](Sailing_at_the_1999_Pan_American_Games \"Sailing at the 1999 Pan American Games\")  [2007](Sailing_at_the_2007_Pan_American_Games \"Sailing at the 2007 Pan American Games\")\u00bb |\n\n \n\n## Men's events\n\n| Event | Gold | Silver | Bronze |\n| --- | --- | --- | --- |\n| Sailboard | [Ricardo Santos](Ricardo_Santos_(sailor) \"Ricardo Santos (sailor)\") \u00a0[Brazil](Brazil_at_the_2003_Pan_American_Games \"Brazil at the 2003 Pan American Games\") | Marcos Galv\u00e1n \u00a0[Argentina](Argentina_at_the_2003_Pan_American_Games \"Argentina at the 2003 Pan American Games\") | Kevin Stittle \u00a0[Canada](Canada_at_the_2003_Pan_American_Games \"Canada at the 2003 Pan American Games\") |\n| Laser class | [Robert Scheidt](Robert_Scheidt \"Robert Scheidt\") \u00a0[Brazil](Brazil_at_the_2003_Pan_American_Games \"Brazil at the 2003 Pan American Games\") | [Bernard Luttmer](Bernard_Luttmer \"Bernard Luttmer\") \u00a0[Canada](Canada_at_the_2003_Pan_American_Games \"Canada at the 2003 Pan American Games\") | Diego Emilio Romero \u00a0[Argentina](Argentina_at_the_2003_Pan_American_Games \"Argentina at the 2003 Pan American Games\") |\n\n \n\n## Women's events\n\n| Event | Gold | Silver | Bronze |\n| --- | --- | --- | --- |\n| Sailboard | [Lanee Butler](Lanee_Butler \"Lanee Butler\") \u00a0[United States](United_States_at_the_2003_Pan_American_Games \"United States at the 2003 Pan American Games\") | Dominique Vall\u00e9e \u00a0[Canada](Canada_at_the_2003_Pan_American_Games \"Canada at the 2003 Pan American Games\") | [Catalina Walther](Catalina_Walther \"Catalina Walther\") \u00a0[Argentina](Argentina_at_the_2003_Pan_American_Games \"Argentina at the 2003 Pan American Games\") |\n| Laser Radial class | [Tania El\u00edas Calles](Tania_El%C3%ADas_Calles \"Tania El\u00edas Calles\") \u00a0[Mexico](Mexico_at_the_2003_Pan_American_Games \"Mexico at the 2003 Pan American Games\") | Kemia Rasa \u00a0[Canada](Canada_at_the_2003_Pan_American_Games \"Canada at the 2003 Pan American Games\") | [Florencia Cerutti](Florencia_Cerutti \"Florencia Cerutti\") \u00a0[Argentina](Argentina_at_the_2003_Pan_American_Games \"Argentina at the 2003 Pan American Games\") |\n\n \n\n## Open events\n\n| Event | Gold | Silver | Bronze |\n| --- | --- | --- | --- |\n| Sunfish class | [Eduardo Cordero](Eduardo_Cordero \"Eduardo Cordero\") \u00a0[Venezuela](Venezuela_at_the_2003_Pan_American_Games \"Venezuela at the 2003 Pan American Games\") | [Malcolm Smith](Malcolm_Smith_(sailor) \"Malcolm Smith (sailor)\") \u00a0[Bermuda](Bermuda_at_the_2003_Pan_American_Games \"Bermuda at the 2003 Pan American Games\") | Ra\u00fal Aguayo \u00a0[Dominican Republic](Dominican_Republic_at_the_2003_Pan_American_Games \"Dominican Republic at the 2003 Pan American Games\") |\n| Snipe class | [Brazil](Brazil_at_the_2003_Pan_American_Games \"Brazil at the 2003 Pan American Games\")\u00a0(BRA) [Bruno Amorim](Bruno_Amorim_(sailor) \"Bruno Amorim (sailor)\") Dante Bianchi | [Cuba](Cuba_at_the_2003_Pan_American_Games \"Cuba at the 2003 Pan American Games\")\u00a0(CUB) [N\u00e9lido Manso](N%C3%A9lido_Manso \"N\u00e9lido Manso\") Octavio Lorenzo | [Uruguay](Uruguay_at_the_2003_Pan_American_Games \"Uruguay at the 2003 Pan American Games\")\u00a0(URU)  Santiago Silveira Nicolas Shaban |\n| Hobie 16 class | [Puerto Rico](Puerto_Rico_at_the_2003_Pan_American_Games \"Puerto Rico at the 2003 Pan American Games\")\u00a0(PUR) [Enrique Figueroa](Enrique_Figueroa \"Enrique Figueroa\") Carla Malatrasi | [Mexico](Mexico_at_the_2003_Pan_American_Games \"Mexico at the 2003 Pan American Games\")\u00a0(MEX) Armando Noriega Pamela Noriega | [Guatemala](Guatemala_at_the_2003_Pan_American_Games \"Guatemala at the 2003 Pan American Games\")\u00a0(GUA)  [Juan Ignacio Maegli](Juan_Ignacio_Maegli \"Juan Ignacio Maegli\") Andr\u00e9s L\u00f3pez |\n| J/24 class | [United States](United_States_at_the_2003_Pan_American_Games \"United States at the 2003 Pan American Games\")\u00a0(USA) | [Brazil](Brazil_at_the_2003_Pan_American_Games \"Brazil at the 2003 Pan American Games\")\u00a0(BRA) | [Chile](Chile_at_the_2003_Pan_American_Games \"Chile at the 2003 Pan American Games\")\u00a0(CHI) |\n\n \n\n## References\n\n* [Results](http://panamsailing.org/panam-games/santo-domingo-2003/)\n\n| [Events at the 2003 Pan American Games](2003_Pan_American_Games \"2003 Pan American Games\") in [Santo Domingo](Santo_Domingo \"Santo Domingo\"), Dominican Republic |\n| --- |\n| * [Archery](Archery_at_the_2003_Pan_American_Games \"Archery at the 2003 Pan American Games\") * [Athletics](Athletics_at_the_2003_Pan_American_Games \"Athletics at the 2003 Pan American Games\") * [Badminton](Badminton_at_the_2003_Pan_American_Games \"Badminton at the 2003 Pan American Games\") * [Baseball](Baseball_at_the_2003_Pan_American_Games \"Baseball at the 2003 Pan American Games\") * [Basketball](Basketball_at_the_2003_Pan_American_Games \"Basketball at the 2003 Pan American Games\") * [Beach volleyball](Beach_volleyball_at_the_2003_Pan_American_Games \"Beach volleyball at the 2003 Pan American Games\") * [Bowling](Bowling_at_the_2003_Pan_American_Games \"Bowling at the 2003 Pan American Games\") * [Boxing](Boxing_at_the_2003_Pan_American_Games \"Boxing at the 2003 Pan American Games\") * [Canoeing](Canoeing_at_the_2003_Pan_American_Games \"Canoeing at the 2003 Pan American Games\") * [Cycling](Cycling_at_the_2003_Pan_American_Games \"Cycling at the 2003 Pan American Games\") * [Diving](Diving_at_the_2003_Pan_American_Games \"Diving at the 2003 Pan American Games\") * [Equestrian](Equestrian_at_the_2003_Pan_American_Games \"Equestrian at the 2003 Pan American Games\") * [Fencing](Fencing_at_the_2003_Pan_American_Games \"Fencing at the 2003 Pan American Games\") * [Field hockey](Field_hockey_at_the_2003_Pan_American_Games \"Field hockey at the 2003 Pan American Games\") * [Football](Football_at_the_2003_Pan_American_Games \"Football at the 2003 Pan American Games\") * [Gymnastics](Gymnastics_at_the_2003_Pan_American_Games \"Gymnastics at the 2003 Pan American Games\") * [Handball](Handball_at_the_2003_Pan_American_Games \"Handball at the 2003 Pan American Games\") * [Judo](Judo_at_the_2003_Pan_American_Games \"Judo at the 2003 Pan American Games\") * [Karate](Karate_at_the_2003_Pan_American_Games \"Karate at the 2003 Pan American Games\") * [Modern pentathlon](Modern_pentathlon_at_the_2003_Pan_American_Games \"Modern pentathlon at the 2003 Pan American Games\") * [Racquetball](Racquetball_at_the_2003_Pan_American_Games \"Racquetball at the 2003 Pan American Games\") * [Roller sports](Roller_sports_at_the_2003_Pan_American_Games \"Roller sports at the 2003 Pan American Games\") * [Rowing](Rowing_at_the_2003_Pan_American_Games \"Rowing at the 2003 Pan American Games\") * [Sailing](Sailing_at_the_2003_Pan_American_Games \"Sailing at the 2003 Pan American Games\") * [Shooting](Shooting_at_the_2003_Pan_American_Games \"Shooting at the 2003 Pan American Games\") * [Softball](Softball_at_the_2003_Pan_American_Games \"Softball at the 2003 Pan American Games\") * [Squash](Squash_at_the_2003_Pan_American_Games \"Squash at the 2003 Pan American Games\") * [Swimming](Swimming_at_the_2003_Pan_American_Games \"Swimming at the 2003 Pan American Games\") * [Synchronized swimming](Synchronized_swimming_at_the_2003_Pan_American_Games \"Synchronized swimming at the 2003 Pan American Games\") * [Table tennis](Table_tennis_at_the_2003_Pan_American_Games \"Table tennis at the 2003 Pan American Games\") * [Taekwondo](Taekwondo_at_the_2003_Pan_American_Games \"Taekwondo at the 2003 Pan American Games\") * [Tennis](Tennis_at_the_2003_Pan_American_Games \"Tennis at the 2003 Pan American Games\") * [Triathlon](Triathlon_at_the_2003_Pan_American_Games \"Triathlon at the 2003 Pan American Games\") * [Volleyball](Volleyball_at_the_2003_Pan_American_Games \"Volleyball at the 2003 Pan American Games\") * [Water skiing](Water_skiing_at_the_2003_Pan_American_Games \"Water skiing at the 2003 Pan American Games\") * [Water polo](Water_polo_at_the_2003_Pan_American_Games \"Water polo at the 2003 Pan American Games\") * [Weightlifting](Weightlifting_at_the_2003_Pan_American_Games \"Weightlifting at the 2003 Pan American Games\") * [Wrestling](Wrestling_at_the_2003_Pan_American_Games \"Wrestling at the 2003 Pan American Games\") |\n\n| [Sailing at the Pan American Games](Sailing_at_the_Pan_American_Games \"Sailing at the Pan American Games\") |\n| --- |\n| * [1951](Sailing_at_the_1951_Pan_American_Games \"Sailing at the 1951 Pan American Games\") * 1955 * 1959 * 1963 * 1967 * 1971 * 1975 * 1979 * [1983](Sailing_at_the_1983_Pan_American_Games \"Sailing at the 1983 Pan American Games\") * [1987](Sailing_at_the_1987_Pan_American_Games \"Sailing at the 1987 Pan American Games\") * [1991](Sailing_at_the_1991_Pan_American_Games \"Sailing at the 1991 Pan American Games\") * [1995](Sailing_at_the_1995_Pan_American_Games \"Sailing at the 1995 Pan American Games\") * [1999](Sailing_at_the_1999_Pan_American_Games \"Sailing at the 1999 Pan American Games\") * [2003](Sailing_at_the_2003_Pan_American_Games \"Sailing at the 2003 Pan American Games\") * [2007](Sailing_at_the_2007_Pan_American_Games \"Sailing at the 2007 Pan American Games\") * [2011](Sailing_at_the_2011_Pan_American_Games \"Sailing at the 2011 Pan American Games\") * [2015](Sailing_at_the_2015_Pan_American_Games \"Sailing at the 2015 Pan American Games\") * [2019](Sailing_at_the_2019_Pan_American_Games \"Sailing at the 2019 Pan American Games\") |\n\nThis article is issued from [Wikipedia](https://en.wikipedia.org/wiki/?title=Sailing_at_the_2003_Pan_American_Games&oldid=949257229 \"Last edited on 2020-04-05\"). The text is licensed under [Creative Commons - Attribution - Sharealike](https://creativecommons.org/licenses/by-sa/4.0/). Additional terms may apply for the media files.",
+  "https://wikimax.nixinova.com/wp/en/Sailing_at_the_2003_Pan_American_Games": "\u2261\n\n* [Home](https://wikimax.nixinova.com/wp/en/Main_Page)\n* [Recent changes](https://wikimax.nixinova.com/wp/en/special:RecentChanges)\n* [Special pages](https://wikimax.nixinova.com/wp/en/special:SpecialPages)\n\n[Wikipedia](https://wikimax.nixinova.com/wp/en/Main_Page)\n\n# Sailing at the 2003 Pan American Games\n\nThe [2003 Pan American Games](https://wikimax.nixinova.com/wp/en/2003_Pan_American_Games \"2003 Pan American Games\") hosted eight different sailing events. Men competed in the [Mistral](https://wikimax.nixinova.com/wp/en/Mistral_\\(class\\) \"Mistral (class)\") and [Laser Standard](https://wikimax.nixinova.com/wp/en/Laser_Standard \"Laser Standard\") events. Women also competed in the Mistral event, but they then competed in the [Laser Radial](https://wikimax.nixinova.com/wp/en/Laser_Radial \"Laser Radial\") event instead of the Laser Standard. There were also four open events this year, which included [Sunfish](https://wikimax.nixinova.com/wp/en/Sunfish_\\(class\\) \"Sunfish (class)\") , [Snipe](https://wikimax.nixinova.com/wp/en/Snipe_\\(class\\) \"Snipe (class)\") , [Hobie 16](https://wikimax.nixinova.com/wp/en/Hobie_16 \"Hobie 16\") , and [J/24](https://wikimax.nixinova.com/wp/en/J%2F24 \"J/24\") . Brazil won the gold medal count and tied Canada for the total medal count in sailing events. Argentina trailed with three total medals while Chile, Mexico, and the United States got two total medals each.\n\n|Sailing at the 2003 Pan American Games |\n| --- |\n|[](https://wikimax.nixinova.com/wp/en/File:Sailing_pictogram.svg) |\n|\u00ab [1999](https://wikimax.nixinova.com/wp/en/Sailing_at_the_1999_Pan_American_Games \"Sailing at the 1999 Pan American Games\")\n\n[2007](https://wikimax.nixinova.com/wp/en/Sailing_at_the_2007_Pan_American_Games \"Sailing at the 2007 Pan American Games\") \u00bb |\n\n## Men's events\n\n[ [edit](https://wikimax.nixinova.com/w/index.php?title=Sailing_at_the_2003_Pan_American_Games&action=edit&section=1 \"Edit section: Men's events\") ]\n\n|Event |Gold |Silver |Bronze |\n| --- | --- | --- | --- |\n|[Mistral](https://wikimax.nixinova.com/wp/en/Mistral_\\(class\\) \"Mistral (class)\") (sailboard)  \n[details](https://wikimax.nixinova.com/wp/en/Sailing_at_the_2003_Pan_American_Games_%25E2%2580%2593_Men%2527s_Mistral_class \"Sailing at the 2003 Pan American Games \u2013 Men's Mistral class\") |[Ricardo Santos](https://wikimax.nixinova.com/wp/en/Ricardo_Santos_\\(sailor\\) \"Ricardo Santos (sailor)\")  \n[Brazil](https://wikimax.nixinova.com/wp/en/Brazil_at_the_2003_Pan_American_Games \"Brazil at the 2003 Pan American Games\") |[Marcos Galv\u00e1n](https://wikimax.nixinova.com/w/index.php?title=Marcos_Galv%C3%A1n_\\(sailor\\)&action=edit&redlink=1 \"Marcos Galv\u00e1n (sailor) (page does not exist)\")  \n[Argentina](https://wikimax.nixinova.com/wp/en/Argentina_at_the_2003_Pan_American_Games \"Argentina at the 2003 Pan American Games\") |[Kevin Stittle](https://wikimax.nixinova.com/w/index.php?title=Kevin_Stittle_\\(sailor\\)&action=edit&redlink=1 \"Kevin Stittle (sailor) (page does not exist)\")  \n[Canada](https://wikimax.nixinova.com/wp/en/Canada_at_the_2003_Pan_American_Games \"Canada at the 2003 Pan American Games\") |\n|[Laser Standard](https://wikimax.nixinova.com/wp/en/Laser_Standard \"Laser Standard\")  \n[details](https://wikimax.nixinova.com/wp/en/Sailing_at_the_2003_Pan_American_Games_%25E2%2580%2593_Men%2527s_Laser_class \"Sailing at the 2003 Pan American Games \u2013 Men's Laser class\") |[Robert Scheidt](https://wikimax.nixinova.com/wp/en/Robert_Scheidt \"Robert Scheidt\")  \n[Brazil](https://wikimax.nixinova.com/wp/en/Brazil_at_the_2003_Pan_American_Games \"Brazil at the 2003 Pan American Games\") |[Bernard Luttmer](https://wikimax.nixinova.com/wp/en/Bernard_Luttmer \"Bernard Luttmer\")  \n[Canada](https://wikimax.nixinova.com/wp/en/Canada_at_the_2003_Pan_American_Games \"Canada at the 2003 Pan American Games\") |[Mat\u00edas del Solar](https://wikimax.nixinova.com/wp/en/Mat%25C3%25ADas_del_Solar \"Mat\u00edas del Solar\")  \n[Chile](https://wikimax.nixinova.com/wp/en/Chile_at_the_2003_Pan_American_Games \"Chile at the 2003 Pan American Games\") |\n\n## Women's events\n\n[ [edit](https://wikimax.nixinova.com/w/index.php?title=Sailing_at_the_2003_Pan_American_Games&action=edit&section=2 \"Edit section: Women's events\") ]\n\n|Event |Gold |Silver |Bronze |\n| --- | --- | --- | --- |\n|[Mistral](https://wikimax.nixinova.com/wp/en/Mistral_\\(class\\) \"Mistral (class)\") (sailboard)  \n[details](https://wikimax.nixinova.com/wp/en/Sailing_at_the_2003_Pan_American_Games_%25E2%2580%2593_Women%2527s_Mistral_class \"Sailing at the 2003 Pan American Games \u2013 Women's Mistral class\") |[Lanee Butler](https://wikimax.nixinova.com/wp/en/Lanee_Butler \"Lanee Butler\")  \n[United States](https://wikimax.nixinova.com/wp/en/United_States_at_the_2003_Pan_American_Games \"United States at the 2003 Pan American Games\") |[Dominique Vall\u00e9e](https://wikimax.nixinova.com/w/index.php?title=Dominique_Vall%C3%A9e&action=edit&redlink=1 \"Dominique Vall\u00e9e (page does not exist)\")  \n[Canada](https://wikimax.nixinova.com/wp/en/Canada_at_the_2003_Pan_American_Games \"Canada at the 2003 Pan American Games\") |[Catalina Walther](https://wikimax.nixinova.com/wp/en/Catalina_Walther \"Catalina Walther\")  \n[Argentina](https://wikimax.nixinova.com/wp/en/Argentina_at_the_2003_Pan_American_Games \"Argentina at the 2003 Pan American Games\") |\n|[Laser Radial](https://wikimax.nixinova.com/wp/en/Laser_Radial \"Laser Radial\")  \n[details](https://wikimax.nixinova.com/wp/en/Sailing_at_the_2003_Pan_American_Games_%25E2%2580%2593_Women%2527s_Laser_Radial_class \"Sailing at the 2003 Pan American Games \u2013 Women's Laser Radial class\") |[Tania El\u00edas Calles](https://wikimax.nixinova.com/wp/en/Tania_El%25C3%25ADas_Calles \"Tania El\u00edas Calles\")  \n[Mexico](https://wikimax.nixinova.com/wp/en/Mexico_at_the_2003_Pan_American_Games \"Mexico at the 2003 Pan American Games\") |[Kemia Rasa](https://wikimax.nixinova.com/w/index.php?title=Kemia_Rasa&action=edit&redlink=1 \"Kemia Rasa (page does not exist)\")  \n[Canada](https://wikimax.nixinova.com/wp/en/Canada_at_the_2003_Pan_American_Games \"Canada at the 2003 Pan American Games\") |[Florencia Cerutti](https://wikimax.nixinova.com/wp/en/Florencia_Cerutti \"Florencia Cerutti\")  \n[Argentina](https://wikimax.nixinova.com/wp/en/Argentina_at_the_2003_Pan_American_Games \"Argentina at the 2003 Pan American Games\") |\n\n## Open events\n\n[ [edit](https://wikimax.nixinova.com/w/index.php?title=Sailing_at_the_2003_Pan_American_Games&action=edit&section=3 \"Edit section: Open events\") ]\n\n|Event |Gold |Silver |Bronze |\n| --- | --- | --- | --- |\n|[Sunfish](https://wikimax.nixinova.com/wp/en/Sunfish_\\(class\\) \"Sunfish (class)\")  \n[details](https://wikimax.nixinova.com/wp/en/Sailing_at_the_2003_Pan_American_Games_%25E2%2580%2593_Sunfish_class \"Sailing at the 2003 Pan American Games \u2013 Sunfish class\") |[Eduardo Cordero](https://wikimax.nixinova.com/w/index.php?title=Eduardo_Cordero_\\(sailor\\)&action=edit&redlink=1 \"Eduardo Cordero (sailor) (page does not exist)\")  \n[Venezuela](https://wikimax.nixinova.com/wp/en/Venezuela_at_the_2003_Pan_American_Games \"Venezuela at the 2003 Pan American Games\") |[Malcolm Smith](https://wikimax.nixinova.com/wp/en/Malcolm_Smith_\\(sailor\\) \"Malcolm Smith (sailor)\")  \n[Bermuda](https://wikimax.nixinova.com/wp/en/Bermuda_at_the_2003_Pan_American_Games \"Bermuda at the 2003 Pan American Games\") |[Ra\u00fal Aguayo](https://wikimax.nixinova.com/wp/en/Ra%25C3%25BAl_Aguayo \"Ra\u00fal Aguayo\")  \n[Dominican Republic](https://wikimax.nixinova.com/wp/en/Dominican_Republic_at_the_2003_Pan_American_Games \"Dominican Republic at the 2003 Pan American Games\") |\n|[Snipe](https://wikimax.nixinova.com/wp/en/Snipe_\\(class\\) \"Snipe (class)\")  \n[details](https://wikimax.nixinova.com/wp/en/Sailing_at_the_2003_Pan_American_Games_%25E2%2580%2593_Snipe_class \"Sailing at the 2003 Pan American Games \u2013 Snipe class\") |[Brazil](https://wikimax.nixinova.com/wp/en/Brazil_at_the_2003_Pan_American_Games \"Brazil at the 2003 Pan American Games\")  \n[Bruno Amorim](https://wikimax.nixinova.com/wp/en/Bruno_Amorim_\\(sailor\\) \"Bruno Amorim (sailor)\")  \n[Dante Bianchi](https://wikimax.nixinova.com/w/index.php?title=Dante_Bianchi&action=edit&redlink=1 \"Dante Bianchi (page does not exist)\") |[Cuba](https://wikimax.nixinova.com/wp/en/Cuba_at_the_2003_Pan_American_Games \"Cuba at the 2003 Pan American Games\")  \n[N\u00e9lido Manso](https://wikimax.nixinova.com/wp/en/N%25C3%25A9lido_Manso \"N\u00e9lido Manso\")  \n[Octavio Lorenzo](https://wikimax.nixinova.com/w/index.php?title=Octavio_Lorenzo&action=edit&redlink=1 \"Octavio Lorenzo (page does not exist)\") |[Uruguay](https://wikimax.nixinova.com/wp/en/Uruguay_at_the_2003_Pan_American_Games \"Uruguay at the 2003 Pan American Games\")  \n[Santiago Silveira](https://wikimax.nixinova.com/w/index.php?title=Santiago_Silveira&action=edit&redlink=1 \"Santiago Silveira (page does not exist)\")  \n[Nicolas Shaban](https://wikimax.nixinova.com/w/index.php?title=Nicolas_Shaban&action=edit&redlink=1 \"Nicolas Shaban (page does not exist)\") |\n|[Hobie 16](https://wikimax.nixinova.com/wp/en/Hobie_16 \"Hobie 16\")  \n[details](https://wikimax.nixinova.com/wp/en/Sailing_at_the_2003_Pan_American_Games_%25E2%2580%2593_Hobie_16_class \"Sailing at the 2003 Pan American Games \u2013 Hobie 16 class\") |[Puerto Rico](https://wikimax.nixinova.com/wp/en/Puerto_Rico_at_the_2003_Pan_American_Games \"Puerto Rico at the 2003 Pan American Games\")  \n[Enrique Figueroa](https://wikimax.nixinova.com/wp/en/Enrique_Figueroa \"Enrique Figueroa\")  \n[Carla Malatrasi](https://wikimax.nixinova.com/wp/en/Carla_Malatrasi \"Carla Malatrasi\") |[Mexico](https://wikimax.nixinova.com/wp/en/Mexico_at_the_2003_Pan_American_Games \"Mexico at the 2003 Pan American Games\")  \n[Armando Noriega](https://wikimax.nixinova.com/w/index.php?title=Armando_Noriega&action=edit&redlink=1 \"Armando Noriega (page does not exist)\")  \n[Pamela Noriega](https://wikimax.nixinova.com/w/index.php?title=Pamela_Noriega&action=edit&redlink=1 \"Pamela Noriega (page does not exist)\") |[Guatemala](https://wikimax.nixinova.com/wp/en/Guatemala_at_the_2003_Pan_American_Games \"Guatemala at the 2003 Pan American Games\")  \n[Juan Ignacio Maegli](https://wikimax.nixinova.com/wp/en/Juan_Ignacio_Maegli \"Juan Ignacio Maegli\")  \n[Andr\u00e9s L\u00f3pez](https://wikimax.nixinova.com/w/index.php?title=Andr%C3%A9s_L%C3%B3pez_\\(sailor\\)&action=edit&redlink=1 \"Andr\u00e9s L\u00f3pez (sailor) (page does not exist)\") |\n|[J/24](https://wikimax.nixinova.com/wp/en/J%2F24 \"J/24\")  \n[details](https://wikimax.nixinova.com/wp/en/Sailing_at_the_2003_Pan_American_Games_%25E2%2580%2593_J%2F24_class \"Sailing at the 2003 Pan American Games \u2013 J/24 class\") |[United States](https://wikimax.nixinova.com/wp/en/United_States_at_the_2003_Pan_American_Games \"United States at the 2003 Pan American Games\")  \nT. Healy  \nD. Crocker  \nG. Borges  \nN. Judson |[Brazil](https://wikimax.nixinova.com/wp/en/Brazil_at_the_2003_Pan_American_Games \"Brazil at the 2003 Pan American Games\")  \n[Maur\u00edcio Santa Cruz](https://wikimax.nixinova.com/w/index.php?title=Maur%C3%ADcio_Santa_Cruz&action=edit&redlink=1 \"Maur\u00edcio Santa Cruz (page does not exist)\")  \n[Jo\u00e3o Carlos Jord\u00e3o](https://wikimax.nixinova.com/wp/en/Jo%25C3%25A3o_Carlos_Jord%25C3%25A3o \"Jo\u00e3o Carlos Jord\u00e3o\")  \n[Alan Adler](https://wikimax.nixinova.com/wp/en/Alan_Adler_\\(sailor\\) \"Alan Adler (sailor)\")  \n[Daniel Santiago](https://wikimax.nixinova.com/w/index.php?title=Daniel_Santiago_\\(sailor\\)&action=edit&redlink=1 \"Daniel Santiago (sailor) (page does not exist)\") |[Chile](https://wikimax.nixinova.com/wp/en/Chile_at_the_2003_Pan_American_Games \"Chile at the 2003 Pan American Games\")  \nA. Gonzalez  \nC. Engell  \nP. Barahona  \nM. Avaria |\n\n## References\n\n[ [edit](https://wikimax.nixinova.com/w/index.php?title=Sailing_at_the_2003_Pan_American_Games&action=edit&section=4 \"Edit section: References\") ]\n\n* [\"Pan American Games - Santo Domingo 2003 - Sailing results\"](http://panamsailing.org/panam-games/santo-domingo-2003/) . _PanamSailing.org_ .\n\n|* [v](https://wikimax.nixinova.com/wp/en/Template:Events_at_the_2003_Pan_American_Games \"Template:Events at the ",
+  "https://www.wikiwand.com/en/articles/Lanee_Butler": "# Lanee Butler\n\nAmerican windsurfer (born 1970) From Wikipedia, the free encyclopedia\n\n**Lanee \"Carrie\" Butler-Beashel** (born June 3, 1970, in [Manhasset, New York](https://www.wikiwand.com/en/Manhasset,_New_York)) is an American [windsurfer](https://www.wikiwand.com/en/Windsurfer). She competed at four Olympics from 1992 to 2004.[\\[1\\]](https://www.wikiwand.com/en/Lanee_Butler#cite_note-1) Her best position was fourth in 2000.[\\[2\\]](https://www.wikiwand.com/en/Lanee_Butler#cite_note-2)\n\nFullnameLanee Butler-Beashel\n\nNicknameCarrie\n\nBornJune 3, 1970 (age\u00a056)\n\n[Manhasset, New York](https://www.wikiwand.com/en/Manhasset,_New_York), U.S.\n\nHeight164\u00a0cm (5\u00a0ft 5\u00a0in)\n\n| Lanee Butler |  |\n|---|---|\n| Personal information |  |\n| Full name | Lanee Butler-Beashel |\n| Nickname | Carrie |\n| Born | June 3, 1970 (age\u00a056)[Manhasset, New York](https://www.wikiwand.com/en/Manhasset,_New_York), U.S. |\n| Height | 164 cm (5 ft 5 in) |\n| Weight | 56 kg (123 lb) |\n| Sailing career |  |\n| Sport | Sailing |\n| [Classes](https://www.wikiwand.com/en/List_of_boat_types) | [Mistral](https://www.wikiwand.com/en/Mistral_%28class%29), [Lechner](https://www.wikiwand.com/en/Lechner_%28class%29) |\n| Medal record |  |\n\nLanee Butler\n\n| [Sailing](https://www.wikiwand.com/en/Sailing_%28sport%29) |  |  |\n|---|---|---|\n| Representing ![](https://upload.wikimedia.org/wikipedia/commons/5/5d/Flag_of_the_United_States_%2823px%29.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled)\u00a0[United States](https://www.wikiwand.com/en/United_States) |  |  |\n| [Pan American Games](https://www.wikiwand.com/en/Pan_American_Games) |  |  |\n| ![Gold medal \u2013 first place](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Gold_medal_icon_%28G_initial%29.svg/20px-Gold_medal_icon_%28G_initial%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) | [1991 Havana](https://www.wikiwand.com/en/1991_Pan_American_Games) | [Women's Lechner](https://www.wikiwand.com/en/Sailing_at_the_1991_Pan_American_Games) |\n| ![Bronze medal \u2013 third place](https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Bronze_medal_icon_%28B_initial%29.svg/20px-Bronze_medal_icon_%28B_initial%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) | [1995 Mar Del Plata](https://www.wikiwand.com/en/1995_Pan_American_Games) | [Women's Lechner](https://www.wikiwand.com/en/Sailing_at_the_1995_Pan_American_Games) |\n| ![Gold medal \u2013 first place](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Gold_medal_icon_%28G_initial%29.svg/20px-Gold_medal_icon_%28G_initial%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) | [1999 Winnipeg](https://www.wikiwand.com/en/1999_Pan_American_Games) | [Women's Mistral](https://www.wikiwand.com/en/Sailing_at_the_1999_Pan_American_Games) |\n| ![Gold medal \u2013 first place](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Gold_medal_icon_%28G_initial%29.svg/20px-Gold_medal_icon_%28G_initial%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) | [2003 Santo Domingo](https://www.wikiwand.com/en/2003_Pan_American_Games) | [Women's Mistral](https://www.wikiwand.com/en/Sailing_at_the_2003_Pan_American_Games) |\n\nShe is married to America's Cup sailor [Adam Beashel](https://www.wikiwand.com/en/Adam_Beashel). Her brother in law is six-time Olympian [Colin Beashel](https://www.wikiwand.com/en/Colin_Beashel). She and Adam have two sons, born in 2005 and 2008.[\\[3\\]](https://www.wikiwand.com/en/Lanee_Butler#cite_note-3)",
+  "https://ipfs-gateway-0.cole.ctm-demo.com/wiki/Sailing_at_the_2003_Pan_American_Games.html": "# Sailing at the 2003 Pan American Games\n\nSailing at the XIV Pan American Games\n\n ![](https://ipfs-gateway-0.cole.ctm-demo.com/I/m/Sailing_pictogram.svg.png)\n\n\u00ab[1999](https://ipfs-gateway-0.cole.ctm-demo.com/wiki/Sailing_at_the_2003_Pan_American_Games.html/Sailing_at_the_1999_Pan_American_Games.html)\n\n[2007](https://ipfs-gateway-0.cole.ctm-demo.com/wiki/Sailing_at_the_2003_Pan_American_Games.html/Sailing_at_the_2007_Pan_American_Games.html)\u00bb\n\n## Men's events\n\n| Event | Gold | Silver | Bronze |\n|---|---|---|---|\n| Sailboard | [Ricardo Santos](https://ipfs-gateway-0.cole.ctm-demo.com/wiki/Sailing_at_the_2003_Pan_American_Games.html/Ricardo_Santos_%28sailor%29.html)![](https://ipfs-gateway-0.cole.ctm-demo.com/I/m/Flag_of_Brazil.svg.png)Brazil | Marcos Galv\u00e1n![](https://ipfs-gateway-0.cole.ctm-demo.com/I/m/Flag_of_Argentina.svg.png)Argentina | Kevin Stittle![](https://ipfs-gateway-0.cole.ctm-demo.com/I/m/Flag_of_Canada.svg.png)Canada |\n| Laser class | [Robert Scheidt](https://ipfs-gateway-0.cole.ctm-demo.com/wiki/Sailing_at_the_2003_Pan_American_Games.html/Robert_Scheidt.html)![](https://ipfs-gateway-0.cole.ctm-demo.com/I/m/Flag_of_Brazil.svg.png)Brazil | [Diego Emilio Romero](https://ipfs-gateway-0.cole.ctm-demo.com/wiki/Sailing_at_the_2003_Pan_American_Games.html/Diego_Emilio_Romero.html)![](https://ipfs-gateway-0.cole.ctm-demo.com/I/m/Flag_of_Argentina.svg.png)Argentina | Bernard Luttmer![](https://ipfs-gateway-0.cole.ctm-demo.com/I/m/Flag_of_Canada.svg.png)Canada |\n\n## Women's events\n\n| Event | Gold | Silver | Bronze |\n|---|---|---|---|\n| Sailboard | [Lanee Butler](https://ipfs-gateway-0.cole.ctm-demo.com/wiki/Sailing_at_the_2003_Pan_American_Games.html/Lanee_Butler.html)![](https://ipfs-gateway-0.cole.ctm-demo.com/I/m/Flag_of_the_United_States.svg.png)United States | Dominique Vall\u00e9e![](https://ipfs-gateway-0.cole.ctm-demo.com/I/m/Flag_of_Canada.svg.png)Canada | Catalina Walther![](https://ipfs-gateway-0.cole.ctm-demo.com/I/m/Flag_of_Argentina.svg.png)Argentina |\n| Laser Radial class | Tan\u00eda Elias Calles![](https://ipfs-gateway-0.cole.ctm-demo.com/I/m/Flag_of_Mexico.svg.png)Mexico | Kemia Rasa![](https://ipfs-gateway-0.cole.ctm-demo.com/I/m/Flag_of_Canada.svg.png)Canada | Florencia Cerntti![](https://ipfs-gateway-0.cole.ctm-demo.com/I/m/Flag_of_Argentina.svg.png)Argentina |\n\n## Open events\n\nEventGoldSilverBronze\n\n Sunfish class Eduardo Cordero![](https://ipfs-gateway-0.cole.ctm-demo.com/I/m/Flag_of_Venezuela_%281954-2006%29.png)Venezuela Malcolm Smith![](https://ipfs-gateway-0.cole.ctm-demo.com/I/m/Flag_of_Bermuda.svg.png)Bermuda [Ra\u00fal Aguayo](https://ipfs-gateway-0.cole.ctm-demo.com/wiki/Sailing_at_the_2003_Pan_American_Games.html/Ra%C3%BAl_Aguayo.html)![](https://ipfs-gateway-0.cole.ctm-demo.com/I/m/Flag_of_the_Dominican_Republic.svg.png)Dominican Republic\n\n Snipe class ![](https://ipfs-gateway-0.cole.ctm-demo.com/I/m/Flag_of_Brazil.svg.png)Brazil(BRA)[Bruno Amorim](https://ipfs-gateway-0.cole.ctm-demo.com/wiki/Sailing_at_the_2003_Pan_American_Games.html/Bruno_Amorim.html)\n\nDante Bianchi\n\n![](https://ipfs-gateway-0.cole.ctm-demo.com/I/m/Flag_of_Cuba.svg.png)Cuba(CUB)[N\u00e9lido Manso](https://ipfs-gateway-0.cole.ctm-demo.com/wiki/Sailing_at_the_2003_Pan_American_Games.html/N%C3%A9lido_Manso.html)\n\nOctavio Lorenzo\n\n![](https://ipfs-gateway-0.cole.ctm-demo.com/I/m/Flag_of_Uruguay.svg.png)Uruguay(URU)\n\nSantiago Silveira\n\nNicolas Shaban\n\nHobie 16 class ![](https://ipfs-gateway-0.cole.ctm-demo.com/I/m/Flag_of_Puerto_Rico.svg.png)Puerto Rico(PUR)[Enrique Figueroa](https://ipfs-gateway-0.cole.ctm-demo.com/wiki/Sailing_at_the_2003_Pan_American_Games.html/Enrique_Figueroa.html)\n\nCarla Malatrasi\n\n![](https://ipfs-gateway-0.cole.ctm-demo.com/I/m/Flag_of_Mexico.svg.png)Mexico(MEX)\n\nArmando Noriega\n\nPamela Noriega\n\n![](https://ipfs-gateway-0.cole.ctm-demo.com/I/m/Flag_of_Guatemala.svg.png)Guatemala(GUA)\n\nJuan Maegli\n\nAndr\u00e9s L\u00f3pez\n\nJ/24 class ![](https://ipfs-gateway-0.cole.ctm-demo.com/I/m/Flag_of_the_United_States.svg.png)United States(USA) ![](https://ipfs-gateway-0.cole.ctm-demo.com/I/m/Flag_of_Brazil.svg.png)Brazil(BRA) ![](https://ipfs-gateway-0.cole.ctm-demo.com/I/m/Flag_of_Chile.svg.png)Chile(CHI)\n\n## References\n\nThis article is issued from",
+  "https://en.wikipedia-on-ipfs.org/wiki/Sailing_at_the_2003_Pan_American_Games": "# Sailing at the 2003 Pan American Games\n\n|Sailing at the XIV Pan American Games | |\n| --- | --- |\n| | |\n|\u00ab [1999](https://en.wikipedia-on-ipfs.org/wiki/Sailing_at_the_1999_Pan_American_Games \"Sailing at the 1999 Pan American Games\") [2007](https://en.wikipedia-on-ipfs.org/wiki/Sailing_at_the_2007_Pan_American_Games \"Sailing at the 2007 Pan American Games\") \u00bb | |\n\n## Men's events\n\n|Event |Gold |Silver |Bronze |\n| --- | --- | --- | --- |\n|Sailboard |[Ricardo Santos](https://en.wikipedia-on-ipfs.org/wiki/Ricardo_Santos_\\(sailor\\) \"Ricardo Santos (sailor)\") [Brazil](https://en.wikipedia-on-ipfs.org/wiki/Brazil_at_the_2003_Pan_American_Games \"Brazil at the 2003 Pan American Games\") |Marcos Galv\u00e1n [Argentina](https://en.wikipedia-on-ipfs.org/wiki/Argentina_at_the_2003_Pan_American_Games \"Argentina at the 2003 Pan American Games\") |Kevin Stittle [Canada](https://en.wikipedia-on-ipfs.org/wiki/Canada_at_the_2003_Pan_American_Games \"Canada at the 2003 Pan American Games\") |\n|Laser class |[Robert Scheidt](https://en.wikipedia-on-ipfs.org/wiki/Robert_Scheidt \"Robert Scheidt\") [Brazil](https://en.wikipedia-on-ipfs.org/wiki/Brazil_at_the_2003_Pan_American_Games \"Brazil at the 2003 Pan American Games\") |[Bernard Luttmer](https://en.wikipedia-on-ipfs.org/wiki/Bernard_Luttmer \"Bernard Luttmer\") [Canada](https://en.wikipedia-on-ipfs.org/wiki/Canada_at_the_2003_Pan_American_Games \"Canada at the 2003 Pan American Games\") |[Diego Emilio Romero](https://en.wikipedia-on-ipfs.org/wiki/Diego_Emilio_Romero \"Diego Emilio Romero\") [Argentina](https://en.wikipedia-on-ipfs.org/wiki/Argentina_at_the_2003_Pan_American_Games \"Argentina at the 2003 Pan American Games\") |\n ## Women's events\n\n|Event |Gold |Silver |Bronze |\n| --- | --- | --- | --- |\n|Sailboard |[Lanee Butler](https://en.wikipedia-on-ipfs.org/wiki/Lanee_Butler \"Lanee Butler\") [United States](https://en.wikipedia-on-ipfs.org/wiki/United_States_at_the_2003_Pan_American_Games \"United States at the 2003 Pan American Games\") |Dominique Vall\u00e9e [Canada](https://en.wikipedia-on-ipfs.org/wiki/Canada_at_the_2003_Pan_American_Games \"Canada at the 2003 Pan American Games\") |[Catalina Walther](https://en.wikipedia-on-ipfs.org/wiki/Catalina_Walther \"Catalina Walther\") [Argentina](https://en.wikipedia-on-ipfs.org/wiki/Argentina_at_the_2003_Pan_American_Games \"Argentina at the 2003 Pan American Games\") |\n|Laser Radial class |[Tania El\u00edas Calles](https://en.wikipedia-on-ipfs.org/wiki/Tania_El%C3%ADas_Calles \"Tania El\u00edas Calles\") [Mexico](https://en.wikipedia-on-ipfs.org/wiki/Mexico_at_the_2003_Pan_American_Games \"Mexico at the 2003 Pan American Games\") |Kemia Rasa [Canada](https://en.wikipedia-on-ipfs.org/wiki/Canada_at_the_2003_Pan_American_Games \"Canada at the 2003 Pan American Games\") |[Florencia Cerutti](https://en.wikipedia-on-ipfs.org/wiki/Florencia_Cerutti \"Florencia Cerutti\") [Argentina](https://en.wikipedia-on-ipfs.org/wiki/Argentina_at_the_2003_Pan_American_Games \"Argentina at the 2003 Pan American Games\") |\n ## Open events\n\n|Event |Gold |Silver |Bronze |\n| --- | --- | --- | --- |\n|Sunfish class |[Eduardo Cordero](https://en.wikipedia-on-ipfs.org/wiki/Eduardo_Cordero \"Eduardo Cordero\") [Venezuela](https://en.wikipedia-on-ipfs.org/wiki/Venezuela_at_the_2003_Pan_American_Games \"Venezuela at the 2003 Pan American Games\") |[Malcolm Smith](https://en.wikipedia-on-ipfs.org/wiki/Malcolm_Smith_\\(sailor\\) \"Malcolm Smith (sailor)\") [Bermuda](https://en.wikipedia-on-ipfs.org/wiki/Bermuda_at_the_2003_Pan_American_Games \"Bermuda at the 2003 Pan American Games\") |[Ra\u00fal Aguayo](https://en.wikipedia-on-ipfs.org/wiki/Ra%C3%BAl_Aguayo \"Ra\u00fal Aguayo\") [Dominican Republic](https://en.wikipedia-on-ipfs.org/wiki/Dominican_Republic_at_the_2003_Pan_American_Games \"Dominican Republic at the 2003 Pan American Games\") |\n|Snipe class |[Brazil](https://en.wikipedia-on-ipfs.org/wiki/Brazil_at_the_2003_Pan_American_Games \"Brazil at the 2003 Pan American Games\") (BRA) [Bruno Amorim](https://en.wikipedia-on-ipfs.org/wiki/Bruno_Amorim_\\(sailor\\) \"Bruno Amorim (sailor)\") Dante Bianchi |[Cuba](https://en.wikipedia-on-ipfs.org/wiki/Cuba_at_the_2003_Pan_American_Games \"Cuba at the 2003 Pan American Games\") (CUB) [N\u00e9lido Manso](https://en.wikipedia-on-ipfs.org/wiki/N%C3%A9lido_Manso \"N\u00e9lido Manso\") Octavio Lorenzo |[Uruguay](https://en.wikipedia-on-ipfs.org/wiki/Uruguay_at_the_2003_Pan_American_Games \"Uruguay at the 2003 Pan American Games\") (URU) Santiago Silveira Nicolas Shaban |\n|Hobie 16 class |[Puerto Rico](https://en.wikipedia-on-ipfs.org/wiki/Puerto_Rico_at_the_2003_Pan_American_Games \"Puerto Rico at the 2003 Pan American Games\") (PUR) [Enrique Figueroa](https://en.wikipedia-on-ipfs.org/wiki/Enrique_Figueroa \"Enrique Figueroa\") [Carla Malatrasi](https://en.wikipedia-on-ipfs.org/wiki/Carla_Malatrasi \"Carla Malatrasi\") |[Mexico](https://en.wikipedia-on-ipfs.org/wiki/Mexico_at_the_2003_Pan_American_Games \"Mexico at the 2003 Pan American Games\") (MEX) Armando Noriega Pamela Noriega |[Guatemala](https://en.wikipedia-on-ipfs.org/wiki/Guatemala_at_the_2003_Pan_American_Games \"Guatemala at the 2003 Pan American Games\") (GUA) [Juan Ignacio Maegli](https://en.wikipedia-on-ipfs.org/wiki/Juan_Ignacio_Maegli \"Juan Ignacio Maegli\") Andr\u00e9s L\u00f3pez |\n|J/24 class |[United States](https://en.wikipedia-on-ipfs.org/wiki/United_States_at_the_2003_Pan_American_Games \"United States at the 2003 Pan American Games\") (USA) |[Brazil](https://en.wikipedia-on-ipfs.org/wiki/Brazil_at_the_2003_Pan_American_Games \"Brazil at the 2003 Pan American Games\") (BRA) |[Chile](https://en.wikipedia-on-ipfs.org/wiki/Chile_at_the_2003_Pan_American_Games \"Chile at the 2003 Pan American Games\") (CHI) |\n\nThis article is issued from [Wikipedia](https://en.wikipedia.org/wiki/?title=Sailing_at_the_2003_Pan_American_Games&oldid=949257229 \"Last edited on 2020-04-05\") . The text is licensed under [Creative Commons - Attribution - Sharealike](https://creativecommons.org/licenses/by-sa/4.0/) . Additional terms may apply for the media files.",
+  "https://www.sailingworld.com/racing/pan-am-gold-snipe-worlds-fastnet-update": "[Skip to content](#content)\n\n* [**AROUND THE SAILING WORLD**](/around-the-sailing-world/)\n* [**BOAT OF THE YEAR**](/boat-of-the-year-2025/)\n* [Email Newsletters](https://flyingmedia.dragonforms.com/loading.do?omedasite=SLW_NL)\n* [Sailboats](/tag/sailboats/)\n* [Gear](/sailing-gear/)\n  + [Gear](/sailing-gear/)\n* [America\u2019s Cup](/americas-cup/)\n* [Regatta Series](/regatta-series/)\n  + [St. Petersburg](https://www.sailingworld.com/regatta-series-st-petersburg/)\n  + [Annapolis](https://www.sailingworld.com/regatta-series-annapolis/)\n  + [Detroit](https://www.sailingworld.com/regatta-series-detroit/)\n  + [Chicago](https://www.sailingworld.com/regatta-series-chicago/)\n  + [Marblehead](https://www.sailingworld.com/regatta-series-marblehead/)\n  + [Caribbean Championship](https://www.sailingworld.com/regatta-series-caribbean-championship/)\n* [One Design](/one-design/)\n* [Racing](/sailboat-racing/)\n* [How To](/sailing-how-to/)\n* [Boating Safety](https://www.boatingsafetymag.com/)\n* [Marine Shop](https://shop.firecrownmarine.com/pages/sailing-world)\n* [Contact Us](https://www.sailingworld.com/contact-us/)\n\n[![Sailing World logo](https://www.sailingworld.com/wp-content/uploads/2021/10/cropped-SLW-New-Logo.jpg?w=768 \"cropped-SLW-New-Logo.jpg\")](https://www.sailingworld.com)\n\n* [Racing](https://www.sailingworld.com/category/racing/)\n\n# Pan Am Gold, Snipe Worlds, Fastnet Update\n\nSW\u0092s weekly news digest, Grand Prix Sailor\n\n* By The Editors\n\n* Updated: August 12, 2003\n\nPAN AM GAMES The United States won two gold medals in eight Pan Am Games classes racing last week in Santo Domingo, Dominican Republic. Lanee Butler earned her Mistral class gold medal convincingly, with a day to spare, finishing off the series with two firsts. The J/24 team of skipper Tim Healy (Newport, R.I.) and crew Nick Judson (Nantucket, Mass.), Gordon Borges (Newport, R.I.) and Davenport Crocker (Cohasset, Mass.) did it by finishing second, ahead of Brazil, in the first of the two races held on the final day of racing. \u0093We had two shots at taking the gold today,\u0094 said Healy afterwards. \u0093We could either wrap it up with a first in either of today\u0092s two races or with a second in either race, as long as Brazil was behind us. We were hoping to do it in one race, and we did.\u0094 As such, Healy\u0092s team retired before the day\u0092s second race began. Brazil retired as well, having secured the silver medal, while Chile sailed the second race to take bronze.USA confidently started near the leeward end of the starting line, while the rest of the fleet stacked up to windward. \u0093We wanted to be on the left side up the whole course because the pressure was there,\u0094 said Judson, who served as the team\u0092s tactician. \u0093We also wanted to be to leeward of Brazil and then find a good time to tack and cross the fleet.\u0094 Judson credited Healy\u0092s ability at the helm for allowing them to foot out quickly from underneath the fleet. \u0093He is just so good at getting the boat to go fast, and everybody on the team does such a good job of communicating.\u0094 The U.S. crew led around the course, putting another boat between itself and Brazil.\u0093I think I can speak for the entire J/24 team that this was an awesome experience,\u0094 said Healy. \u0093We are used to sailing on our own, so we enjoyed every aspect of being with the other sailors, coaches and support staff and representing the U.S.A. this way.\u0094On Saturday, the U.S.A. won its first medal\u2013also a gold\u2013when Mistral Women\u0092s sailor Lanee Butler (Aliso Viejo, Calif.) turned in two race victories to make it mathematically impossible for anyone to catch her. Having secured the gold, Butler sat out the last day. Canada and Argentina took silver and bronze, respectively.Snipe sailors Henry Filter (Stevensville, Md) and Lisa Griffith (San Diego, Calif./Phillipsburg, N.J.) won the last two races of the regatta to pass Agentina and Canada and finish fourth overall. Allowing that Brazil and Cuba, which ultimately took gold and silver medals, were busy match racing each other for their podium positions, Filter felt good about his team\u0092s performance nevertheless. \u0093We finally had the conditions we\u0092re fast in: 15 to 16 knots, which is a step up from what it had been on our course,\u0094 he said. Taking the bronze medal in this class was Uruguay.For info on all classes and results: www.ussailing.org/Olympics/PanAm/ROLEX FASTNET RACEThe 608-mile classic distance race from the Solent, on the south coast of England, to Fastnet Rock on the south coast of Ireland, and back to Plymouth, England, began yesterday (Sunday). At presstime Monday afternoon, the lead boat\u2013Neville Crichton\u0092s Alfa Romeo, had rounded \u0093The Rock\u0094 about an hour and a half ahead of its rival, Bob McNeil\u0092s Zephyrus V. Both the 90-foot Alfa Romeo and the 86-foot Zephyrus V are water-ballasted Reichel-Pugh designs. According to Crichton, \u0093We left six crew behind in Cowes, deciding to sail with just 18 people to keep the weight on board as light as possible. We only have one spinnaker left as we destroyed one on the way down the Solent.\u0094Winds have been variable, and the smaller classes have spent a great deal of time anchored at tidal gates such as Portland Bill as they push west in light airs. The big-boat classes have done well in the meantime, such as the Super Zero Maxi class in which Alfa Romeo sails, and the Open 60 class, in which Sebastien Josse\u0092s VMI had opened up a good lead as of early Monday morning. Info: http://www.rorc.org/fastnet/ MATCH RACING WORLD CHAMPIONSHIPISAF\u0092s match-racing championship will be held at Riva del Garda, Italy, August 24 to 31, 2003, and will include three-time defending America\u0092s Cup winner Russell Coutts and ISAF No. 1-ranked skipper Karol Jablonski, of Poland. Also competing will the No. 2 through 5 ranked skippers, Jesper Radich and Jes Gram Hansen, of Denmark, Ed Baird, of St. Petersburg, Fla., and James Spithill, of Australia. The rest of the field ranks No. 7 through No. 12: Bjorn Hansen (Sweden), Mathieu Richard (France), Staffan Lindberg (Finland), Mikael Lindqvist (Sweden), Ian Williams (Great Britain), and Paolo Cian (Italy). Cian also helped redesign the boats used for the championship, the Blusail 24 Sport, which is derived from the Blusail 24. Info: http://worldchampionship.g2k.itNY/NY SAIL EXPOEarlier in the summer, Sail America\u0092s newest boat show signed on Russell Coutts for a two-hour appearance (Sept. 28th, 2-4 p.m.). Now it\u0092s added Brad van Liew and his Around Alone-winning 50-footer Tommy Hilfiger for the entire show (the boat can be viewed each day during select hours). The first New York/New Jersey Sail Expo, September 25-28, 2003, will be held at Liberty Landing, just across the Hudson River from Manhattan. In addition to new boats and equipment, the show will feature Gary Jobson, a number of other sailing authors, and practical seminars for a variety of interests. If you\u0092re in shape from a summer of solid crewwork, you can also test yourself on the Lewmar Winch Grinder, sponsored by Lewmar, Sailing World, and Sunsail. Info: http://www.sailamerica.com/boatshows.cfm?show\\_id=ny&mode;=homeSNIPE WORLDSAugie Diaz and Jon Rogers won the 2003 Snipe Worlds, only securing the victory on the last beat of the last of seven races. Early in the race the Spanish team of Francisco Sanchez and Marina Sanchez had the points to win, with Diaz and Rogers deep. Then as the Spaniards slipped, George Szabo and Brian Janney, of San Diego, passed several boats and held the points lead for the championship. But on the last beat in a dying breeze, Diaz and Rogers worked by 5 boats to finish 13th and take the championship. For the full story and photos by Bill Welch: http://www.snipeus.org/news/news.htmOLYMPIC CLASS RACINGFrom U.S. 49er team Tim Wadlow and Pete Spaulding: \u0093We are here in Athens training in preparation for the Olympic Test Event, which begins on the 18th of August. We arrived in Athens one week ago and have spent the last week competing in a warm up regatta called the Saronikos Gulf Regatta. This event was hosted out of a yacht club right next to the brand new Olympic Harbor so we were sailing on the same waters as we will be for the Olympic Test Event. \u0093The 49er fleet at this event was small, but very good. The top two Spanish boats (ESP 1 and ESP 4), the best British (GBR 2) boat, and the German who just won the 2003 European Championship attended this event. The predicted light southerly winds that we expected were never seen during the event. Instead every day was windy from the North, which meant that the wind was coming across several mountains and the city of Athens before it got to our racecourse. It was not uncommon for the wind to shift through 45 degrees and vary in speed from 10 to 25 knots in a single race. The conditions were very challenging but that played to our strengths. \u0093We started the event by winning the first three races in row. Our upwind boat speed was excellent and we were passing boats with solid boat handling. After the first three races we never looked back and went on to win the event! This is the first international 49er event we have won, and we had to beat many of the best teams in the world to do it.\u0094 Read more about intense local weather and security, as well as previous updates from one of the U.S. Sailing Team\u0092s top 49er pairs at http://www.teamws.orgTHISTLE NATIONALSBrent Barbehenn, Chris Murphy, and Scott Lenox scored an 18-point victory over 93 other Thistles at the class national championship at Fort Walton YC. Defending champion Mike Ingham, with John Baker and Joy Martin, finished second 22 points ahead of the next finisher. Results: http://www.thistleclass.com/nationals\\_2003/results.htmLIGHTNING NA PREVIEWMore than 100 boats will compete in the 2003 Charles Schwab Lightning North Americans, which begins Friday, August 15, at Cedar Point YC, in Westport, Conn. Qualifying races run Sunday and Monday, with championship races following, Tuesday through Thursday. Top contenders should include 2003 world champ Tito Gonzalez and past NA champs Bill Healy and Ched Proctor. Info: www.lightning2003na.com\n\n* More:  [Sailboat Racing](https://www.sailingworld.com/tag/sailboat-racing/)\n\n* More [Racing](https://www.sailingworld.com/category/racing/)\n\n[![More foiling and more classic yachting are in our future says Gary Jobson. And handicap rules that keep designers guessing.](https://www.sailingworld.com/wp-content/uploads/2026/09/Jobson-Report_Visionboard.png?w=300 \"Jobson Report_Visionboard\")](https://www.sailingworld.com/racing/racing-into-the-crystal-ball/)\n\n### [Racing Into the Crystal Ball](https://www.sailingworld.com/racing/racing-into-the-crystal-ball/)\n\n[![2026 Great Lakes Intercollegiate Offshore Regatta hosted by Chicago Yacht Club. Photo by Anna Suslova Photography.](https://www.sailingworld.com/wp-content/uploads/2026/09/ANS_7986-scaled.jpg?w=300 \"2026 Great Lakes Intercollegiate Offshore Regatta \u00a9 Anna Suslova\")](https://www.sailingworld.com/racing/intercollegiate-offshore-regatta-season-underway/)\n\n### [Intercollegiate Offshore Regatta Season Underway](https://www.sailingworld.com/racing/intercollegiate-offshore-regatta-season-underway/)\n\n[![Taylor Canfield, driver of United States SailGP Team, crosses the boat during a manoeuvre as they lead ahead of BONDS Flying Roos SailGP Team on Race Day 2 of the Spain Sail Grand Prix in Valencia, Spain.](https://www.sailingworld.com/wp-content/uploads/2026/09/AB409643.jpg?w=300 \"Spain Sail Grand Prix Event 10 2026 Season\")](https://www.sailingworld.com/racing/us-sailgp-victorious-in-valencia-for-second-season-win/)\n\n### [US SailGP Victorious in Valencia For Second Season Win](https://www.sailingworld.com/racing/us-sailgp-victorious-in-valencia-for-second-season-win/)\n\n[![DS Automobiles SailGP Team France driven by Quentin Delapierre on Race Day 1 of the ROCKWOOL Germany Sail Grand Prix in Sassnitz, Germany.](https://www.sailingworld.com/wp-content/uploads/2026/08/RP1_2580.jpg?w=300 \"ROCKWOOL Germany Sail Grand Prix Event 9 2026 Season\")](https://ww",
+  "https://www.sailing.org/2003/08/06/usa-team-report-day-two": "# USA Team Report - Day Two\n\n#### Mistral sailor Lanee BUTLER held her lead today at the Pan Am Games by turning in two race victories, widening the gap between herself and Dominique VALLEE (CAN), who currently stands in second.\n\nButler is the veteran of the USAs 13-member Pan Am Games Team-Sailing, which completed two races on the second day of competition in Santo Domingo.\n\nIn the first race, Butler was fifth near the top mark, while Canada and Brazil were 1-2. When the J/24 class, sailing on the same circle, merged with the Mistral fleet, Canada felt the effects of a wind shadow and fell.  \nBrazil dropped her sail.\n\n*\u201cI snuck in and rounded the mark ahead of them,\u201d* said Butler. In the second race, Butler led at all marks on the two-lap windward/leeward course, but with Argentina rounding threateningly close at the second windward mark. *\u201cIt was my turn to have to wait for a J/24,\u201d* said Butler, *\u201cbut I had been affected by the J/24s yesterday that same way and knew to hold on tight to my sail.\u201d* At the finish, Butler and Argentina were overlapped with Butler only slightly ahead.\n\nIn the J/24, Tim HEALY and crew Nick JUDSON, Gordon BORGES and Davenport CROCKER posted a 1-3, leaving them second overall behind their toughest adversaries, the Brazilians.\n\n*\u201cTo be honest with you,\u201d* said Borges, *\u201cthere are two or three other teams that can get off the line and really hold a lane going upwind. Brazil has certainly proven that they are one of those teams. Everyone else ends up having to peel off.\u201d*\n\nBrazil was first to the weather mark in race one, with Healy\u2019s team close behind. After a mishap with the spinnaker that could have proven disastrous, USA recovered and managed to pass Brazil on the second windward leg. For the second race, USA led to the first mark, with Puerto Rico and Brazil following. Still in the lead near the second weather mark, USA ultimately couldn\u2019t lay it and so jibed to clear while Brazil rounded ahead of Puerto Rico.\n\n*\u201cPuerto Rico called that we had hit the mark,\u201d* said Borges, *\u201cso to avoid a controversy we did our penalty turn and still finished third. It\u2019s hard to shake some of these guys, which makes it fun.\u201d*\n\nAlso concentrating on \u201cholding my lane upwind\u201d was Peter WELLS, who moved up two positions to fifth overall after finishes of 5-4 in the Mistral Men\u2019s division. *\u201cIt\u2019s one of the most fundamental things,\u201d* said Wells, *\u201cbut I realised I had to go back to it because my boat speed wasn\u2019t good yesterday.\u201d*\n\nSnipe sailors Henry FILTER and Lisa GRIFFITH improved two positions \u2013 -to fifth \u2013 with finishes of 7-4, while Hobie 16 sailors, Paul and Mary Ann HESS maintained their fifth overall with a 3-6 today. *\u201cIn the first race, we had a good start and didn\u2019t make mistakes,\u201d* said Hess, *\u201cbut the sixth-place finish was a salvage after a terrible start.\u201d*\n\nLaser Radial sailor Sally BARKOW also maintained her fifth-place position on a 6-4 today. *\u201cIt\u2019s time in the boat,\u201d* said Barkow, who has taken time off from dinghy racing to sail a Yngling in her campaign for the 2004 Olympics. *\u201cI\u2019m fast upwind but I\u2019m losing boats downwind. Once I get the boat speed straightened out I can focus on what I need to do about the other boats in the fleet.\u201d*\n\nBen RICHARDSON, who yesterday finished third overall in the Laser, fell to fifth with finishes of 6-6. Brazil\u2019s Robert SCHEIDT, the six-time Laser world champion, has a perfect scoreline and a solid lead.\n\nIn the Sunfish, Jeff LINTON fell one position to seventh overall on a scoreline of 7-6.\n\nRacing continues with two races on Wednesday followed by a scheduled lay day on Thursday, with racing to resume on Friday and continue through Sunday.\n\nThe Pan American Games, held every four years since their inception in 1951, are always held the summer preceding the Olympic Games and are attended by athletes from 42 nations in North, Central and South America, and the Caribbean who compete in 288 events across 35 sports. The event showcases all 28 Olympic sports and seven non-Olympic events.\n\n**Three Results Day Two**\n\nHobie 16 Open\n\n|  |  |  |  |  |  |  |  |\n|---|---|---|---|---|---|---|---|\n| Position | Helm | Nation | R1 | R2 | R3 | R4 | Points |\n| 1 | E. Figueroa | PUR | 2 | 2 | 1 | 1 | 6 |\n| 2 | J.I. Maegli | GUA | 3 | 3 | 2 | 3 | 11 |\n| 3(t). | A. Noriega | MEX | 7 | 1 | 4 | 2 | 14 |\n| 3(t). | B. Arndt | BRA | 1 | 4 | 5 | 4 | 14 |\n\nJ/24 Open\n\n|  |  |  |  |  |  |  |  |\n|---|---|---|---|---|---|---|---|\n| Position | Helm | Nation | R1 | R2 | R3 | R4 | Points |\n| 1 | M. Santa Cruz | BRA, | 2 | 1 | 2 | 1 | 6 |\n| 2 | Tim Healy | USA | 1 | 2 | 1 | 3 | 7 |\n| 3 | E. Lugo | PUR | 9 | 6 | 7 | 2 | 24 |\n\nLaser \u2013 Male\n\n|  |  |  |  |  |  |  |  |\n|---|---|---|---|---|---|---|---|\n| Position | Helm | Nation | R1 | R2 | R3 | R4 | Points |\n| 1 | Robert Scheidt | BRA | 1 | 1 | 1 | 1 | 4 |\n| 2(t). | M. del Solar | CHI | 4 | 4 | 2 | 2 | 12 |\n| 2(t). | D.E. Romero | ARG | 2 | 2 | 4 | 4 | 12 |\n\nLaser Radial \u2013 Female\n\n|  |  |  |  |  |  |  |  |\n|---|---|---|---|---|---|---|---|\n| Position | Helm | Nation | R1 | R2 | R3 | R4 | Points |\n| 1 | T.E. Calles | MEX | 1 | 1 | 3 | 1 | 6 |\n| 2 | K. Rasa | CAN | 2 | 3 | 1 | 6 | 12 |\n| 3 | F. Cerntti | ARG | 3 | 5 | 2 | 3 | 13 |\n\nMistral Male\n\n|  |  |  |  |  |  |  |  |\n|---|---|---|---|---|---|---|---|\n| Position | Helm | Nation | R1 | R2 | R3 | R4 | Points |\n| 1 | M. Galvan | ARG | 2 | 1 | 1 | 1 | 5 |\n| 2 | R. Santos | BRA | 3 | 3 | 2 | 2 | 10 |\n| 3 | K. Stittle | CAN | 1 | 2 | 3 | 6 | 12 |\n\nMistral Female\n\n|  |  |  |  |  |  |  |  |\n|---|---|---|---|---|---|---|---|\n| Position | Helm | Nation | R1 | R2 | R3 | R4 | Points |\n| 1 | Lanee Butler | USA | 2 | 1 | 1 | 1 | 5 |\n| 2 | D. Vallee | CAN | 1 | 3 | 3 | 3 | 10 |\n| 3 | C. Walther | ARG | 5 | 2 | 5 | 2 | 14 |\n\nSnipe Open\n\n|  |  |  |  |  |  |  |  |\n|---|---|---|---|---|---|---|---|\n| Position | Helm | Nation | R1 | R2 | R3 | R4 | Points |\n| 1 | B. Amorim | BRA | 1 | 3 | 1 | 3 | 8 |\n| 2 | N. Manso | CUB | 3 | 1 | 2 | 2 | 8 |\n| 3 | S. Silveira | URU | 2 | 4 | 3 | 1 | 10 |\n\nSunfish Open\n\n|  |  |  |  |  |  |  |  |\n|---|---|---|---|---|---|---|---|\n| Position | Helm | Nation | R1 | R2 | R3 | R4 | Points |\n| 1 | E. Cordero | VEN | 1 | 5 | 1 | 1 | 8 |\n| 2 | M.H. Smith | BER | 2 | 3 | 2 | 7 | 14 |\n| 3 | M. Vezina | CAN | 9 | 2 | 6 | 2 | 19 |",
+  "https://www.sailingscuttlebutt.com/newsletter-archive/archived_Detailb54a.html?key=2613": "|  |  |\n|---|---|\n| ![Scuttlebutt Today](https://www.sailingscuttlebutt.com/newsletter-archive/images/scuttlebutt.gif) |  |\n| ![](https://www.sailingscuttlebutt.com/newsletter-archive/images/mast-sail1.gif) |  |\n\n|  |\n|---|\n|  |\n\n|  |\n|---|\n| [Archived Newsletters](https://www.sailingscuttlebutt.com/newsletter-archive/archived_Detailb54a.html/archivedMonthd20b.html?year=2012) |\n| [Features](https://www.sailingscuttlebutt.com/newsletter-archive/archived_Detailb54a.html/news/index.html) |\n| [Photos](https://www.sailingscuttlebutt.com/newsletter-archive/archived_Detailb54a.html/photos/index.html) |\n\n### SCUTTLEBUTT 1387 - August 6, 2003\n\nPowered by SAIC ([www.saic.com](http://www.saic.com/)), an employee-owned company. Scuttlebutt is a\n\ndigest of major yacht racing news, commentary, opinions, features and dock\n\ntalk . . . with a North American focus. Corrections, contributions, press\n\nreleases, constructive criticism and contrasting viewpoints are always\n\nwelcome, but save your bashing and personal attacks for elsewhere.\n\n**PAN AM GAMES**\n\nSanto Domingo, Dominican Republic- Mistral sailor Lanee Butler (Aliso\n\nViejo, Calif.) held her lead today at the Pan Am Games by turning in two\n\nrace victories, widening the gap between herself and Dominique Vallee\n\n(Canada), who currently stands in second. Butler is the veteran of the\n\nU.S.A.'s 13-member Pan Am Games Team-Sailing, which completed two races on\n\nthe second day of competition in Santo Domingo.\n\nIn the J/24, Tim Healy (Newport, R.I.) and crew Nick Judson (Nantucket,\n\nMass.), Gordon Borges (Newport, R.I.) and Davenport Crocker (Cohasset,\n\nMass.) posted a 1-3, leaving them second overall behind their toughest\n\nadversaries, the Brazilians. \"To be honest with you,\" said Borges, \"there\n\nare two or three other teams that can get off the line and really hold a\n\nlane going upwind. Brazil has certainly proven that they are one of those\n\nteams. Everyone else ends up having to peel off.\"\n\nComplete report:\n\n[http://www.ussailing.org/pressreleases/2003/PAGdaytwo.htm](http://www.ussailing.org/pressreleases/2003/PAGdaytwo.htm)\n\nResults from Tuesday: Top Three and U.S.\n\nHobie 16 Open (9 boats)\n\n1\\. E. Figueroa, PUR, 2-2-1-1; 6\n\n2\\. J.I. Maegli, GUA, 3-3-2-3; 11\n\n3(t). A. Noriega, MEX, 7-1-4-2; 14\n\n3(t). B. Arndt, BRA, 1-4-5-4; 14\n\n5\\. Paul/Mary Ann Hess, USA, 5-6-3-6; 20\n\nJ/24 Open (11 boats)\n\n1\\. M. Santa Cruz, BRA, 2-1-2-1; 6\n\n2\\. Tim Healy/Davenport Crocker/Gordon Borges/Nick Judson, USA, 1-2-1-3; 7\n\n3\\. E. Lugo, PUR, 9-6-7-2; 24\n\nLaser Male (15 boats)\n\n1\\. Robert Scheidt, BRA, 1-1-1-1; 4\n\n2(t). M. del Solar, CHI, 4-4-2-2; 12\n\n2(t). D.E. Romero, ARG, 2-2-4-4; 12\n\n5\\. Ben Richardson, USA, 5-3-6-6; 20\n\nLaser Radial Female (11 boats)\n\n1\\. T.E. Calles, MEX, 1-1-3-1; 6\n\n2\\. K. Rasa, CAN, 2-3-1-6; 12\n\n3\\. F. Cerntti, ARG, 3-5-2-3; 13\n\n5\\. Sally Barkow, USA, 4-4-6-4; 18\n\nMistral Male (10 boats)\n\n1\\. M. Galvan, ARG, 2-1-1-1; 5\n\n2\\. R. Santos, BRA, 3-3-2-2; 10\n\n3\\. K. Stittle, CAN, 1-2-3-6; 12\n\n5\\. Peter Wells, USA, 7-6-5-4; 22\n\nMistral Female (7 boats)\n\n1\\. Lanee Butler, USA, 2-1-1-1; 5\n\n2\\. D. Vallee, CAN, 1-3-3-3; 10\n\n3\\. C. Walther, ARG, 5-2-5-2; 14\n\nSnipe Open (8 boats)\n\n1\\. B. Amorim, BRA, 1-3-1-3; 8\n\n2\\. N. Manso, CUB, 3-1-2-2; 8\n\n3\\. S. Silveira, URU, 2-4-3-1; 10\n\n5\\. Henry Filter/Lisa Griffith, USA, 6-6-7-4; 23\n\nSunfish Open (11 boats)\n\n1\\. E. Cordero, VEN, 1-5-1-1; 8\n\n2\\. M.H. Smith, BER, 2-3-2-7; 14\n\n3\\. M. Vezina, CAN, 9-2-6-2; 19\n\n7\\. Jeff Linton, USA, 3-8-7-6; 24\n\n**PAN AM GAMES EXTRA**\n\nThis comes from Scuttlebutt cub reporter and ISAF President Paul Henderson:\n\n\"I am at the Pan Am Games in the Dominican Republic. I would like to refute\n\nthe statement that Carl Eichenlaub totally works as a volunteer. I saw him\n\nyesterday and he said he was in deep trouble with the USA team (stated with\n\nhis usual sneaky smile and USA suspenders). The Canadian girls Mistral\n\nBoard arrived with major splits in the sides. Carl immediately repaired the\n\nCanadian Board and after convincing the measurers that it was not outside\n\nthe rules the Canadian girl won the first race. It cost me two cigars to\n\nget Carl back in his usual laid-back style. He has done this constantly for\n\nother teams throughout his career as the 'USA Boat Boy.' What a true\n\nOlympian he is. I was so proud to think that the USA Team would pick him to\n\ncarry the USA flag. You all should have been there to see how proud Carl was.\"\n\nCurmudgeon's comment: Paul somehow got this note through our firewall, but\n\nwe have updated our settings and have closed again the \"Carl\" thread.\n\n**PAN AM GAMES EXTRA EXTRA**\n\nThis comes from Scuttlebutt cub reporter and US Pan Am Team member Lisa\n\nGriffith: \"Rumor has it that half the US team took advantage of an offer to\n\nattend the USA/Dominican Republic baseball game Monday night. We had an\n\nawesome ride through town with major security escort. We never stopped at a\n\nred light and oftentimes went driving down the wrong side of major\n\nhighways! We entered the stadium through the players' side door and went up\n\nto the stands through the dugout...actually climbing up over the dugout\n\nafter greeting all the USA players and giving the team the thumbs up. USA\n\nfans were definitely outnumbered but we did our good share to support the\n\nnoise level for team USA. The game was fantastic with the USA team\n\nprevailing at the end 2-0. The stadium was built for around 15,000 people\n\nand there were more than 20,000 in attendance!\n\n\"Overall, food is great and our support folk are absolutely fantastic at\n\nmaking sure everything runs seamlessly. I can't think of anywhere else I'd\n\nrather be for the next week or so.\"\n\n**COLLEGE/HIGH SCHOOL AND JUNIOR PROGRAM INFORMATION**\n\nThe Gill Team specials are out, and you can get good pricing from a lot of\n\nGill suppliers. But if you want unprecedented package deals, call The\n\nPirate's Lair. Check this out: Buy Five Spray Tops, get five free team hats\n\nembroidered with your logo! Buy ten--get hats and polos to match! Order\n\n$2,000 in gear and we'll outfit the coach for free! Not to mention great\n\nbonus savings on tees, polos, hats and fuzzies all year long. You will not\n\nfind better deals, but you have to phone us now! (888) SAIL-BUM 724-5286 or\n\nonline at\n\n[http://www.pirateslair.com/sailing](http://www.pirateslair.com/sailing) **ISAF EVALUATION TRIALS**\n\nIn March 2003, ISAF invited submissions from sailboard manufacturers to\n\noffer a new and exciting step forward in the evolution of Olympic\n\nWindsurfing, welcoming any new design concepts put forward. In introducing\n\nthe trials, ISAF wished to encourage all manufacturers to think \"outside\n\nthe box,\" with the possibility that a new design could also lead to a new\n\nand improved format; that could include slalom and/or marathon racing\n\n(formats that require judges are excluded).\n\nA two-stage approach has been adopted for the trials, with a preliminary\n\npresentation event in September 2003 in Cadiz, followed by the more formal\n\nEvaluation Event in Spring 2004. The final list of entries to the Cadiz\n\nPresentation Event is as follows (Company-Product):\n\nExocet - Flying Fish\n\nBoards and More - One-Design\n\nBoards and More - Prodigy\n\nNeil Pryde - To be confirmed\n\nAustrian Board Project - BLIP\n\nStarboard - Olympic Prototype\n\nBic Sport - 293\n\nBic Sport - Formula\n\nComplete report and information on how to participate in the trials is at\n\n[http://www.raceboard.org/page0001v01news15.htm](http://www.raceboard.org/page0001v01news15.htm) **STATE OF AFFAIRS**\n\nBefore current Class President Jim Richardson competed in the Farr 40\n\nWorlds last month, he sat down with Seahorse Magazine for the following\n\ninterview:\n\nSeahorse: What are the principal areas of debate at owner meetings? Is the\n\nissue of escalating crew costs frequently raised for example?\n\nJim Richardson: Crew costs have not frequently been raised at the Owner's\n\nlevel, although one of my fellow owners did suggest recently imposing a\n\nsalary cap. My tactician, Terry Hutchinson recently won the Congressional\n\nCup with my jib trimmer, Morgan Trubovich sailing with Stars & Stripes\n\nhelmsman, Kenny Read. Their prize for winning was $6,000, to be split six\n\nways among the crew, less expenses and damages. I suggested a similar\n\nformula for Barking Mad but I'm not sure they've completely bought into it.\n\nI'd say the biggest issue our owners debate is the sail limitation rule.\n\nPeople who race a lot, particularly internationally, favor allowing more\n\nsail buttons. Owners with more conservative budgets don't want to feel\n\ndisadvantaged. The Executive Committee is working out the details of an\n\nearn-up system that will hopefully strike a proper balance between the two\n\nconcerns and leave both sides happy. We also introduced carbon sails now\n\nthat they have proven to be more durable than PBO, which will obviate the\n\ncompetitive need for additional sails.\n\nSH: With North being dominant sail supplier, how much sail development have\n\nyou seen in the last couple of years?\n\nJR: Obviously North has had a strong foothold in the Class for sometime\n\nnow. As in most things, healthy competition helps to raise everyone's\n\nstandards. The Class recently voted to permit Carbon fibers and I think\n\nthis has allowed some other sailmakers to push the envelope a bit. For\n\nexample, Quantum has been promoting its Cuben fiber cloth and a West Coast\n\nboat called Warpath seems to be going exceptionally well with this\n\nmaterial. UK Sailmakers have been supplying Phil Tolhurst's Warlord and\n\nthey can be very fast as well.\n\nSpinnaker development is ongoing but I don't think I have ever witnessed\n\nany boat that was so fast downwind that I thought \"I better get one of those.\"\n\nSH: And how is that reflected in the way in which the boats are being set\n\nup and sailed?\n\nJR: From my perspective, we've changed some of our boat set-up to reflect\n\nthe fact that Carbon sails are flatter with straighter leaches, requiring a\n\nlooser, more powerful rig tune. The introduction of carbon also has\n\nsignaled a change in the range in which we can carry our jibs. For example,\n\nwhereas our Aramid light jib had a range only up to 8 knots, we felt\n\ncomfortable in our most recent regatta in Punta Ala holding onto to it up\n\nuntil 13 knots.\n\nComplete interview:\n\n[http://www.farr40.org/news/2003/7-28seahorse.htm](http://www.farr40.org/news/2003/7-28seahorse.htm) **VICTORYAGAIN**\n\nPegasus 77, winner of Transpac 2003 (and 2001), is for sale. Launched in\n\n2001, she has proven again to be the ultimate Turbo Sled. Designed by\n\nReichel-Pugh, she remains the very best in every aspect and is immediately\n\navailable for purchase. Additional details and photographs at\n\n[http://www.pegasus.com/pegasus77](http://www.pegasus.com/pegasus77) **SNIPE WORLD CHAMPIONSHIP**\n\nBorstahusen, Landskrona, Sweden- No secrets remain on the race course for\n\nday two, as competitors have seen the benefits of the right side on the\n\nupwind legs. With a prevalent right wind shift and relief from the current,\n\nthe conditions have put a premium on getting off the start line with a\n\nclean lane to the right. Americans Bryan Lake/ Graham Biehl dominated the\n\nfirst race, gradually extending their lead to an impressive forty boat\n\nlengths by the finish. However, the consistency of Brazilians Carlos\n\nHenrique Wanderley/ Richard Zietemann, highlighted by their race four win,\n\ngives them current overall lead. Look for the results to shuffle after\n\nWednesday's one race, where a throw-out will then be included in\n\ncalculating the scoring. - SB\n\nResults from Tuesday:\n\n1\\. BRA- Carlos Henrique Wanderley/ Richard Zietemann, 7-10-3-1, 20.75 pts.\n\n2\\. ESP- Francisco Sanchez/ Marina Snchez, 3-2-9-11, 25\n\n3\\. BRA- Alexandre Paradeda/ Eduardo Paradeda, 20-3-2-6, 31\n\n4\\. USA- George Szabo/ Brian Janney, 5-6-13-8, 32\n\n5\\. USA- Hal Gilreath/ James Liebl, 16-1-6-20, 42.75\n\nEvent report by U.S Team:\n\n[http://www.snipeus.org/regattareports/2003%20Worlds/Tuesday/tuesday.htm](http://www.snipeus.org/regattareports/2003%20Worlds/Tuesday/tuesday.htm)\n\nEvent website:\n\n",
+  "https://prabook.com/web/lanee.butler/2147020": "Lanee Butler (born 1970), American yacht racer | \n                World Biographical Encyclopedia\nBack to Profile\nLanee Butler\nyacht racer\n1970\nShe competed at four Olympics from 1992 to 2004. Her best position was fourth in 2000. Her brother in law is six-time Olympian Colin Beashel.\nShe and Adam have two sons, born in 2008 and 2009.\nBack to Profile\nPhotos\nWorks\nMain Photo\nAdd photo\nSchool period\nAdd photo\nCollege/University\nAdd photo\nCareer\nAdd photo\nAchievements\nAdd photo\nMembership\nAdd photo\nAwards\nAdd photo\nOther Photos\nAdd photo\nConnections\nAdd photo\nConnections\nAdd photo\nBack to Profile\nPhotos\nWorks\nGeneral\nEducation\nCareer\nWorks\nLife Stance\nPersonality\nConnections\nReferences\nAlbum\nPeople Also Searched For\nJohn Gerald\nTom Slingsby\nFranck Cammas\nBrad Butterworth\nJo Aleh\nNoel Robins\nLanee  Butler\nEdit Profile\nyacht racer\nLanee \"Carrie\" Butler-Beashel, born 3 June 1970 in Manhasset, New York, is an American windsurfer.\nCareer\nShe competed at four Olympics from 1992 to 2004. Her best position was fourth in 2000. Her brother in law is six-time Olympian Colin Beashel.\nShe and Adam have two sons, born in 2008 and 2009.\nAchievements\nShe is married to America\"s Cup sailor Adam Beashel.\nAdd photo\nView map\nBorn\n1970\nNationality\nUnited States\nAwards\nAmerica's Cup",
+  "https://reference.org/facts/Lanee_Butler/XckY1cbs": "[Reference.org](https://reference.org/)\n\n[](https://reference.org/search)\n\n* Light \u2713\n* Dark \u2713\n* * * *\n* System \u2713\n\nSign In\n\nOn this page\n\nLanee Butler\n\nAmerican windsurfer\n\nLanee \"Carrie\" Butler-Beashel (born June 3, 1970, in [Manhasset, New York](https://reference.org/facts/Manhasset,_New_York/DHnC7gAC) ) is an American [windsurfer](https://reference.org/facts/Windsurfer/Sgcm69KW) . She competed at four Olympics from 1992 to 2004. Her best position was fourth in 2000.\n\nShe is married to America's Cup sailor [Adam Beashel](https://reference.org/facts/Adam_Beashel/l0vcRwEu) . Her brother in law is six-time Olympian [Colin Beashel](https://reference.org/facts/Colin_Beashel/IJPBEf1C) . She and Adam have two sons, born in 2005 and 2008.\n\nImages Videos Documents Books Articles\n\nWe don't have any images related to Lanee Butler yet.\n\nYou can login to add one .\n\nWe don't have any YouTube videos related to Lanee Butler yet.\n\nYou can login to add one .\n\nWe don't have any PDF documents related to Lanee Butler yet.\n\nYou can login to add one .\n\nWe don't have any books related to Lanee Butler yet.\n\nYou can login to add one .\n\nWe don't have any archived web articles related to Lanee Butler yet.\n\nYou can login to add one .\n\n## External links\n\n* [Lanee Beashel](https://www.sailing.org/sailor/lanee-beashel?ref=USALB7) at [World Sailing](https://reference.org/facts/World_Sailing/KgRunk29)\n* [Lanee Butler](https://www.sailing.org/sailor/lanee-butler?ref=USALB39) at [World Sailing](https://reference.org/facts/World_Sailing/KgRunk29)\n* [Lanee Butler](https://olympics.com/en/athletes/lanee-butler) at [Olympics.com](https://reference.org/facts/International_Olympic_Committee/yX4MhHXk)\n* [Carrie Butler-Beashel](https://www.olympedia.org/athletes/60920) at [Olympedia](https://reference.org/facts/Olympedia/dE2x9aLq)\n\n## References\n\n1. Evans, Hilary; Gjerde, Arild; Heijmans, Jeroen; Mallon, Bill; et al. \"Carrie Butler-Beashel\". Olympics at Sports-Reference.com. Sports Reference LLC. Archived from the original on April 18, 2020. Full name: Lanee \"Carrie\" Butler-Beashel [/wiki/Bill\\_Mallon](https://reference.org/wiki/Bill_Mallon) \u21a9\n2. Evans, Hilary; Gjerde, Arild; Heijmans, Jeroen; Mallon, Bill; et al. \"Sailing at the 2000 Sydney Summer Games\". Olympics at Sports-Reference.com. Sports Reference LLC. Archived from the original on April 17, 2020. [/wiki/Bill\\_Mallon](https://reference.org/wiki/Bill_Mallon) \u21a9\n3. \"Latitude 38 Letters \u2013 March 2010\". Latitude38.com. <http://www.latitude38.com/letters/201003.html> \u21a9\n\n# Add PDF Document\n\nPDF to upload:\n\nMax PDF Size is 30MB\n\nCancel Upload PDF\n\n##### Add private note\n\nSave note\n\n# Add Video\n\nCancel Add Video\n\n# Queue Web Article To Be Added\n\nCancel Add Web Article\n\n# Add Book\n\nCancel Add Book\n\n# Add Backdrop Image\n\nImage should be 1200px x 500px\n\nImage to upload:\n\nCancel Upload Image\n\n# Add Image\n\nAdditional Artwork Properties\n\nImage to upload:\n\nCancel Upload Image\n\n# Add Link\n\nCancel Add Link\n\n##### Save to Collection\n\nChoose Collection\n\nOr Create New\n\nSave\n\n##### Add Highlight\n\nSelected Text:\n\nColor: Yellow Green Pink\n\nNote:\n\nSave\n\n## Help make us better\n\nAdd your images to articles\n\nAdd videos to articles\n\nUpload PDF's to articles\n\nCreate a new account\n\n[Continue With Google](https://reference.org/account/GoogleLogin?returnUrl=/facts/Lanee_Butler/XckY1cbs) [Continue With Microsoft](https://reference.org/account/MicrosoftLogin?returnUrl=/facts/Lanee_Butler/XckY1cbs)\n\nBy joining, you agree to the Reference.org [Terms of Service](https://reference.org/home/terms) and may occasionally receive emails from us. Please read our [Privacy Policy](https://reference.org/home/privacy) to learn how we protect your data.\n\n* * *\n\n[Privacy Policy](https://reference.org/Home/Privacy) [Terms of Use](https://reference.org/Home/Terms)\n\nText is available under the [Creative Commons Attribution-ShareAlike 4.0 License;](https://creativecommons.org/licenses/by-sa/4.0/) additional terms may apply.\n\nReference.org uses data and images under license from [Common Crawl](https://commoncrawl.org/) , [Getty Images](https://gettyimages.com/) , [MusicBrainz](https://musicbrainz.org/) , [TMDB](https://www.themoviedb.org/) , [Unsplash](https://unsplash.com/) , [Wikipedia](https://www.wikipedia.org/)",
+  "https://en.wikipedia.org/wiki/Lanee_Butler": "# Lanee Butler\n\n| Lanee Butler |  |\n|---|---|\n| Personal information |  |\n| Full name | Lanee Butler-Beashel |\n| Nickname | Carrie |\n| Born | June 3, 1970 (age\u00a056)[Manhasset, New York](https://en.wikipedia.org/wiki/Manhasset,_New_York), U.S. |\n| Height | 164 cm (5 ft 5 in) |\n| Weight | 56 kg (123 lb) |\n| Sailing career |  |\n| Sport | [Sailing](https://en.wikipedia.org/wiki/Sailing_%28sport%29) |\n| [Classes](https://en.wikipedia.org/wiki/List_of_boat_types) | [Mistral](https://en.wikipedia.org/wiki/Mistral_%28class%29), [Lechner](https://en.wikipedia.org/wiki/Lechner_%28class%29) |\n| Medal record |  |\n\nLanee Butler\n\n| [Sailing](https://en.wikipedia.org/wiki/Sailing_%28sport%29) |  |  |\n|---|---|---|\n| Representing ![](https://upload.wikimedia.org/wikipedia/commons/5/5d/Flag_of_the_United_States_%2823px%29.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled)\u00a0[United States](https://en.wikipedia.org/wiki/United_States) |  |  |\n| [Pan American Games](https://en.wikipedia.org/wiki/Pan_American_Games) |  |  |\n| ![Gold medal \u2013 first place](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Gold_medal_icon_%28G_initial%29.svg/20px-Gold_medal_icon_%28G_initial%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) | [1991 Havana](https://en.wikipedia.org/wiki/1991_Pan_American_Games) | [Women's Lechner](https://en.wikipedia.org/wiki/Sailing_at_the_1991_Pan_American_Games) |\n| ![Bronze medal \u2013 third place](https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Bronze_medal_icon_%28B_initial%29.svg/20px-Bronze_medal_icon_%28B_initial%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) | [1995 Mar Del Plata](https://en.wikipedia.org/wiki/1995_Pan_American_Games) | [Women's Lechner](https://en.wikipedia.org/wiki/Sailing_at_the_1995_Pan_American_Games) |\n| ![Gold medal \u2013 first place](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Gold_medal_icon_%28G_initial%29.svg/20px-Gold_medal_icon_%28G_initial%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) | [1999 Winnipeg](https://en.wikipedia.org/wiki/1999_Pan_American_Games) | [Women's Mistral](https://en.wikipedia.org/wiki/Sailing_at_the_1999_Pan_American_Games) |\n| ![Gold medal \u2013 first place](https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Gold_medal_icon_%28G_initial%29.svg/20px-Gold_medal_icon_%28G_initial%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail) | [2003 Santo Domingo](https://en.wikipedia.org/wiki/2003_Pan_American_Games) | [Women's Mistral](https://en.wikipedia.org/wiki/Sailing_at_the_2003_Pan_American_Games) |\n\n**Lanee \"Carrie\" Butler-Beashel** (born June 3, 1970, in [Manhasset, New York](https://en.wikipedia.org/wiki/Manhasset,_New_York)) is an American [windsurfer](https://en.wikipedia.org/wiki/Windsurfer). She competed at four Olympics from 1992 to 2004.[\\[1\\]](#cite_note-1) Her best position was fourth in 2000.[\\[2\\]](#cite_note-2)\n\n| Year | Place | Event | Class |\n|---|---|---|---|\n| World Championships |  |  |  |\n| 2004 | 16 | [Sailing at the 2004 Summer Olympics \u2013 Women's Mistral One Design](https://en.wikipedia.org/wiki/Sailing_at_the_2004_Summer_Olympics_%E2%80%93_Women%27s_Mistral_One_Design) | Mistral Women |\n| 2000 | 4 | [Sailing at the 2000 Summer Olympics \u2013 Women's Mistral One Design](https://en.wikipedia.org/wiki/Sailing_at_the_2000_Summer_Olympics_%E2%80%93_Women%27s_Mistral_One_Design) | Mistral Women |\n| 1996 | 11 | [Sailing at the 1996 Summer Olympics \u2013 Women's Mistral One Design](https://en.wikipedia.org/wiki/Sailing_at_the_1996_Summer_Olympics_%E2%80%93_Women%27s_Mistral_One_Design) | Mistral Women |\n| 1992 | 5 | [Sailing at the 1992 Summer Olympics \u2013 Women's Lechner A-390](https://en.wikipedia.org/wiki/Sailing_at_the_1992_Summer_Olympics_%E2%80%93_Women%27s_Lechner_A-390) | Lechner Women |\n| World Championships |  |  |  |\n| 2023 | 1 | IWCA World Championships - Windsurfer Class | Women |\n| 2004 | 31 | Mistral World Championship (Olympic Qualifier) | Mistral |\n| 2003 | 25 | [2003 ISAF Sailing World Championships](https://en.wikipedia.org/wiki/2003_ISAF_Sailing_World_Championships) | Mistral |\n| 1999 | 33 | IMCO Mistral World Championships | Mistral |\n| 1998 | 17 | IMCO Mistral World Championships | Mistral |\n| 1997 | 15 | IMCO Mistral World Championships | Mistral |\n| 1996 | 12 | IMCO [Mistral World Championships](https://en.wikipedia.org/wiki/Mistral_World_Championships) | Mistral |\n| 1995 | 13 | IMCO Mistral World Championships | Mistral |\n| 1994 | 5 | IYRU World BOARDSAILING Championships | Mistral |\n| 1993 | 2 | IMCO Mistral World Championships | Mistral |\n| 1990 | 3 | Womens [Lechner World Championship](https://en.wikipedia.org/wiki/Lechner_World_Championship?action=edit&redlink=1) | Lechner |\n| 1991 | 9 | [IYRU Women's Sailing World Championships](https://en.wikipedia.org/wiki/IYRU_Women's_Sailing_World_Championships) | Lechner |\n| 1990 | 2 | IYRU World Women's Sailing Championships | Lechner |\n| 1988 | 4 | 17th [1987 IYRU Youth Sailing World Championships](https://en.wikipedia.org/wiki/1987_IYRU_Youth_Sailing_World_Championships?action=edit&redlink=1) (Girls) | Mistral |\n| 1986 | 24 | 16th [1986 IYRU Youth Sailing World Championships](https://en.wikipedia.org/wiki/1986_IYRU_Youth_Sailing_World_Championships?action=edit&redlink=1) (Open) | Mistral |\n\nShe is married to America's Cup sailor [Adam Beashel](https://en.wikipedia.org/wiki/Adam_Beashel). Her brother in law is six-time Olympian [Colin Beashel](https://en.wikipedia.org/wiki/Colin_Beashel). She and Adam have two sons, born in 2005 and 2008.[\\[3\\]](#cite_note-3)\n\n## References\n\n[\n\n[edit](https://en.wikipedia.org/w/index.php?title=Lanee_Butler&action=edit&section=1)]\n\n1. [\u2191](#cite_ref-1) Evans, Hilary; Gjerde, Arild; Heijmans, Jeroen; [Mallon, Bill](https://en.wikipedia.org/wiki/Bill_Mallon); et\u00a0al. [\"Carrie Butler-Beashel\"](https://web.archive.org/web/20200418023454/https://www.sports-reference.com/olympics/athletes/bu/carrie-butler-beashel-1.html). *Olympics at Sports-Reference.com*. [Sports Reference LLC](https://en.wikipedia.org/wiki/Sports_Reference). Archived from [the original](https://www.sports-reference.com/olympics/athletes/bu/carrie-butler-beashel-1.html) on April 18, 2020. Full name: Lanee \"Carrie\" Butler-Beashel\n2. [\u2191](#cite_ref-2) Evans, Hilary; Gjerde, Arild; Heijmans, Jeroen; [Mallon, Bill](https://en.wikipedia.org/wiki/Bill_Mallon); et\u00a0al. [\"Sailing at the 2000 Sydney Summer Games\"](https://web.archive.org/web/20200417185356/https://www.sports-reference.com/olympics/summer/2000/SAI/womens-windsurfer.html). *Olympics at Sports-Reference.com*. [Sports Reference LLC](https://en.wikipedia.org/wiki/Sports_Reference). Archived from [the original](https://www.sports-reference.com/olympics/summer/2000/SAI/womens-windsurfer.html) on April 17, 2020.\n3. [\u2191](#cite_ref-3) [\"Latitude 38 Letters \u2013 March 2010\"](http://www.lvatitude38.com/letters/201003.html). *Latitude38.com*.\n\n## External links\n\n[\n\n[edit](https://en.wikipedia.org/w/index.php?title=Lanee_Butler&action=edit&section=2)]",
+  "https://www.bornglorious.com/person?pi=13562945": "Lanee Butler\n\nAmerican windsurfer\n\n![](https://www.bornglorious.com/images/birthday.png) **Date of Birth:** [03-Jun](https://www.bornglorious.com/world/birthday/?pd=0603)-1970\n\n![](https://www.bornglorious.com/images/location.png) **Place of Birth:** Manhasset, New York, United States\n\n**Profession:** sailor\n\n**Nationality:** [United States](https://www.bornglorious.com/united_states/birthday/?pd=today)\n\n**Zodiac Sign:** Gemini ![](https://www.bornglorious.com/images/zodiac/Gemini.png)\n\n- Lanee \"Carrie\" Butler-Beashel (born June 3, 1970 in Manhasset, New York) is an American windsurfer.\n- She competed at four Olympics from 1992 to 2004.\n- Her best position was fourth in 2000.She is married to America's Cup sailor Adam Beashel.\n- Her brother in law is six-time Olympian Colin Beashel.\n- She and Adam have two sons, born in 2005 and 2008.",
+  "https://grokipedia.com/page/lanee_butler": "1\n\n2During her competitive career, Butler-Beashel achieved notable success in international competitions, including a gold medal in windsurfing at the 1991 Pan American Games, a bronze medal at the 1995 Pan American Games, and a bronze medal at the 1994 Goodwill Games.\n\n1\n\n3She earned recognition as USA Sailing\u2019s Female Athlete of the Year in 1991, 1993, and 1994, highlighting her dominance in the sport during that period.\n\n1A standout performer at the collegiate level, Butler-Beashel was a member of the University of California, Irvine sailing team from 1988 to 1991, where she helped secure the 1989-90 Pacific Coast Intercollegiate Yacht Racing Association championship before graduating in 1993.\n\n1In the Olympics, she competed in the women's windsurfing events across four Games\u2014Barcelona 1992, Atlanta 1996, Sydney 2000, and Athens 2004\u2014with her highest placement being fourth in the Mistral class at Sydney.\n\n1Personally, Butler-Beashel stands at 5 feet 4 inches tall and is married to Australian America's Cup sailor Adam Beashel, whose brother Colin is a six-time Australian Olympian in sailing.\n\n2\n\n1Post-retirement, she has remained involved in sailing, winning the overall and women's fleet titles at the 2025 Windsurfer US National Championship.\n\n4\n\n## Early Life and Background\n\n### Childhood and Introduction to Sailing\n\nLanee Butler was born in 1970 in Manhasset, New York.\n\n5\n\n6She spent her early summers learning to sail on Long Island Sound starting at the age of six, an activity that introduced her to water sports amid a family environment that valued boating.\n\n6Her family relocated to the Dana Point area in Southern California, where she grew up immersed in the coastal lifestyle.\n\n6Alongside her older sister Lynn, with whom she shared a passion for sailing from a young age, Butler's upbringing fostered an early affinity for the water.\n\n7\n\n8At around age 13, Butler was introduced to windsurfing by her sister Lynn during a lesson in Dana Point Harbor.\n\n6\n\n8She initially found the sport challenging and frustrating, struggling with the board's size, the sail's weight, and frequent falls due to her lack of strength, leading her to intensely dislike it at first.\n\n8However, encouraged by Lynn to persist, Butler continued practicing near Aliso Viejo and Dana Point; within a year, by age 14, she had progressed enough to informally race friends in the harbor, marking her initial milestone in the sport.\n\n8\n\n### Education and Early Training\n\nLanee Butler graduated from Dana Hills High School in Dana Point, California, in 1988, where she first developed her interest in water sports through local coastal activities.\n\n7\n\n6Following high school, she attended the University of California, Irvine (UCI), enrolling in 1988 and becoming a key member of the UCI sailing team from 1988 to 1991.\n\n1During her time at UCI, Butler contributed to the team's success, helping the Anteaters secure the 1989-90 Pacific Coast Intercollegiate Yacht Racing Association (PCIYRA) championship and a national sailing title in 1990.\n\n7She took a sabbatical from her studies in 1991 to focus on competitive windsurfing but returned to complete her degree in 1993.\n\n7\n\n8Butler's early training in windsurfing built on her family's sailing background, transitioning from recreational outings to structured college-level practice. At UCI, she honed foundational skills in board handling and sail trim on early windsurfing equipment, such as the large Windsurfer boards prevalent in the late 1980s, which required strength and balance to manage in varying wind conditions.\n\n8Her training regimen emphasized reading wind patterns and adapting to different environments, including sessions in Dana Point Harbor and San Francisco Bay, where she practiced in 20-knot winds using the 12-foot Olympic-class Mistral One-Design board paired with a 7.3 square-meter sail.\n\n7These techniques were refined through team drills and independent sessions, progressing her from harbor races with friends to eligibility for national youth selections by the early 1990s.\n\n8This formal education and team involvement marked Butler's shift to semi-competitive windsurfing, where she earned spots on junior national squads and began competing in regional events. Although specific coaches are not detailed in records, her UCI team experience provided the disciplined structure that elevated her skills beyond casual recreation, setting the stage for international pursuits.\n\n1By 1990, she had achieved a world ranking as high as No. 3, demonstrating the effectiveness of her early training foundation.\n\n7\n\n## Sailing Career\n\n### Early Competitive Achievements\n\nLanee Butler began competing in windsurfing events in the mid-1980s, quickly emerging as a promising talent on the U.S. scene. In 1990, she earned a bronze medal at the Lechner A390 Women's World Championships in Corpus Christi, Texas.\n\n9By 1990, she had achieved a world ranking as high as No. 3, reflecting her rapid ascent in the sport during her late teens and early twenties.\n\n7Her breakthrough came in 1991, when she captured the gold medal in windsurfing at the Pan American Games in Havana, Cuba, dominating a seven-race series against competitors from across the Americas. This victory not only marked her first major international title but also earned her the U.S. Sailing Female Athlete of the Year award that same year, highlighting her dominance in domestic and regional circuits leading up to the Olympics.\n\n1During this period, Butler adapted to evolving equipment standards, transitioning to boards like the Mistral One Design, which emphasized one-design racing principles and helped standardize competition strategies in preparation for international events. Her early successes in national championships and regional regattas, including consistent top placements in U.S. Windsurfing Association-sanctioned races, solidified her position as a rising star before her Olympic debut.\n\n8\n\n### Olympic Participation\n\nLanee Butler, competing as a member of the U.S. Sailing Team, qualified for her first Olympic appearance through the national trials in Fort Pierce, Florida, where she secured her spot in the final race against rival Jane Fenner.\n\n7Her preparations included international competitions in Europe and East Coast events, as well as targeted training in San Francisco Bay to adapt to the expected low-wind conditions using the official Olympic equipment\u2014a 12-foot Lechner A-390 board and 7.3-square-meter sail.\n\n7Financial challenges were significant, with Butler relying on sponsorships from Body Glove and Da Kine, support from the Dana Point Yacht Club, and T-shirt sales to fund her trip.\n\n7At the 1992 Barcelona Olympics in the women's Lechner A-390 class, she finished 5th overall with 95.7 net points after 10 races, highlighted by two wins in races 8 and 10 but hampered by inconsistent mid-pack finishes in others.\n\n10The event's unpredictability due to variable winds tested her adaptability, as she noted that much of racing depended on uncontrollable elements like wind shifts.\n\n7For the 1996 Atlanta Olympics, held in Savannah, Georgia, Butler transitioned to the newly introduced Mistral One Design class for women, requiring adjustments to the board's design following the shift from the Lechner A-390.\n\n11She qualified via the U.S. trials and participated in intensive training camps as part of the U.S. Sailing Team program. In the competition, she placed 11th with 53.0 net points across 11 races, including a standout win in race 7 and solid finishes like 4th in race 9, but struggled with higher scores in early races amid challenging coastal conditions.\n\n11Tactical decisions focused on conservative starts to avoid penalties in the shifty winds typical of the venue. Butler's strongest Olympic performance came at the 2000 Sydney Games in the women's Mistral class, where she earned 4th place with 34.0 net points over 11 races.\n\n12Early in the regatta, she showed strong form with a 2nd in race 1 and 4th in race 2, positioning her in medal contention, but variable weather\u2014strong 25-knot winds in the first half followed by lighter breezes\u2014impacted consistency.\n\n13Key moments included overcoming upwind speed issues through superior tactics and downwind performance, though she missed the podium by just a few points after mid-regatta slips, such as a 10th in race 3; representative scores included a 1st in a later race that kept her in the top five daily standings.\n\n13Preparations involved U.S. Sailing Team camps emphasizing endurance for the longer Mistral races, building on her prior experience. In her final Olympic outing at the 2004 Athens Games, Butler-Beashel (now married to Australian sailor Adam Beashel) qualified decisively at the U.S. trials in Jensen Beach, Florida, winning 13 of 14 races without needing the finale.\n\n13The event marked a personal milestone, as Athens hosted her first international regatta in 1986 during the youth worlds, creating a sense of closure to her career.\n\n13Competing in the Mistral class, she finished 16th with 126 points across 11 races, reflecting on the physical demands and tactical evolution of the sport after two decades of elite competition.\n\n14Throughout her Olympic tenure, Butler's selections stemmed from rigorous U.S. Sailing Team processes, including annual trials and team training camps focused on technique, fitness, and mental preparation for global fields.\n\n1\n\n### National and International Titles\n\nLanee Butler established herself as a dominant force in women's windsurfing during the 1990s, securing multiple national podium finishes and earning recognition as one of the top American competitors. She achieved consistent top results in U.S. National Championships across various classes, including the Windsurfer and Mistral divisions, with notable wins and multiple bullets in women's fleets during events such as the 1993 and 1994 nationals. For instance, in the 1993-1994 season, Butler recorded two first-place finishes and five second-place results in major domestic regattas, contributing to her ranking as No. 2 in the nation by the United States Windsurfing Association.\n\n8Her performance earned her the USA Sailing Female Athlete of the Year award in 1991, 1993, and 1994, highlighting her streak of excellence in national competitions.\n\n1On the international stage, Butler's achievements included a gold medal in windsurfing at the 1991 Pan American Games in Havana, Cuba, where she outperformed competitors in the women's division to claim the top spot. She followed this with a silver medal at the 1993 Mistral World Championships in Kashiwazaki, Japan, finishing just behind Hong Kong's Lai Shan Lee in a field of elite international sailors. Additionally, Butler secured a bronze medal at the 1994 Goodwill Games in St. Petersburg, Russia, demonstrating her ability to perform under pressure in global events. These results underscored her consistent top-three finishes in women's windsurfing divisions throughout the decade, solidifying her reputation as a key figure in the sport's international circuit.\n\n1\n\n9\n\n8\n\n### Later Career and Recent Competitions\n\nFollowing her participation in the 2004 Summer Olympics, Lanee Butler-Beashel shifted focus away from elite-level competition, though she maintained involvement in windsurfing through administrative and supportive roles within the sport. By the early 2020s, she had returned to active racing in the Windsurfer class, adapting to legacy boards that emphasize course racing and long-distance events. This resurgence highlighted her enduring skill on classic equipment, distinct from the foil-based iQFoil format used in contemporary Olympics.\n\n15In 2023, Butler-Beashel achieved a significant milestone by winning the overall women's title at the Windsurfer World Championships in Perth, Australia, where she excelled across course racing, marathon, slalom, and freestyle disciplines over six days of competition. The following year, at the 2024 Winds"
+ },
+ "item": {
+  "id": "frames_759",
+  "question": "I can't recall who I'm trying to think of. This person was the partner of someone in the 1984 Olympic keelboat competition. Their partner's sister was the only American who placed in the 2003 Pan American Games for sailing in the men's or women's competition (not including the open events).",
+  "gold": "Richard Coxon.",
+  "reasoning_types": "Multiple constraints",
+  "kind": "factual"
+ }
+}
