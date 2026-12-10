@@ -1,5 +1,5 @@
 {
- "total_wall_s": 4.05,
+ "total_wall_s": 3.42,
  "stage_busy_s": {},
  "stage_calls": {},
  "models": {
@@ -7,8 +7,8 @@
    "calls": 472,
    "prompt_tokens": 1304244,
    "completion_tokens": 50238,
-   "cost_usd": 0.05477824799999999,
-   "latency_s": 55.42647075653076
+   "cost_usd": 0.05477824800000001,
+   "latency_s": 48.84193444252014
   }
  },
  "tokens_total": 1354482,

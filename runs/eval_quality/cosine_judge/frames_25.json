@@ -43,7 +43,7 @@
   },
   "2": {
    "url": "http://news.bbc.co.uk/sport1/hi/boxing/2963819.stm",
-   "title": "\n\tBBC SPORT | Boxing | Mike Tyson\n"
+   "title": "BBC SPORT | Boxing | Mike Tyson"
   },
   "3": {
    "url": "https://briefly.co.za/sports/213017-how-losses-mike-tyson-a-timeline-career-defeats",
@@ -415,5 +415,6 @@
   "gold": "12 years.",
   "reasoning_types": "Numerical reasoning | Post processing",
   "kind": "factual"
- }
+ },
+ "sources_note": "sources rebuilt from the report's own Sources list (the eval process ran stale synthesizer code that returned pre-renumbering numbering)"
 }

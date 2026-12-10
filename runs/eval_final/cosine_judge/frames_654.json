@@ -1,0 +1,670 @@
+{
+ "objective": "Please consider the following clues and answer the question that follows:  1. This mosque is located in the city dubbed the \"Jerusalem of the Balkans.\" 2, The mosque was commissioned by an authoritarian dictator born in a small village 10 km west of Yogyakarta.  Question: What is the height difference between the twin towers of the mosque and its dome?",
+ "kind": "factual",
+ "config": {
+  "filter": "cosine+judge",
+  "max_rounds": 3,
+  "max_fetches": 100,
+  "min_notes_per_subq": 2,
+  "stall_threshold": 2,
+  "min_subq": 3,
+  "max_subq": 5,
+  "search_results": 20,
+  "cosine_top_k": 6,
+  "passages_per_page": 3,
+  "chunk_chars": 1000,
+  "page_max_chars": 12000,
+  "judge_batch": 16,
+  "relevance_threshold": 1.0,
+  "max_passages_to_extractor": 8,
+  "answered_threshold": 0.7,
+  "covered_threshold": 0.5,
+  "quality_drop_max": 0.5,
+  "order_by_score": false,
+  "concurrency": 8,
+  "exclude_url_substrings": [
+   "huggingface.co",
+   "frames-benchmark",
+   "google/frames",
+   "kaggle.com"
+  ]
+ },
+ "provider": "parallel",
+ "extractor": "chained",
+ "embedder": "local:BAAI/bge-small-en-v1.5",
+ "status": "complete",
+ "rounds": 2,
+ "answer": "The twin towers of the Istiklal Mosque are 21 meters higher than its dome.",
+ "report": "# Istiklal Mosque: Tower and Dome Height Comparison\n\n**Answer:** The twin towers of the Istiklal Mosque are 21 meters higher than its dome.\n\n## Summary\nThe Istiklal Mosque, located in Sarajevo, is identified as the mosque commissioned by Indonesian President Suharto, an authoritarian ruler born near Yogyakarta [1, 2]. Sarajevo is known as the \"Jerusalem of the Balkans\" [3, 4, 1]. The mosque features twin towers that are 48 meters high and a dome that is 27 meters high [5, 6, 7, 8]. The height difference between the twin towers and the dome is 21 meters.\n\n## Key findings\n*   **Location and Nickname:** The mosque is situated in Sarajevo, which is referred to as the \"Jerusalem of the Balkans\" [3, 4, 1].\n*   **Commissioning and Origin:** The mosque was conceived as a gift by Indonesian President Suharto, an authoritarian ruler born near Yogyakarta [1, 2].\n*   **Architectural Features:** The mosque has two twin minarets, each 48 meters high [5, 9, 10, 7]. It also features a single dome that is 27 meters high [6, 7, 8].\n\n## Gaps and caveats\nThe provided evidence notes do not specify the exact location of the dome relative to the base of the minarets, only their individual heights. The diameter of the dome is also provided, but this is not relevant to the height difference calculation.\n\n## Sources\n[1] GPT Researcher: .../frames_2026-07-04_13-35-12_n20.json | Fossies - https://fossies.org/linux/gpt-researcher/deep_agents/benchmark_results/frames_2026-07-04_13-35-12_n20.json\n[2] Ada Masjid Istiqlal di Bosnia, Hadiah dari Presiden Soeharto - https://travel.kompas.com/read/2020/12/12/140302727/ada-masjid-istiqlal-di-bosnia-hadiah-dari-presiden-soeharto\n[3] Bosnien und Herzegowina: Das \u201eJerusalem des Balkans\u201c - Vatican News - https://www.vaticannews.va/de/welt/news/2023-11/bosnien-sarajevo-religionen-juden-muslime-krieg-politik-kirche.html\n[4] Sarajevo - das Jerusalem des Balkans - Evangelische Zeitung - https://evangelische-zeitung.de/sarajevo-das-jerusalem-des-balkans-2\n[5] Istiklal Mosque, Sarajevo - Wikipedia - https://en.wikipedia.org/wiki/Istiklal_Mosque,_Sarajevo\n[6] Istiklal Mosque, Sarajevo - Wikipedia - https://www.wikipedia.org/wiki/Istiklal_Mosque,_Sarajevo\n[7] Istiklal Mosque, Sarajevo - Wikipedia - https://en.wikipedia.org/wiki/Istiqlal_Mosque_(Sarajevo)\n[8] Istiqlal Mosque - Postmodern mosque in Otoka, Sarajevo, Bosnia and Herzegovina. - https://aroundus.com/p/6007648-istiqlal-mosque-sarajevo\n[9] Istiqlal Mosque (Sarajevo): travel guide | Vooyager Index - https://vooyagerindex.com/en/bosnia-and-herzegovina/sarajevo/istiqlal-mosque-sarajevo\n[10] Istiklal Mosque - Alchetron, The Free Social Encyclopedia - https://alchetron.com/Istiklal-Mosque\n",
+ "sources": {
+  "1": {
+   "url": "https://fossies.org/linux/gpt-researcher/deep_agents/benchmark_results/frames_2026-07-04_13-35-12_n20.json",
+   "title": "GPT Researcher: .../frames_2026-07-04_13-35-12_n20.json | Fossies"
+  },
+  "2": {
+   "url": "https://travel.kompas.com/read/2020/12/12/140302727/ada-masjid-istiqlal-di-bosnia-hadiah-dari-presiden-soeharto",
+   "title": "Ada Masjid Istiqlal di Bosnia, Hadiah dari Presiden Soeharto"
+  },
+  "3": {
+   "url": "https://www.vaticannews.va/de/welt/news/2023-11/bosnien-sarajevo-religionen-juden-muslime-krieg-politik-kirche.html",
+   "title": "Bosnien und Herzegowina: Das \u201eJerusalem des Balkans\u201c - Vatican News"
+  },
+  "4": {
+   "url": "https://evangelische-zeitung.de/sarajevo-das-jerusalem-des-balkans-2",
+   "title": "Sarajevo - das Jerusalem des Balkans - Evangelische Zeitung"
+  },
+  "5": {
+   "url": "https://en.wikipedia.org/wiki/Istiklal_Mosque,_Sarajevo",
+   "title": "Istiklal Mosque, Sarajevo - Wikipedia"
+  },
+  "6": {
+   "url": "https://www.wikipedia.org/wiki/Istiklal_Mosque,_Sarajevo",
+   "title": "Istiklal Mosque, Sarajevo - Wikipedia"
+  },
+  "7": {
+   "url": "https://en.wikipedia.org/wiki/Istiqlal_Mosque_(Sarajevo)",
+   "title": "Istiklal Mosque, Sarajevo - Wikipedia"
+  },
+  "8": {
+   "url": "https://aroundus.com/p/6007648-istiqlal-mosque-sarajevo",
+   "title": "Istiqlal Mosque - Postmodern mosque in Otoka, Sarajevo, Bosnia and Herzegovina."
+  },
+  "9": {
+   "url": "https://vooyagerindex.com/en/bosnia-and-herzegovina/sarajevo/istiqlal-mosque-sarajevo",
+   "title": "Istiqlal Mosque (Sarajevo): travel guide | Vooyager Index"
+  },
+  "10": {
+   "url": "https://alchetron.com/Istiklal-Mosque",
+   "title": "Istiklal Mosque - Alchetron, The Free Social Encyclopedia"
+  }
+ },
+ "notes": [
+  {
+   "fact": "Sarajevo, die Hauptstadt mit fast 300.000 Einwohnern, wird auch das \"Jerusalem des Balkans\" oder das \"Jerusalem Europas\" genannt.",
+   "url": "https://www.vaticannews.va/de/welt/news/2023-11/bosnien-sarajevo-religionen-juden-muslime-krieg-politik-kirche.html",
+   "title": "Bosnien und Herzegowina: Das \u201eJerusalem des Balkans\u201c - Vatican News",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.99,
+   "seq": 0,
+   "source_quality": 1.92
+  },
+  {
+   "fact": "Sarajevo is called the 'Jerusalem of the Balkans'.",
+   "url": "https://evangelische-zeitung.de/sarajevo-das-jerusalem-des-balkans-2",
+   "title": "Sarajevo - das Jerusalem des Balkans - Evangelische Zeitung",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.98,
+   "seq": 1,
+   "source_quality": 1.79
+  },
+  {
+   "fact": "Sarajevo is the capital of Bosnia-Herzegovina.",
+   "url": "https://evangelische-zeitung.de/sarajevo-das-jerusalem-des-balkans-2",
+   "title": "Sarajevo - das Jerusalem des Balkans - Evangelische Zeitung",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.98,
+   "seq": 2,
+   "source_quality": 1.79
+  },
+  {
+   "fact": "Often referred to as \"the Jerusalem of the Balkans,\" the Macedonian city of Ohrid is one of just 28 locations worldwide to have been listed by the UN Education, Science, and Cultural Organization (UNESCO) in both its culture and nature categories.",
+   "url": "https://www.rferl.org/a/25087862.html",
+   "title": "The 'Exceptional Beauty' Of Macedonia's Lake Ohrid",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.96,
+   "seq": 3,
+   "source_quality": 1.9
+  },
+  {
+   "fact": "Thessaloniki (also known as Salonica or Saloniki) came to be known as the 'Jerusalem of the Balkans'.",
+   "url": "https://mishpacha.com/219199-2/",
+   "title": "Jerusalem of the Balkans - Mishpacha Magazine",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.93,
+   "seq": 4,
+   "source_quality": 1.01
+  },
+  {
+   "fact": "Sarajevo is also known as the 'Jerusalem of Europe'.",
+   "url": "https://b40network.org/v2/portfolio-item/members-icerik-sarajevo",
+   "title": "Sarajevo - B40 Balkan Cities Network",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.73,
+   "seq": 5,
+   "source_quality": 1.23
+  },
+  {
+   "fact": "The clues point to the Istiklal Mosque in Sarajevo.",
+   "url": "https://fossies.org/linux/gpt-researcher/deep_agents/benchmark_results/frames_2026-07-04_13-35-12_n20.json",
+   "title": "GPT Researcher: .../frames_2026-07-04_13-35-12_n20.json | Fossies",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.99,
+   "seq": 6,
+   "source_quality": 0.77
+  },
+  {
+   "fact": "Sarajevo is nicknamed the 'Jerusalem of the Balkans'.",
+   "url": "https://fossies.org/linux/gpt-researcher/deep_agents/benchmark_results/frames_2026-07-04_13-35-12_n20.json",
+   "title": "GPT Researcher: .../frames_2026-07-04_13-35-12_n20.json | Fossies",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.99,
+   "seq": 7,
+   "source_quality": 0.77
+  },
+  {
+   "fact": "The mosque was conceived as a gift by Indonesian President Suharto.",
+   "url": "https://fossies.org/linux/gpt-researcher/deep_agents/benchmark_results/frames_2026-07-04_13-35-12_n20.json",
+   "title": "GPT Researcher: .../frames_2026-07-04_13-35-12_n20.json | Fossies",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.99,
+   "seq": 8,
+   "source_quality": 0.77
+  },
+  {
+   "fact": "Suharto was an authoritarian ruler.",
+   "url": "https://fossies.org/linux/gpt-researcher/deep_agents/benchmark_results/frames_2026-07-04_13-35-12_n20.json",
+   "title": "GPT Researcher: .../frames_2026-07-04_13-35-12_n20.json | Fossies",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.99,
+   "seq": 9,
+   "source_quality": 0.77
+  },
+  {
+   "fact": "Suharto was born in Kemusuk, a village near Yogyakarta.",
+   "url": "https://fossies.org/linux/gpt-researcher/deep_agents/benchmark_results/frames_2026-07-04_13-35-12_n20.json",
+   "title": "GPT Researcher: .../frames_2026-07-04_13-35-12_n20.json | Fossies",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.99,
+   "seq": 10,
+   "source_quality": 0.77
+  },
+  {
+   "fact": "Masjid Istiqlal di Sarajevo, Bosnia dan Herzegovina yang jadi hadiah Suharto untuk rakyat Bosnia.",
+   "url": "https://travel.kompas.com/read/2020/12/12/140302727/ada-masjid-istiqlal-di-bosnia-hadiah-dari-presiden-soeharto",
+   "title": "Ada Masjid Istiqlal di Bosnia, Hadiah dari Presiden Soeharto",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.96,
+   "seq": 11,
+   "source_quality": 1.6
+  },
+  {
+   "fact": "mantan Presiden Suharto jadi orang yang memprakarsai pembangunan masjid ini.",
+   "url": "https://travel.kompas.com/read/2020/12/12/140302727/ada-masjid-istiqlal-di-bosnia-hadiah-dari-presiden-soeharto",
+   "title": "Ada Masjid Istiqlal di Bosnia, Hadiah dari Presiden Soeharto",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.96,
+   "seq": 12,
+   "source_quality": 1.6
+  },
+  {
+   "fact": "Saat kunjungannya ke Sarajevo pada Maret 1995, Presiden Suharto mempertimbangkan untuk membangun masjid sebagai hadiah untuk orang-orang Bosnia dan Herzegovina.",
+   "url": "https://travel.kompas.com/read/2020/12/12/140302727/ada-masjid-istiqlal-di-bosnia-hadiah-dari-presiden-soeharto",
+   "title": "Ada Masjid Istiqlal di Bosnia, Hadiah dari Presiden Soeharto",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.96,
+   "seq": 13,
+   "source_quality": 1.6
+  },
+  {
+   "fact": "Ada pula \u2018saudaranya\u2019 yang bernama Istiklal Dzamija di Negara Bosnia dan Herzegovina.",
+   "url": "https://travel.kompas.com/read/2020/12/12/140302727/ada-masjid-istiqlal-di-bosnia-hadiah-dari-presiden-soeharto",
+   "title": "Ada Masjid Istiqlal di Bosnia, Hadiah dari Presiden Soeharto",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.96,
+   "seq": 14,
+   "source_quality": 1.6
+  },
+  {
+   "fact": "Masjid ini juga dikenal sebagai Masjid Suharto atau Masjid Indonesia.",
+   "url": "https://travel.kompas.com/read/2020/12/12/140302727/ada-masjid-istiqlal-di-bosnia-hadiah-dari-presiden-soeharto",
+   "title": "Ada Masjid Istiqlal di Bosnia, Hadiah dari Presiden Soeharto",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.96,
+   "seq": 15,
+   "source_quality": 1.6
+  },
+  {
+   "fact": "Two twin minarets flanking the entrance are 48 metres (157 ft) high.",
+   "url": "https://en.wikipedia.org/wiki/Istiklal_Mosque,_Sarajevo",
+   "title": "Istiklal Mosque, Sarajevo - Wikipedia",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.99,
+   "seq": 16,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "Minaret height is 48 m (157 ft).",
+   "url": "https://en.wikipedia.org/wiki/Istiklal_Mosque,_Sarajevo",
+   "title": "Istiklal Mosque, Sarajevo - Wikipedia",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.99,
+   "seq": 17,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "Two 48 metres high twin minarets flank the entrance.",
+   "url": "https://vooyagerindex.com/en/bosnia-and-herzegovina/sarajevo/istiqlal-mosque-sarajevo",
+   "title": "Istiqlal Mosque (Sarajevo): travel guide | Vooyager Index",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.99,
+   "seq": 18,
+   "source_quality": 0.62
+  },
+  {
+   "fact": "The tower height is 48 meters.",
+   "url": "https://alchetron.com/Istiklal-Mosque",
+   "title": "Istiklal Mosque - Alchetron, The Free Social Encyclopedia",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.99,
+   "seq": 19,
+   "source_quality": 0.96
+  },
+  {
+   "fact": "Number of minarets 2.",
+   "url": "https://alchetron.com/Istiklal-Mosque",
+   "title": "Istiklal Mosque - Alchetron, The Free Social Encyclopedia",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.99,
+   "seq": 20,
+   "source_quality": 0.96
+  },
+  {
+   "fact": "The dome is measured 27 metres (89 ft) high.",
+   "url": "https://www.wikipedia.org/wiki/Istiklal_Mosque,_Sarajevo",
+   "title": "Istiklal Mosque, Sarajevo - Wikipedia",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.96,
+   "seq": 21,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "The dome height (outer) is 27 m (89 ft).",
+   "url": "https://www.wikipedia.org/wiki/Istiklal_Mosque,_Sarajevo",
+   "title": "Istiklal Mosque, Sarajevo - Wikipedia",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.96,
+   "seq": 22,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "The dome is measured 27 metres (89 ft) high.",
+   "url": "https://en.wikipedia.org/wiki/Istiqlal_Mosque_(Sarajevo)",
+   "title": "Istiklal Mosque, Sarajevo - Wikipedia",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.96,
+   "seq": 23,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "The dome height (outer) is 27 m (89 ft).",
+   "url": "https://en.wikipedia.org/wiki/Istiqlal_Mosque_(Sarajevo)",
+   "title": "Istiklal Mosque, Sarajevo - Wikipedia",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.96,
+   "seq": 24,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "The twin minarets are 48 metres (157 ft) high.",
+   "url": "https://en.wikipedia.org/wiki/Istiqlal_Mosque_(Sarajevo)",
+   "title": "Istiklal Mosque, Sarajevo - Wikipedia",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.96,
+   "seq": 25,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "The minaret height is 48 m (157 ft).",
+   "url": "https://en.wikipedia.org/wiki/Istiqlal_Mosque_(Sarajevo)",
+   "title": "Istiklal Mosque, Sarajevo - Wikipedia",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.96,
+   "seq": 26,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "The dome is 27 metres (89 ft) in diameter.",
+   "url": "https://en.wikipedia.org/wiki/Istiqlal_Mosque_(Sarajevo)",
+   "title": "Istiklal Mosque, Sarajevo - Wikipedia",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.96,
+   "seq": 27,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "A single copper-colored dome, measuring 27 metres in both height and diameter.",
+   "url": "https://vooyagerindex.com/en/bosnia-and-herzegovina/sarajevo/istiqlal-mosque-sarajevo",
+   "title": "Istiqlal Mosque (Sarajevo): travel guide | Vooyager Index",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.96,
+   "seq": 28,
+   "source_quality": 0.64
+  },
+  {
+   "fact": "The mosque has a single copper-coloured dome 27 metres high.",
+   "url": "https://aroundus.com/p/6007648-istiqlal-mosque-sarajevo",
+   "title": "Istiqlal Mosque - Postmodern mosque in Otoka, Sarajevo, Bosnia and Herzegovina.",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.95,
+   "seq": 29,
+   "source_quality": 0.78
+  },
+  {
+   "fact": "The dome is 27 metres in diameter.",
+   "url": "https://aroundus.com/p/6007648-istiqlal-mosque-sarajevo",
+   "title": "Istiqlal Mosque - Postmodern mosque in Otoka, Sarajevo, Bosnia and Herzegovina.",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.95,
+   "seq": 30,
+   "source_quality": 0.78
+  },
+  {
+   "fact": "Dome height (outer) is 27 m (89 ft).",
+   "url": "https://en.wikipedia.org/wiki/Istiklal_Mosque,_Sarajevo",
+   "title": "Istiklal Mosque, Sarajevo - Wikipedia",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.94,
+   "seq": 31,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "The dome is measured 27 metres (89 ft) high.",
+   "url": "https://en.wikipedia.org/wiki/Istiklal_Mosque,_Sarajevo",
+   "title": "Istiklal Mosque, Sarajevo - Wikipedia",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.94,
+   "seq": 32,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "The dome is 27 metres (89 ft) in diameter.",
+   "url": "https://en.wikipedia.org/wiki/Istiklal_Mosque,_Sarajevo",
+   "title": "Istiklal Mosque, Sarajevo - Wikipedia",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.94,
+   "seq": 33,
+   "source_quality": 1.99
+  }
+ ],
+ "drafts": [
+  {
+   "round": 1,
+   "answer": "The provided evidence notes do not contain information about the height difference between the twin towers of the mosque and its dome.",
+   "p_answered": 0.04,
+   "coverage": {
+    "sq1": 0.88,
+    "sq2": 0.96,
+    "sq3": 0.02,
+    "sq4": 0.02
+   },
+   "gaps": [
+    [
+     "sq3",
+     "What are the heights of the twin towers of that mosque?  [only 0 supporting page(s), need 2; verifier coverage 0.02]"
+    ],
+    [
+     "sq4",
+     "What is the height of the dome of that mosque?  [only 0 supporting page(s), need 2; verifier coverage 0.02]"
+    ]
+   ],
+   "gate_failed": [
+    "sq3",
+    "sq4"
+   ],
+   "verdict": "not_achieved",
+   "notes": 16,
+   "fetches_used": 4,
+   "round_wall_s": 32.55
+  },
+  {
+   "round": 2,
+   "answer": "The twin towers of the Istiklal Mosque are 21 meters higher than its dome.",
+   "p_answered": 0.86,
+   "coverage": {
+    "sq1": 0.82,
+    "sq2": 0.95,
+    "sq3": 0.98,
+    "sq4": 0.98
+   },
+   "gaps": [],
+   "gate_failed": [],
+   "verdict": "achieved",
+   "notes": 34,
+   "fetches_used": 5,
+   "round_wall_s": 24.25
+  }
+ ],
+ "goal": {
+  "objective": "Please consider the following clues and answer the question that follows:  1. This mosque is located in the city dubbed the \"Jerusalem of the Balkans.\" 2, The mosque was commissioned by an authoritarian dictator born in a small village 10 km west of Yogyakarta.  Question: What is the height difference between the twin towers of the mosque and its dome?",
+  "status": "complete",
+  "phase": "executing",
+  "rounds": 2,
+  "stall_count": 1,
+  "sub_questions": [
+   {
+    "id": "sq1",
+    "root": "sq1",
+    "text": "Which city is known as the 'Jerusalem of the Balkans'?",
+    "round": 0
+   },
+   {
+    "id": "sq2",
+    "root": "sq2",
+    "text": "What mosque in that city was commissioned by an authoritarian dictator born in a small village 10 km west of Yogyakarta?",
+    "round": 0
+   },
+   {
+    "id": "sq3",
+    "root": "sq3",
+    "text": "What are the heights of the twin towers of that mosque?",
+    "round": 0
+   },
+   {
+    "id": "sq4",
+    "root": "sq4",
+    "text": "What is the height of the dome of that mosque?",
+    "round": 0
+   },
+   {
+    "id": "sq3.r1",
+    "root": "sq3",
+    "text": "Istiqlal Mosque Sarajevo twin minarets height in meters",
+    "round": 1
+   },
+   {
+    "id": "sq4.r1",
+    "root": "sq4",
+    "text": "Istiqlal Mosque Sarajevo dome height specifications",
+    "round": 1
+   }
+  ],
+  "history": [
+   {
+    "event": "goal_created",
+    "round": 0,
+    "objective": "Please consider the following clues and answer the question that follows:  1. This mosque is located in the city dubbed the \"Jerusalem of the Balkans.\" 2, The mosque was commissioned by an authoritarian dictator born in a small village 10 km west of Yogyakarta.  Question: What is the height difference between the twin towers of the mosque and its dome?"
+   },
+   {
+    "event": "planned",
+    "round": 0,
+    "sub_questions": [
+     "Which city is known as the 'Jerusalem of the Balkans'?",
+     "What mosque in that city was commissioned by an authoritarian dictator born in a small village 10 km west of Yogyakarta?",
+     "What are the heights of the twin towers of that mosque?",
+     "What is the height of the dome of that mosque?"
+    ]
+   },
+   {
+    "event": "round_started",
+    "round": 1,
+    "open": [
+     "sq1",
+     "sq2",
+     "sq3",
+     "sq4"
+    ]
+   },
+   {
+    "event": "verdict",
+    "round": 1,
+    "verdict": "not_achieved",
+    "p_answered": 0.04,
+    "gaps": [
+     "sq3",
+     "sq4"
+    ]
+   },
+   {
+    "event": "rewritten",
+    "round": 1,
+    "sub_questions": [
+     "Istiqlal Mosque Sarajevo twin minarets height in meters",
+     "Istiqlal Mosque Sarajevo dome height specifications"
+    ]
+   },
+   {
+    "event": "round_started",
+    "round": 2,
+    "open": [
+     "sq3.r1",
+     "sq4.r1"
+    ]
+   },
+   {
+    "event": "verdict",
+    "round": 2,
+    "verdict": "achieved",
+    "p_answered": 0.86,
+    "gaps": []
+   }
+  ]
+ },
+ "metrics": {
+  "total_wall_s": 60.62,
+  "stage_busy_s": {
+   "plan": 1.73,
+   "search": 8.22,
+   "embed_snippets": 13.88,
+   "embed_chunks": 98.43,
+   "fetch": 102.86,
+   "judge_relevance": 0.68,
+   "extract": 12.73,
+   "synthesize": 2.66,
+   "verify": 0.15,
+   "rewrite": 2.08
+  },
+  "stage_calls": {
+   "plan": 1,
+   "search": 6,
+   "embed_snippets": 6,
+   "embed_chunks": 40,
+   "fetch": 6,
+   "judge_relevance": 6,
+   "extract": 4,
+   "synthesize": 2,
+   "verify": 2,
+   "rewrite": 1
+  },
+  "models": {
+   "deepseek/deepseek-v3.2": {
+    "calls": 18,
+    "prompt_tokens": 15921,
+    "completion_tokens": 1496,
+    "cost_usd": 0.004782384,
+    "latency_s": 41.326974391937256
+   },
+   "jev:typesafe/jev-1.14-20261014": {
+    "calls": 15,
+    "prompt_tokens": 67878,
+    "completion_tokens": 3462,
+    "cost_usd": 0.002850876,
+    "latency_s": 1.6065137386322021
+   },
+   "google/gemini-2.5-flash-lite": {
+    "calls": 2,
+    "prompt_tokens": 1661,
+    "completion_tokens": 703,
+    "cost_usd": 0.0004473,
+    "latency_s": 2.6631264686584473
+   }
+  },
+  "tokens_total": 91121,
+  "cost_usd": 0.008081,
+  "counters": {
+   "searches": 6,
+   "duplicate_urls_skipped": 0,
+   "snippets_embedded": 119,
+   "fetch_method:tavily_extract": 3,
+   "disk_cache_hits": 28,
+   "fetch_method:parallel_extract": 29,
+   "chunks_embedded": 331,
+   "judge_calls": 13,
+   "passages_judged": 106,
+   "pages_fetch_attempted": 5,
+   "pages_fetched_ok": 5,
+   "pages_dropped_low_quality": 4,
+   "pages_kept": 15,
+   "illegal_citations_removed": 0,
+   "illegal_urls_removed": 0,
+   "rewrites": 1,
+   "page_cache_hits": 3,
+   "embedding_cache_hits": 2,
+   "fetch_method:jina": 1,
+   "fetch_fail_reason:parallel_extract_empty": 1,
+   "fetch_fail_reason:http_404": 1
+  }
+ },
+ "page_text": {
+  "https://fossies.org/linux/gpt-researcher/deep_agents/benchmark_results/frames_2026-07-04_13-35-12_n20.json": "## \" [Fossies](https://fossies.org/ \"Go to the Fossies home page\") \" - the Free Open Source Software Repository\n\n### Member \"gpt-researcher-3.7.0/deep\\_agents/benchmark\\_results/frames\\_2026-07-04\\_13-35-12\\_n20.json\" (26 Sep 2026, 35827 Bytes) of package [/](https://fossies.org/ \"Fossies homepage\") [linux](https://fossies.org/linux/ \"Listing of all main folders within the Fossies basic folder /linux/\") / [misc](https://fossies.org/linux/misc/ \"Listing of all packages within the Fossies folder /linux/misc/\") / [gpt-researcher-3.7.0.tar.gz](https://fossies.org/linux/misc/gpt-researcher-3.7.0.tar.gz/ \"Contents listing, member browsing, download with different compression formats, Doxygen generated source code documentation & more ...\") :\n\n* * *\n\nAs a special service \"Fossies\" has tried to format the requested source page into HTML format using (guessed) JSON source code syntax highlighting (style: [standard](https://fossies.org/select_hl_style_lang \"About highlight style types\") ) with prefixed line numbers.\nAlternatively you can here [view](https://fossies.org/linux/misc/gpt-researcher-3.7.0.tar.gz/gpt-researcher-3.7.0/deep_agents/benchmark_results/frames_2026-07-04_13-35-12_n20.json?m=t) or [download](https://fossies.org/linux/misc/gpt-researcher-3.7.0.tar.gz/gpt-researcher-3.7.0/deep_agents/benchmark_results/frames_2026-07-04_13-35-12_n20.json?m=b \"By the way: A member file download can also be achieved by clicking within a package contents listing on the according byte size field\") the uninterpreted source code file.\n\nA hint: This file contains one or more very long lines, so maybe it is better readable using the pure text [view](https://fossies.org/linux/misc/gpt-researcher-3.7.0.tar.gz/gpt-researcher-3.7.0/deep_agents/benchmark_results/frames_2026-07-04_13-35-12_n20.json?m=t) mode that shows the contents as wrapped lines within the browser window.\n\n* * *\n\n```\n    1  { \n    2  \"run_metadata\" : { \n    3  \"timestamp\" : \"2026-07-04T10:18:40.323325+00:00\" , \n    4  \"dataset\" : \"frames\" , \n    5  \"num_examples\" : 20 , \n    6  \"seed\" : 42 , \n    7  \"model\" : \"openai:gpt-5.4\" , \n    8  \"grader_model\" : \"gpt-5.4-mini\" \n    9  } , \n   10  \"systems\" : { \n   11  \"baseline_tavily\" : { \n   12  \"summary\" : { \n   13  \"total\" : 20 , \n   14  \"correct\" : 15 , \n   15  \"incorrect\" : 4 , \n   16  \"not_attempted\" : 1 , \n   17  \"correct_rate\" : 0.75 , \n   18  \"accuracy_given_attempted\" : 0.789 , \n   19  \"f1\" : 0.769 , \n   20  \"avg_latency_seconds\" : 13.6 , \n   21  \"p50_latency_seconds\" : 13.1 , \n   22  \"agent_input_tokens\" : 849627 , \n   23  \"agent_output_tokens\" : 8318 , \n   24  \"wall_time_seconds\" : 94.8 \n   25  } , \n   26  \"records\" : [ \n   27  { \n   28  \"question\" : \"Please consider the following clues and answer the question that follows:  1. This mosque is located in the city dubbed the \\\" Jerusalem of the Balkans. \\\" 2, The mosque was commissioned by an authoritarian dictator born in a small village 10 km west of Yogyakarta.  Question: What is the height difference between the twin towers of the mosque and its dome? \" , \n   29  \"target\" : \"21 meters\" , \n   30  \"prediction\" : \"The clues point to the **Istiklal Mosque in Sarajevo**: \\n\\n - Sarajevo is widely nicknamed the ** \\u201c Jerusalem of the Balkans \\u201d ** or ** \\u201c Jerusalem of Europe. \\u201d ** \\n - The mosque was conceived as a gift by **Indonesian President Suharto**, an authoritarian ruler who was born in **Kemusuk**, a village near Yogyakarta. \\n\\n For the mosque \\u2019 s dimensions, a source describing the Sarajevo Istiklal Mosque states it has **two 48-meter minarets** and a **27-meter dome**. \\n\\n So the height difference is: \\n\\n **48 m \\u2212 27 m = 21 m** \\n\\n **Answer: 21 meters.**\" , \n   31  \"grade\" : \"CORRECT\" , \n   32  \"latency_seconds\" : 20.6 , \n   33  \"agent_tokens\" : { \n   34  \"input\" : 93247 , \n   35  \"output\" : 727 \n   36  } \n   37  } , \n   38  { \n   39  \"question\" : \"What painting was stolen from The Louvre exactly 56 years before the birth of activist and songwriter Serj Tankian?\" , \n   40  \"target\" : \"The Mona Lisa\" , \n   41  \"prediction\" : \"Serj Tankian was born on August 21, 1967, and 56 years earlier is August 21, 1911. On that date, Leonardo da Vinci \\u2019 s *Mona Lisa* was stolen from the Louvre. Sources returned by search identify Tankian \\u2019 s birth date as August 21, 1967, and the *Mona Lisa* theft as August 21, 1911. \\n\\n The painting was the *Mona Lisa*.\" , \n   42  \"grade\" : \"CORRECT\" , \n   43  \"latency_seconds\" : 13.1 , \n   44  \"agent_tokens\" : { \n   45  \"input\" : 27785 , \n   46  \"output\" : 306 \n   47  } \n   48  } , \n   49  { \n   50  \"question\" : \"What was the age difference between Mike Tyson and Tyson Fury on the respective days on which they lost their first ever fights? Represent the figure in years only.\" , \n   51  \"target\" : \"12 years.\" , \n   52  \"prediction\" : \"Mike Tyson \\u2019 s first professional loss was on **February 11, 1990** against Buster Douglas; Britannica gives Tyson \\u2019 s birth date as **June 30, 1966**, making him **23** that day. Tyson Fury \\u2019 s first professional loss was on **February 22, 2020** against Deontay Wilder; sources give Fury \\u2019 s birth date as **August 12, 1988**, making him **31** that day. \\n\\n Difference: **31 \\u2212 23 = 8 years**. \\n\\n **8 years**\" , \n   53  \"grade\" : \"INCORRECT\" , \n   54  \"latency_seconds\" : 22.9 , \n   55  \"agent_tokens\" : { \n   56  \"input\" : 23695 , \n   57  \"output\" : 351 \n   58  } \n   59  } , \n   60  { \n   61  \"question\" : \"I can't recall who I'm trying to think of. This person was the partner of someone in the 1984 Olympic keelboat competition. Their partner's sister was the only American who placed in the 2003 Pan American Games for sailing in the men's or women's competition (not including the open events).\" , \n   62  \"target\" : \"Richard Coxon.\" , \n   63  \"prediction\" : \"The likely chain is: \\n\\n - In the **2003 Pan American Games** sailing results, the only American to place in the strictly **men \\u2019 s/women \\u2019 s** classes appears to be **Sally Barkow**, who finished **5th in Laser Radial Female**. The medal tables/results pages show no U.S. medalist or higher placer in the other men \\u2019 s/women \\u2019 s non-open classes, while U.S. success that year came in open events and women \\u2019 s Mistral. \\n Sources: Panam Sailing Santo Domingo 2003 results; Wikipedia/archival summaries of 2003 Pan Am sailing. \\n\\n - So we need the **sister of Sally Barkow**. \\n\\n I could not verify from the sources I found that Sally Barkow \\u2019 s sister is connected to a sailor in the **1984 Olympic keelboat** event, so I can \\u2019 t identify the person confidently without guessing. \\n\\n Short answer: **I could not confirm the person from reliable sources.**\" , \n   64  \"grade\" : \"NOT_ATTEMPTED\" , \n   65  \"latency_seconds\" : 18.3 , \n   66  \"agent_tokens\" : { \n   67  \"input\" : 63453 , \n   68  \"output\" : 593 \n   69  } \n   70  } , \n   71  { \n   72  \"question\" : \"I am the narrator character in the final novel written by the recipient of the 1963 Hugo Award for Best Novel. Who am I?\" , \n   73  \"target\" : \"Angel Archer.\" , \n   74  \"prediction\" : \"The 1963 Hugo Award for Best Novel went to **Philip K. Dick** for **The Man in the High Castle**, per the official Hugo Awards site. Multiple sources identify Dick \\u2019 s **final novel** as **The Transmigration of Timothy Archer**. That novel \\u2019 s first-person narrator is **Angel Archer**. \\n\\n You are **Angel Archer**.\" , \n   75  \"grade\" : \"CORRECT\" , \n   76  \"latency_seconds\" : 11.2 , \n   77  \"agent_tokens\" : { \n   78  \"input\" : 29672 , \n   79  \"output\" : 319 \n   80  } \n   81  } , \n   82  { \n   83  \"question\" : \"The Sikh empire's capital at the time of the Battle of Sobraon came under the rule of the British Crown in what year?\" , \n   84  \"target\" : \"1858\" , \n   85  \"prediction\" : \"The Sikh Empire \\u2019 s capital at the time of the Battle of Sobraon was Lahore. After the British annexed Punjab in 1849, Lahore was under East India Company rule; it then came under the rule of the British Crown in **1858**, when Crown rule replaced Company rule in India after the 1857 rebellion. \\n\\n **Answer: 1858.**\" , \n   86  \"grade\" : \"CORRECT\" , \n   87  \"latency_seconds\" : 5.4 , \n   88  \"agent_tokens\" : { \n   89  \"input\" : 13702 , \n   90  \"output\" : 203 \n   91  } \n   92  } , \n   93  { \n   94  \"question\" : \"The US Naval ship that sunk in Havana Harbor on February 15, 1898, is named for a state that was admitted to the Union while what woman was serving as First Lady?\" , \n   95  \"target\" : \"Elizabeth Monroe\" , \n   96  \"prediction\" : \"The ship was the **USS Maine**, which was named for the state of **Maine**. Maine was admitted to the Union on **March 15, 1820**. At that time, **Elizabeth Kortright Monroe** was serving as First Lady, as the wife of President James Monroe (First Lady from 1817 to 1825). \\n\\n **Answer: Elizabeth Kortright Monroe.**\" , \n   97  \"grade\" : \"CORRECT\" , \n   98  \"latency_seconds\" : 8.4 , \n   99  \"agent_tokens\" : { \n  100  \"input\" : 24806 , \n  101  \"output\" : 329 \n  102  } \n  103  } , \n  104  { \n  105  \"question\" : \"As of August 5, 2024, what is the name of the federal law that was found to be violated by the company that Brian Bergstein is employed by?\" , \n  106  \"target\" : \"The Sherman Antitrust Act\" , \n  107  \"prediction\" : \"As of August 5, 2024, the company Brian Bergstein was employed by was reported to have violated **Title VII of the Civil Rights Act of 1964**, the federal law that bars employment discrimination based on sex and other protected characteristics. \\n\\n Short answer: **Title VII of the Civil Rights Act of 1964.**\" , \n  108  \"grade\" : \"INCORRECT\" , \n  109  \"latency_seconds\" : 23.3 , \n  110  \"agent_tokens\" : { \n  111  \"input\" : 76265 , \n  112  \"output\" : 502 \n  113  } \n  114  } , \n  115  { \n  116  \"question\" : \"How many times larger was the population of the city of Paris, 19 years after the year designated as The International Year for the Culture of Peace by the United Nations, than the population of Brown County, Kansas according to its 2020 census? Round the answer to the nearest whole number.\" , \n  117  \"target\" : \"228 times larger\" , \n  118  \"prediction\" : \"The UN designated **2000** as the International Year for the Culture of Peace (UN General Assembly Resolution 52/15). Nineteen years later is **2019**. INSEE reports the **population of Paris at 2,165,423 on 1 January 2019**. The **2020 census** population of **Brown County, Kansas** was **9,508** (U.S. Census Bureau / census sources). \\n\\n Calculation: \\n - 2,165,423 \\u00f7 9,508 \\u2248 **227.75** \\n - Rounded to the nearest whole number: **228** \\n\\n **Answer: 228 times.**\" , \n  119  \"grade\" : \"CORRECT\" , \n  120  \"latency_seconds\" : 16.7 , \n  121  \"agent_tokens\" : { \n  122  \"input\" : 29681 , \n  123  \"output\" : 402 \n  124  } \n  125  } , \n  126  { \n  127  \"question\" : \" \\\" The Terminator \\\" was released on October 26th exactly how many years after the famous gunfight at the O.K. Corral occurred?\" , \n  128  \"target\" : \"103\" , \n  129  \"prediction\" : \"Sources agree that *The Terminator* opened on **October 26, 1984** (AFI Catalog) and the gunfight at the O.K. Corral occurred on **October 26, 1881** (HISTORY; Arizona Memory Project). Since the dates match exactly by month and day, the difference is: \\n\\n **1984 \\u2212 1881 = 103 years** \\n\\n **Answer: 103 years.**\" , \n  130  \"grade\" : \"CORRECT\" , \n  131  \"latency_seconds\" : 7.0 , \n  132  \"agent_tokens\" : { \n  133  \"input\" : 13229 , \n  134  \"output\" : 207 \n  135  } \n  136  } , \n  137  { \n  138  \"question\" : \"Little River Canyon National Preserve has three waterfalls, one of which is the tallest in Alabama. How much shorter is Alabama's tallest waterfall than the tallest waterfall in the continental US?\" , \n  139  \"target\" : \"2,452 ft\" , \n  140  \"prediction\" : \"Grace's High Falls in Little River Canyon National Preserve is Alabama's tallest above-ground waterfall at **133 feet**, according to the National Park Service. The tallest waterfall in the c",
+  "https://www.vaticannews.va/de/welt/news/2023-11/bosnien-sarajevo-religionen-juden-muslime-krieg-politik-kirche.html": "[](https://www.vaticannews.va/cdn-cgi/content?id=aeMss3ZhNb8uwuvfwHxGD9tdkE_bIuYeYEZ1WoXvWSY-1796923862.318767-1.2.1.1-NTAd2SWmGL0jMeoxabBF9BoYiiTySxdtC.CSZqXHK8k7p3iQ8elvTN5LxiJaDx6.)\n\n[](https://www.vaticannews.va/de.html \"Vatican News\")\n\n## Menu\n\nMenu\n\n* [Papst](https://www.vaticannews.va/de/papst.html \"Papst\")\n* [Vatikan](https://www.vaticannews.va/de/vatikan.html \"Vatikan\")\n* [Kirche](https://www.vaticannews.va/de/kirche.html \"Kirche\")\n* [Welt](https://www.vaticannews.va/de/welt.html \"Welt\")\n\nW\u00e4hlen Sie Ihre Sprache\n\nSuche\n\n* [English](https://www.vaticannews.va/en.html \"english\")\n* [Italiano](https://www.vaticannews.va/it.html \"italiano\")\n  \n  (Italian)\n* [Fran\u00e7ais](https://www.vaticannews.va/fr.html \"fran\u00e7ais\")\n  \n  (French)\n* Deutsch\n  \n  (German)\n* [Espa\u00f1ol](https://www.vaticannews.va/es.html \"espa\u00f1ol\")\n  \n  (Spanish)\n* [Portugu\u00eas](https://www.vaticannews.va/pt.html \"portugu\u00eas\")\n  \n  (Portuguese)\n* [Polski](https://www.vaticannews.va/pl.html \"polski\")\n  \n  (Polish)\n* [\u0627\u0644\u0639\u0631\u0628\u064a\u0629](https://www.vaticannews.va/ar.html \"\u0627\u0644\u0639\u0631\u0628\u064a\u0629\")\n  \n  (Arabic)\n* [\u0540\u0561\u0575\u0565\u0580\u0567\u0576](https://www.vaticannews.va/hy.html \"\u0540\u0561\u0575\u0565\u0580\u0567\u0576\")\n  \n  (Armenian)\n* [Az\u0259rbaycan](https://www.vaticannews.va/az.html \"az\u0259rbaycan\")\n  \n  (Azerbaijani)\n* [\u0411\u0435\u043b\u0430\u0440\u0443\u0441\u043a\u0430\u044f](https://www.vaticannews.va/be.html \"\u0411\u0435\u043b\u0430\u0440\u0443\u0441\u043a\u0430\u044f\")\n  \n  (Belarusian)\n* [\u0411\u044a\u043b\u0433\u0430\u0440\u0441\u043a\u0438](https://www.vaticannews.va/bg.html \"\u0431\u044a\u043b\u0433\u0430\u0440\u0441\u043a\u0438\")\n  \n  (Bulgarian)\n* [\u010ce\u0161tina](https://www.vaticannews.va/cs.html \"\u010de\u0161tina\")\n  \n  (Czech)\n* [Esperanto](https://www.vaticannews.va/eo.html \"esperanto\")\n* [\u05e2\u05d1\u05e8\u05d9\u05ea](https://www.vaticannews.va/he.html \"\u05e2\u05d1\u05e8\u05d9\u05ea\")\n  \n  (Hebrew)\n* [Hrvatski](https://www.vaticannews.va/hr.html \"hrvatski\")\n  \n  (Croatian)\n* [Magyar](https://www.vaticannews.va/hu.html \"magyar\")\n  \n  (Hungarian)\n* [Bahasa indonesia](https://www.vaticannews.va/id.html \"bahasa indonesia\")\n  \n  (Indonesian)\n* [Latvie\u0161u](https://www.vaticannews.va/lv.html \"latvie\u0161u\")\n  \n  (Latvian)\n* [Lietuvi\u0173](https://www.vaticannews.va/lt.html \"lietuvi\u0173\")\n  \n  (Lithuanian)\n* [\u041c\u0430\u043a\u0435\u0434\u043e\u043d\u0441\u043a\u0438](https://www.vaticannews.va/mk.html \"\u043c\u0430\u043a\u0435\u0434\u043e\u043d\u0441\u043a\u0438\")\n  \n  (Macedonian)\n* [\u041c\u043e\u043d\u0433\u043e\u043b](https://www.vaticannews.va/mn.html \"\u041c\u043e\u043d\u0433\u043e\u043b\")\n  \n  (Mongolian)\n* [Rom\u00e2n\u0103](https://www.vaticannews.va/ro.html \"rom\u00e2n\u0103\")\n  \n  (Romanian)\n* [Shqip](https://www.vaticannews.va/sq.html \"shqip\")\n  \n  (Albanian)\n* [Sloven\u010dina](https://www.vaticannews.va/sk.html \"sloven\u010dina\")\n  \n  (Slovak)\n* [Sloven\u0161\u010dina](https://www.vaticannews.va/sl.html \"sloven\u0161\u010dina\")\n  \n  (Slovenian)\n* [Svenska](https://www.vaticannews.va/sv.html \"svenska\")\n  \n  (Swedish)\n* [\u0420\u0443\u0441\u0441\u043a\u0438\u0439](https://www.vaticannews.va/ru.html \"\u0440\u0443\u0441\u0441\u043a\u0438\u0439\")\n  \n  (Russian)\n* [\u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0430](https://www.vaticannews.va/uk.html \"\u0443\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0430\")\n  \n  (Ukrainian)\n* [\u0939\u093f\u0928\u094d\u0926\u0940](https://www.vaticannews.va/hi.html \"\u0939\u093f\u0928\u094d\u0926\u0940\")\n  \n  (Hindi)\n* [\u0d2e\u0d32\u0d2f\u0d3e\u0d33\u0d02](https://www.vaticannews.va/ml.html \"\u0d2e\u0d32\u0d2f\u0d3e\u0d33\u0d02\")\n  \n  (Malayalam)\n* [\u0ba4\u0bae\u0bbf\u0bb4\u0bcd](https://www.vaticannews.va/ta.html \"\u0ba4\u0bae\u0bbf\u0bb4\u0bcd\")\n  \n  (Tamil)\n* [\u0c95\u0ca8\u0ccd\u0ca8\u0ca1](https://www.vaticannews.va/kn.html \"\u0c95\u0ca8\u0ccd\u0ca8\u0ca1\")\n  \n  (Kannada)\n* [Ti\u1ebfng vi\u1ec7t](https://www.vaticannews.va/vi.html \"ti\u1ebfng vi\u1ec7t\")\n  \n  (Vietnamese)\n* [\u65e5\u672c\u8a9e](https://www.vaticannews.va/ja.html \"\u65e5\u672c\u8a9e\")\n  \n  (Japanese)\n* [\ud55c\uad6d\uc5b4](https://www.vaticannews.va/ko.html \"\ud55c\uad6d\uc5b4\")\n  \n  (Korean)\n* [\u7e41\u9ad4\u4e2d\u6587](https://www.vaticannews.va/zht.html \"\u7e41\u9ad4\u4e2d\u6587\")\n  \n  (Traditional Chinese)\n* [\u7b80\u4f53\u4e2d\u6587](https://www.vaticannews.va/zh.html \"\u7b80\u4f53\u4e2d\u6587\")\n  \n  (Simplified Chinese)\n\n[](https://www.vaticannews.va/africa.html \"Africa\")\n\n* * *\n\n* [English Africa](https://www.vaticannews.va/en/africa.html \"English Africa\")\n* [Fran\u00e7ais Afrique](https://www.vaticannews.va/fr/afrique.html \"Fran\u00e7ais Afrique\")\n* [Portugu\u00eas \u00c1frica](https://www.vaticannews.va/pt/africa.html \"Portugu\u00eas \u00c1frica\")\n* [\u12a0\u121b\u122d\u129b](https://www.vaticannews.va/am.html \"\u12a0\u121b\u122d\u129b\")\n  \n  (Amharic)\n* [Ling\u00e1la](https://www.vaticannews.va/ln.html \"ling\u00e1la\")\n  \n  (Lingala)\n* [Ikirundi](https://www.vaticannews.va/rn.html \"Ikirundi\")\n  \n  (Rundi)\n* [Soomaali](https://www.vaticannews.va/so.html \"soomaali\")\n  \n  (Somali)\n* [Kiswahili](https://www.vaticannews.va/sw.html \"Kiswahili\")\n  \n  (Swahili)\n* [\u1275\u130d\u122d\u129b](https://www.vaticannews.va/ti.html \"\u1275\u130d\u122d\u129b\")\n  \n  (Tigrinya)\n\n* [Facebook](https://www.facebook.com/vaticannews.de/?brand_redir=DISABLE \"Facebook\")\n* [Twitter](https://x.com/vaticannews_de \"X\")\n* [Youtube](https://www.youtube.com/c/VaticanNewsDE \"Youtube\")\n* [Instagram](https://www.instagram.com/vaticannews_de/ \"Instagram\")\n* [Rss](https://www.vaticannews.va/de.rss.xml \"Rss\")\n\n## Suche\n\nSuche\n\nVon [Datum] Bis [Datum]\n\nSuche Alle Worte Exakte Formulierung Mindestens ein(e)\n\nSortiere nach Das Neueste \u00c4lter\n\nSuchen in All Podcast\n\nSuche\n\n## Suche\n\nde deutsch\n\nW\u00e4hlen Sie Ihre Sprache\n\nSuche\n\n* [English](https://www.vaticannews.va/en.html \"english\")\n* [Italiano](https://www.vaticannews.va/it.html \"italiano\")\n  \n  (Italian)\n* [Fran\u00e7ais](https://www.vaticannews.va/fr.html \"fran\u00e7ais\")\n  \n  (French)\n* Deutsch\n  \n  (German)\n* [Espa\u00f1ol](https://www.vaticannews.va/es.html \"espa\u00f1ol\")\n  \n  (Spanish)\n* [Portugu\u00eas](https://www.vaticannews.va/pt.html \"portugu\u00eas\")\n  \n  (Portuguese)\n* [Polski](https://www.vaticannews.va/pl.html \"polski\")\n  \n  (Polish)\n* [\u0627\u0644\u0639\u0631\u0628\u064a\u0629](https://www.vaticannews.va/ar.html \"\u0627\u0644\u0639\u0631\u0628\u064a\u0629\")\n  \n  (Arabic)\n* [\u0540\u0561\u0575\u0565\u0580\u0567\u0576](https://www.vaticannews.va/hy.html \"\u0540\u0561\u0575\u0565\u0580\u0567\u0576\")\n  \n  (Armenian)\n* [Az\u0259rbaycan](https://www.vaticannews.va/az.html \"az\u0259rbaycan\")\n  \n  (Azerbaijani)\n* [\u0411\u0435\u043b\u0430\u0440\u0443\u0441\u043a\u0430\u044f](https://www.vaticannews.va/be.html \"\u0411\u0435\u043b\u0430\u0440\u0443\u0441\u043a\u0430\u044f\")\n  \n  (Belarusian)\n* [\u0411\u044a\u043b\u0433\u0430\u0440\u0441\u043a\u0438](https://www.vaticannews.va/bg.html \"\u0431\u044a\u043b\u0433\u0430\u0440\u0441\u043a\u0438\")\n  \n  (Bulgarian)\n* [\u010ce\u0161tina](https://www.vaticannews.va/cs.html \"\u010de\u0161tina\")\n  \n  (Czech)\n* [Esperanto](https://www.vaticannews.va/eo.html \"esperanto\")\n* [\u05e2\u05d1\u05e8\u05d9\u05ea](https://www.vaticannews.va/he.html \"\u05e2\u05d1\u05e8\u05d9\u05ea\")\n  \n  (Hebrew)\n* [Hrvatski](https://www.vaticannews.va/hr.html \"hrvatski\")\n  \n  (Croatian)\n* [Magyar](https://www.vaticannews.va/hu.html \"magyar\")\n  \n  (Hungarian)\n* [Bahasa indonesia](https://www.vaticannews.va/id.html \"bahasa indonesia\")\n  \n  (Indonesian)\n* [Latvie\u0161u](https://www.vaticannews.va/lv.html \"latvie\u0161u\")\n  \n  (Latvian)\n* [Lietuvi\u0173](https://www.vaticannews.va/lt.html \"lietuvi\u0173\")\n  \n  (Lithuanian)\n* [\u041c\u0430\u043a\u0435\u0434\u043e\u043d\u0441\u043a\u0438](https://www.vaticannews.va/mk.html \"\u043c\u0430\u043a\u0435\u0434\u043e\u043d\u0441\u043a\u0438\")\n  \n  (Macedonian)\n* [\u041c\u043e\u043d\u0433\u043e\u043b](https://www.vaticannews.va/mn.html \"\u041c\u043e\u043d\u0433\u043e\u043b\")\n  \n  (Mongolian)\n* [Rom\u00e2n\u0103](https://www.vaticannews.va/ro.html \"rom\u00e2n\u0103\")\n  \n  (Romanian)\n* [Shqip](https://www.vaticannews.va/sq.html \"shqip\")\n  \n  (Albanian)\n* [Sloven\u010dina](https://www.vaticannews.va/sk.html \"sloven\u010dina\")\n  \n  (Slovak)\n* [Sloven\u0161\u010dina](https://www.vaticannews.va/sl.html \"sloven\u0161\u010dina\")\n  \n  (Slovenian)\n* [Svenska](https://www.vaticannews.va/sv.html \"svenska\")\n  \n  (Swedish)\n* [\u0420\u0443\u0441\u0441\u043a\u0438\u0439](https://www.vaticannews.va/ru.html \"\u0440\u0443\u0441\u0441\u043a\u0438\u0439\")\n  \n  (Russian)\n* [\u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0430](https://www.vaticannews.va/uk.html \"\u0443\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0430\")\n  \n  (Ukrainian)\n* [\u0939\u093f\u0928\u094d\u0926\u0940](https://www.vaticannews.va/hi.html \"\u0939\u093f\u0928\u094d\u0926\u0940\")\n  \n  (Hindi)\n* [\u0d2e\u0d32\u0d2f\u0d3e\u0d33\u0d02](https://www.vaticannews.va/ml.html \"\u0d2e\u0d32\u0d2f\u0d3e\u0d33\u0d02\")\n  \n  (Malayalam)\n* [\u0ba4\u0bae\u0bbf\u0bb4\u0bcd](https://www.vaticannews.va/ta.html \"\u0ba4\u0bae\u0bbf\u0bb4\u0bcd\")\n  \n  (Tamil)\n* [\u0c95\u0ca8\u0ccd\u0ca8\u0ca1](https://www.vaticannews.va/kn.html \"\u0c95\u0ca8\u0ccd\u0ca8\u0ca1\")\n  \n  (Kannada)\n* [Ti\u1ebfng vi\u1ec7t](https://www.vaticannews.va/vi.html \"ti\u1ebfng vi\u1ec7t\")\n  \n  (Vietnamese)\n* [\u65e5\u672c\u8a9e](https://www.vaticannews.va/ja.html \"\u65e5\u672c\u8a9e\")\n  \n  (Japanese)\n* [\ud55c\uad6d\uc5b4](https://www.vaticannews.va/ko.html \"\ud55c\uad6d\uc5b4\")\n  \n  (Korean)\n* [\u7e41\u9ad4\u4e2d\u6587](https://www.vaticannews.va/zht.html \"\u7e41\u9ad4\u4e2d\u6587\")\n  \n  (Traditional Chinese)\n* [\u7b80\u4f53\u4e2d\u6587](https://www.vaticannews.va/zh.html \"\u7b80\u4f53\u4e2d\u6587\")\n  \n  (Simplified Chinese)\n\n[](https://www.vaticannews.va/africa.html \"Africa\")\n\n* * *\n\n* [English Africa](https://www.vaticannews.va/en/africa.html \"English Africa\")\n* [Fran\u00e7ais Afrique](https://www.vaticannews.va/fr/afrique.html \"Fran\u00e7ais Afrique\")\n* [Portugu\u00eas \u00c1frica](https://www.vaticannews.va/pt/africa.html \"Portugu\u00eas \u00c1frica\")\n* [\u12a0\u121b\u122d\u129b](https://www.vaticannews.va/am.html \"\u12a0\u121b\u122d\u129b\")\n  \n  (Amharic)\n* [Ling\u00e1la](https://www.vaticannews.va/ln.html \"ling\u00e1la\")\n  \n  (Lingala)\n* [Ikirundi](https://www.vaticannews.va/rn.html \"Ikirundi\")\n  \n  (Rundi)\n* [Soomaali](https://www.vaticannews.va/so.html \"soomaali\")\n  \n  (Somali)\n* [Kiswahili](https://www.vaticannews.va/sw.html \"Kiswahili\")\n  \n  (Swahili)\n* [\u1275\u130d\u122d\u129b](https://www.vaticannews.va/ti.html \"\u1275\u130d\u122d\u129b\")\n  \n  (Tigrinya)\n\nAllegro\n\n[Programme](https://www.vaticannews.va/de/epg.html) [Podcast](https://www.vaticannews.va/de/podcast.html)\n\nBlick auf Sarajevo\n\nWelt\n\n* [Bosnien-Herzegowina](https://www.vaticannews.va/de/taglist.paesi-e-luoghi.Europa.Bosnia-Erzegovina.html \"TagList for \\\"Bosnien-herzegowina\\\"\")\n* [Politik](https://www.vaticannews.va/de/taglist.cultura-e-societa.Attualita.politica.html \"TagList for \\\"Politik\\\"\")\n* [Krieg](https://www.vaticannews.va/de/taglist.cultura-e-societa.violenza-politica.guerra.html \"TagList for \\\"Krieg\\\"\")\n* [christen](https://www.vaticannews.va/de/taglist.chiesa-e-religioni.Religioni.cristiani.html \"TagList for \\\"Christen\\\"\")\n* [juden](https://www.vaticannews.va/de/taglist.chiesa-e-religioni.Religioni.ebrei.html \"TagList for \\\"Juden\\\"\")\n* [islam](https://www.vaticannews.va/de/taglist.chiesa-e-religioni.Religioni.musulmani.html \"TagList for \\\"Islam\\\"\")\n\n# Bosnien und Herzegowina: Das \u201eJerusalem des Balkans\u201c\n\nBald drei\u00dfig Jahre ist es her, dass der sogenannte Bosnienkrieg mit dem Vertrag von Dayton zu Ende ging. Ab 1992 eskalierten die Konflikte von Serben, Kroaten und Bosniaken in der Region. Fast 100.000 Menschen verloren ihr Leben. Heute ist Bosnien und Herzegowina ein politisch h\u00f6chst komplexes und von vielen Auseinandersetzungen gepr\u00e4gtes Gebilde. Wie gut kommen Katholiken, Muslime, Orthodoxe und Juden in Bosnien und Herzegowina miteinander und mit ihrem Staat klar?\n\nLesen Sie auch\n\n[](https://www.vaticannews.va/de/welt/news/2023-10/bosnien-herzegowina-beinhaus-voelkermord-srebrenica.html \"Bosnien-Herzegowina: Ein Beinhaus f\u00fcr V\u00f6lkermordopfer\")\n\n15/10/2023\n\n## [Bosnien-Herzegowina: Ein Beinhaus f\u00fcr V\u00f6lkermordopfer](https://www.vaticannews.va/de/welt/news/2023-10/bosnien-herzegowina-beinhaus-voelkermord-srebrenica.html \"Bosnien-Herzegowina: Ein Beinhaus f\u00fcr V\u00f6lkermordopfer\")\n\nIn Bosnien und Herzegowina entsteht ein neues Zentrum f\u00fcr die Opfer des V\u00f6lkermords von Srebrenica. Beteiligt ist unter anderem die US-amerikanische Caritas.\n\n[19/04/2022 ## Bosnien-Herzegowina: Dayton-Abkommen in der Kritik](https://www.vaticannews.va/de/welt/news/2022-04/bosnien-herzegowina-kardinal-puljic-dayton-abkommen-kritik.html) [07/04/2022 ## Bosnien-Herzegowina: Warnung vor Spaltungstendenzen](https://www.vaticannews.va/de/welt/news/2022-04/bosnien-herzegowina-hoher-repraesentant-warnung-spaltung-schmidt.html)\n\n**_Von Michael C. Hermann, Sarajevo_**\n\nDie Hauptstra\u00dfe in Sarajevo: Autos hupen, Kinder spielen, die Sonne scheint. Eine heitere, lebendige Stimmung. Doch der sogenannte Bosnienkrieg von 1992 bis 1995 als Folge des Zusammenbruchs und des Auseinanderbrechens von Jugoslawien ist allgegenw\u00e4rtig: Viele Mahnmale thematisieren, wie sich die Menschen unterschiedlicher Ethnie und Religion bekriegten. In der Hauptstra\u00dfe erinnern auf den Gehwegen aufgemalte Blutlachen daran, dass dort Kinder, Frauen und M\u00e4nner get\u00f6tet wurden. An vielen H\u00e4usern sieht man die Einschussl\u00f6cher der Scharfsch\u00fctzen, die von den umliegenden H\u00fcgeln die Menschen in der Stadt erschossen.\n\n## Einschussl\u00f6cher und aufgemalte Blutlachen\n\nSarajevo, die Hauptstadt mit fast 300.000 Einwohnern, wird auch das \u201eJerusalem des Balkans\u201c oder das \u201eJerusalem Europas\u201c genannt. Die Bezeichnung soll daran erinnern, dass in der Stadt Christen, Juden und Muslime \u00fcber lange Zeit gut zusammenleben konnten, auch dank einer damals modernen Gesetzgebung des kaiserlich-k\u00f6niglichen \u00f6sterreichischen Regimes.\n\nIm Zentrum von Sarajevo\n\n\u201eGenerell hat meines Erachtens Sarajevo den Namen _Jerusalem Europas_ beibehalten. Es ist nach wie vor ein Miteinander der Menschen und Religionen hier, von Muslimen, Katholiken, Orthodoxen und Juden\u201c. Das sagt D\u017eevada \u0160u\u0161ko vom Auslandsamt der _Islamischen Gemeinschaft in Bosnien und Hergezowina_ . \u201eNach wie vor ist Bosnien-Herzegowina ein Land, das stolz sein kann auf die Pr\u00e4senz und die Zusammenarbeit, auf das Zusammenleben der verschiedenen Religionsgemein",
+  "https://evangelische-zeitung.de/sarajevo-das-jerusalem-des-balkans-2": "[](https://evangelische-zeitung.de/ \"Evangelische Zeitung\") Evangelische Zeitung: Aktuelle Nachrichten, Hintergr\u00fcnde und Meinungen aus Kirche, Gesellschaft und Politik \u2013 verl\u00e4sslich aus christlicher Perspektive. Jetzt lesen und Glauben im Alltag neu entdecken.\n\n[](https://evangelische-zeitung.de/ \"Evangelische Zeitung\") Evangelische Zeitung: Aktuelle Nachrichten, Hintergr\u00fcnde und Meinungen aus Kirche, Gesellschaft und Politik \u2013 verl\u00e4sslich aus christlicher Perspektive. Jetzt lesen und Glauben im Alltag neu entdecken.\n\nEnable dark mode [](https://evangelische-zeitung.de/readinglist/)\n\n* [Kirche & Glaube](https://evangelische-zeitung.de/nachrichten/glaube/)\n* [Gesellschaft](https://evangelische-zeitung.de/nachrichten/gesellschaft/)\n* [Politik](https://evangelische-zeitung.de/nachrichten/politik/)\n* [Kultur](https://evangelische-zeitung.de/nachrichten/kultur/)\n* [Menschen](https://evangelische-zeitung.de/nachrichten/menschen/)\n* Regionen\n* [Podcast](https://evangelische-zeitung.de/nachrichten/podcast/)\n\nAnzeige\n\n# Sarajevo \u2013 das Jerusalem des Balkans\n\nVon Matthias Pankau (epd)\n\n1\\. Nov 2024 \u00b7 1Minute Lesezeit\n\nIn Sarajevo ruft mehrmals t\u00e4glich der Muezzin. Mehr als 200 Moscheen gibt es in der 300.000-Einwohner-Stadt; eine der \u00e4ltesten und imposantesten ist die Gazi-Husrev-Beg-Moschee von 1530. Nur wenige hundert Meter weiter stehen die gewaltige katholische Kathedrale sowie die nicht minder gro\u00dfe serbisch-orthodoxe Kirche - und zwischen Moschee und den beiden Kirchen die alte Synagoge und das j\u00fcdische Gemeindehaus. Auff\u00e4llig: Polizei oder Absperrungen sucht man rund um die Synagoge - anders als in anderen Hauptst\u00e4dten Europas - vergebens.\n\n\u201eJuden, Christen und Muslime leben hier seit Jahrhunderten gut zusammen\u201c, sagt Senudin Jahic bei einem Besuch von Vertretern der Diakonie W\u00fcrttemberg. Nicht umsonst trage die Hauptstadt Bosnien-Herzegowinas auch den Beinamen \u201eJerusalem des Balkans\u201c. Der 47-j\u00e4hrige Jahic ist Moslem, so wie rund 80 Prozent der Hauptst\u00e4dter. Seit den 1990er Jahren engagiert sich der studierte Germanist und Dolmetscher f\u00fcr den Dialog der Religionen in Sarajevo. So geh\u00f6rte er zu den Mitbegr\u00fcndern der Vereinigung f\u00fcr interreligi\u00f6se Friedensarbeit \u201eAbraham\u201c.\n\n\u201eNach den Grauen des Bosnien-Krieges und dem Massaker von Srebrenica mit 8.000 Toten musste Vertrauen wieder wachsen\u201c, sagt er. So starteten er und seine Mitstreiter Vers\u00f6hnungsaktionen, indem etwa muslimische Jugendliche den Friedhof der serbisch-orthodoxen Gemeinde in der Stadt pflegten. Umgekehrt k\u00fcmmerten sich Christen um Gr\u00e4ber von Muslimen.\n\nSp\u00e4ter gr\u00fcndete die Vereinigung \u201eAbraham\u201c sogar eine interreligi\u00f6se Monatszeitschrift - mit eigener Redaktion und einer Auflage von mehreren tausend Exemplaren, wie Jahic erz\u00e4hlt. Sie musste nach einigen Jahren aber schlie\u00dfen, weil ein f\u00fchrender Mitarbeiter Gelder veruntreut hatte.\n\nEine verbreitete Anf\u00e4lligkeit f\u00fcr Korruption attestiert auch die bosnische Politikanalystin Ivana Maric dem Land, das m\u00f6glichst bald der EU beitreten m\u00f6chte. Korruption ziehe sich durch Medien, Wirtschaft und Politik. \u201eHaben Menschen noch vor Jahren das Land aus wirtschaftlichen Gr\u00fcnden verlassen, so tun sie es jetzt, weil sie nicht m\u00f6chten, dass ihre Kinder mit dem Eindruck aufwachsen, Korruption sei etwas ganz Normales\u201c, sagt sie im Gespr\u00e4ch mit dem epd.\n\nSenudin Jahic bereitet noch etwas anderes Sorgen: dass vor allem junge Menschen zunehmend ausschlie\u00dflich innerhalb ihrer eigenen Volksgruppe verkehren - also Bosniaken unter ihresgleichen, Serben unter sich und Kroaten ebenso. \u201eDadurch schwindet das Verst\u00e4ndnis f\u00fcr die jeweils andere Seite.\u201c Das sei in seiner Generation noch anders gewesen. So habe er w\u00e4hrend seiner T\u00e4tigkeit als \u00dcbersetzer f\u00fcr die Bundeswehr auch viel mit serbischen Kameraden zu tun gehabt, erz\u00e4hlt er. \u201eReligi\u00f6s und politisch tickten wir komplett unterschiedlich, aber wir konnten normal miteinander sprechen.\u201c Das gehe der jungen Generation zunehmend verloren.\n\nDas beobachtet auch Ingrid Halbritter. Die geb\u00fcrtige Schw\u00e4bin lebt und arbeitet seit 25 Jahren in Bosnien-Herzegowina. Der von ihr gegr\u00fcndete Verein \u201ePharos\u201c, der ma\u00dfgeblich vom Diakonischen Werk in W\u00fcrttemberg unterst\u00fctzt wird, k\u00fcmmert sich in erster Linie um Angeh\u00f6rige der Roma-Minderheit. Halbritter liegt aber das gesamtgesellschaftliche Miteinander am Herzen. \u201eUnd das geht hier nicht ohne interreligi\u00f6se Kontakte\u201c, sagt sie. So hat sie vor mehr als zwei Jahrzehnten auch Senudin Jahic kennengelernt.\n\nJahic sieht die Gefahr eines wieder erstarkenden Nationalismus und erneuter ethnischer Konflikte in der Region. \u201eDer Bosnien-Krieg wurde 1995 ja nicht beendet, er wurde lediglich abgebrochen\u201c, sagt er. Viele Konflikte schwelten seitdem unter der Oberfl\u00e4che weiter. Die Erinnerung an den Krieg ist in Sarajewo bis heute gegenw\u00e4rtig. Einschussl\u00f6cher in H\u00e4usern zeugen von den Gefechten, mit rotem Harz ausgef\u00fcllte Einschlagspuren von Granaten auf Stra\u00dfen und Wegen erinnern an die zahlreichen Todesopfer des Konflikts.\n\nVon den Religionsgemeinschaften w\u00fcrde er sich mehr Einsatz f\u00fcr Vers\u00f6hnung und gegenseitiges Verst\u00e4ndnis w\u00fcnschen, f\u00e4hrt Senudin Jahic fort. \u201eSie k\u00f6nnten befriedend wirken. Aber sie nutzen ihren Einfluss nicht. Dabei st\u00fcnde genau das dem Jerusalem des Balkans gut zu Gesicht.\u201c (2452/01.11.2024)\n\n[\\#Bosnien-Herzegowina](https://evangelische-zeitung.de/tag/bosnien-herzegowina/) [\\#Diakonie](https://evangelische-zeitung.de/tag/diakonie/) [\\#Interreligi\u00f6ser Dialog](https://evangelische-zeitung.de/tag/interreligioeser-dialog/) [\\#Korruption](https://evangelische-zeitung.de/tag/korruption/) [\\#Nationalismus](https://evangelische-zeitung.de/tag/nationalismus/) [\\#Sarajevo](https://evangelische-zeitung.de/tag/sarajevo/) [\\#Vers\u00f6hnung](https://evangelische-zeitung.de/tag/versoehnung/)\n\n## \ud83d\udc4b Unser Social Media\n\n[facebook facebook](https://www.facebook.com/EvangelischeZeitung/) [twitter twitter](https://x.com/Evangelische) [youtube youtube](https://www.youtube.com/channel/UCDMR7afhXQhctCoftBam-Dw) [instagram instagram](https://www.instagram.com/evangelischezeitung/)\n\nAnzeige\n\n## Footer\n\n## Newsletter Abonnieren\n\nDas Wichtigste auf einen Blick! Hier k\u00f6nnen Sie den Newsletter kostenlos abonnieren. Wir halten Sie jeden Montag und Donnerstag auf dem Laufenden. Hier k\u00f6nnen Sie sich f\u00fcr den regelm\u00e4\u00dfigen Newsletter anmelden.\n\n[Ich habe die Datenschutzerkl\u00e4rung gelesen und akzeptiere diese.](https://evangelische-zeitung.de/rechtliches/datenschutzerklaerung/)\n\n[](https://www.unsere-kirche.info/) [die Kirche](https://die-kirche.de/) [](https://evangelische-zeitung.de/)\n\n[facebook](https://www.facebook.com/EvangelischeZeitung/) [twitter](https://x.com/Evangelische) [youtube](https://www.youtube.com/channel/UCDMR7afhXQhctCoftBam-Dw) [instagram](https://www.instagram.com/evangelischezeitung/)\n\nAnzeige",
+  "https://travel.kompas.com/read/2020/12/12/140302727/ada-masjid-istiqlal-di-bosnia-hadiah-dari-presiden-soeharto": "* [Kolom](https://kolom.kompas.com/?source=navbar)\n  \n    + [Kolumnis](https://kolom.kompas.com/kolumnis?source=navbar)\n        \n        [Indeks](https://kolom.kompas.com/search?source=navbar)\n* [Event](https://event.kompas.com/?source=navbar)\n  \n    + [LangkahEmas BSI](https://event.kompas.com/langkahemasbsi?source=navbar)\n* [Jagat Literasi](https://jagatliterasi.kompas.com/?source=navbar)\n  \n    + [Artikel](https://jagatliterasi.kompas.com/artikel?source=navbar) [Foto](https://jagatliterasi.kompas.com/foto?source=navbar) [Video](https://jagatliterasi.kompas.com/video?source=navbar)\n        \n        [Rolls](https://jagatliterasi.kompas.com/rolls?source=navbar) [Donasi](https://jagatliterasi.kompas.com/donasi?source=navbar)\n* [Cahaya](https://cahaya.kompas.com/?source=navbar)\n  \n    + [Aktual](https://cahaya.kompas.com/aktual?source=navbar)\n        \n        [Doa dan Niat](https://cahaya.kompas.com/doa-dan-niat?source=navbar)\n        \n        [Jadwal Sholat](https://jadwal-sholat.kompas.com/?source=navbar)\n        \n        [Cahaya Hijriah](https://cahaya.kompas.com/kalender-hijriah?source=navbar)\n        \n        [Cahaya Untuk Kembali](https://www.kompas.com/ramadhan?source=navbar)\n        \n        [Al Quran Online](https://cahaya.kompas.com/al-quran-online?source=navbar)\n* [Tren](https://www.kompas.com/tren?source=navbar)\n\n* + [Pemerintah](https://lestari.kompas.com/pemerintah?source=navbar)\n    + [Swasta](https://lestari.kompas.com/swasta?source=navbar)\n    + [LSM/Figur](https://lestari.kompas.com/lsm-figur?source=navbar)\n    + [BUMN](https://lestari.kompas.com/bumn?source=navbar)\n    + [UMKM](https://umkm.kompas.com/?source=navbar)\n    + [Nusatirta](https://lestari.kompas.com/nusatirta?source=navbar)\n    + [Mulai Dari Kamu](https://lestari.kompas.com/mulai-dari-kamu?source=navbar)\n* PROGRAM LESTARI\n  \n    + [Cantikpreneurship](https://lestari.kompas.com/program/cantikpreneurship?source=navbar)\n    + [Jernihkan Bumi](https://lestari.kompas.com/program/jernihkan-bumi?source=navbar)\n    + [Jernihkan Harapan](https://lestari.kompas.com/program/jernihkan-harapan?source=navbar)\n    + [Festival Ceban](https://lestari.kompas.com/program/festival-ceban?source=navbar)\n    + [Jurnalisme Berkebangsaan](https://lestari.kompas.com/program/jurnalisme-berkebangsaan?source=navbar)\n    + [Generasi Bangkit](https://lestari.kompas.com/program/generasi-bangkit?source=navbar)\n  \n  [Lihat semua](https://lestari.kompas.com/program?source=navbar)\n\nBaca berita tanpa iklan. [Gabung Kompas.com+](https://plus.kompas.com/group/kompas-max?source=Kompas.com&medium=belowads-desktop&campaign=BacaBeritaTanpaIklan)\n\n* [Kompas.com](https://www.kompas.com/)\n* [Travel](https://travel.kompas.com/)\n* [Jalan Jalan](https://travel.kompas.com/jalan-jalan)\n\n# Ada Masjid Istiqlal di Bosnia, Hadiah dari Presiden Soeharto\n\n[Kompas.com](https://www.kompas.com/) , 12 Desember 2020, 14:03 WIB\n\nAdd on Google Jadikan Kompas.com Berita Utama di Google [](https://travel.kompas.com/komentar/2020/12/12/140302727/ada-masjid-istiqlal-di-bosnia-hadiah-dari-presiden-soeharto)\n\nSyifa Nuri Khairunnisa,\n\nAnggara Wikan Prasetya\n\nTim Redaksi\n\n[Syifa Nuri Khairunnisa Penulis](https://indeks.kompas.com/profile/1937/Syifa.Nuri.Khairunnisa) [Anggara Wikan Prasetya Editor](https://indeks.kompas.com/profile/1714/Anggara.Wikan.Prasetya)\n\nMasjid Istiqlal di Sarajevo, Bosnia dan Herzegovina yang jadi hadiah Suharto untuk rakyat Bosnia\n\nLihat Foto\n\nMasjid Istiqlal di Sarajevo, Bosnia dan Herzegovina yang jadi hadiah Suharto untuk rakyat Bosnia (Shutterstock/Matphotography)\n\n[](https://travel.kompas.com/image/2020/12/12/140302727/ada-masjid-istiqlal-di-bosnia-hadiah-dari-presiden-soeharto?page=1)\n\n[](https://travel.kompas.com/image/2020/12/12/140302727/ada-masjid-istiqlal-di-bosnia-hadiah-dari-presiden-soeharto?page=2)\n\n[](https://www.kompas.com/feedback)\n\n**KOMPAS.com \u2013** Bukan hanya Indonesia yang punya masjid bernama Istiqlal. Ada pula \u2018saudaranya\u2019 yang bernama Istiklal Dzamija di Negara Bosnia dan Herzegovina.\n\nMasjid Istiqlal yang satu ini tepatnya terletak di Sarajevo, ibu kota negara yang berada di Semenanjung Balkan itu. Nama \"istiqlal\" sendiri diambil dari bahasa Arab yang artinya kemerdekaan dalam bahasa Indonesia.\n\nKOMPAS.com+ ARSIP KOMPAS.com+ ARSIP\n\n## Liputan ini masih bisa Kamu baca\n\nArtikel ini telah masuk Arsip. Berlangganan untuk membacanya kembali kapan saja.\n\nBest value Harga istimewa Hemat 43% Rp1.099.000 per tahun atau hanya Rp91.583/bulan Harga spesial Rp290.000 Rp159.000 per bulan\n\nBaca dengan Langganan Arsip\n\nDalam sesi Travel Virtual Tour _Kompas.com_ dan Avia Tour pada Sabtu (5/12/2020), pemandu [wisata Sarajevo](https://www.kompas.com/tag/wisata-sarajevo) Retno mengajak para peserta untuk masuk ke dalam Masjid Istiqlal.\n\n\u201cIni adalah hadiah dari Indonesia atau sebagai hadiah dari rakyat Indonesia. Masjid ini sangat terkenal di Sarajevo,\u201d kata Retno.\n\nSelain disebut Masjid Istiqlal, masjid ini juga dikenal sebagai Masjid Suharto atau Masjid Indonesia. Pasalnya, mantan Presiden Suharto jadi orang yang memprakarsai pembangunan masjid ini.\n\nLuas masjid ini mencapai 2.800 meter persegi dan bisa menampung hingga 3.000 jemaah di bagian dalamnya saja. Jika menggunakan area luarnya, maka jumlah jamaahnya bisa lebih dari itu.\n\nSaat kunjungannya ke Sarajevo pada Maret 1995, Presiden Suharto mempertimbangkan untuk membangun masjid sebagai hadiah untuk orang-orang Bosnia dan Herzegovina di tengah-tengah peperangan.\n\nIa kemudian menunjuk arsitek Fauzan Noe\u2019man yang memang berpengalaman dalam mendesain banyak masjid, salah satunya Masjid At-Tin di Taman Mini Indonesia Indah, untuk mendesain Masjid Istiqlal...(selengkapnya buka di Kompas.com Arsip)\n\nAdd to Google [](https://travel.kompas.com/komentar/2020/12/12/140302727/ada-masjid-istiqlal-di-bosnia-hadiah-dari-presiden-soeharto)\n\nBerikan Opinimu\n\nEkspresikan emosimu dengan sticker\n\n[Rekomen Favorit Relate Banget Lagi di Fase Ini](https://travel.kompas.com/komentar/2020/12/12/140302727/ada-masjid-istiqlal-di-bosnia-hadiah-dari-presiden-soeharto) [Coba Sekarang](https://travel.kompas.com/komentar/2020/12/12/140302727/ada-masjid-istiqlal-di-bosnia-hadiah-dari-presiden-soeharto)\n\nKirim\n\nIsi komentar sepenuhnya adalah tanggung jawab pengguna dan diatur dalam UU ITE\n\n[Rekomen Favorit Relate Banget Lagi di Fase Ini](https://travel.kompas.com/komentar/2020/12/12/140302727/ada-masjid-istiqlal-di-bosnia-hadiah-dari-presiden-soeharto) [Coba Sekarang](https://travel.kompas.com/komentar/2020/12/12/140302727/ada-masjid-istiqlal-di-bosnia-hadiah-dari-presiden-soeharto)\n\nKirim\n\nIsi komentar sepenuhnya adalah tanggung jawab pengguna dan diatur dalam UU ITE\n\n* [wisata Bosnia dan Herzegovina](https://www.kompas.com/tag/wisata-bosnia-dan-herzegovina \"wisata Bosnia dan Herzegovina\")\n* [wisata Sarajevo](https://www.kompas.com/tag/wisata-sarajevo \"wisata Sarajevo\")\n* [Masjid Istiqlal Bosnia](https://www.kompas.com/tag/masjid-istiqlal-bosnia \"Masjid Istiqlal Bosnia\")\n* [Istiklal Dzamija](https://www.kompas.com/tag/istiklal-dzamija \"Istiklal Dzamija\")\n* [Istiqlal Mosque Sarajevo](https://www.kompas.com/tag/istiqlal-mosque-sarajevo \"Istiqlal Mosque Sarajevo\")\n\n[Lihat Travel Selengkapnya](https://travel.kompas.com/)\n\n  \n  \n[AS Siapkan Hadiah hingga Rp 177 Miliar untuk](https://video.kompas.com/watch/1950982/as-siapkan-hadiah-hingga-rp-177-miliar-untuk-cepu-khamenei?position=detail_inline__player_0&accountid=9262bf2590d558736cac4fff7978fcb1&domain_referral=kompascom&source=KOMPASCOM&force=true&player=pfp)\n\n[AS Siapkan Hadiah hingga Rp 177 Miliar untuk \"Cepu\" Khamenei](https://video.kompas.com/watch/1950982/as-siapkan-hadiah-hingga-rp-177-miliar-untuk-cepu-khamenei?position=detail_inline__player_0&accountid=9262bf2590d558736cac4fff7978fcb1&domain_referral=kompascom&source=KOMPASCOM&force=true&player=pfp)\n\n2 bulan lalu\n\nTerkini Lainnya\n\n[](https://travel.kompas.com/read/2026/10/25/210100027/jalan-ke-desa-adat-ngata-ona-di-sulawesi-tengah-masih-jelek-pemkab-berharap?source=terkini_artikel)\n\n[Jalan ke Desa Adat Ngata Ona di Sulawesi Tengah Masih Jelek, Pemkab Berharap Investor](https://travel.kompas.com/read/2026/10/25/210100027/jalan-ke-desa-adat-ngata-ona-di-sulawesi-tengah-masih-jelek-pemkab-berharap?source=terkini_artikel)\n\nTravel News\n\n25/10/2026, 21:01 WIB\n\n[](https://travel.kompas.com/read/2026/10/25/203000227/6-kota-terbaik-di-dunia-untuk-wisata-di-usia-40an-satu-di-asia-tenggara?source=terkini_artikel)\n\n[6 Kota Terbaik di Dunia untuk Wisata di Usia 40an, Satu di Asia Tenggara](https://travel.kompas.com/read/2026/10/25/203000227/6-kota-terbaik-di-dunia-untuk-wisata-di-usia-40an-satu-di-asia-tenggara?source=terkini_artikel)\n\nTravel Ideas\n\n25/10/2026, 20:30 WIB\n\n[](https://travel.kompas.com/read/2026/10/25/200800627/panduan-musala-di-bandara-narita-dan-haneda-jepang-ini-lokasinya?source=terkini_artikel)\n\n[Panduan Musala di Bandara Narita dan Haneda Jepang, Ini Lokasinya](https://travel.kompas.com/read/2026/10/25/200800627/panduan-musala-di-bandara-narita-dan-haneda-jepang-ini-lokasinya?source=terkini_artikel)\n\nTravelpedia\n\n25/10/2026, 20:08 WIB\n\n[](https://travel.kompas.com/read/2026/10/25/190700727/jepang-siapkan-skenario-evakuasi-turis-asing-jika-gunung-fuji-meletus?source=terkini_artikel)\n\n[Jepang Siapkan Skenario Evakuasi Turis Asing jika Gunung Fuji Meletus](https://travel.kompas.com/read/2026/10/25/190700727/jepang-siapkan-skenario-evakuasi-turis-asing-jika-gunung-fuji-meletus?source=terkini_artikel)\n\nTravel News\n\n25/10/2026, 19:07 WIB\n\n[](https://travel.kompas.com/read/2026/10/25/184500227/airbnb-hapus-kewajiban-bersih-bersih-berat-saat-check-out-penginapan?source=terkini_artikel)\n\n[Airbnb Hapus Kewajiban Bersih-bersih Berat Saat Check-out Penginapan](https://travel.kompas.com/read/2026/10/25/184500227/airbnb-hapus-kewajiban-bersih-bersih-berat-saat-check-out-penginapan?source=terkini_artikel)\n\nTravel News\n\n25/10/2026, 18:45 WIB\n\n[](https://travel.kompas.com/read/2026/10/25/181500727/amerika-serikat-punya-taman-nasional-baru-tawarkan-formasi-batu-unik?source=terkini_artikel)\n\n[Amerika Serikat Punya Taman Nasional Baru, Tawarkan Formasi Batu Unik](https://travel.kompas.com/read/2026/10/25/181500727/amerika-serikat-punya-taman-nasional-baru-tawarkan-formasi-batu-unik?source=terkini_artikel)\n\nTravel News\n\n25/10/2026, 18:15 WIB\n\n[](https://travel.kompas.com/read/2026/10/25/175251427/awas-didenda-sampai-rp-60-juta-kalau-langgar-aturan-di-pantai-ini?source=terkini_artikel)\n\n[Awas Didenda sampai Rp 60 Juta Kalau Langgar Aturan di Pantai Ini](https://travel.kompas.com/read/2026/10/25/175251427/awas-didenda-sampai-rp-60-juta-kalau-langgar-aturan-di-pantai-ini?source=terkini_artikel)\n\nTravel News\n\n25/10/2026, 17:52 WIB\n\n[](https://travel.kompas.com/read/2026/10/25/174823927/resor-di-bali-raih-penghargaan-vila-keluarga-terbaik-di-asia-2026?source=terkini_artikel)\n\n[Resor di Bali Raih Penghargaan Vila Keluarga Terbaik di Asia 2026](https://travel.kompas.com/read/2026/10/25/174823927/resor-di-bali-raih-penghargaan-vila-keluarga-terbaik-di-asia-2026?source=terkini_artikel)\n\nTravel News\n\n25/10/2026, 17:48 WIB\n\n[](https://travel.kompas.com/read/2026/10/25/162131027/wisatawan-asing-akan-kena-pajak-belanja-di-jepang-mulai-november-2026?source=terkini_artikel)\n\n[Wisatawan Asing Akan Kena Pajak Belanja di Jepang Mulai November 2026](https://travel.kompas.com/read/2026/10/25/162131027/wisatawan-asing-akan-kena-pajak-belanja-di-jepang-mulai-november-2026?source=terkini_artikel)\n\nTravel News\n\n25/10/2026, 16:21 WIB\n\n[](https://travel.kompas.com/read/2026/10/25/153015027/wisata-halal-perlu-dorong-pengalaman-wisata-dan-perkuat-ekonomi-lokal?source=terkini_artikel)\n\n[Wisata Halal Perlu Dorong Pengalaman Wisata dan Perkuat Ekonomi Lokal](https://travel.kompas.com/read/2026/10/25/153015027/wisata-halal-perlu-dorong-pengalaman-wisata-dan-perkuat-ekonomi-lokal?source=terkini_artikel)\n\nTravel News\n\n25/10/2026, 15:30 WIB\n\n[](https://travel.kompas.com/read/2026/10/25/113238427/china-jadi-destinasi-luar-negeri-terfavorit-orang-indone",
+  "https://www.wikipedia.org/wiki/Istiklal_Mosque,_Sarajevo": "This article is about a mosque in Sarajevo. For the similarly-named national mosque of Indonesia, see [Istiqlal Mosque, Jakarta](https://en.wikipedia.org/wiki/Istiqlal_Mosque,_Jakarta \"Istiqlal Mosque, Jakarta\") .\n\n|Istiklal Mosque | |\n| --- | --- |\n|_Istiklal d\u017eamija_ | |\n|[](https://en.wikipedia.org/wiki/File:Istiklal_d%C5%BEamija_Sarajevo.jpg) | |\n|[Istiklal Mosque, Sarajevo is located in Sarajevo](https://en.wikipedia.org/wiki/Special:Map/13/43.84635/18.360833/en) [Map credit](https://en.wikipedia.org/wiki/File:Mapa_polo%C5%BEaja_Sarajevo.svg \"File:Mapa polo\u017eaja Sarajevo.svg\") Istiklal Mosque, Sarajevo Location of the mosque in [Sarajevo](https://en.wikipedia.org/wiki/Sarajevo \"Sarajevo\") | |\n|Religion | |\n|[Affiliation](https://en.wikipedia.org/wiki/List_of_religions_and_spiritual_traditions \"List of religions and spiritual traditions\") |[Sunni Islam](https://en.wikipedia.org/wiki/Sunni_Islam \"Sunni Islam\") |\n|[Ecclesiastical or organisational status](https://en.wikipedia.org/wiki/Ecclesiastical_polity \"Ecclesiastical polity\") |[Mosque](https://en.wikipedia.org/wiki/Mosque \"Mosque\") |\n|Status |Active |\n|Location | |\n|Location |Bulevar Me\u0161e Selimovi\u0107a 85, [Sarajevo](https://en.wikipedia.org/wiki/Sarajevo \"Sarajevo\") 387 33 |\n|Country |[Bosnia and Herzegovina](https://en.wikipedia.org/wiki/Bosnia_and_Herzegovina \"Bosnia and Herzegovina\") |\n|[Map](https://en.wikipedia.org/wiki/Special:Map/13/43.84635/18.360833/en) Interactive map of Istiklal Mosque | |\n|Coordinates |[43\u00b050\u203247\u2033N 18\u00b021\u203239\u2033E \ufeff / \ufeff 43\\.846350\u00b0N 18.360833\u00b0E](https://geohack.toolforge.org/geohack.php?pagename=Istiklal_Mosque,_Sarajevo&params=43.84635_N_18.360833_E_region:BA_type:landmark) |\n|Architecture | |\n|[Architect](https://en.wikipedia.org/wiki/Architect \"Architect\") |[Achmad Noe'man](https://en.wikipedia.org/wiki/Achmad_Noe'man?action=edit&redlink=1 \"Achmad Noe'man (page does not exist)\") [ [id](https://id.wikipedia.org/wiki/Achmad%20Noe'man \"id:Achmad Noe'man\") ] |\n|Type |Mosque |\n|[Style](https://en.wikipedia.org/wiki/Architectural_style \"Architectural style\") |[Postmodern](https://en.wikipedia.org/wiki/Postmodern_architecture \"Postmodern architecture\") |\n|Funded by |[Government of Indonesia](https://en.wikipedia.org/wiki/Government_of_Indonesia \"Government of Indonesia\") |\n|Completed |2001 |\n|Construction cost |US$ 2\\.7 million |\n|Specifications | |\n|Interior area |2,500 m \u00b2 (27,000 sq ft) |\n|[Dome](https://en.wikipedia.org/wiki/Dome \"Dome\") |1 |\n|Dome height (outer) |27 m (89 ft) |\n|Dome dia. (outer) |27 m (89 ft) |\n|[Minaret](https://en.wikipedia.org/wiki/Minaret \"Minaret\") |2 |\n|Minaret height |48 m (157 ft) |\n|[Materials](https://en.wikipedia.org/wiki/Building_material \"Building material\") |[Stainless steel](https://en.wikipedia.org/wiki/Stainless_steel \"Stainless steel\") ; [aluminium](https://en.wikipedia.org/wiki/Aluminium \"Aluminium\") ; glass; tiles; timber |\n\nThe **Istiklal Mosque** ( [Bosnian](https://en.wikipedia.org/wiki/Bosnian_language \"Bosnian language\") : _Istiklal d\u017eamija_ ) is a large [mosque](https://en.wikipedia.org/wiki/Mosque \"Mosque\") in [Sarajevo](https://en.wikipedia.org/wiki/Sarajevo \"Sarajevo\") , the capital of [Bosnia and Herzegovina](https://en.wikipedia.org/wiki/Bosnia_and_Herzegovina \"Bosnia and Herzegovina\") . It was named after [Istiqlal Mosque](https://en.wikipedia.org/wiki/Istiqlal_Mosque,_Jakarta \"Istiqlal Mosque, Jakarta\") , the [national mosque](https://en.wikipedia.org/wiki/National_mosque \"National mosque\") of [Indonesia](https://en.wikipedia.org/wiki/Indonesia \"Indonesia\") , that is located in [Jakarta](https://en.wikipedia.org/wiki/Jakarta \"Jakarta\") . The mosque was a gift from the [Indonesian people](https://en.wikipedia.org/wiki/Indonesian_people \"Indonesian people\") and [Government of Indonesia](https://en.wikipedia.org/wiki/Government_of_Indonesia \"Government of Indonesia\") for Bosnia and Herzegovina as a token of [solidarity and friendship between the two nations](https://en.wikipedia.org/wiki/Bosnia_and_Herzegovina%E2%80%93Indonesia_relations \"Bosnia and Herzegovina\u2013Indonesia relations\") . [[ 1 ]]() The name \"Istiklal\" is [Arabic](https://en.wikipedia.org/wiki/Arabic \"Arabic\") for 'independence', thus it is also meant to commemorate the [independence of Bosnia and Herzegovina](https://en.wikipedia.org/wiki/1992_Bosnian_independence_referendum \"1992 Bosnian independence referendum\") .\n\n## Activities\n\n[ [edit](https://en.wikipedia.org/w/index.php?title=Istiklal_Mosque,_Sarajevo&action=edit&section=1 \"Edit section: Activities\") ]\n\nOther than its regular function as a house of prayers; the regular daily five-times [salat](https://en.wikipedia.org/wiki/Salat \"Salat\") and other prayers ( [Jumu'ah](https://en.wikipedia.org/wiki/Jumu'ah \"Jumu'ah\") and [Eids](https://en.wikipedia.org/wiki/Islamic_holidays \"Islamic holidays\") ), Istiqlal mosque also hosts [maktab](https://en.wikipedia.org/wiki/Maktab_\\(education\\) \"Maktab (education)\") and [Quran](https://en.wikipedia.org/wiki/Quran \"Quran\") recital competitions for children and adults. The mosque also served as Project Bureau Center for Islamic Architecture, arranging [Islamic weddings](https://en.wikipedia.org/wiki/Islamic_wedding \"Islamic wedding\") , and also as Indonesian Cultural Center. [[ 2 ]]()\n\n## History\n\n[ [edit](https://en.wikipedia.org/w/index.php?title=Istiklal_Mosque,_Sarajevo&action=edit&section=2 \"Edit section: History\") ]\n\nDuring his visit to the [war torn](https://en.wikipedia.org/wiki/Siege_of_Sarajevo \"Siege of Sarajevo\") city of Sarajevo in March 1995 and a courtesy call to Bosnian President [Alija Izetbegovi\u0107](https://en.wikipedia.org/wiki/Alija_Izetbegovi%C4%87 \"Alija Izetbegovi\u0107\") , Indonesian President [Suharto](https://en.wikipedia.org/wiki/Suharto \"Suharto\") contemplated an idea to build a mosque in the city as a gift for the people of Bosnia and Herzegovina. Suharto mobilized his administrations to realize his idea, and appointed Fauzan Noe\u2019man, one of Indonesia's foremost architect to design the mosque and proceed with the project. Noe'man was known for his works in constructing grand mosque of [Batam](https://en.wikipedia.org/wiki/Batam \"Batam\") , Baiturrahim mosque in [Merdeka Palace](https://en.wikipedia.org/wiki/Merdeka_Palace \"Merdeka Palace\") complex, and also At-Tin mosque (1999) in East Jakarta near [Taman Mini Indonesia Indah](https://en.wikipedia.org/wiki/Taman_Mini_Indonesia_Indah \"Taman Mini Indonesia Indah\") . The project is started in 1995, however because of the turmoil in Indonesia that led to [Suharto's presidency ending in 1998](https://en.wikipedia.org/wiki/Fall_of_Suharto \"Fall of Suharto\") , the construction process was stalled.\n\nThe mosque was completed and inaugurated in September 2001 by Indonesian [Minister of Religious Affairs](https://en.wikipedia.org/wiki/Ministry_of_Religious_Affairs_\\(Indonesia\\) \"Ministry of Religious Affairs (Indonesia)\") , Said Agil Al Munawar. [[ 1 ]]() A year later in September 2002 during her stately visit to Sarajevo, President [Megawati Soekarnoputri](https://en.wikipedia.org/wiki/Megawati_Soekarnoputri \"Megawati Soekarnoputri\") also visited the mosque.\n\n## Architecture\n\n[ [edit](https://en.wikipedia.org/w/index.php?title=Istiklal_Mosque,_Sarajevo&action=edit&section=3 \"Edit section: Architecture\") ]\n\nThe Istiqlal Mosque of Sarajevo demonstrates [postmodern](https://en.wikipedia.org/wiki/Postmodern_architecture \"Postmodern architecture\") interpretation of [Islamic architecture](https://en.wikipedia.org/wiki/Islamic_architecture \"Islamic architecture\") as viewed from [Indonesian](https://en.wikipedia.org/wiki/Indonesian_architecture \"Indonesian architecture\") perspective. The mosque built with simple geometric elements and patterns on metal-works made from stainless steel or aluminium and glass blocks applied on facade, windows and arches. The exterior were covered with white tiles, while the interior, especially in [mihrab](https://en.wikipedia.org/wiki/Mihrab \"Mihrab\") , [minbar](https://en.wikipedia.org/wiki/Minbar \"Minbar\") and window frames were adorned with Indonesian wooden carving of floral ornaments.\n\nBuilt on 2,800 square metres (30,000 sq ft) on Otoka on western side of the city, the mosque is one among the largest mosque in Sarajevo and easily recognizable as the landmark in the neighbourhood. The mosque has a single copper-colored dome measured 27 metres (89 ft) hight and 27 metres (89 ft) in diameter. The dome is equipped with three horizontal openings around the dome to allow natural lights to enter the mosque's interior beneath the dome. This type of dome is similar to those of At-Tin mosque in Jakarta, also designed by Fauzan Noe\u2019man. Two twin [minarets](https://en.wikipedia.org/wiki/Minaret \"Minaret\") flanking the entrance with reminiscent of Iranian [iwan](https://en.wikipedia.org/wiki/Iwan \"Iwan\") facade style, that are 48 metres (157 ft) high. The tip of the dome and twin minarets are adorned with three spherical pinnacles with star and crescent on top of it. The twin minarets symbolize two nations, as the mosque represents the friendship and solidarity between Indonesia and Bosnia and Herzegovina.\n\n## See also\n\n[ [edit](https://en.wikipedia.org/w/index.php?title=Istiklal_Mosque,_Sarajevo&action=edit&section=4 \"Edit section: See also\") ]\n\n* flag [Bosnia and Herzegovina portal](https://en.wikipedia.org/wiki/Portal:Bosnia_and_Herzegovina \"Portal:Bosnia and Herzegovina\")\n* [Islam portal](https://en.wikipedia.org/wiki/Portal:Islam \"Portal:Islam\")\n\n* [Islam in Bosnia and Herzegovina](https://en.wikipedia.org/wiki/Islam_in_Bosnia_and_Herzegovina \"Islam in Bosnia and Herzegovina\")\n* [List of mosques in Bosnia and Herzegovina](https://en.wikipedia.org/wiki/List_of_mosques_in_Bosnia_and_Herzegovina \"List of mosques in Bosnia and Herzegovina\")\n* [Bosnia and Herzegovina\u2013Indonesia relations](https://en.wikipedia.org/wiki/Bosnia_and_Herzegovina%E2%80%93Indonesia_relations \"Bosnia and Herzegovina\u2013Indonesia relations\")\n\n## References\n\n[ [edit](https://en.wikipedia.org/w/index.php?title=Istiklal_Mosque,_Sarajevo&action=edit&section=5 \"Edit section: References\") ]\n\n1. 1 2 [\"Kerjasama Bilateral, Bosnia-Herzegovina\"](http://www.deplu.go.id/Lists/BilateralCooperation/DispForm.aspx?ID=159) (in Indonesian). Ministry of Foreign Affairs, Republic of Indonesia . Retrieved June 25, 2013 . `{{ [cite web](https://en.wikipedia.org/wiki/Template:Cite_web \"Template:Cite web\") }}` : CS1 maint: deprecated archival service ( [link](https://en.wikipedia.org/wiki/Category:CS1_maint:_deprecated_archival_service \"Category:CS1 maint: deprecated archival service\") )\n2. \u2191 [\"Istiqlal Mosque\"](https://web.archive.org/web/20110919001800/http://www.islamicfinder.org/getitWorld.php?id=50884&lang=) . _Islamic Finder_ . Archived from [the original](http://www.islamicfinder.org/getitWorld.php?id=50884&lang=) on September 19, 2011 . Retrieved June 25, 2013 .\n\n## External links\n\n[ [edit](https://en.wikipedia.org/w/index.php?title=Istiklal_Mosque,_Sarajevo&action=edit&section=6 \"Edit section: External links\") ]\n\n* [Wikimedia Commons logo](https://en.wikipedia.org/wiki/File:Commons-logo.svg) Media related to [Istiqlal Mosque (Sarajevo)](https://commons.wikimedia.org/wiki/Category:Istiqlal%20Mosque%20\\(Sarajevo\\) \"commons:Category:Istiqlal Mosque (Sarajevo)\") at Wikimedia Commons\n* [Pictures of Istiqlal Mosque, Sarajevo](http://members.virtualtourist.com/m/p/m/22824b/)\n\n* [v](https://en.wikipedia.org/wiki/Template:Sarajevo \"Template:Sarajevo\")\n* [t](https://en.wikipedia.org/wiki/Template_talk:Sarajevo \"Template talk:Sarajevo\")\n* [e](https://en.wikipedia.org/wiki/Special:EditPage/Template:Sarajevo \"Special:EditPage/Template:Sarajevo\")\n\n[Sarajevo](https://en.wikipedia.org/wiki/Sarajevo \"Sarajevo\")\n\n[History of Sarajevo](https://en.wikipedia.org/wiki/History_of_Sarajevo \"History of Sarajevo\")\n\n* [Ancient times](https://en.wikipedia.org/wiki/History_of_Sarajevo \"History of Sarajevo\")\n* [Middle Ages](https://en.wikipedia.org/wiki/History_of_Sarajevo \"History of Sar",
+  "https://en.wikipedia.org/wiki/Istiqlal_Mosque_(Sarajevo)": "(Redirected from [Istiqlal Mosque (Sarajevo)](https://en.wikipedia.org/w/index.php?title=Istiqlal_Mosque_\\(Sarajevo\\)&redirect=no \"Istiqlal Mosque (Sarajevo)\") )\n\nThis article is about a mosque in Sarajevo. For the similarly-named national mosque of Indonesia, see [Istiqlal Mosque, Jakarta](https://en.wikipedia.org/wiki/Istiqlal_Mosque,_Jakarta \"Istiqlal Mosque, Jakarta\") .\n\n|Istiklal Mosque | |\n| --- | --- |\n|_Istiklal d\u017eamija_ | |\n|[](https://en.wikipedia.org/wiki/File:Istiklal_d%C5%BEamija_Sarajevo.jpg) | |\n|[Istiklal Mosque, Sarajevo is located in Sarajevo](https://en.wikipedia.org/wiki/Special:Map/13/43.84635/18.360833/en) [Map credit](https://en.wikipedia.org/wiki/File:Mapa_polo%C5%BEaja_Sarajevo.svg \"File:Mapa polo\u017eaja Sarajevo.svg\") Istiklal Mosque, Sarajevo Location of the mosque in [Sarajevo](https://en.wikipedia.org/wiki/Sarajevo \"Sarajevo\") | |\n|Religion | |\n|[Affiliation](https://en.wikipedia.org/wiki/List_of_religions_and_spiritual_traditions \"List of religions and spiritual traditions\") |[Sunni Islam](https://en.wikipedia.org/wiki/Sunni_Islam \"Sunni Islam\") |\n|[Ecclesiastical or organisational status](https://en.wikipedia.org/wiki/Ecclesiastical_polity \"Ecclesiastical polity\") |[Mosque](https://en.wikipedia.org/wiki/Mosque \"Mosque\") |\n|Status |Active |\n|Location | |\n|Location |Bulevar Me\u0161e Selimovi\u0107a 85, [Sarajevo](https://en.wikipedia.org/wiki/Sarajevo \"Sarajevo\") 387 33 |\n|Country |[Bosnia and Herzegovina](https://en.wikipedia.org/wiki/Bosnia_and_Herzegovina \"Bosnia and Herzegovina\") |\n|[Map](https://en.wikipedia.org/wiki/Special:Map/13/43.84635/18.360833/en) Interactive map of Istiklal Mosque | |\n|Coordinates |[43\u00b050\u203247\u2033N 18\u00b021\u203239\u2033E \ufeff / \ufeff 43\\.846350\u00b0N 18.360833\u00b0E](https://geohack.toolforge.org/geohack.php?pagename=Istiklal_Mosque,_Sarajevo&params=43.84635_N_18.360833_E_region:BA_type:landmark) |\n|Architecture | |\n|[Architect](https://en.wikipedia.org/wiki/Architect \"Architect\") |[Achmad Noe'man](https://en.wikipedia.org/wiki/Achmad_Noe'man?action=edit&redlink=1 \"Achmad Noe'man (page does not exist)\") [ [id](https://id.wikipedia.org/wiki/Achmad%20Noe'man \"id:Achmad Noe'man\") ] |\n|Type |Mosque |\n|[Style](https://en.wikipedia.org/wiki/Architectural_style \"Architectural style\") |[Postmodern](https://en.wikipedia.org/wiki/Postmodern_architecture \"Postmodern architecture\") |\n|Funded by |[Government of Indonesia](https://en.wikipedia.org/wiki/Government_of_Indonesia \"Government of Indonesia\") |\n|Completed |2001 |\n|Construction cost |US$ 2\\.7 million |\n|Specifications | |\n|Interior area |2,500 m \u00b2 (27,000 sq ft) |\n|[Dome](https://en.wikipedia.org/wiki/Dome \"Dome\") |1 |\n|Dome height (outer) |27 m (89 ft) |\n|Dome dia. (outer) |27 m (89 ft) |\n|[Minaret](https://en.wikipedia.org/wiki/Minaret \"Minaret\") |2 |\n|Minaret height |48 m (157 ft) |\n|[Materials](https://en.wikipedia.org/wiki/Building_material \"Building material\") |[Stainless steel](https://en.wikipedia.org/wiki/Stainless_steel \"Stainless steel\") ; [aluminium](https://en.wikipedia.org/wiki/Aluminium \"Aluminium\") ; glass; tiles; timber |\n\nThe **Istiklal Mosque** ( [Bosnian](https://en.wikipedia.org/wiki/Bosnian_language \"Bosnian language\") : _Istiklal d\u017eamija_ ) is a large [mosque](https://en.wikipedia.org/wiki/Mosque \"Mosque\") in [Sarajevo](https://en.wikipedia.org/wiki/Sarajevo \"Sarajevo\") , the capital of [Bosnia and Herzegovina](https://en.wikipedia.org/wiki/Bosnia_and_Herzegovina \"Bosnia and Herzegovina\") . It was named after [Istiqlal Mosque](https://en.wikipedia.org/wiki/Istiqlal_Mosque,_Jakarta \"Istiqlal Mosque, Jakarta\") , the [national mosque](https://en.wikipedia.org/wiki/National_mosque \"National mosque\") of [Indonesia](https://en.wikipedia.org/wiki/Indonesia \"Indonesia\") , that is located in [Jakarta](https://en.wikipedia.org/wiki/Jakarta \"Jakarta\") . The mosque was a gift from the [Indonesian people](https://en.wikipedia.org/wiki/Indonesian_people \"Indonesian people\") and [Government of Indonesia](https://en.wikipedia.org/wiki/Government_of_Indonesia \"Government of Indonesia\") for Bosnia and Herzegovina as a token of [solidarity and friendship between the two nations](https://en.wikipedia.org/wiki/Bosnia_and_Herzegovina%E2%80%93Indonesia_relations \"Bosnia and Herzegovina\u2013Indonesia relations\") . [[ 1 ]]() The name \"Istiklal\" is [Arabic](https://en.wikipedia.org/wiki/Arabic \"Arabic\") for 'independence', thus it is also meant to commemorate the [independence of Bosnia and Herzegovina](https://en.wikipedia.org/wiki/1992_Bosnian_independence_referendum \"1992 Bosnian independence referendum\") .\n\n## Activities\n\n[ [edit](https://en.wikipedia.org/w/index.php?title=Istiklal_Mosque,_Sarajevo&action=edit&section=1 \"Edit section: Activities\") ]\n\nOther than its regular function as a house of prayers; the regular daily five-times [salat](https://en.wikipedia.org/wiki/Salat \"Salat\") and other prayers ( [Jumu'ah](https://en.wikipedia.org/wiki/Jumu'ah \"Jumu'ah\") and [Eids](https://en.wikipedia.org/wiki/Islamic_holidays \"Islamic holidays\") ), Istiqlal mosque also hosts [maktab](https://en.wikipedia.org/wiki/Maktab_\\(education\\) \"Maktab (education)\") and [Quran](https://en.wikipedia.org/wiki/Quran \"Quran\") recital competitions for children and adults. The mosque also served as Project Bureau Center for Islamic Architecture, arranging [Islamic weddings](https://en.wikipedia.org/wiki/Islamic_wedding \"Islamic wedding\") , and also as Indonesian Cultural Center. [[ 2 ]]()\n\n## History\n\n[ [edit](https://en.wikipedia.org/w/index.php?title=Istiklal_Mosque,_Sarajevo&action=edit&section=2 \"Edit section: History\") ]\n\nDuring his visit to the [war torn](https://en.wikipedia.org/wiki/Siege_of_Sarajevo \"Siege of Sarajevo\") city of Sarajevo in March 1995 and a courtesy call to Bosnian President [Alija Izetbegovi\u0107](https://en.wikipedia.org/wiki/Alija_Izetbegovi%C4%87 \"Alija Izetbegovi\u0107\") , Indonesian President [Suharto](https://en.wikipedia.org/wiki/Suharto \"Suharto\") contemplated an idea to build a mosque in the city as a gift for the people of Bosnia and Herzegovina. Suharto mobilized his administrations to realize his idea, and appointed Fauzan Noe\u2019man, one of Indonesia's foremost architect to design the mosque and proceed with the project. Noe'man was known for his works in constructing grand mosque of [Batam](https://en.wikipedia.org/wiki/Batam \"Batam\") , Baiturrahim mosque in [Merdeka Palace](https://en.wikipedia.org/wiki/Merdeka_Palace \"Merdeka Palace\") complex, and also At-Tin mosque (1999) in East Jakarta near [Taman Mini Indonesia Indah](https://en.wikipedia.org/wiki/Taman_Mini_Indonesia_Indah \"Taman Mini Indonesia Indah\") . The project is started in 1995, however because of the turmoil in Indonesia that led to [Suharto's presidency ending in 1998](https://en.wikipedia.org/wiki/Fall_of_Suharto \"Fall of Suharto\") , the construction process was stalled.\n\nThe mosque was completed and inaugurated in September 2001 by Indonesian [Minister of Religious Affairs](https://en.wikipedia.org/wiki/Ministry_of_Religious_Affairs_\\(Indonesia\\) \"Ministry of Religious Affairs (Indonesia)\") , Said Agil Al Munawar. [[ 1 ]]() A year later in September 2002 during her stately visit to Sarajevo, President [Megawati Soekarnoputri](https://en.wikipedia.org/wiki/Megawati_Soekarnoputri \"Megawati Soekarnoputri\") also visited the mosque.\n\n## Architecture\n\n[ [edit](https://en.wikipedia.org/w/index.php?title=Istiklal_Mosque,_Sarajevo&action=edit&section=3 \"Edit section: Architecture\") ]\n\nThe Istiqlal Mosque of Sarajevo demonstrates [postmodern](https://en.wikipedia.org/wiki/Postmodern_architecture \"Postmodern architecture\") interpretation of [Islamic architecture](https://en.wikipedia.org/wiki/Islamic_architecture \"Islamic architecture\") as viewed from [Indonesian](https://en.wikipedia.org/wiki/Indonesian_architecture \"Indonesian architecture\") perspective. The mosque built with simple geometric elements and patterns on metal-works made from stainless steel or aluminium and glass blocks applied on facade, windows and arches. The exterior were covered with white tiles, while the interior, especially in [mihrab](https://en.wikipedia.org/wiki/Mihrab \"Mihrab\") , [minbar](https://en.wikipedia.org/wiki/Minbar \"Minbar\") and window frames were adorned with Indonesian wooden carving of floral ornaments.\n\nBuilt on 2,800 square metres (30,000 sq ft) on Otoka on western side of the city, the mosque is one among the largest mosque in Sarajevo and easily recognizable as the landmark in the neighbourhood. The mosque has a single copper-colored dome measured 27 metres (89 ft) hight and 27 metres (89 ft) in diameter. The dome is equipped with three horizontal openings around the dome to allow natural lights to enter the mosque's interior beneath the dome. This type of dome is similar to those of At-Tin mosque in Jakarta, also designed by Fauzan Noe\u2019man. Two twin [minarets](https://en.wikipedia.org/wiki/Minaret \"Minaret\") flanking the entrance with reminiscent of Iranian [iwan](https://en.wikipedia.org/wiki/Iwan \"Iwan\") facade style, that are 48 metres (157 ft) high. The tip of the dome and twin minarets are adorned with three spherical pinnacles with star and crescent on top of it. The twin minarets symbolize two nations, as the mosque represents the friendship and solidarity between Indonesia and Bosnia and Herzegovina.\n\n## See also\n\n[ [edit](https://en.wikipedia.org/w/index.php?title=Istiklal_Mosque,_Sarajevo&action=edit&section=4 \"Edit section: See also\") ]\n\n* flag [Bosnia and Herzegovina portal](https://en.wikipedia.org/wiki/Portal:Bosnia_and_Herzegovina \"Portal:Bosnia and Herzegovina\")\n* [Islam portal](https://en.wikipedia.org/wiki/Portal:Islam \"Portal:Islam\")\n\n* [Islam in Bosnia and Herzegovina](https://en.wikipedia.org/wiki/Islam_in_Bosnia_and_Herzegovina \"Islam in Bosnia and Herzegovina\")\n* [List of mosques in Bosnia and Herzegovina](https://en.wikipedia.org/wiki/List_of_mosques_in_Bosnia_and_Herzegovina \"List of mosques in Bosnia and Herzegovina\")\n* [Bosnia and Herzegovina\u2013Indonesia relations](https://en.wikipedia.org/wiki/Bosnia_and_Herzegovina%E2%80%93Indonesia_relations \"Bosnia and Herzegovina\u2013Indonesia relations\")\n\n## References\n\n[ [edit](https://en.wikipedia.org/w/index.php?title=Istiklal_Mosque,_Sarajevo&action=edit&section=5 \"Edit section: References\") ]\n\n1. 1 2 [\"Kerjasama Bilateral, Bosnia-Herzegovina\"](http://www.deplu.go.id/Lists/BilateralCooperation/DispForm.aspx?ID=159) (in Indonesian). Ministry of Foreign Affairs, Republic of Indonesia . Retrieved June 25, 2013 . `{{ [cite web](https://en.wikipedia.org/wiki/Template:Cite_web \"Template:Cite web\") }}` : CS1 maint: deprecated archival service ( [link](https://en.wikipedia.org/wiki/Category:CS1_maint:_deprecated_archival_service \"Category:CS1 maint: deprecated archival service\") )\n2. \u2191 [\"Istiqlal Mosque\"](https://web.archive.org/web/20110919001800/http://www.islamicfinder.org/getitWorld.php?id=50884&lang=) . _Islamic Finder_ . Archived from [the original](http://www.islamicfinder.org/getitWorld.php?id=50884&lang=) on September 19, 2011 . Retrieved June 25, 2013 .\n\n## External links\n\n[ [edit](https://en.wikipedia.org/w/index.php?title=Istiklal_Mosque,_Sarajevo&action=edit&section=6 \"Edit section: External links\") ]\n\n* [Wikimedia Commons logo](https://en.wikipedia.org/wiki/File:Commons-logo.svg) Media related to [Istiqlal Mosque (Sarajevo)](https://commons.wikimedia.org/wiki/Category:Istiqlal%20Mosque%20\\(Sarajevo\\) \"commons:Category:Istiqlal Mosque (Sarajevo)\") at Wikimedia Commons\n* [Pictures of Istiqlal Mosque, Sarajevo](http://members.virtualtourist.com/m/p/m/22824b/)\n\n* [v](https://en.wikipedia.org/wiki/Template:Sarajevo \"Template:Sarajevo\")\n* [t](https://en.wikipedia.org/wiki/Template_talk:Sarajevo \"Template talk:Sarajevo\")\n* [e](https://en.wikipedia.org/wiki/Special:EditPage/Template:Sarajevo \"Special:EditPage/Template:Sarajevo\")\n\n[Sarajevo](https://en.wikipedia.org/wiki/Sarajevo \"Sarajevo\")\n\n[History of Sarajevo](https://en.wikipedia.org/wiki/History_of_Sarajevo \"History of Sarajevo\")\n\n* [Ancien",
+  "https://aroundus.com/p/6007648-istiqlal-mosque-sarajevo": "Chest opened\n\n\\+${chestReward.xp} XP\n\nExplorer\n\nNOUVEAU \u00d7${chestReward.collectible.quantity}\n\ntapez pour fermer\n\n\u00d7\n\n### See the monuments around you in AR Open chests in the app\n\nAround Us is built for your phone \u2014 point your camera at the streets and discover the monuments and places around you in augmented reality. Around Us is built for your phone \u2014 chests unlock when you walk, explore and capture nearby places.\n\n[Get it on the App Store](https://apps.apple.com/app/around-us/id6448239731) [Get it on Google Play](https://play.google.com/store/apps/details?id=com.digsty.aroundus&hl=en)\n\n\u2190 Back to map\n\nScan to download\n\nQR Code\n\nPoint your phone's camera at this code\n\nFermer\n\n\u2022\n\n ## Enable Location\n\nWe need your location to show you interesting places around you\n\n### Discover nearby places\n\nFind interesting locations and hidden gems around you\n\n### Precise directions\n\nGet accurate directions and distances to places\n\nYour location is never shared with other users. It's only used when you tap the location button.\n\nContinue Skip\n\nIstiqlal Mosque\n\n[](https://aroundus.com/)\n\nClose\n\n### Start exploring \u2014 it's free\n\nTrusted by 93,389 travelers worldwide\n\nWe will send you a code to connect\n\nBy continuing, you accept our Terms and Conditions and our Privacy Policy\n\n[Terms and Conditions](https://aroundus.com/terms/)\n\n[Privacy Policy](https://aroundus.com/privacy/)\n\n### Check your inbox\n\nWe've sent a pincode in your inbox. Please enter the code below.\n\nWrong email?\n\nBack Send again\n\n* en\n\n* [ar](https://ar.aroundus.com/p/6007648-msjd-lstqll)\n* [cs](https://cs.aroundus.com/p/6007648-istiqlal-mosque)\n* [da](https://da.aroundus.com/p/6007648-istiqlal-mosque)\n* [de](https://de.aroundus.com/p/6007648-istiqlal-mosque)\n* [es](https://es.aroundus.com/p/6007648-istiqlal-mosque)\n* [fr](https://fr.aroundus.com/p/6007648-istiqlal-mosque)\n* [id](https://id.aroundus.com/p/6007648-masjid-istiklal-sarajevo)\n* [it](https://it.aroundus.com/p/6007648-istiqlal-mosque)\n* [ja](https://ja.aroundus.com/p/6007648-istiqlal-mosque)\n* [ko](https://ko.aroundus.com/p/6007648-istiqlal-mosque)\n* [nl](https://nl.aroundus.com/p/6007648-istiqlal-mosque)\n* [no](https://no.aroundus.com/p/6007648-istiqlal-mosque)\n* [pl](https://pl.aroundus.com/p/6007648-istiqlal-mosque)\n* [pt](https://pt.aroundus.com/p/6007648-istiqlal-mosque)\n* [ru](https://ru.aroundus.com/p/6007648-istiqlal-mosque)\n* [sv](https://sv.aroundus.com/p/6007648-istiqlal-mosque)\n* [tr](https://tr.aroundus.com/p/6007648-istiqlal-mosque)\n* [uk](https://uk.aroundus.com/p/6007648-istiqlal-mosque)\n* [zh](https://zh.aroundus.com/p/6007648-yi-si-di-ke-la-er-qing-zhen-si)\n\n[Bosnia and Herzegovina](https://aroundus.com/p/5999862-bosnia-and-herzegovina)\n\nIstiqlal Mosque\n\nMosque\n\n# **Istiqlal Mosque** **,** Postmodern mosque in Otoka, Sarajevo, Bosnia and Herzegovina.\n\nIstiqlal Mosque is a postmodern mosque in the Otoka neighbourhood of Sarajevo, built on 2,800 square metres. It has a single copper-coloured dome 27 metres high and 27 metres in diameter, with three horizontal openings that let daylight into the space beneath. Two twin minarets flank the entrance and rise 48 metres.\n\nThe mosque was initiated during a 1995 visit by Indonesian President Suharto as a gesture of international support for Sarajevo. Construction was completed in 2001, marking an important moment of rebuilding in the city after conflict.\n\nThe mosque blends Indonesian design elements with modern European forms, creating a visual fusion that visitors can experience directly in the carved wooden details and interior spaces. This combination reflects the building's international origins and its role in Sarajevo's diverse religious landscape.\n\nThe mosque stands on Otoka in western Sarajevo, on a 2,800 square metre plot, and is easy to recognise by its 27-metre copper-coloured dome and twin 48-metre minarets. It is an active place of worship with five daily prayers, Jumu'ah and Eid prayers, so time a visit outside those moments and dress modestly.\n\nThe twin minarets, 48 metres high, stand for the two nations: Indonesia, whose people and government funded the mosque, and Bosnia and Herzegovina. The dome and both minarets carry three spherical pinnacles topped with a star and crescent. The name Istiklal is Arabic for independence, so the building also marks Bosnia and Herzegovina's independence.\n\nThe community of curious travelers\n\nAroundUs brings together thousands of curated places, local tips, and hidden gems, enriched daily by **93,389 contributors** worldwide.\n\nStart exploring\n\nLocation\n\n[Sarajevo](https://aroundus.com/p/5999863-sarajevo)\n\nArchitectural style\n\npostmodern architecture\n\nGPS coordinates\n\n43\\.84635,18.36083\n\nLatest update\n\nOctober 31, 2026 04:54\n\n**Photos**\n\nAdd your photos\n\nAdd your photos\n\n**Around this place**\n\n[Sarajevo Tunnel Bosnia and Herzegovina #### Sarajevo Tunnel 1\\.8 mi](https://aroundus.com/p/6004144-sarajevo-tunnel) [Sarajevo Haggadah Bosnia and Herzegovina #### Sarajevo Haggadah 2\\.2 mi](https://aroundus.com/p/6003411-sarajevo-haggadah) [National Museum of Bosnia and Herzegovina Bosnia and Herzegovina #### National Museum of Bosnia and Herzegovina 2\\.2 mi](https://aroundus.com/p/6000507-national-museum-of-bosnia-and-herzegovina) [Bosmal City Center Bosnia and Herzegovina #### Bosmal City Center 0\\.7 mi](https://aroundus.com/p/6002346-bosmal-city-center) [King Fahd Mosque Bosnia and Herzegovina #### King Fahd Mosque 1 mi](https://aroundus.com/p/6002826-king-fahd-mosque) [Vraca Memorial Park Bosnia and Herzegovina #### Vraca Memorial Park 1\\.9 mi](https://aroundus.com/p/6003453-vraca-memorial-park) [Historical Museum of Bosnia and Herzegovina Bosnia and Herzegovina #### Historical Museum of Bosnia and Herzegovina 2\\.1 mi](https://aroundus.com/p/6004195-historical-museum-of-bosnia-and-herzegovina) [Church of the Holy Transfiguration Bosnia and Herzegovina #### Church of the Holy Transfiguration 1\\.6 mi](https://aroundus.com/p/6005328-church-of-the-holy-transfiguration) Saint Basil of Ostrog church Bosnia and Herzegovina #### Saint Basil of Ostrog church 1\\.5 mi Gavrilo Princip park Bosnia and Herzegovina #### Gavrilo Princip park 1\\.8 mi Church of the Holy Trinity, the historic building Bosnia and Herzegovina #### Church of the Holy Trinity, the historic building 1\\.2 mi The bridge of the Malaysian-Bosnian and Herzegovinian friendship Bosnia and Herzegovina #### The bridge of the Malaysian-Bosnian and Herzegovinian friendship 0\\.6 mi Church of the Assumption in Stup Bosnia and Herzegovina #### Church of the Assumption in Stup 1\\.9 mi Elektroprivreda BiH building Bosnia and Herzegovina #### Elektroprivreda BiH building 1\\.3 mi East Sarajevo Children's Library Bosnia and Herzegovina #### East Sarajevo Children's Library 1\\.6 mi Had\u017ei Idriz Mosque Bosnia and Herzegovina #### Had\u017ei Idriz Mosque 1 mi Objects of the warehouse in the area of former industrial zone in Sarajevo Bosnia and Herzegovina #### Objects of the warehouse in the area of former industrial zone in Sarajevo 1\\.4 mi RTV Building Bosnia and Herzegovina #### RTV Building 0\\.4 mi Ars Aevi bridge Bosnia and Herzegovina #### Ars Aevi bridge 2\\.1 mi Oslobo\u0111enje Bosnia and Herzegovina #### Oslobo\u0111enje 1\\.2 mi City Stadium SRC Slavija Bosnia and Herzegovina #### City Stadium SRC Slavija 1\\.2 mi Hamdije \u010cemerli\u0107a 2 (building) Bosnia and Herzegovina #### Hamdije \u010cemerli\u0107a 2 (building) 1\\.7 mi Ummu Arif Zabadne mosque Bosnia and Herzegovina #### Ummu Arif Zabadne mosque 1\\.5 mi Museum of the Revolution (History Museum) of Bosnia and Herzegovina, the historic building Bosnia and Herzegovina #### Museum of the Revolution (History Museum) of Bosnia and Herzegovina, the historic building 2\\.1 mi Kuwait's Mosque Bosnia and Herzegovina #### Kuwait's Mosque 0\\.7 mi Saint Luke church Bosnia and Herzegovina #### Saint Luke church 0\\.7 mi Vraca Fort Bosnia and Herzegovina #### Vraca Fort 1\\.9 mi\n\nShow the full map\n\n**Reviews**\n\nShare your experience\n\nPhotos Publish\n\nNo review yet\n\n**Discussions**\n\nStart a discussion...\n\nPhotos Publish\n\nNo discussion yet\n\n\u00ab [Istiqlal Mosque - Postmodern mosque in Otoka, Sarajevo, Bosnia and Herzegovina](https://aroundus.com/p/6007648-istiqlal-mosque) \u00bb is provided by [Around Us](https://aroundus.com/) ( [aroundus.com](https://aroundus.com/) ). Images and texts are derived from [Wikimedia project](https://wikimedia.org/) under a [Creative Commons license](https://creativecommons.org/licenses/by-sa/3.0/) . You are allowed to copy, distribute, and modify copies of this page, under the conditions set by the license, as long as this note is clearly visible.\n\n### Discover hidden gems everywhere you go!\n\nFrom secret caf\u00e9s to breathtaking viewpoints, skip the crowded tourist spots and find places that match your style. Our app makes it easy with voice search, smart filtering, route optimization, and insider tips from travelers worldwide. Download now for the complete mobile experience.\n\n[Download on the App Store](https://apps.apple.com/app/around-us/id6448239731) [Get it on Google Play](https://play.google.com/store/apps/details?id=com.digsty.aroundus&hl=en)\n\n\u275d\n\nA unique approach to discovering new places \u275e\n\n\u2014 Le Figaro\n\n\u275d\n\nAll the places worth exploring \u275e\n\n\u2014 France Info\n\n\u275d\n\nA tailor-made excursion in just a few clicks \u275e\n\n\u2014 20 Minutes\n\n\u275d\n\nAn app to visit differently \u275e\n\n\u2014 Telematin\n\n\u275d\n\nThe best tourist spots around you \u275e\n\n\u2014 Ouest-France\n\n\u275d\n\nThe must-have travel app \u275e\n\n\u2014 Le Parisien\n\nAround Us\n\nTravel Guide & Maps\n\nSend to your phone [Download on the App Store](https://apps.apple.com/app/around-us/id6448239731) [Get it on Google Play](https://play.google.com/store/apps/details?id=com.digsty.aroundus&hl=en)\n\nAround Us\n\nTravel Guide & Maps\n\n[Download](https://aroundus.com/app/)\n\n## Send to your phone\n\nQR Code\n\n1\n\nOpen the camera app on your mobile.\n\n2\n\nPoint at the QR code with your camera. A notification will appear.\n\n3\n\nTap the notification to open the link.",
+  "https://vooyagerindex.com/en/bosnia-and-herzegovina/sarajevo/istiqlal-mosque-sarajevo": "Where When Who Add travellers 1 traveller 2 travellers 3 travellers 4 travellers 5 travellers 6 travellers 7 travellers 8 travellers 9 travellers 10 travellers Passport Add passport Australia Austria Azerbaijan Belgium Brazil Canada China France Georgia Germany India Iran Israel Italy Japan Mexico Netherlands Poland Russia Saudi Arabia South Korea Spain Sweden Switzerland T\u00fcrkiye Ukraine United Arab Emirates United Kingdom United States Search\n\n[Explore](https://vooyagerindex.com/en) \u203a [Bosnia and Herzegovina](https://vooyagerindex.com/en/bosnia-and-herzegovina) \u203a [Sarajevo](https://vooyagerindex.com/en/bosnia-and-herzegovina/sarajevo) \u203a Istiqlal Mosque (Sarajevo)\n\n[Istiqlal Mosque (Sarajevo)](https://vooyagerindex.com/medya/foto/201297-1600.webp)\n\n## Istiqlal Mosque (Sarajevo) \u00b7 1 photo\n\nClose\n\n* [Istiqlal Mosque (Sarajevo)](https://vooyagerindex.com/medya/foto/201297-1600.webp) Istiqlal Mosque (Sarajevo) Milan Suvajac, CC BY-SA 4.0 \u00b7 [Source](https://commons.wikimedia.org/wiki/File:Sarajevo_Otoka_2011-11-11.jpg)\n\n# Istiqlal Mosque (Sarajevo)\n\nA postmodern religious building in Sarajevo, gifted by the Indonesian people and Government of Indonesia to Bosnia and Herzegovina.\n\nMosque\n\nShare Save\n\nAbout Location and nearby Sarajevo guide Frequently asked questions\n\n## About\n\nPostmodern architecture defines the Istiqlal Mosque (Sarajevo), a religious building located 4.3 km from the Sarajevo centre. The structure was a gift from the Indonesian people and Government of Indonesia to Bosnia and Herzegovina. It was designed by architect Fauzan Noe'man.\n\nThe Istiqlal Mosque was established as a gift from the Indonesian people and Government of Indonesia to Bosnia and Herzegovina. Following a visit to Sarajevo in March 1995, President Suharto proposed the construction of the mosque, which Fauzan Noe'man was appointed to design. Although the project began in 1995, construction was stalled due to turmoil in Indonesia that ended the presidency of Suharto in 1998. The building was eventually completed and inaugurated in September 2001 by the Indonesian Minister of Religious Affairs, Said Agil Al Munawar.\n\nThe Istiqlal Mosque (Sarajevo) features postmodern architecture that interprets Islamic design from an Indonesian perspective. Its exterior is covered in white tiles and utilizes glass blocks, stainless steel or aluminium metal-works, and simple geometric elements. A single copper-colored dome, measuring 27 metres in both height and diameter, contains three horizontal openings to let in natural light. Inside, the mihrab, minbar, and window frames are decorated with Indonesian wooden carvings of floral ornaments. Two 48 metres high twin minarets flank the entrance.\n\nThe mosque is located 4.3 km from the Sarajevo centre. Nearby sites include the bridge of the Malaysian-Bosnian and Herzegovinian friendship, King Fahd Mosque, Church of the Holy Trinity, Church of the Holy Transfiguration, and Vraca Memorial Park.\n\n## Quick facts\n\nTickets and hours\n\nDate\n\nApply \\+ Add to my plan\n\n### Location and nearby\n\n1. 1 Istiqlal Mosque (Sarajevo)\n2. 2 King Fahd Mosque\n3. 3 The bridge of the Malaysian-Bosnian and Herzegovinian friendship\n4. 4 Church of the Holy Trinity, the historic building\n\n[Open in map](https://www.openstreetmap.org/=12/43.84608/18.36302)\n\n\u00a9 [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) \u00b7 [OpenFreeMap](https://openfreemap.org/) \u00b7 [OpenMapTiles](https://openmaptiles.org/)\n\nKing Fahd Mosque Mosque 1\\.6 km\n\nThe bridge of the Malaysian-Bosnian and Herzegovinian friendship Road bridge 1\\.0 km\n\nChurch of the Holy Trinity, the historic building Church building 1\\.9 km\n\n## More to see in Sarajevo\n\n[Sarajevo guide](https://vooyagerindex.com/en/bosnia-and-herzegovina/sarajevo)\n\n[National Museum of Bosnia and Herzegovina National Museum of Bosnia and Herzegovina](https://vooyagerindex.com/en/bosnia-and-herzegovina/sarajevo/national-museum-of-bosnia-and-herzegovina) [Sarajevo City Hall Sarajevo City Hall](https://vooyagerindex.com/en/bosnia-and-herzegovina/sarajevo/sarajevo-city-hall) [Historical Museum of Bosnia and Herzegovina Historical Museum of Bosnia and Herzegovina](https://vooyagerindex.com/en/bosnia-and-herzegovina/sarajevo/historical-museum-of-bosnia-and-herzegovina) [Old Synagogue in Sarajevo Old Synagogue in Sarajevo](https://vooyagerindex.com/en/bosnia-and-herzegovina/sarajevo/old-synagogue-in-sarajevo)\n\n## Frequently asked questions\n\nWhy is the mosque named Istiqlal?\n\nThe name is Arabic for 'independence' and is intended to commemorate the independence of Bosnia and Herzegovina. What activities take place at the mosque besides regular prayers?\n\nThe mosque hosts Quran recital competitions and maktab for adults and children. What is the architectural style of the building?\n\nThe Istiqlal Mosque is built in a postmodern architecture style.\n\nLast updated: October 25, 2026\n\nSources: [Wikidata Q17006336](https://www.wikidata.org/wiki/Q17006336) , [Wikipedia (tr)](https://tr.wikipedia.org/wiki/%C4%B0stiklal_Camii_%28Saraybosna%29) , [Wikipedia (en)](https://en.wikipedia.org/wiki/Istiklal_Mosque%2C_Sarajevo) , [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Istiqlal_Mosque_%28Sarajevo%29) , [\u00a9 OpenStreetMap contributors](https://www.openstreetmap.org/copyright) . Photos from Wikimedia Commons: [Milan Suvajac, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Sarajevo_Otoka_2011-11-11.jpg) . Information last retrieved from sources on October 18, 2026 \u00b7 [Report an error](https://vooyagerindex.com/en/contact?konu=duzeltme&yer=27601)\n\n**Istiqlal Mosque (Sarajevo)** Sarajevo Tickets\n\nExplore\n\n* [Destinations](https://vooyagerindex.com/en/destinations)\n* [Countries](https://vooyagerindex.com/en)\n* [Where to go this month](https://vooyagerindex.com/en)\n\nTools\n\n* [Trip planner](https://vooyagerindex.com/en/plan)\n* [Visa checker](https://vooyagerindex.com/en/visa)\n* [Tickets and tours](https://vooyagerindex.com/en/tickets-and-tours)\n* [My plans](https://vooyagerindex.com/en/my-plans)\n\nVooyager Index\n\n* [About](https://vooyagerindex.com/en/about)\n* [Method and sources](https://vooyagerindex.com/en/method)\n* [Partnerships and advertising](https://vooyagerindex.com/en/advertise)\n* [Contact](https://vooyagerindex.com/en/contact)\n\nLegal\n\n* [Privacy](https://vooyagerindex.com/en/privacy)\n* [Cookies](https://vooyagerindex.com/en/cookies)\n* Cookie settings",
+  "https://en.wikipedia.org/wiki/Istiklal_Mosque,_Sarajevo": "This article is about a mosque in Sarajevo. For the similarly-named national mosque of Indonesia, see [Istiqlal Mosque, Jakarta](https://en.wikipedia.org/wiki/Istiqlal_Mosque,_Jakarta \"Istiqlal Mosque, Jakarta\") .\n\n|Istiklal Mosque | |\n| --- | --- |\n|_Istiklal d\u017eamija_ | |\n|[](https://en.wikipedia.org/wiki/File:Istiklal_d%C5%BEamija_Sarajevo.jpg) | |\n|[Istiklal Mosque, Sarajevo is located in Sarajevo](https://en.wikipedia.org/wiki/Special:Map/13/43.84635/18.360833/en) [Map credit](https://en.wikipedia.org/wiki/File:Mapa_polo%C5%BEaja_Sarajevo.svg \"File:Mapa polo\u017eaja Sarajevo.svg\") Istiklal Mosque, Sarajevo Location of the mosque in [Sarajevo](https://en.wikipedia.org/wiki/Sarajevo \"Sarajevo\") | |\n|Religion | |\n|[Affiliation](https://en.wikipedia.org/wiki/List_of_religions_and_spiritual_traditions \"List of religions and spiritual traditions\") |[Sunni Islam](https://en.wikipedia.org/wiki/Sunni_Islam \"Sunni Islam\") |\n|[Ecclesiastical or organisational status](https://en.wikipedia.org/wiki/Ecclesiastical_polity \"Ecclesiastical polity\") |[Mosque](https://en.wikipedia.org/wiki/Mosque \"Mosque\") |\n|Status |Active |\n|Location | |\n|Location |Bulevar Me\u0161e Selimovi\u0107a 85, [Sarajevo](https://en.wikipedia.org/wiki/Sarajevo \"Sarajevo\") 387 33 |\n|Country |[Bosnia and Herzegovina](https://en.wikipedia.org/wiki/Bosnia_and_Herzegovina \"Bosnia and Herzegovina\") |\n|[Map](https://en.wikipedia.org/wiki/Special:Map/13/43.84635/18.360833/en) Interactive map of Istiklal Mosque | |\n|Coordinates |[43\u00b050\u203247\u2033N 18\u00b021\u203239\u2033E \ufeff / \ufeff 43\\.846350\u00b0N 18.360833\u00b0E](https://geohack.toolforge.org/geohack.php?pagename=Istiklal_Mosque,_Sarajevo&params=43.84635_N_18.360833_E_region:BA_type:landmark) |\n|Architecture | |\n|[Architect](https://en.wikipedia.org/wiki/Architect \"Architect\") |[Achmad Noe'man](https://en.wikipedia.org/wiki/Achmad_Noe'man?action=edit&redlink=1 \"Achmad Noe'man (page does not exist)\") [ [id](https://id.wikipedia.org/wiki/Achmad%20Noe'man \"id:Achmad Noe'man\") ] |\n|Type |Mosque |\n|[Style](https://en.wikipedia.org/wiki/Architectural_style \"Architectural style\") |[Postmodern](https://en.wikipedia.org/wiki/Postmodern_architecture \"Postmodern architecture\") |\n|Funded by |[Government of Indonesia](https://en.wikipedia.org/wiki/Government_of_Indonesia \"Government of Indonesia\") |\n|Completed |2001 |\n|Construction cost |US$ 2\\.7 million |\n|Specifications | |\n|Interior area |2,500 m \u00b2 (27,000 sq ft) |\n|[Dome](https://en.wikipedia.org/wiki/Dome \"Dome\") |1 |\n|Dome height (outer) |27 m (89 ft) |\n|Dome dia. (outer) |27 m (89 ft) |\n|[Minaret](https://en.wikipedia.org/wiki/Minaret \"Minaret\") |2 |\n|Minaret height |48 m (157 ft) |\n|[Materials](https://en.wikipedia.org/wiki/Building_material \"Building material\") |[Stainless steel](https://en.wikipedia.org/wiki/Stainless_steel \"Stainless steel\") ; [aluminium](https://en.wikipedia.org/wiki/Aluminium \"Aluminium\") ; glass; tiles; timber |\n\nThe **Istiklal Mosque** ( [Bosnian](https://en.wikipedia.org/wiki/Bosnian_language \"Bosnian language\") : _Istiklal d\u017eamija_ ) is a large [mosque](https://en.wikipedia.org/wiki/Mosque \"Mosque\") in [Sarajevo](https://en.wikipedia.org/wiki/Sarajevo \"Sarajevo\") , the capital of [Bosnia and Herzegovina](https://en.wikipedia.org/wiki/Bosnia_and_Herzegovina \"Bosnia and Herzegovina\") . It was named after [Istiqlal Mosque](https://en.wikipedia.org/wiki/Istiqlal_Mosque,_Jakarta \"Istiqlal Mosque, Jakarta\") , the [national mosque](https://en.wikipedia.org/wiki/National_mosque \"National mosque\") of [Indonesia](https://en.wikipedia.org/wiki/Indonesia \"Indonesia\") , that is located in [Jakarta](https://en.wikipedia.org/wiki/Jakarta \"Jakarta\") . The mosque was a gift from the [Indonesian people](https://en.wikipedia.org/wiki/Indonesian_people \"Indonesian people\") and [Government of Indonesia](https://en.wikipedia.org/wiki/Government_of_Indonesia \"Government of Indonesia\") for Bosnia and Herzegovina as a token of [solidarity and friendship between the two nations](https://en.wikipedia.org/wiki/Bosnia_and_Herzegovina%E2%80%93Indonesia_relations \"Bosnia and Herzegovina\u2013Indonesia relations\") . [[ 1 ]]() The name \"Istiklal\" is [Arabic](https://en.wikipedia.org/wiki/Arabic \"Arabic\") for 'independence', thus it is also meant to commemorate the [independence of Bosnia and Herzegovina](https://en.wikipedia.org/wiki/1992_Bosnian_independence_referendum \"1992 Bosnian independence referendum\") .\n\n## Activities\n\n[ [edit](https://en.wikipedia.org/w/index.php?title=Istiklal_Mosque,_Sarajevo&action=edit&section=1 \"Edit section: Activities\") ]\n\nOther than its regular function as a house of prayers; the regular daily five-times [salat](https://en.wikipedia.org/wiki/Salat \"Salat\") and other prayers ( [Jumu'ah](https://en.wikipedia.org/wiki/Jumu'ah \"Jumu'ah\") and [Eids](https://en.wikipedia.org/wiki/Islamic_holidays \"Islamic holidays\") ), Istiqlal mosque also hosts [maktab](https://en.wikipedia.org/wiki/Maktab_\\(education\\) \"Maktab (education)\") and [Quran](https://en.wikipedia.org/wiki/Quran \"Quran\") recital competitions for children and adults. The mosque also served as Project Bureau Center for Islamic Architecture, arranging [Islamic weddings](https://en.wikipedia.org/wiki/Islamic_wedding \"Islamic wedding\") , and also as Indonesian Cultural Center. [[ 2 ]]()\n\n## History\n\n[ [edit](https://en.wikipedia.org/w/index.php?title=Istiklal_Mosque,_Sarajevo&action=edit&section=2 \"Edit section: History\") ]\n\nDuring his visit to the [war torn](https://en.wikipedia.org/wiki/Siege_of_Sarajevo \"Siege of Sarajevo\") city of Sarajevo in March 1995 and a courtesy call to Bosnian President [Alija Izetbegovi\u0107](https://en.wikipedia.org/wiki/Alija_Izetbegovi%C4%87 \"Alija Izetbegovi\u0107\") , Indonesian President [Suharto](https://en.wikipedia.org/wiki/Suharto \"Suharto\") contemplated an idea to build a mosque in the city as a gift for the people of Bosnia and Herzegovina. Suharto mobilized his administrations to realize his idea, and appointed Fauzan Noe\u2019man, one of Indonesia's foremost architect to design the mosque and proceed with the project. Noe'man was known for his works in constructing grand mosque of [Batam](https://en.wikipedia.org/wiki/Batam \"Batam\") , Baiturrahim mosque in [Merdeka Palace](https://en.wikipedia.org/wiki/Merdeka_Palace \"Merdeka Palace\") complex, and also At-Tin mosque (1999) in East Jakarta near [Taman Mini Indonesia Indah](https://en.wikipedia.org/wiki/Taman_Mini_Indonesia_Indah \"Taman Mini Indonesia Indah\") . The project is started in 1995, however because of the turmoil in Indonesia that led to [Suharto's presidency ending in 1998](https://en.wikipedia.org/wiki/Fall_of_Suharto \"Fall of Suharto\") , the construction process was stalled.\n\nThe mosque was completed and inaugurated in September 2001 by Indonesian [Minister of Religious Affairs](https://en.wikipedia.org/wiki/Ministry_of_Religious_Affairs_\\(Indonesia\\) \"Ministry of Religious Affairs (Indonesia)\") , Said Agil Al Munawar. [[ 1 ]]() A year later in September 2002 during her stately visit to Sarajevo, President [Megawati Soekarnoputri](https://en.wikipedia.org/wiki/Megawati_Soekarnoputri \"Megawati Soekarnoputri\") also visited the mosque.\n\n## Architecture\n\n[ [edit](https://en.wikipedia.org/w/index.php?title=Istiklal_Mosque,_Sarajevo&action=edit&section=3 \"Edit section: Architecture\") ]\n\nThe Istiqlal Mosque of Sarajevo demonstrates [postmodern](https://en.wikipedia.org/wiki/Postmodern_architecture \"Postmodern architecture\") interpretation of [Islamic architecture](https://en.wikipedia.org/wiki/Islamic_architecture \"Islamic architecture\") as viewed from [Indonesian](https://en.wikipedia.org/wiki/Indonesian_architecture \"Indonesian architecture\") perspective. The mosque built with simple geometric elements and patterns on metal-works made from stainless steel or aluminium and glass blocks applied on facade, windows and arches. The exterior were covered with white tiles, while the interior, especially in [mihrab](https://en.wikipedia.org/wiki/Mihrab \"Mihrab\") , [minbar](https://en.wikipedia.org/wiki/Minbar \"Minbar\") and window frames were adorned with Indonesian wooden carving of floral ornaments.\n\nBuilt on 2,800 square metres (30,000 sq ft) on Otoka on western side of the city, the mosque is one among the largest mosque in Sarajevo and easily recognizable as the landmark in the neighbourhood. The mosque has a single copper-colored dome measured 27 metres (89 ft) hight and 27 metres (89 ft) in diameter. The dome is equipped with three horizontal openings around the dome to allow natural lights to enter the mosque's interior beneath the dome. This type of dome is similar to those of At-Tin mosque in Jakarta, also designed by Fauzan Noe\u2019man. Two twin [minarets](https://en.wikipedia.org/wiki/Minaret \"Minaret\") flanking the entrance with reminiscent of Iranian [iwan](https://en.wikipedia.org/wiki/Iwan \"Iwan\") facade style, that are 48 metres (157 ft) high. The tip of the dome and twin minarets are adorned with three spherical pinnacles with star and crescent on top of it. The twin minarets symbolize two nations, as the mosque represents the friendship and solidarity between Indonesia and Bosnia and Herzegovina.\n\n## See also\n\n[ [edit](https://en.wikipedia.org/w/index.php?title=Istiklal_Mosque,_Sarajevo&action=edit&section=4 \"Edit section: See also\") ]\n\n* flag [Bosnia and Herzegovina portal](https://en.wikipedia.org/wiki/Portal:Bosnia_and_Herzegovina \"Portal:Bosnia and Herzegovina\")\n* [Islam portal](https://en.wikipedia.org/wiki/Portal:Islam \"Portal:Islam\")\n\n* [Islam in Bosnia and Herzegovina](https://en.wikipedia.org/wiki/Islam_in_Bosnia_and_Herzegovina \"Islam in Bosnia and Herzegovina\")\n* [List of mosques in Bosnia and Herzegovina](https://en.wikipedia.org/wiki/List_of_mosques_in_Bosnia_and_Herzegovina \"List of mosques in Bosnia and Herzegovina\")\n* [Bosnia and Herzegovina\u2013Indonesia relations](https://en.wikipedia.org/wiki/Bosnia_and_Herzegovina%E2%80%93Indonesia_relations \"Bosnia and Herzegovina\u2013Indonesia relations\")\n\n## References\n\n[ [edit](https://en.wikipedia.org/w/index.php?title=Istiklal_Mosque,_Sarajevo&action=edit&section=5 \"Edit section: References\") ]\n\n1. 1 2 [\"Kerjasama Bilateral, Bosnia-Herzegovina\"](http://www.deplu.go.id/Lists/BilateralCooperation/DispForm.aspx?ID=159) (in Indonesian). Ministry of Foreign Affairs, Republic of Indonesia . Retrieved June 25, 2013 . `{{ [cite web](https://en.wikipedia.org/wiki/Template:Cite_web \"Template:Cite web\") }}` : CS1 maint: deprecated archival service ( [link](https://en.wikipedia.org/wiki/Category:CS1_maint:_deprecated_archival_service \"Category:CS1 maint: deprecated archival service\") )\n2. \u2191 [\"Istiqlal Mosque\"](https://web.archive.org/web/20110919001800/http://www.islamicfinder.org/getitWorld.php?id=50884&lang=) . _Islamic Finder_ . Archived from [the original](http://www.islamicfinder.org/getitWorld.php?id=50884&lang=) on September 19, 2011 . Retrieved June 25, 2013 .\n\n## External links\n\n[ [edit](https://en.wikipedia.org/w/index.php?title=Istiklal_Mosque,_Sarajevo&action=edit&section=6 \"Edit section: External links\") ]\n\n* [Wikimedia Commons logo](https://en.wikipedia.org/wiki/File:Commons-logo.svg) Media related to [Istiqlal Mosque (Sarajevo)](https://commons.wikimedia.org/wiki/Category:Istiqlal%20Mosque%20\\(Sarajevo\\) \"commons:Category:Istiqlal Mosque (Sarajevo)\") at Wikimedia Commons\n* [Pictures of Istiqlal Mosque, Sarajevo](http://members.virtualtourist.com/m/p/m/22824b/)\n\n* [v](https://en.wikipedia.org/wiki/Template:Sarajevo \"Template:Sarajevo\")\n* [t](https://en.wikipedia.org/wiki/Template_talk:Sarajevo \"Template talk:Sarajevo\")\n* [e](https://en.wikipedia.org/wiki/Special:EditPage/Template:Sarajevo \"Special:EditPage/Template:Sarajevo\")\n\n[Sarajevo](https://en.wikipedia.org/wiki/Sarajevo \"Sarajevo\")\n\n[History of Sarajevo](https://en.wikipedia.org/wiki/History_of_Sarajevo \"History of Sarajevo\")\n\n* [Ancient times](https://en.wikipedia.org/wiki/History_of_Sarajevo \"History of Sarajevo\")\n* [Middle Ages](https://en.wikipedia.org/wiki/History_of_Sarajevo \"History of Sar",
+  "https://alchetron.com/Istiklal-Mosque": "Alchetron\n\n| |\n| --- |\n\nKalpana Kalpana (Editor)\n\n# Istiklal Mosque\n\nUpdated on Apr 25, 2026\n\nEdit\n\nLike\n\nComment\n\n|Affiliation Islam Date established 2001 Dome(s) 1 Architectural style Postmodern Architecture Construction cost 2\\.7 million USD Architectural type Mosque | |Branch/tradition Sunni Islam Interior area 2,500 m (27,000 sq ft) Minaret height 48 m General contractor Indonesia Number of minarets 2 |\n| --- | --- | --- |\n|Istiklal Mosque | | |\n|Location Bulevar Me\u0161e Selimovi\u0107a 85, Sarajevo 387 33, Bosnia and Herzegovina Address \u0130stiklal Mahallesi, 51600 Altunhisar/Ni\u011fde, Turkey Similar Mehmed Pasha Kukavica, Muslihudin \u010cekrek\u010dija Mosque, Hajji Ahmed the Ducat Mi, King Fahd Mosque, Stadion Otoka | | |\n\n**Istiqlal Mosque** , or **Masjid Istiqlal** , (Independence Mosque) in Otoka, Sarajevo, Bosnia and Herzegovina is one of the largest mosques in the city. It was named after Istiqlal Mosque, Jakarta, the national mosque of Indonesia, since the mosque was the gift from Indonesian people and government for Bosnia and Herzegovina as a token of solidarity and friendship between two nations. The name _\"istiqlal\"_ is Arabic word for \"independence\", thus it is also meant to commemorate the independence of Bosnia and Herzegovina. It is also colloquially known as \"Indonesian mosque\" or \"Suharto mosque\", as the credit to the initiator of the mosque construction.\n\n## Contents\n\n* [Activities](https://alchetron.com/Istiklal-Mosque)\n* [History](https://alchetron.com/Istiklal-Mosque)\n* [Architecture](https://alchetron.com/Istiklal-Mosque)\n* [References](https://alchetron.com/Istiklal-Mosque)\n\n## Activities\n\nOther than its regular function as a house of prayers; the regular daily 5 times salat and other prayers (Jumu'ah and Eids), Istiqlal mosque also host Mekteb, the religious lessons also Al Quran recital competitions for children and adults. The mosque also served as Project Bureau Center for Islamic Architecture, arranging Sharia weddings, and also as Indonesian Cultural Center.\n\n## History\n\nDuring his visit to the war torn city of Sarajevo in March 1995 and paid a courtesy call to Bosnian President Alija Izetbegovic, Indonesian President Suharto contemplating an idea to build a mosque in the city as a gift for the people of Bosnia and Herzegovina. Suharto mobilized his administrations to realize his idea, and appointing Fauzan Noe\u2019man, one of Indonesia's foremost architect to design the mosque and proceed with the project. Noe'man was known for his works in constructing grand mosque of Batam, Baiturrahim mosque in Merdeka Palace complex, and also At-Tin mosque (1999) in East Jakarta near Taman Mini Indonesia Indah. The project is started in 1995, however because the turmoil in Indonesia led to the fall of Suharto in 1998 has stalled the construction process.\n\nThe mosque was completed and inaugurated in September 2001 by Indonesian Minister of Religious Affairs Said Agil Al Munawar. A year later in September 2002 during her stately visit to Sarajevo, President Megawati Soekarnoputri also visited the mosque.\n\n## Architecture\n\nThe Istiqlal mosque of Sarajevo demonstrate postmodern interpretation of Islamic architecture as viewed from Indonesian perspective. The mosque built with simple geometric elements and patterns on metal-works made from stainless steel or aluminum and glass blocks applied on facade, windows and arches. The exterior were covered with white tiles, while the interior, especially in mihrab, minbar and window frames were adorned with Indonesian wooden carving of floral ornaments.\n\nBuilt on 2,800 square meters land on Otoka on western side of the city, the mosque is one among the largest mosque in Sarajevo and easily recognizable as the landmark in the neighborhood. The mosque has a single copper-colored dome measured 27 meters tall and 27 meters in diameter. The dome is equipped with three horizontal openings around the dome to allow natural lights to enter the mosque's interior beneath the dome. This type of dome is similar to those of At-Tin mosque in Jakarta, also designed by Fauzan Noe\u2019man. Two twin towers flanking the entrance with reminiscent of Iranian iwan facade style. The tower height is 48 meters. The tip of the dome and twin towers are adorned with three spherical pinnacles with star and crescent on top of it. The twin towers symbolize two nations, as the mosque represents the friendship and solidarity between Indonesia and Bosnia and Herzegovina.\n\n[More Alchetron Topics](https://alchetron.com/sitemap)\n\n## References\n\n[Istiklal Mosque Wikipedia](https://en.wikipedia.org/wiki/Istiklal_Mosque)\n\n(Text) CC BY-SA\n\n  \n  \nSimilar Topics\n\n\u00d7\n\nSimilar\n\n[_Muslihudin \u010cekrek\u010dija Mosque_](https://alchetron.com/Muslihudin-%C4%8Cekrek%C4%8Dija-Mosque)\n\n[_West of Broadway (1931 film)_](https://alchetron.com/West-of-Broadway-\\(1931-film\\)) [_Darko Bo\u0161kovi\u0107_](https://alchetron.com/Darko-Bo%C5%A1kovi%C4%87)\n\n[_Angela Maurer_](https://alchetron.com/Angela-Maurer) [](https://www.instagram.com/alchetron_com)\n\n[About Alchetron](https://alchetron.com/aboutUs) _|_ [Terms](https://alchetron.com/terms) _|_ [Privacy](https://alchetron.com/privacy-policy) _|_ [Contact](https://alchetron.com/contact) _|_ [Alchetron \u00a9](https://alchetron.com/)\n\n| | |L |\n| --- | --- | --- |"
+ },
+ "item": {
+  "id": "frames_654",
+  "question": "Please consider the following clues and answer the question that follows:  1. This mosque is located in the city dubbed the \"Jerusalem of the Balkans.\" 2, The mosque was commissioned by an authoritarian dictator born in a small village 10 km west of Yogyakarta.  Question: What is the height difference between the twin towers of the mosque and its dome?",
+  "gold": "21 meters",
+  "reasoning_types": "Numerical reasoning | Multiple constraints",
+  "kind": "factual"
+ }
+}

@@ -373,25 +373,43 @@ The same 89 planner sub-queries from the Tavily after-run were sent to Parallel 
 
 **2. Source-quality score (same Jev call).** The stage-C Jev relevance call now asks a second `score` question per passage: *source quality 0-2* (2 = primary/authoritative/reference: Wikipedia, official sites, papers, reputable news; 1 = ordinary article/blog with substance; 0 = video pages, SEO/content farms, market-report sales pages, spam, forums with no substance). The source URL is passed in the Jev state. Rule: **quality ≤ `quality_drop_max` (default 0.5) → drop, logged as `low_quality`**, regardless of relevance; otherwise keep/drop by relevance as before. If the Jev call fails, quality defaults to 2 (fail-open). The page quality (max over its judged passages) is stored on notes (`Note.source_quality`) and in `page_kept` / `discarded` trace events. Quality does **not** affect ordering (ordering stays off by default). No extra LLM calls.
 
-**3. Contiguous citations.** After validation, citations in the final report are renumbered [1..N] by first appearance, and the Sources list contains only cited sources. The validator semantics are unchanged (illegal numbers and unfetched URLs are still removed first); the run JSON `sources` uses the same final numbering, so the faithfulness grader maps citations correctly.
+**3. Contiguous citations.** After validation, citations in the final report are renumbered [1..N] by first appearance, and the Sources list contains only cited sources. The validator semantics are unchanged (illegal numbers and unfetched URLs are still removed first); the run JSON `sources` must use the same final numbering (guarded by `test_saved_sources_match_report_numbering`; see the faithfulness post-mortem below for what happens when it does not).
 
-### Results: cosine+judge, Parallel search, ordering off, with the quality filter (`runs/eval_quality/`)
+### Results: cosine+judge, Parallel search, ordering off, with the quality filter
 
-| cosine+judge (Parallel, no ordering) | previous (`runs/eval_parallel_noorder`) | + quality filter (`runs/eval_quality`) |
-|---|---|---|
-| FRAMES accuracy | 8/15 | 8/15 |
-| FRAMES accuracy after round 1 | 5/15 | 4/15 |
-| FRAMES faithfulness | 0.89 | 0.72 |
-| FRAMES latency mean / p50 / p90 (s) | 63 / 58 / 97 | 52 / 50 / 71 |
-| FRAMES $ / question | 0.0106 | 0.0096 |
-| open rubric coverage | 0.90 | 0.87 |
-| open faithfulness | 0.97 | 0.62 |
+Three cells: the previous run (`runs/eval_parallel_noorder`), the first quality-filter run **as originally graded** (`runs/eval_quality`, grades kept in `grades_stale_mapping.jsonl`), the same run **re-graded after repairing its saved `sources`** (see the post-mortem), and a **fresh run of the final code** (`runs/eval_final`, same 21 items, Parallel, ordering off, cache on).
 
-Per-item FRAMES correctness is identical in both runs (same 8 items right).
+| cosine+judge, Parallel, no ordering | previous (no quality filter) | quality filter, as first graded (**invalid mapping**) | same run, mapping repaired | fresh run, final code |
+|---|---|---|---|---|
+| FRAMES accuracy | 8/15 | 8/15 | 8/15 | 10/15 |
+| FRAMES accuracy after round 1 | 5/15 | 4/15 | 4/15 | 3/15 |
+| FRAMES faithfulness | 0.89 | ~~0.72~~ | 0.92 | 0.93 |
+| FRAMES answer relevancy / ctx precision / ctx recall | 0.89 / 0.63 / 0.79 | 0.91 / 0.62 / 0.72 | 0.91 / 0.62 / 0.72 | 0.94 / 0.59 / 0.79 |
+| FRAMES latency mean / p50 (s) | 63 / 58 | 52 / 50 | 52 / 50 | 54 / 49 |
+| FRAMES $ / question | 0.0106 | 0.0096 | 0.0096 | 0.0098 |
+| open rubric coverage | 0.90 | 0.87 | 0.87 | 0.73 |
+| open faithfulness | 0.97 | ~~0.62~~ | 0.98 | 0.97 |
 
-**Low-quality drops:** 28 page instances (sub-question × page) were dropped as `low_quality`; 8 of them were pages kept in the previous run. Domains: facebook.com (3), tributemovies.com (2), and one each of happytours.eu, knowpia.com, khelnow.com, ringkong.com, sportskeeda.com, artificialanalysis.ai, info.mysticstamp.com, dailypassport.com, kw3.com, ace.ewapub.com, ask-oracle.com, birthdaybuddies.net, thedateis.com, soapcentral.com, rocketreach.co, medium.com, claimdepot.com, zoominfo.com, famousfix.com, wikimotors.org, townline.org, presidentsforkids.com, zippia.com. **Wikipedia: 21 kept, 0 dropped.**
+Between "previous" and "fresh run" the only code change is the quality filter. Faithfulness is unchanged (0.89 → 0.93 FRAMES, 0.97 → 0.97 open), latency ≈ 10 s lower, cost ≈ 8 % lower. The accuracy difference (8/15 → 10/15: frames_25 and frames_754 flipped to correct, none to wrong) and the drop in open rubric coverage (0.90 → 0.73, i.e. about one aspect less on average) are the size of run-to-run noise at n = 15 / 6 and I do not claim either as an effect of the filter. I did **not** run the interleaved quality ON/OFF A/B (the root cause was found before it was needed and the budget went to the fresh run).
 
-**Faithfulness drop:** accuracy is unchanged, but claim-level faithfulness fell (FRAMES 0.89 → 0.72, open 0.97 → 0.62), spread over most items (e.g. open_2 1.00 → 0.44, frames_281 0.89 → 0.17). Checks: every citation number in the new reports resolves to a source whose page text is stored, and the final numbering equals the note numbering the synthesizer saw, so this is not a renumbering artefact. The new open-topic reports contain more specific figures (e.g. "458 Wh/kg", "$87 per kWh") that appear in *other* retrieved sources than the ones cited, i.e. citation mis-attribution by the synthesizer. Whether the quality filter contributes (fewer, different sources) or this is run-to-run variance cannot be told from one run per cell at n = 15 / 6. Next step: a citation-check pass that re-attributes each claim to the note that supports it.
+**Low-quality drops (first quality run):** 28 page instances (sub-question × page) were dropped as `low_quality`; 8 of them were pages kept in the previous run. Domains: facebook.com (3), tributemovies.com (2), and one each of happytours.eu, knowpia.com, khelnow.com, ringkong.com, sportskeeda.com, artificialanalysis.ai, info.mysticstamp.com, dailypassport.com, kw3.com, ace.ewapub.com, ask-oracle.com, birthdaybuddies.net, thedateis.com, soapcentral.com, rocketreach.co, medium.com, claimdepot.com, zoominfo.com, famousfix.com, wikimotors.org, townline.org, presidentsforkids.com, zippia.com. **Wikipedia: 21 kept, 0 dropped.**
+
+### Post-mortem: the "faithfulness regression" was a bug in my evaluation harness, not in the agent
+
+**Symptom.** After adding the quality filter and contiguous renumbering, claim-level faithfulness fell from 0.89 to 0.72 (FRAMES) and from 0.97 to 0.62 (open), spread over most items, with accuracy unchanged. My first write-up blamed synthesizer mis-attribution. That was wrong.
+
+**What I ruled out, in order.**
+1. *Grader change:* `eval/grade.py` is byte-identical to the version that produced the previous run's numbers. Re-grading the previous run's saved reports with the current grader reproduces 0.885 / 0.966 exactly.
+2. *Synthesizer mis-attribution:* re-running the synthesizer offline on the saved notes of the bad run gave correctly attributed citations (11/11, 1/1, 11/11 claims on three items). A lexical check (does the cited page contain the claim's numbers?) passed for 95 of 96 claims in the previous run but only 72 of 91 in the bad run, and the missing numbers I inspected were in a neighbouring source.
+3. *The off-by-one:* in the bad run's `open_2`, "458 Wh/kg" was cited as [4]. The report's own Sources list had [4] = interestingengineering.com, which does contain 458 Wh/kg, but the run JSON `sources` (which the grader reads to look up the cited page) had [4] = arstechnica.com. Over the 21 reports, 204 of the listed sources had a different URL in the JSON than in the report's Sources list (19 of 21 reports affected; the other two happened to have identical numbering).
+
+**Root cause** (inferred from the timeline and from the JSON `sources` being exactly the pre-renumbering note order). I started the quality-filter eval and then edited `ara/synthesizer.py` (return the *renumbered* sources) while the eval process was still running. The eval process had already imported the old module, so its `synthesize()` returned the sources in the *pre-renumbering* numbering while `validate_and_repair` (already updated) renumbered the report body and Sources list. Every saved run therefore had a report numbered by first appearance and a `sources` map numbered by note order. The grader looked claims up in the wrong page whenever the two numberings differed, i.e. almost always, so it marked correctly attributed claims as unsupported. The agent's actual output was fine. I then compounded it by re-validating the saved reports offline against the mismatched `sources`, which rewrote their Sources lists in the same wrong numbering (restored from git history, see below).
+
+**Fix.** (a) The 21 saved JSONs of `runs/eval_quality` were repaired from the original reports' own Sources lists (the report text is the ground truth the user sees) and re-graded: faithfulness 0.915 FRAMES / 0.981 open. The first grades are kept as `runs/eval_quality/grades_stale_mapping.jsonl`. (b) New test `test_saved_sources_match_report_numbering`: runs the pipeline with a synthesizer that cites notes out of order and asserts the returned/saved `sources` equal the report's Sources list. (c) A fresh 21-item run with the final code (`runs/eval_final`) was verified to have 0/21 reports where the JSON `sources` and the report disagree, and graded: table above. Lesson: never edit code under a running evaluation.
+
+**Not added.** Because synthesizer mis-attribution is not the cause (its attribution is already ~99 % lexically correct on the previous run and fully aligned in the re-synthesis check), I did not add a post-synthesis re-attribution pass; it would cost calls or complexity to fix a problem the measurements do not show. If a larger evaluation shows genuine mis-attribution, the cheap deterministic check (does the cited note contain the claim's numbers/entities, else re-map to the note that does) is the next step.
+
+**Spend for this investigation:** re-grading two runs $0.10 + fresh run $0.21 + its grading $0.05 ≈ **$0.36**.
 
 **Example report:** `examples/sample_report.md` regenerated on the same solid-state-batteries topic with the new defaults (search chain Parallel → Tavily → DuckDuckGo, quality filter on, ordering off): status **`complete` after 1 round**, 37 s, $0.011 (previous example: `no_progress_paused` after 2 rounds, 114 s, $0.024). 18 sources, numbered [1..18] contiguously; citations pass `check_report`. One page dropped as low quality (greyb.com). No YouTube sources this time.
 
@@ -421,6 +439,7 @@ Offline, no network, no keys (`MockSearchProvider`, `MockExtractor`, `MockLLM`, 
 | round cap → clean `BackOffPaused` stop | `test_round_cap_clean_stop` |
 | illegal citation / invented URL blocked, report passes `check_report` | `test_illegal_citation_blocked`, `test_validator_unit` |
 | kept notes ordered by Jev relevance score, citation numbers follow | `test_notes_ordered_by_jev_score` |
+| saved run `sources` equal the report's (renumbered) Sources list | `test_saved_sources_match_report_numbering` |
 
 ## Limitations and next steps
 

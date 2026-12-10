@@ -1,17 +1,17 @@
 {
- "total_wall_s": 3.15,
+ "total_wall_s": 3.26,
  "stage_busy_s": {},
  "stage_calls": {},
  "models": {
   "jev:typesafe/jev-1.14-20261014": {
    "calls": 421,
-   "prompt_tokens": 1138514,
+   "prompt_tokens": 1145778,
    "completion_tokens": 41370,
-   "cost_usd": 0.04781758799999996,
-   "latency_s": 41.233155727386475
+   "cost_usd": 0.048122675999999996,
+   "latency_s": 42.82657027244568
   }
  },
- "tokens_total": 1179884,
- "cost_usd": 0.047818,
+ "tokens_total": 1187148,
+ "cost_usd": 0.048123,
  "counters": {}
 }

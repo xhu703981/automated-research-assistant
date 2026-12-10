@@ -1,0 +1,781 @@
+{
+ "objective": "Use this information: -The Dragonfly Sea is a novel by Yvonne Adhiambo Owuor. -It has a publisher. -The publisher has two co-founders.  What was the original name of the university where the male co-founder of this publisher studied?",
+ "kind": "factual",
+ "config": {
+  "filter": "cosine+judge",
+  "max_rounds": 3,
+  "max_fetches": 100,
+  "min_notes_per_subq": 2,
+  "stall_threshold": 2,
+  "min_subq": 3,
+  "max_subq": 5,
+  "search_results": 20,
+  "cosine_top_k": 6,
+  "passages_per_page": 3,
+  "chunk_chars": 1000,
+  "page_max_chars": 12000,
+  "judge_batch": 16,
+  "relevance_threshold": 1.0,
+  "max_passages_to_extractor": 8,
+  "answered_threshold": 0.7,
+  "covered_threshold": 0.5,
+  "quality_drop_max": 0.5,
+  "order_by_score": false,
+  "concurrency": 8,
+  "exclude_url_substrings": [
+   "huggingface.co",
+   "frames-benchmark",
+   "google/frames",
+   "kaggle.com"
+  ]
+ },
+ "provider": "parallel",
+ "extractor": "chained",
+ "embedder": "local:BAAI/bge-small-en-v1.5",
+ "status": "complete",
+ "rounds": 2,
+ "answer": "The original name of the university where Alfred A. Knopf studied was King's College.",
+ "report": "# Original Name of University for Publisher Co-Founder\n\n**Answer:** The original name of the university where Alfred A. Knopf studied was King's College.\n\n## Summary\nThe Dragonfly Sea is a novel published by Knopf Doubleday Publishing Group [1, 2]. This publisher was co-founded by Alfred A. Knopf Sr. and Blanche W. Knopf in 1915 [3, 4, 5]. Alfred A. Knopf studied at Columbia University, which was originally founded as King's College [6, 7, 8, 9, 10, 11, 12].\n\n## Key findings\n*   **Publisher Identification:** The Dragonfly Sea was published by Knopf Doubleday Publishing Group [1, 2]. This publishing house is also referred to as Knopf [13] and Alfred A. Knopf [14].\n*   **Publisher Co-Founders:** Alfred A. Knopf Sr. and Blanche W. Knopf were co-founders of the publishing house [3, 4, 5]. Alfred A. Knopf co-founded the company with his fianc\u00e9, Blanche Wolf [6].\n*   **University History:** The institution where Alfred A. Knopf studied, Columbia University, was originally founded as King's College in 1754 [7, 8, 9, 10, 11, 12]. It was renamed Columbia College in 1784 [7, 8, 9, 10, 11, 12] and later became Columbia University in 1896 [7, 12] or 1912 [10].\n*   **Alfred A. Knopf's Education:** Alfred A. Knopf entered Columbia University in 1908 and graduated in 1912 [6]. He was graduated from Columbia College in 1912 [15].\n\n## Gaps and caveats\nThe evidence notes do not explicitly state that Alfred A. Knopf studied at King's College, only that King's College was the original name of the institution he attended, Columbia University [6, 7, 8, 9, 10, 11, 12]. The notes also mention that Alfred A. Knopf intended to study law later at Harvard [15], but this does not affect the original name of the university where he studied.\n\n## Sources\n[1] eBook - The Dragonfly Sea by Yvonne Adhiambo Owuor \u00b7 OverDrive: Free ebooks, audiobooks & movies from your library. - https://www.overdrive.com/media/4288228/the-dragonfly-sea\n[2] The Dragonfly Sea: A novel - Yvonne Adhiambo Owuor - Google Books - https://books.google.com/books/about/The_Dragonfly_Sea.html?id=5TtgDwAAQBAJ\n[3] Borzoi Reader | Index - http://www.randomhouse.com/knopf/about/\n[4] Alfred A. Knopf - Wikipedia - https://en.wikipedia.org/wiki/Alfred%20A.%20Knopf\n[5] Alfred A. Knopf - https://newbedford.emuseum.com/people/77544/alfred-a-knopf\n[6] Alfred A. Knopf | History | Research Starters | EBSCOhost - https://www.ebsco.com/research-starters/history/alfred-knopf\n[7] Chronology | Faculty Handbook - Columbia University - https://facultyhandbook.columbia.edu/content/chronology\n[8] 1911 Encyclop\u00e6dia Britannica/Columbia University - Wikisource, the free online library - https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Columbia_University\n[9] Curious about Columbia? - Columbia 250 - https://c250.columbia.edu/c250_forum/question_of_the_week/archive_16.html\n[10] Columbia University | History & Enrollment | Britannica - https://www.britannica.com/topic/Columbia-University\n[11] Charters and Statutes of Columbia University - https://secretary.columbia.edu/sites/default/files/content/University%20Statutes_January2022.pdf\n[12] Columbia University; \u54e5\u4f26\u6bd4\u4e9a\u5927\u5b66 - LC Linked Data Service: Authorities and Vocabularies | Library of Congress - http://id.loc.gov/authorities/n81024714\n[13] The Dragonfly Sea by Yvonne Adhiambo Owuor - https://www.publishersweekly.com/9780451494047\n[14] The dragonfly sea : a novel - Catalog - UW-Madison Libraries - https://search.library.wisc.edu/catalog/9912684937402121\n[15] Alfred A. Knopf, Inc., Was Founded by a Man Who Gave Time to Authors - The New York Times - https://www.nytimes.com/1960/04/17/archives/alfred-a-knopf-inc-was-founded-by-a-man-who-gave-time-to-authors.html\n",
+ "sources": {
+  "1": {
+   "url": "https://www.overdrive.com/media/4288228/the-dragonfly-sea",
+   "title": "eBook - The Dragonfly Sea by Yvonne Adhiambo Owuor \u00b7 OverDrive: Free ebooks, audiobooks & movies from your library."
+  },
+  "2": {
+   "url": "https://books.google.com/books/about/The_Dragonfly_Sea.html?id=5TtgDwAAQBAJ",
+   "title": "The Dragonfly Sea: A novel - Yvonne Adhiambo Owuor - Google Books"
+  },
+  "3": {
+   "url": "http://www.randomhouse.com/knopf/about/",
+   "title": "Borzoi Reader | Index"
+  },
+  "4": {
+   "url": "https://en.wikipedia.org/wiki/Alfred%20A.%20Knopf",
+   "title": "Alfred A. Knopf - Wikipedia"
+  },
+  "5": {
+   "url": "https://newbedford.emuseum.com/people/77544/alfred-a-knopf",
+   "title": "Alfred A. Knopf"
+  },
+  "6": {
+   "url": "https://www.ebsco.com/research-starters/history/alfred-knopf",
+   "title": "Alfred A. Knopf | History | Research Starters | EBSCOhost"
+  },
+  "7": {
+   "url": "https://facultyhandbook.columbia.edu/content/chronology",
+   "title": "Chronology | Faculty Handbook - Columbia University"
+  },
+  "8": {
+   "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Columbia_University",
+   "title": "1911 Encyclop\u00e6dia Britannica/Columbia University - Wikisource, the free online library"
+  },
+  "9": {
+   "url": "https://c250.columbia.edu/c250_forum/question_of_the_week/archive_16.html",
+   "title": "Curious about Columbia? - Columbia 250"
+  },
+  "10": {
+   "url": "https://www.britannica.com/topic/Columbia-University",
+   "title": "Columbia University | History & Enrollment | Britannica"
+  },
+  "11": {
+   "url": "https://secretary.columbia.edu/sites/default/files/content/University%20Statutes_January2022.pdf",
+   "title": "Charters and Statutes of Columbia University"
+  },
+  "12": {
+   "url": "http://id.loc.gov/authorities/n81024714",
+   "title": "Columbia University; \u54e5\u4f26\u6bd4\u4e9a\u5927\u5b66 - LC Linked Data Service: Authorities and Vocabularies | Library of Congress"
+  },
+  "13": {
+   "url": "https://www.publishersweekly.com/9780451494047",
+   "title": "The Dragonfly Sea by Yvonne Adhiambo Owuor"
+  },
+  "14": {
+   "url": "https://search.library.wisc.edu/catalog/9912684937402121",
+   "title": "The dragonfly sea : a novel - Catalog - UW-Madison Libraries"
+  },
+  "15": {
+   "url": "https://www.nytimes.com/1960/04/17/archives/alfred-a-knopf-inc-was-founded-by-a-man-who-gave-time-to-authors.html",
+   "title": "Alfred A. Knopf, Inc., Was Founded by a Man Who Gave Time to Authors - The New York Times"
+  }
+ },
+ "notes": [
+  {
+   "fact": "The publisher of The Dragonfly Sea is Knopf Doubleday Publishing Group.",
+   "url": "https://www.overdrive.com/media/4288228/the-dragonfly-sea",
+   "title": "eBook - The Dragonfly Sea by Yvonne Adhiambo Owuor \u00b7 OverDrive: Free ebooks, audiobooks & movies from your library.",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.99,
+   "seq": 0,
+   "source_quality": 1.52
+  },
+  {
+   "fact": "The publisher is Alfred A. Knopf.",
+   "url": "https://search.library.wisc.edu/catalog/9912684937402121",
+   "title": "The dragonfly sea : a novel - Catalog - UW-Madison Libraries",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.98,
+   "seq": 1,
+   "source_quality": 1.91
+  },
+  {
+   "fact": "The publication location is New York.",
+   "url": "https://search.library.wisc.edu/catalog/9912684937402121",
+   "title": "The dragonfly sea : a novel - Catalog - UW-Madison Libraries",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.98,
+   "seq": 2,
+   "source_quality": 1.91
+  },
+  {
+   "fact": "The publication year is 2019.",
+   "url": "https://search.library.wisc.edu/catalog/9912684937402121",
+   "title": "The dragonfly sea : a novel - Catalog - UW-Madison Libraries",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.98,
+   "seq": 3,
+   "source_quality": 1.91
+  },
+  {
+   "fact": "The publisher of The Dragonfly Sea is Knopf.",
+   "url": "https://www.publishersweekly.com/9780451494047",
+   "title": "The Dragonfly Sea by Yvonne Adhiambo Owuor",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.96,
+   "seq": 4,
+   "source_quality": 1.82
+  },
+  {
+   "fact": "The publisher of The Dragonfly Sea is Knopf Doubleday Publishing Group.",
+   "url": "https://books.google.com/books/about/The_Dragonfly_Sea.html?id=5TtgDwAAQBAJ",
+   "title": "The Dragonfly Sea: A novel - Yvonne Adhiambo Owuor - Google Books",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.93,
+   "seq": 5,
+   "source_quality": 1.55
+  },
+  {
+   "fact": "OR Books was founded by John Oakes and Colin Robinson in 2009.",
+   "url": "https://orbooks.com/about/",
+   "title": "A publisher of no-bullshit, nondogmatic leftism.",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.79,
+   "seq": 6,
+   "source_quality": 1.94
+  },
+  {
+   "fact": "John Oakes is a co-founder of OR Books.",
+   "url": "https://orbooks.com/about/",
+   "title": "A publisher of no-bullshit, nondogmatic leftism.",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.79,
+   "seq": 7,
+   "source_quality": 1.94
+  },
+  {
+   "fact": "Colin Robinson is a co-founder of OR Books.",
+   "url": "https://orbooks.com/about/",
+   "title": "A publisher of no-bullshit, nondogmatic leftism.",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.79,
+   "seq": 8,
+   "source_quality": 1.94
+  },
+  {
+   "fact": "Alfred A. Knopf was a co-founder of the publishing house.",
+   "url": "http://www.randomhouse.com/knopf/about/",
+   "title": "Borzoi Reader | Index",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 1.97,
+   "seq": 9,
+   "source_quality": 1.92
+  },
+  {
+   "fact": "Blanche W. Knopf was a co-founder of the publishing house.",
+   "url": "http://www.randomhouse.com/knopf/about/",
+   "title": "Borzoi Reader | Index",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 1.97,
+   "seq": 10,
+   "source_quality": 1.92
+  },
+  {
+   "fact": "The publishing house was founded in 1915.",
+   "url": "http://www.randomhouse.com/knopf/about/",
+   "title": "Borzoi Reader | Index",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 1.97,
+   "seq": 11,
+   "source_quality": 1.92
+  },
+  {
+   "fact": "Knopf was founded in 1915 by Alfred A. Knopf Sr. along with Blanche Knopf.",
+   "url": "https://en.wikipedia.org/wiki/Alfred%20A.%20Knopf",
+   "title": "Alfred A. Knopf - Wikipedia",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 1.96,
+   "seq": 12,
+   "source_quality": 2.0
+  },
+  {
+   "fact": "Alfred A. Knopf, Inc. is an American publishing house that was founded by Blanche Knopf and Alfred A. Knopf Sr. in 1915.",
+   "url": "https://en.wikipedia.org/wiki/Alfred%20A.%20Knopf",
+   "title": "Alfred A. Knopf - Wikipedia",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 1.96,
+   "seq": 13,
+   "source_quality": 2.0
+  },
+  {
+   "fact": "The founder is Blanche Wolf Knopf and Alfred A. Knopf Sr.",
+   "url": "https://en.wikipedia.org/wiki/Alfred%20A.%20Knopf",
+   "title": "Alfred A. Knopf - Wikipedia",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 1.96,
+   "seq": 14,
+   "source_quality": 2.0
+  },
+  {
+   "fact": "Alfred A. Knopf, Inc. is an American publishing house that was founded by Blanche Knopf and Alfred A. Knopf Sr. in 1915.",
+   "url": "https://newbedford.emuseum.com/people/77544/alfred-a-knopf",
+   "title": "Alfred A. Knopf",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 1.95,
+   "seq": 15,
+   "source_quality": 1.6
+  },
+  {
+   "fact": "Alfred A. Knopf co-founded Alfred A. Knopf, Inc. with his fianc\u00e9, Blanche Wolf.",
+   "url": "https://www.ebsco.com/research-starters/history/alfred-knopf",
+   "title": "Alfred A. Knopf | History | Research Starters | EBSCOhost",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 1.88,
+   "seq": 16,
+   "source_quality": 1.07
+  },
+  {
+   "fact": "Alfred A. Knopf began Alfred A. Knopf, Inc. with his fianc\u00e9, Blanche Wolf.",
+   "url": "https://www.ebsco.com/research-starters/history/alfred-knopf",
+   "title": "Alfred A. Knopf | History | Research Starters | EBSCOhost",
+   "subq_id": "sq2.r1",
+   "root": "sq2",
+   "relevance": 1.88,
+   "seq": 17,
+   "source_quality": 1.07
+  },
+  {
+   "fact": "Alfred Knopf was graduated from Columbia College in 1912.",
+   "url": "https://www.nytimes.com/1960/04/17/archives/alfred-a-knopf-inc-was-founded-by-a-man-who-gave-time-to-authors.html",
+   "title": "Alfred A. Knopf, Inc., Was Founded by a Man Who Gave Time to Authors - The New York Times",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.44,
+   "seq": 18,
+   "source_quality": 1.97
+  },
+  {
+   "fact": "He had intended to study law later at Harvard.",
+   "url": "https://www.nytimes.com/1960/04/17/archives/alfred-a-knopf-inc-was-founded-by-a-man-who-gave-time-to-authors.html",
+   "title": "Alfred A. Knopf, Inc., Was Founded by a Man Who Gave Time to Authors - The New York Times",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.44,
+   "seq": 19,
+   "source_quality": 1.97
+  },
+  {
+   "fact": "Alfred A. Knopf entered Columbia University in 1908.",
+   "url": "https://www.ebsco.com/research-starters/history/alfred-knopf",
+   "title": "Alfred A. Knopf | History | Research Starters | EBSCOhost",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.32,
+   "seq": 20,
+   "source_quality": 1.36
+  },
+  {
+   "fact": "Alfred A. Knopf graduated from Columbia University in 1912.",
+   "url": "https://www.ebsco.com/research-starters/history/alfred-knopf",
+   "title": "Alfred A. Knopf | History | Research Starters | EBSCOhost",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.32,
+   "seq": 21,
+   "source_quality": 1.36
+  },
+  {
+   "fact": "Alfred A. Knopf planned to enter Harvard Law School.",
+   "url": "https://www.ebsco.com/research-starters/history/alfred-knopf",
+   "title": "Alfred A. Knopf | History | Research Starters | EBSCOhost",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.32,
+   "seq": 22,
+   "source_quality": 1.36
+  },
+  {
+   "fact": "Alfred A. Knopf met his fianc\u00e9, Blanche Wolf, his senior year at Columbia.",
+   "url": "https://www.ebsco.com/research-starters/history/alfred-knopf",
+   "title": "Alfred A. Knopf | History | Research Starters | EBSCOhost",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.32,
+   "seq": 23,
+   "source_quality": 1.36
+  },
+  {
+   "fact": "King's College founded in 1754.",
+   "url": "https://facultyhandbook.columbia.edu/content/chronology",
+   "title": "Chronology | Faculty Handbook - Columbia University",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.93,
+   "seq": 24,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "In 1784, name changed to Columbia College.",
+   "url": "https://facultyhandbook.columbia.edu/content/chronology",
+   "title": "Chronology | Faculty Handbook - Columbia University",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.93,
+   "seq": 25,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "In 1896, Trustees changed the name of the institution to Columbia University.",
+   "url": "https://facultyhandbook.columbia.edu/content/chronology",
+   "title": "Chronology | Faculty Handbook - Columbia University",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.93,
+   "seq": 26,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "Columbia College was founded as King's College in 1754.",
+   "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Columbia_University",
+   "title": "1911 Encyclop\u00e6dia Britannica/Columbia University - Wikisource, the free online library",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.93,
+   "seq": 27,
+   "source_quality": 1.97
+  },
+  {
+   "fact": "In 1784 the name was changed to Columbia College.",
+   "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Columbia_University",
+   "title": "1911 Encyclop\u00e6dia Britannica/Columbia University - Wikisource, the free online library",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.93,
+   "seq": 28,
+   "source_quality": 1.97
+  },
+  {
+   "fact": "Originally founded as King's College in 1754 by royal charter of England's King George II.",
+   "url": "https://c250.columbia.edu/c250_forum/question_of_the_week/archive_16.html",
+   "title": "Curious about Columbia? - Columbia 250",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.92,
+   "seq": 29,
+   "source_quality": 1.89
+  },
+  {
+   "fact": "What is now Columbia University suspended instruction in 1776.",
+   "url": "https://c250.columbia.edu/c250_forum/question_of_the_week/archive_16.html",
+   "title": "Curious about Columbia? - Columbia 250",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.92,
+   "seq": 30,
+   "source_quality": 1.89
+  },
+  {
+   "fact": "In 1784, the New York Legislature created a 'state university' under a new charter and a new name.",
+   "url": "https://c250.columbia.edu/c250_forum/question_of_the_week/archive_16.html",
+   "title": "Curious about Columbia? - Columbia 250",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.92,
+   "seq": 31,
+   "source_quality": 1.89
+  },
+  {
+   "fact": "The name, Columbia College, reflected a desire to appear to be a new world, non-British institution.",
+   "url": "https://c250.columbia.edu/c250_forum/question_of_the_week/archive_16.html",
+   "title": "Curious about Columbia? - Columbia 250",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.92,
+   "seq": 32,
+   "source_quality": 1.89
+  },
+  {
+   "fact": "Founded in 1754 as King's College.",
+   "url": "https://www.britannica.com/topic/Columbia-University",
+   "title": "Columbia University | History & Enrollment | Britannica",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.9,
+   "seq": 33,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "It was renamed Columbia College when it reopened in 1784 after the American Revolution.",
+   "url": "https://www.britannica.com/topic/Columbia-University",
+   "title": "Columbia University | History & Enrollment | Britannica",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.9,
+   "seq": 34,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "It became Columbia University in 1912.",
+   "url": "https://www.britannica.com/topic/Columbia-University",
+   "title": "Columbia University | History & Enrollment | Britannica",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.9,
+   "seq": 35,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "The college was originally called King's College.",
+   "url": "https://secretary.columbia.edu/sites/default/files/content/University%20Statutes_January2022.pdf",
+   "title": "Charters and Statutes of Columbia University",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.89,
+   "seq": 36,
+   "source_quality": 2.0
+  },
+  {
+   "fact": "An act of 1784 changed the name of King's College to Columbia College.",
+   "url": "https://secretary.columbia.edu/sites/default/files/content/University%20Statutes_January2022.pdf",
+   "title": "Charters and Statutes of Columbia University",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.89,
+   "seq": 37,
+   "source_quality": 2.0
+  },
+  {
+   "fact": "Columbia University was founded 1754 as King's College.",
+   "url": "http://id.loc.gov/authorities/n81024714",
+   "title": "Columbia University; \u54e5\u4f26\u6bd4\u4e9a\u5927\u5b66 - LC Linked Data Service: Authorities and Vocabularies | Library of Congress",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.87,
+   "seq": 38,
+   "source_quality": 2.0
+  },
+  {
+   "fact": "In 1784, the name changed to Columbia College.",
+   "url": "http://id.loc.gov/authorities/n81024714",
+   "title": "Columbia University; \u54e5\u4f26\u6bd4\u4e9a\u5927\u5b66 - LC Linked Data Service: Authorities and Vocabularies | Library of Congress",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.87,
+   "seq": 39,
+   "source_quality": 2.0
+  },
+  {
+   "fact": "In 1896, the name changed to Columbia University.",
+   "url": "http://id.loc.gov/authorities/n81024714",
+   "title": "Columbia University; \u54e5\u4f26\u6bd4\u4e9a\u5927\u5b66 - LC Linked Data Service: Authorities and Vocabularies | Library of Congress",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.87,
+   "seq": 40,
+   "source_quality": 2.0
+  }
+ ],
+ "drafts": [
+  {
+   "round": 1,
+   "answer": "The provided evidence does not contain information about the original name of the university where the male co-founder of the publisher studied.",
+   "p_answered": 0.05,
+   "coverage": {
+    "sq1": 0.97,
+    "sq2": 0.26,
+    "sq3": 0.08,
+    "sq4": 0.03
+   },
+   "gaps": [
+    [
+     "sq2",
+     "Who are the co-founders of this publisher?  [only 1 supporting page(s), need 2; verifier coverage 0.26]"
+    ],
+    [
+     "sq3",
+     "Which co-founder is male and where did he study?  [only 0 supporting page(s), need 2; verifier coverage 0.08]"
+    ],
+    [
+     "sq4",
+     "What was the original name of the university where he studied?  [only 0 supporting page(s), need 2; verifier coverage 0.03]"
+    ]
+   ],
+   "gate_failed": [
+    "sq2",
+    "sq3",
+    "sq4"
+   ],
+   "verdict": "not_achieved",
+   "notes": 9,
+   "fetches_used": 7,
+   "round_wall_s": 29.63
+  },
+  {
+   "round": 2,
+   "answer": "The original name of the university where Alfred A. Knopf studied was King's College.",
+   "p_answered": 0.77,
+   "coverage": {
+    "sq1": 0.98,
+    "sq2": 0.96,
+    "sq3": 0.8,
+    "sq4": 0.98
+   },
+   "gaps": [],
+   "gate_failed": [],
+   "verdict": "achieved",
+   "notes": 41,
+   "fetches_used": 15,
+   "round_wall_s": 31.62
+  }
+ ],
+ "goal": {
+  "objective": "Use this information: -The Dragonfly Sea is a novel by Yvonne Adhiambo Owuor. -It has a publisher. -The publisher has two co-founders.  What was the original name of the university where the male co-founder of this publisher studied?",
+  "status": "complete",
+  "phase": "executing",
+  "rounds": 2,
+  "stall_count": 1,
+  "sub_questions": [
+   {
+    "id": "sq1",
+    "root": "sq1",
+    "text": "Who is the publisher of the novel The Dragonfly Sea by Yvonne Adhiambo Owuor?",
+    "round": 0
+   },
+   {
+    "id": "sq2",
+    "root": "sq2",
+    "text": "Who are the co-founders of this publisher?",
+    "round": 0
+   },
+   {
+    "id": "sq3",
+    "root": "sq3",
+    "text": "Which co-founder is male and where did he study?",
+    "round": 0
+   },
+   {
+    "id": "sq4",
+    "root": "sq4",
+    "text": "What was the original name of the university where he studied?",
+    "round": 0
+   },
+   {
+    "id": "sq2.r1",
+    "root": "sq2",
+    "text": "Who are the co-founders of Alfred A. Knopf publishing house?",
+    "round": 1
+   },
+   {
+    "id": "sq3.r1",
+    "root": "sq3",
+    "text": "Biography of Alfred A. Knopf founder and his education history",
+    "round": 1
+   },
+   {
+    "id": "sq4.r1",
+    "root": "sq4",
+    "text": "Original name of Columbia University before it was renamed",
+    "round": 1
+   }
+  ],
+  "history": [
+   {
+    "event": "goal_created",
+    "round": 0,
+    "objective": "Use this information: -The Dragonfly Sea is a novel by Yvonne Adhiambo Owuor. -It has a publisher. -The publisher has two co-founders.  What was the original name of the university where the male co-founder of this publisher studied?"
+   },
+   {
+    "event": "planned",
+    "round": 0,
+    "sub_questions": [
+     "Who is the publisher of the novel The Dragonfly Sea by Yvonne Adhiambo Owuor?",
+     "Who are the co-founders of this publisher?",
+     "Which co-founder is male and where did he study?",
+     "What was the original name of the university where he studied?"
+    ]
+   },
+   {
+    "event": "round_started",
+    "round": 1,
+    "open": [
+     "sq1",
+     "sq2",
+     "sq3",
+     "sq4"
+    ]
+   },
+   {
+    "event": "verdict",
+    "round": 1,
+    "verdict": "not_achieved",
+    "p_answered": 0.05,
+    "gaps": [
+     "sq2",
+     "sq3",
+     "sq4"
+    ]
+   },
+   {
+    "event": "rewritten",
+    "round": 1,
+    "sub_questions": [
+     "Who are the co-founders of Alfred A. Knopf publishing house?",
+     "Biography of Alfred A. Knopf founder and his education history",
+     "Original name of Columbia University before it was renamed"
+    ]
+   },
+   {
+    "event": "round_started",
+    "round": 2,
+    "open": [
+     "sq2.r1",
+     "sq3.r1",
+     "sq4.r1"
+    ]
+   },
+   {
+    "event": "verdict",
+    "round": 2,
+    "verdict": "achieved",
+    "p_answered": 0.77,
+    "gaps": []
+   }
+  ]
+ },
+ "metrics": {
+  "total_wall_s": 65.22,
+  "stage_busy_s": {
+   "plan": 1.67,
+   "search": 8.78,
+   "embed_snippets": 15.43,
+   "embed_chunks": 102.19,
+   "fetch": 130.04,
+   "judge_relevance": 0.93,
+   "extract": 12.48,
+   "synthesize": 5.73,
+   "verify": 0.16,
+   "rewrite": 2.3
+  },
+  "stage_calls": {
+   "plan": 1,
+   "search": 7,
+   "embed_snippets": 7,
+   "embed_chunks": 48,
+   "fetch": 7,
+   "judge_relevance": 7,
+   "extract": 5,
+   "synthesize": 2,
+   "verify": 2,
+   "rewrite": 1
+  },
+  "models": {
+   "deepseek/deepseek-v3.2": {
+    "calls": 20,
+    "prompt_tokens": 14666,
+    "completion_tokens": 1567,
+    "cost_usd": 0.004571736,
+    "latency_s": 41.409934520721436
+   },
+   "jev:typesafe/jev-1.14-20261014": {
+    "calls": 16,
+    "prompt_tokens": 70760,
+    "completion_tokens": 3898,
+    "cost_usd": 0.00297192,
+    "latency_s": 1.7987275123596191
+   },
+   "google/gemini-2.5-flash-lite": {
+    "calls": 2,
+    "prompt_tokens": 1499,
+    "completion_tokens": 907,
+    "cost_usd": 0.0005127,
+    "latency_s": 5.732628583908081
+   }
+  },
+  "tokens_total": 93297,
+  "cost_usd": 0.008056,
+  "counters": {
+   "searches": 7,
+   "duplicate_urls_skipped": 0,
+   "snippets_embedded": 139,
+   "fetch_method:parallel_extract": 36,
+   "disk_cache_hits": 26,
+   "pages_fetch_attempted": 15,
+   "pages_fetched_ok": 13,
+   "fetch_method:tavily_extract": 2,
+   "fetch_method:direct_html:trafilatura": 1,
+   "chunks_embedded": 459,
+   "judge_calls": 14,
+   "passages_judged": 120,
+   "pages_kept": 17,
+   "illegal_citations_removed": 0,
+   "illegal_urls_removed": 0,
+   "rewrites": 1,
+   "page_cache_hits": 1,
+   "fetch_method:excerpt": 2,
+   "pages_snippet_fallback": 2,
+   "fetch_fail_reason:parallel_extract_empty": 2,
+   "fetch_fail_reason:http_403": 2,
+   "fetch_fail_reason:jina_timeout": 2,
+   "embedding_cache_hits": 1
+  }
+ },
+ "page_text": {
+  "https://www.publishersweekly.com/9780451494047": "[_book_ Bestsellers](https://www.publishersweekly.com/bestsellers) [_book_ PW Best Books](https://best-books.publishersweekly.com/) [_home_ Publishers Weekly Home](https://www.publishersweekly.com/) [_lock_ Use and Privacy Policies](https://www.publishersweekly.com/pw/corp/privacypolicy.html)\n\nmenu\n\n[](https://www.publishersweekly.com/)\n\n[P W Logo](https://www.publishersweekly.com/)\n\n[bestsellers](https://www.publishersweekly.com/bestsellers)\n\n[best books](https://best-books.publishersweekly.com/)\n\nfree newsletter\n\n[sign up now](https://www.publishersweekly.com/pw/email-subscriptions/index.html?list-6=1)\n\ncover image The Dragonfly Sea\n\nBUY THIS BOOK\n\n# The Dragonfly Sea\n\n### Yvonne Adhiambo Owuor. Knopf, $28.95 (512p) ISBN 978-0-451-49404-7\n\nIn this sprawling, beautiful novel from Owuor ( _Dust_ ), a real-life occurrence of a Kenyan woman travelling to China after learning of her Chinese heritage forms the backdrop for a moving story of loss and discovery. In 1992, on Pate Island, a small island off the coast of Kenya, six-year-old Ayaana spends her days scanning the seas for boats and the return of a father she never knew. One day, a \u201csun-blackened, salt-water-seared, bug-eyed and brawny\u201d sailor appears and Ayaana chooses him for a father, much to his surprise\u2014and to the chagrin of her mother. Then, years later, when cultural emissaries from China arrive at Pate, 20-year-old Ayaana discovers she is a descendent of one of the members abroad the ship of 14th-century mariner Admiral Zhang He, whose seafaring expeditions brought him to Africa, and agrees to set sail for China to be united with distant relatives. Once there, she serves as living justification for a commercial Chinese stake in an increasingly globalized Africa: \u201cCohabiting with shadows\u2014here was the weight of a culture with a hulking history now preparing itself to digest her continent.\u201d Attracting attention wherever she goes, Ayaana struggles to assimilate to Chinese culture and is as drawn to the sea as ever. Brilliantly capturing Ayaana\u2019s sense of loss of her home and her family, as well as her hope for the future, Owuor\u2019s mesmerizing prose lays bare the swirling global currents that Ayaana is trapped within. With a rollicking narrative and exceptional writing, this epic establishes Owuor as a considerable talent. _(Mar.)_\n\nDETAILS share\n\nBUY THIS BOOK\n\n_close_\n\nDetails\n\nReviewed on: 12/17/2018\n\nGenre: Fiction\n\nHardcover - 978-1-912836-47-5\n\nOther - 978-0-451-49405-4\n\nPaperback - 512 pages - 978-1-101-97362-2\n\nPaperback - 978-1-914613-08-1\n\n* Amazon\n* Apple Books\n* Bookshop\n\n* [](http://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.publishersweekly.com%2F9780451494047) Share\n* [Post](https://x.com/intent/tweet?url=https%3A%2F%2Fwww.publishersweekly.com%2F9780451494047)\n* Copy Link\n* Print\n\n### More By and About this Author _chevron\\_right_\n\nBook Reviews Articles\n\n* [](http://www.publishersweekly.com/9780307961204)\n  \n  [Dust](http://www.publishersweekly.com/9780307961204)\n  \n  Dust\n  \n  Yvonne Adhiambo Owuor\n  \n  This evocative debut historical novel of Kenya tracks the slow unraveling of the Oganda family after the murder of beloved son Odidi at the hands of Nairobi\u2019s finest. Before he can be buried, Odidi\u2019s [Continue reading \u00bb](http://www.publishersweekly.com/9780307961204)\n\n* [](http://www.publishersweekly.com/pw/by-topic/authors/profiles/article/61002-first-fiction-2014-kenya-s-destiny-yvonne-adhiambo-owuor.html)\n  \n  [First Fiction 2014: Kenya\u2019s Destiny - Yvonne Adhiambo Owuor](http://www.publishersweekly.com/pw/by-topic/authors/profiles/article/61002-first-fiction-2014-kenya-s-destiny-yvonne-adhiambo-owuor.html)\n  \n  Zigzagged and constructed out of a thousand detours,\u201d is how Kenya-native Yvonne Adhiambo Owuor describes her trajectory as a writer, which reached another turning point on [Continue reading \u00bb](http://www.publishersweekly.com/pw/by-topic/authors/profiles/article/61002-first-fiction-2014-kenya-s-destiny-yvonne-adhiambo-owuor.html)\n* [](http://www.publishersweekly.com/pw/by-topic/authors/profiles/article/61006-first-fiction-2014-anticipated-debuts.html)\n  \n  [Anticipated Debuts: First Fiction 2014](http://www.publishersweekly.com/pw/by-topic/authors/profiles/article/61006-first-fiction-2014-anticipated-debuts.html)\n  \n  \u201cWrite what you know.\u201d That old adage worked for this spring\u2019s crop of new fiction writers, who draw on their own experience for their literary [Continue reading \u00bb](http://www.publishersweekly.com/pw/by-topic/authors/profiles/article/61006-first-fiction-2014-anticipated-debuts.html)\n* [](http://www.publishersweekly.com/pw/by-topic/authors/interviews/article/78857-crossing-the-sea-pw-talks-with-yvonne-adhiambo-owuor.html)\n  \n  [Crossing the Sea: PW Talks with Yvonne Adhiambo Owuor](http://www.publishersweekly.com/pw/by-topic/authors/interviews/article/78857-crossing-the-sea-pw-talks-with-yvonne-adhiambo-owuor.html)\n  \n  Owuor\u2019s epic 'The Dragonfly Sea' (Knopf, Mar.) tells the story of a young girl of mixed heritage who travels to China from a small island off the coast of [Continue reading \u00bb](http://www.publishersweekly.com/pw/by-topic/authors/interviews/article/78857-crossing-the-sea-pw-talks-with-yvonne-adhiambo-owuor.html)\n\n_PW_ EDITORS\u2019 PICKS FOR\n\nTHE BEST NEW BOOKS\n\n_PW_ EDITORS\u2019 PICKS FOR THE BEST NEW BOOKS\n\n### Featured Fiction Reviews\n\n[](http://www.publishersweekly.com/9798217184651)\n\n[Light the Way](http://www.publishersweekly.com/9798217184651)\n\nLight the Way\n\nMonica West\n\nAn Oakland teen gets drawn into a disturbing cult in West\u2019s electrifying sophomore novel (after Revival Season). Four years after Maya Oliver\u2019s disappearance in 2019, her [Continue reading \u00bb](http://www.publishersweekly.com/9798217184651)\n\n[](http://www.publishersweekly.com/9781962770835)\n\n[No Dragons in Paradise](http://www.publishersweekly.com/9781962770835)\n\nNo Dragons in Paradise\n\nCaio Abreu\n\nThis wondrous 1982 collection from Brazilian writer Abreu (Moldy Strawberries), who died of an AIDS-related illness in 1996, is linked by themes of passion, love, and death. The [Continue reading \u00bb](http://www.publishersweekly.com/9781962770835)\n\n[](http://www.publishersweekly.com/9798217197736)\n\n[Maria, Maria](http://www.publishersweekly.com/9798217197736)\n\nMaria, Maria\n\nJennifer Galv\u00e3o\n\nInspired by a long-held family secret, Galv\u00e3o\u2019s spectacular debut maps the unconventional long-distance relationship between a Portuguese fisherman, his wife back home, and his [Continue reading \u00bb](http://www.publishersweekly.com/9798217197736)\n\n[](http://www.publishersweekly.com/9780374618711)\n\n[Swans](http://www.publishersweekly.com/9780374618711)\n\nSwans\n\nClaire Luchette\n\nWhiting Award winner Luchette (Agatha of Little Neon) delivers a one of a kind road trip novel following a trans teen girl\u2019s escape from a conversion camp in 1970 Kentucky. [Continue reading \u00bb](http://www.publishersweekly.com/9780374618711)\n\n_chevron\\_right_\n\n## title\n\nprompt\n\nCancel Continue",
+  "https://www.overdrive.com/media/4288228/the-dragonfly-sea": "# The Dragonfly Sea\n\nebook \u2223 A novel\n\nBy [Yvonne Adhiambo Owuor](https://www.overdrive.com/creators/654711/yvonne-adhiambo-owuor)\n\ncover image of The Dragonfly Sea\n\nRead a Sample\n\n# Sign up to save your library\n\nWith an OverDrive account, you can save your favorite libraries for at-a-glance information about availability. Find out more about OverDrive accounts.\n\nSave Not today\n\nFormat\n    ebook\n\nAuthor\n    [Yvonne Adhiambo Owuor](https://www.overdrive.com/creators/654711/yvonne-adhiambo-owuor)\n\nPublisher\n    [Knopf Doubleday Publishing Group](https://www.overdrive.com/publishers/knopf-doubleday-publishing-group)\n\nRelease\n    12 March 2019\n\nSubjects\n    [Fiction](https://www.overdrive.com/subjects/fiction)\n    [Literature](https://www.overdrive.com/subjects/literature)\n\n[Libby logo Find this title in Libby, the library reading app by OverDrive. Download Libby on the App Store Download Libby on Google Play](https://www.overdrive.com/apps/libby)\n\n## Search for a digital library with this title\n\nSearch by city, ZIP code, or library name\n\n[Learn more about precise location detection](http://en.wikipedia.org/wiki/W3C_Geolocation_API)\n\n### Title found at these libraries:\n\n|Library Name |Distance |\n| --- | --- |\n|Loading... |\n\n**NAMED A _REAL SIMPLE_ BOOK OF THE YEAR  \nFrom the award-winning author of _Dust_ comes a vibrant, stunning coming-of-age novel about a young woman struggling to find her place in a vast world\u2014a poignant exploration of fate, mortality, love, and loss.**  \nOn the island of Pate, off the coast of Kenya, lives solitary, stubborn Ayaana and her mother, Munira. When a sailor named Muhidin, also an outsider, enters their lives, Ayaana finds something she has never had before: a father. But as Ayaana grows into adulthood, forces of nature and history begin to reshape her life and the island itself\u2014from a taciturn visitor with a murky past to a sanctuary-seeking religious extremist, from dragonflies to a tsunami, from black-clad kidnappers to cultural emissaries from China. Ayaana ends up embarking on a dramatic ship's journey to the Far East, where she will discover friends and enemies; be seduced by the charming but unreliable scion of a powerful Turkish business family; reclaim her devotion to the sea; and come to find her own tenuous place amid a landscape of beauty and violence and surprising joy. Told with a glorious lyricism and an unerring sense of compassion, _The Dragonfly Sea_ is a transcendent story of adventure, fraught choices, and of the inexorable need for shelter in a dangerous world.\n\n...read more\n\nFormat\n    ebook\n\nAuthor\n    [Yvonne Adhiambo Owuor](https://www.overdrive.com/creators/654711/yvonne-adhiambo-owuor)\n\nPublisher\n    [Knopf Doubleday Publishing Group](https://www.overdrive.com/publishers/knopf-doubleday-publishing-group)\n\nRelease\n    12 March 2019\n\nSubjects\n    [Fiction](https://www.overdrive.com/subjects/fiction)\n    [Literature](https://www.overdrive.com/subjects/literature)\n\nThe Dragonfly Sea\n\n* [](https://www.overdrive.com/media/4288228/sample?slug=the-dragonfly-sea)\n*\n\nCopy and paste the code into your website. <div><script src=\"https://www.overdrive.com/media/4288228/sample-embed?slug=the-dragonfly-sea\"></script></div>\n\nClose\n\n[Privacy at OverDrive](https://www.overdrive.com/policies) | [Terms and Conditions](https://www.overdrive.com/policies/terms-and-conditions) | [Accessibility Statement](https://www.overdrive.com/policies/accessibility) | Cookie settings\n\n[Facebook](https://www.facebook.com/OverDriveInc) [Instagram](https://www.instagram.com/overdrive.inc_/) [YouTube](https://www.youtube.com/user/DigitalBookDownloads) [LinkedIn](https://www.linkedin.com/company/overdrive1/) [Bluesky](https://bsky.app/profile/libbyapp.com) [threads](https://www.threads.com/@overdrive.inc_)",
+  "https://books.google.com/books/about/The_Dragonfly_Sea.html?id=5TtgDwAAQBAJ": "[](https://www.google.com/intl/en/about/products?tab=ph \"Google apps\")\n\n[](https://books.google.com/?hl=en&tab=pp \"Books\")\n\nHidden fields\n\n[Try the new Your Library](https://www.google.com/books/library?hl=en)\n\n[Screen reader users: click this link for accessible mode. Accessible mode has the same essential features but works better with your reader.](https://books.google.com/books/about/The_Dragonfly_Sea.html?id=5TtgDwAAQBAJ&hl=en&output=html_text \"Screen reader users: click this link for accessible mode. Accessible mode has the same essential features but works better with your reader.\")\n\n## [Books](https://books.google.com/books)\n\n[](https://books.google.com/books?id=5TtgDwAAQBAJ&printsec=frontcover&source=gbs_atb) [](https://play.google.com/books/reader?id=5TtgDwAAQBAJ&source=gbs_atb)\n\nView sample\n\nAdd to my library\n\nTry the new Your Library\n\nAfter November 18, 2026, you'll no longer be able to manage books in Classic My Library. Visit the new Your Library now to import your bookshelves.\n\n[Go to Your Library](https://www.google.com/books/library?hl=en) Dismiss\n\n[Buy eBook - $10.99](https://play.google.com/store/books/details?id=5TtgDwAAQBAJ&rdid=book-5TtgDwAAQBAJ&rdot=1&source=gbs_atb&pcampaignid=books_booksearch_atb)\n\nGet this book in print \u25bc\n\n[My library](https://books.google.com/books?uid=114584440181414684107&source=gbs_lp_bookshelf_list)\n\nMy History\n\n# The Dragonfly Sea : A novel\n\n[Front Cover](https://books.google.com/books?id=5TtgDwAAQBAJ&printsec=frontcover&source=gbs_ge_summary_r&cad=0)\n\n[Yvonne Adhiambo Owuor](https://www.google.com/search?tbo=p&tbm=bks&q=inauthor:%22Yvonne+Adhiambo+Owuor%22)\n\nKnopf Doubleday Publishing Group , Mar 12, 2019 \\- [Fiction](https://www.google.com/search?tbo=p&tbm=bks&q=subject:%22Fiction%22&source=gbs_ge_summary_r&cad=0) \\- 512 pages\n\n**NAMED A _REAL SIMPLE_ BOOK OF THE YEAR  \n  \nFrom the award-winning author of _Dust_ comes a vibrant, stunning coming-of-age novel about a young woman struggling to find her place in a vast world--a poignant exploration of fate, mortality, love, and loss.**  \n  \nOn the island of Pate, off the coast of Kenya, lives solitary, stubborn Ayaana and her mother, Munira. When a sailor named Muhidin, also an outsider, enters their lives, Ayaana finds something she has never had before: a father. But as Ayaana grows into adulthood, forces of nature and history begin to reshape her life and the island itself--from a taciturn visitor with a murky past to a sanctuary-seeking religious extremist, from dragonflies to a tsunami, from black-clad kidnappers to cultural emissaries from China. Ayaana ends up embarking on a dramatic ship's journey to the Far East, where she will discover friends and enemies; be seduced by the charming but unreliable scion of a powerful Turkish business family; reclaim her devotion to the sea; and come to find her own tenuous place amid a landscape of beauty and violence and surprising joy. Told with a glorious lyricism and an unerring sense of compassion, _The Dragonfly Sea_ is a transcendent story of adventure, fraught choices, and of the inexorable need for shelter in a dangerous world.\n\nMore \u00bb\n\n| | | |\n| --- | --- | --- |\n\n[Preview this book \u00bb](https://books.google.com/books?id=5TtgDwAAQBAJ&printsec=frontcover)\n\n### Selected pages\n\n[Title Page](https://books.google.com/books?id=5TtgDwAAQBAJ&pg=PP7&source=gbs_selected_pages&cad=1)  \n[Title Page](https://books.google.com/books?id=5TtgDwAAQBAJ&pg=PP7&source=gbs_selected_pages&cad=1)\n\n### Contents\n\n|[Section 1](https://books.google.com/books?id=5TtgDwAAQBAJ&pg=PA2&source=gbs_toc_r&cad=2) |2 |\n| --- | --- |\n| | |\n|[Section 2](https://books.google.com/books?id=5TtgDwAAQBAJ&pg=PA8&source=gbs_toc_r&cad=2) |8 |\n| | |\n|[Section 3](https://books.google.com/books?id=5TtgDwAAQBAJ&pg=PA68&source=gbs_toc_r&cad=2) |68 |\n| | |\n|[Section 4](https://books.google.com/books?id=5TtgDwAAQBAJ&pg=PA102&source=gbs_toc_r&cad=2) |102 |\n| | |\n|[Section 5](https://books.google.com/books?id=5TtgDwAAQBAJ&pg=PA108&source=gbs_toc_r&cad=2) |108 |\n| | |\n|[Section 6](https://books.google.com/books?id=5TtgDwAAQBAJ&pg=PA118&source=gbs_toc_r&cad=2) |118 |\n| | |\n|Section 7 |128 |\n| | |\n|Section 8 |152 |\n| | |\n\n|Section 16 |286 |\n| --- | --- |\n| | |\n|Section 17 |302 |\n| | |\n|Section 18 |312 |\n| | |\n|Section 19 |366 |\n| | |\n|Section 20 |380 |\n| | |\n|Section 21 |404 |\n| | |\n|Section 22 |408 |\n| | |\n|Section 23 |412 |\n| | |\n\n|Section 9 |176 |\n| --- | --- |\n| | |\n|Section 10 |188 |\n| | |\n|Section 11 |244 |\n| | |\n|Section 12 |250 |\n| | |\n|Section 13 |258 |\n| | |\n|Section 14 |264 |\n| | |\n|Section 15 |274 |\n| | |\n\n|Section 24 |426 |\n| --- | --- |\n| | |\n|Section 25 |440 |\n| | |\n|Section 26 |446 |\n| | |\n|Section 27 |460 |\n| | |\n|Section 28 |480 |\n| | |\n|Section 29 |485 |\n| | |\n|[Copyright](https://books.google.com/books?id=5TtgDwAAQBAJ&printsec=copyright) | |\n| | |\n\n### Other editions - [View all](https://books.google.com/books?q=editions:ISBN0451494059&id=5TtgDwAAQBAJ)\n\n\u2039\n\n[](https://books.google.com/books?id=25QFEAAAQBAJ&source=gbs_book_other_versions)\n\nFeb 25, 2020\n\nLimited preview\n\n[](https://books.google.com/books?id=2LmHDwAAQBAJ&source=gbs_book_other_versions)\n\n2019\n\nLimited preview\n\n[](https://books.google.com/books?id=d1PCEQAAQBAJ&source=gbs_book_other_versions)\n\nSep 2, 2021\n\nLimited preview\n\n[](https://books.google.com/books?id=-ChizgEACAAJ&source=gbs_book_other_versions)\n\nSep 2, 2021\n\nNo preview\n\n[](https://books.google.com/books?id=NWWPEAAAQBAJ&source=gbs_book_other_versions)\n\nFeb 25, 2020\n\nNo preview\n\n[](https://books.google.com/books?id=hHGszgEACAAJ&source=gbs_book_other_versions)\n\nMay 6, 2022\n\nNo preview\n\n\u203a\n\n### Common terms and phrases\n\n[Abeerah](https://books.google.com/books?id=5TtgDwAAQBAJ&q=Abeerah&source=gbs_word_cloud_r&cad=4) [Adhan](https://books.google.com/books?id=5TtgDwAAQBAJ&q=Adhan&source=gbs_word_cloud_r&cad=4) [arms](https://books.google.com/books?id=5TtgDwAAQBAJ&q=arms&source=gbs_word_cloud_r&cad=4) [Ayaana looked](https://books.google.com/books?id=5TtgDwAAQBAJ&q=Ayaana+looked&source=gbs_word_cloud_r&cad=4) [Ayaana turned](https://books.google.com/books?id=5TtgDwAAQBAJ&q=Ayaana+turned&source=gbs_word_cloud_r&cad=4) [Ayaana watched](https://books.google.com/books?id=5TtgDwAAQBAJ&q=Ayaana+watched&source=gbs_word_cloud_r&cad=4) [birds](https://books.google.com/books?id=5TtgDwAAQBAJ&q=birds&source=gbs_word_cloud_r&cad=4) [boat](https://books.google.com/books?id=5TtgDwAAQBAJ&q=boat&source=gbs_word_cloud_r&cad=4) [body](https://books.google.com/books?id=5TtgDwAAQBAJ&q=body&source=gbs_word_cloud_r&cad=4) [breath](https://books.google.com/books?id=5TtgDwAAQBAJ&q=breath&source=gbs_word_cloud_r&cad=4) [buibui](https://books.google.com/books?id=5TtgDwAAQBAJ&q=buibui&source=gbs_word_cloud_r&cad=4) [captain](https://books.google.com/books?id=5TtgDwAAQBAJ&q=captain&source=gbs_word_cloud_r&cad=4) [child](https://books.google.com/books?id=5TtgDwAAQBAJ&q=child&source=gbs_word_cloud_r&cad=4) [China](https://books.google.com/books?id=5TtgDwAAQBAJ&q=China&source=gbs_word_cloud_r&cad=4) [color](https://books.google.com/books?id=5TtgDwAAQBAJ&q=color&source=gbs_word_cloud_r&cad=4) [dark](https://books.google.com/books?id=5TtgDwAAQBAJ&q=dark&source=gbs_word_cloud_r&cad=4) [daughter](https://books.google.com/books?id=5TtgDwAAQBAJ&q=daughter&source=gbs_word_cloud_r&cad=4) [dawn](https://books.google.com/books?id=5TtgDwAAQBAJ&q=dawn&source=gbs_word_cloud_r&cad=4) [Delaksha](https://books.google.com/books?id=5TtgDwAAQBAJ&q=Delaksha&source=gbs_word_cloud_r&cad=4) [djinns](https://books.google.com/books?id=5TtgDwAAQBAJ&q=djinns&source=gbs_word_cloud_r&cad=4) [door](https://books.google.com/books?id=5TtgDwAAQBAJ&q=door&source=gbs_word_cloud_r&cad=4) [dragonflies](https://books.google.com/books?id=5TtgDwAAQBAJ&q=dragonflies&source=gbs_word_cloud_r&cad=4) [dreams](https://books.google.com/books?id=5TtgDwAAQBAJ&q=dreams&source=gbs_word_cloud_r&cad=4) [Emirhan](https://books.google.com/books?id=5TtgDwAAQBAJ&q=Emirhan&source=gbs_word_cloud_r&cad=4) [everything](https://books.google.com/books?id=5TtgDwAAQBAJ&q=everything&source=gbs_word_cloud_r&cad=4) [eyes](https://books.google.com/books?id=5TtgDwAAQBAJ&q=eyes&source=gbs_word_cloud_r&cad=4) [face](https://books.google.com/books?id=5TtgDwAAQBAJ&q=face&source=gbs_word_cloud_r&cad=4) [father](https://books.google.com/books?id=5TtgDwAAQBAJ&q=father&source=gbs_word_cloud_r&cad=4) [fingers](https://books.google.com/books?id=5TtgDwAAQBAJ&q=fingers&source=gbs_word_cloud_r&cad=4) [fish](https://books.google.com/books?id=5TtgDwAAQBAJ&q=fish&source=gbs_word_cloud_r&cad=4) [gaze](https://books.google.com/books?id=5TtgDwAAQBAJ&q=gaze&source=gbs_word_cloud_r&cad=4) [ghosts](https://books.google.com/books?id=5TtgDwAAQBAJ&q=ghosts&source=gbs_word_cloud_r&cad=4) [girl](https://books.google.com/books?id=5TtgDwAAQBAJ&q=girl&source=gbs_word_cloud_r&cad=4) [glanced](https://books.google.com/books?id=5TtgDwAAQBAJ&q=glanced&source=gbs_word_cloud_r&cad=4) [hair](https://books.google.com/books?id=5TtgDwAAQBAJ&q=hair&source=gbs_word_cloud_r&cad=4) [hands](https://books.google.com/books?id=5TtgDwAAQBAJ&q=hands&source=gbs_word_cloud_r&cad=4) [head](https://books.google.com/books?id=5TtgDwAAQBAJ&q=head&source=gbs_word_cloud_r&cad=4) [heard](https://books.google.com/books?id=5TtgDwAAQBAJ&q=heard&source=gbs_word_cloud_r&cad=4) [heart](https://books.google.com/books?id=5TtgDwAAQBAJ&q=heart&source=gbs_word_cloud_r&cad=4) [henna](https://books.google.com/books?id=5TtgDwAAQBAJ&q=henna&source=gbs_word_cloud_r&cad=4) [human](https://books.google.com/books?id=5TtgDwAAQBAJ&q=human&source=gbs_word_cloud_r&cad=4) [imagined](https://books.google.com/books?id=5TtgDwAAQBAJ&q=imagined&source=gbs_word_cloud_r&cad=4) [inside](https://books.google.com/books?id=5TtgDwAAQBAJ&q=inside&source=gbs_word_cloud_r&cad=4) [Istanbul](https://books.google.com/books?id=5TtgDwAAQBAJ&q=Istanbul&source=gbs_word_cloud_r&cad=4) [Jin's](https://books.google.com/books?id=5TtgDwAAQBAJ&q=Jin%27s&source=gbs_word_cloud_r&cad=4) [Kenya](https://books.google.com/books?id=5TtgDwAAQBAJ&q=Kenya&source=gbs_word_cloud_r&cad=4) [kitten](https://books.google.com/books?id=5TtgDwAAQBAJ&q=kitten&source=gbs_word_cloud_r&cad=4) [knew](https://books.google.com/books?id=5TtgDwAAQBAJ&q=knew&source=gbs_word_cloud_r&cad=4) [Koray](https://books.google.com/books?id=5TtgDwAAQBAJ&q=Koray&source=gbs_word_cloud_r&cad=4) [Koray's](https://books.google.com/books?id=5TtgDwAAQBAJ&q=Koray%27s&source=gbs_word_cloud_r&cad=4) [Lai Jin](https://books.google.com/books?id=5TtgDwAAQBAJ&q=Lai+Jin&source=gbs_word_cloud_r&cad=4) [Lamu](https://books.google.com/books?id=5TtgDwAAQBAJ&q=Lamu&source=gbs_word_cloud_r&cad=4) [later](https://books.google.com/books?id=5TtgDwAAQBAJ&q=later&source=gbs_word_cloud_r&cad=4) [laughed](https://books.google.com/books?id=5TtgDwAAQBAJ&q=laughed&source=gbs_word_cloud_r&cad=4) [leaned](https://books.google.com/books?id=5TtgDwAAQBAJ&q=leaned&source=gbs_word_cloud_r&cad=4) [lifted](https://books.google.com/books?id=5TtgDwAAQBAJ&q=lifted&source=gbs_word_cloud_r&cad=4) [light](https://books.google.com/books?id=5TtgDwAAQBAJ&q=light&source=gbs_word_cloud_r&cad=4) [lips](https://books.google.com/books?id=5TtgDwAAQBAJ&q=lips&source=gbs_word_cloud_r&cad=4) [listened](https://books.google.com/books?id=5TtgDwAAQBAJ&q=listened&source=gbs_word_cloud_r&cad=4) [Mama Suleiman](https://books.google.com/books?id=5TtgDwAAQBAJ&q=Mama+Suleiman&source=gbs_word_cloud_r&cad=4) [mangrove](https://books.google.com/books?id=5TtgDwAAQBAJ&q=mangrove&source=gbs_word_cloud_r&cad=4) [Mehdi](https://books.google.com/books?id=5TtgDwAAQBAJ&q=Mehdi&source=gbs_word_cloud_r&cad=4) [Mombasa](https://books.google.com/books?id=5TtgDwAAQBAJ&q=Mombasa&source=gbs_word_cloud_r&cad=4) [morning](https://books.google.com/books?id=5TtgDwAAQBAJ&q=morning&source=gbs_word_cloud_r&cad=4) [mother](https://books.google.com/books?id=5TtgDwAAQBAJ&q=mother&source=gbs_word_cloud_r&cad=4) [mouth](https://books.google.com/books?id=5TtgDwAAQBAJ&q=mouth&source=gbs_word_cloud",
+  "https://search.library.wisc.edu/catalog/9912684937402121": "close\n\nchat\\_bubble Chat with a Librarian\n\n## Additional Options\n\n* [smartphone Call / Text](https://www.library.wisc.edu/ask/call/)\n* [voice\\_chat Consultation Appointment](https://www.library.wisc.edu/ask/appointment/)\n* [place Visit](https://www.library.wisc.edu/locations/)\n* [email Email](https://www.library.wisc.edu/ask/email/?rfr_url=https%3A%2F%2Fsearch.library.wisc.edu%2Fcatalog%2F9912684937402121)\n\n### Chat with a Specific library\n\n* [Ebling Library (Health Sciences)](https://ebling.library.wisc.edu/) Ebling Library Chat is Offline\n* [Law Library (Law)](https://library.law.wisc.edu/) Law Library Chat is Offline\n* [MERIT Library (Education)](https://merit.education.wisc.edu/library-portal/) MERIT Library Chat is Offline\n\n* [Ask a Librarian Hours & Policy](https://www.library.wisc.edu/ask/)\n* [Library Research Tutorials](https://learn.library.wisc.edu/library-research-tutorials/)\n\nbook\n\n# Catalog Search\n\nKeywords Author Title Subjects keyboard\\_arrow\\_down\n\nsearch\n\n* [Search](https://search.library.wisc.edu/) navigate\\_next\n* [Catalog](https://search.library.wisc.edu/search/system) navigate\\_next\n* The dragonfly sea : a novel\n\nBooks\n\n# The dragonfly sea : a novel\n\nAuthor / Creator\n    [Owuor, Yvonne Adhiambo, author](https://search.library.wisc.edu/search/system/author?q=%22Owuor%2C+Yvonne+Adhiambo%22)\n\nAvailable as\n    Physical\n\nSummary\n    A vibrant, stunningly global novel about a young woman struggling to find her place--a poignant exploration of fate, mortality, love, and loss. On the small island of Pate, off the coast of Kenya, ...\n\nA vibrant, stunningly global novel about a young woman struggling to find her place--a poignant exploration of fate, mortality, love, and loss. On the small island of Pate, off the coast of Kenya, lives a girl named Ayaana. She is solitary and stubborn--she and her mother, Munira, are outcasts from the insular local society--and her kitten is her main companion. When a wizened sailor named Muhidin, also an outsider, enters their lives, Ayaana receives what she has long hoped for: a father. But this makeshift family's happiness crumbles as Ayaana grows into adulthood and the threats against her begin to mount: from an Islamic extremist, from the black-clad strangers who kidnap Muhidin's son, from a human trafficker, from the simmering resentments of those around her. So when a contingent of cultural emissaries from China invite Ayaana abroad, she embarks on a dramatic ship's journey to the Far East, where she will make friends and enemies; be seduced by the mercurial scion of a powerful Turkish business family; be initiated into a world of intrigue and passion and high stakes; and, at last, find understanding where she least expects it. Her one constant remains her devotion to the sea, which pulls her across the globe in search of a place where she can love and be loved. The Dragonfly Sea is a transcendent, gloriously told story of adventure, fraught choices, and of the inexorable need for shelter in a dangerous world\"--\n\ngpp\\_maybe [Show all information](https://account.library.wisc.edu/trust?return=https%3A%2F%2Fsearch.library.wisc.edu%2Fcatalog%2F9912684937402121) to see requesting options.\n\n# Details\n\n## Physical Locations\n\ngpp\\_maybe [Show all information](https://account.library.wisc.edu/trust?return=https%3A%2F%2Fsearch.library.wisc.edu%2Fcatalog%2F9912684937402121)\n\n## Publication Details\n\nCreator\n    by Yvonne Adhiambo Owuor\n\nFormat\n    Books\n\n    English\n\nPublication\n    * First edition\n* New York : Alfred A. Knopf, 2019\n\nPhysical Details\n    * 489 pages : map ; 25 cm\n\nISBNs\n    9780451494047, 0451494040, 9780451494054, 9780451494054\n\nOCLC\n    on1037888169\n\n## Notes\n\n* Map on endpapers.\n\n[](https://www.wisc.edu/)\n\n## Libraries\n\n* [Accessibility](https://www.library.wisc.edu/accessibility/)\n* [Copyright Statement](https://www.library.wisc.edu/copyright-statement/)\n* [Policies](https://www.library.wisc.edu/policies/)\n\n* [contact\\_mail Contact Us](https://www.library.wisc.edu/help/contact/)\n* [](https://www.facebook.com/UWMadLibraries)\n* [](https://x.com/UWMadLibraries)\n* [](https://www.library.wisc.edu/about/library-social-media-accounts/)\n\nFeedback, questions, or accessibility issues: [libraries@wisc.edu](mailto:libraries@wisc.edu)\n\n[Support Libraries volunteer\\_activism](https://www.library.wisc.edu/giving/)\n\n[Privacy Notice](https://www.wisc.edu/privacy-notice/) | [\u00a9 Board of Regents of the University of Wisconsin System](https://www.wisconsin.edu/)\n\n# Keyboard Shortcuts\n\nClose\n\n## Available anywhere\n\n?\n    Shortcut help message\ns\n    Highlight search box\nesc\n    Close dialog\n\n## Available in search results\n\nn\n    Next page\np\n    Previous page\nf\n    Toggle filters\n1-5\n    Open nth result on page",
+  "https://www.ebsco.com/research-starters/history/alfred-knopf": "Skip to main content Skip to footer\n\n[](https://www.ebsco.com/)\n\n* Start your research\n* Markets we serve\n* Company\n* Contact us\n\nBrowse subject areas\n\nCopy URL\n\nRESEARCH STARTER\n\n# Alfred A. Knopf\n\nAlfred A. Knopf was a prominent American publisher born in New York City in 1892, who significantly influenced the literary landscape in the early to mid-20th century. After graduating from Columbia University, he shifted his career path from law to publishing, driven by his passion for literature. In 1915, he co-founded Alfred A. Knopf, Inc., which became known for promoting foreign literature and introducing major literary figures to American audiences, including Willa Cather, T.S. Eliot, and Ezra Pound. Knopf's innovative business practices combined high literary standards with modern marketing techniques, enabling him to maintain quality while making books more accessible to the public. Notably, his publishing house championed distinctive book design and quality production, earning accolades in the industry. Despite challenges such as the Great Depression and the Red Scare, Knopf remained committed to his vision, promoting diverse voices, including notable authors like Toni Morrison. His legacy endures through the Borzoi symbol, representing both his brand and his dedication to literary excellence, as well as the many awards won by authors he published. Knopf passed away in 1984, leaving a lasting impact on the world of publishing.\n\nAuthored by: Knox, Kevin J. 1 of 3\n\nAuthored by: Knox, Kevin J.\n\nPublished in: 2024 2 of 3\n\nPublished in: 2024\n\nRelated articles:\n\n[Former Knopf Associate Publicity Director Michelle Somers Dies at 50.](https://www.ebsco.com/articles/history/50ae1aa2-eed3-562c-9085-740c4486cb7e/former-knopf-associate-publicity-director-michelle-somers-dies-at-50/) ; [Knopf Bets on Dann McDorman.](https://www.ebsco.com/articles/history/4144dcb4-867c-5db3-8ca9-d617149cc0bd/knopf-bets-on-dann-mcdorman/) ; [Robert Gottlieb, star editor of best-sellers Toni Morrison, Robert Caro, and John le Carr\u00e9, dies at 92.](https://www.ebsco.com/articles/literature-and-writing/13cbf19a-855e-51fa-90bf-95014019c2f2/robert-gottlieb-star-editor-of-best-sellers-toni-morrison-robert-caro-and-john-le-carre-dies-at-92/)\n\nFormer Knopf Associate Publicity Director Michelle Somers Dies at 50. ; Knopf Bets on Dann McDorman. ; Robert Gottlieb, star editor of best-sellers Toni Morrison, Robert Caro, and John le Carr\u00e9, dies at 92.\n\n3 of 3\n\n## On this page\n\nOverview\n\nFull article\n\nFull article Early Life Life\u2019s Work Significance Bibliography\n\nMore like this Related articles\n\nRelated articles (3)\n\nMore like this Related articles\n\nRelated articles (3)\n\nFull article More like this Related articles (3)\n\n## Full article\n\n**PUBLISHER**\n\n_An innovative publisher, Knopf developed the use of corporate structures and advertising to sell books to a broad public. He insisted on maintaining literary and production quality while seeking ways to keep prices low._\n\n**AREA OF ACHIEVEMENT:** Publishing\n\n### Early Life\n\nAlfred A. Knopf (kuh-NUHPF) was born in New York City in 1892 to Samuel and Ida Jaffee Knopf. His father worked in advertising and finance. Knopf entered Columbia University in 1908 and graduated in 1912. He planned to enter Harvard Law School until a trip to England to meet novelist John Galsworthy changed his plans in favor of a career in publishing.\n\nUpon his return, his father helped him obtain a position with Doubleday publishers. There Knopf obtained rights to the works of Joseph Conrad and brought him to Doubleday as a client. It was also during this time that Knopf was first introduced to H. L. Mencken, whom he approached at the _Baltimore Sun_ to promote Conrad. Knopf left Doubleday in 1914 to work for publisher Mitchell Kennerly. A year later Knopf tried to form a partnership with the publishing house Doran. After being rejected, he decided to start his own business. His father gave him an office, and with his fianc\u00e9, Blanche Wolf, he began Alfred A. Knopf, Inc. Knopf had met Wolf his senior year at Columbia, and she shared his passion for literature along with the more liberal ideas emerging from the World War I generation. They were married in 1916.\n\n### Life\u2019s Work\n\nPrior to World War I, the American publishing industry had focused on selling to the privileged classes of the East Coast. Knopf, however, brought to the business three important factors. First, he shared his father\u2019s acumen for advertising, along with a flamboyant personality. Second, his time working with Kennerly\u2019s experiments had given him new ideas regarding how a publishing firm should be operated. Third, he and his wife shared a strong sense of being part of a new generation that was much more egalitarian; the time was ripe to spread literature to all people.\n\nThe influence of his visit to Galsworthy and his success with Conrad placed his initial focus on introducing foreign literature to the American public. Knopf emphasized Russian literature, and his wife designed the Borzoi colophon. The borzoi is a Russian wolfhound, and this symbol became one of the best recognized symbols in publishing. The Knopfs even owned some of the dogs themselves.\n\nKnopf competed with other new publishers of his generation such as Simon and Schuster, Harcourt and Brace, and Random House. One of his early successes was the acquisition from Houghton Mifflin of Willa Cather, who won the 1923 Pulitzer Prize. He went on to introduce some of the biggest names in literature of the 1920\u2019s, including T. S. Eliot and Ezra Pound, and helped make his friend Mencken into one of the most influential writers of the era.\n\nKnopf fought industry trends to cheapen books. He joined a lawsuit in 1939 against the Macy\u2019s department store, which was attempting to skirt antitrust laws by setting up \u201cbook clubs.\u201d During the Red Scare of the 1950\u2019s, editor Angus Cameron was forced to resign from Little, Brown. Cameron was promptly hired by Knopf. When congratulated on standing against McCarthyism (the congressional hunt for Communists and other subversives), Knopf denied any bravery, saying politics had nothing to do with his decision. Cameron worked for him because he was a good editor.\n\nDespite his standards, Knopf sometimes bent to the needs of business. Ignoring the rhetoric of Mencken that the Great Depression was a myth, Knopf made adjustments to the production of his books to reduce costs during that time. He also endorsed the Cheney Report of 1932, which was highly critical of the publishing industry and called for sweeping reforms.\n\nThe Knopfs had expected that their only son, Alfred \u201cPat,\u201d Jr., would inherit the business. However, he chafed for more independence in making decisions. Therefore, in 1958, he resigned and started his own company, Atheneum Publishers. The increasing pace of mergers put pressure on Knopf to follow the business trends of the 1950\u2019s. After his son\u2019s resignation, he turned to his friend Donald Klopfer at Random House, which had been purchased by RCA. After Knopf made a deal to maintain control of the books published under the Knopf name, Random House purchased the company in 1960.\n\nAfter the death of his wife in 1966, Knopf continued with her goal to promote minority writers, bringing Toni Morrison to Knopf in 1973. Though he remarried, to novelist Helen Norcross Hedrick, he had lost his most important business partner. Growing increasingly critical of the trends in publishing, he began to withdraw from daily operations. He died of congestive heart failure in 1984.\n\n### Significance\n\nJohn Tebbel, from the _Saturday Review_ , stated that Knopf\u2019s accomplishment was to use modern business techniques to maintain the literary quality of the nineteenth century. Sixteen authors published by Knopf won the Nobel Prize, and twenty-six were given a Pulitzer Prize. Although most readers indicate they do not care who publishes a book, the Borzoi remains one of the best known symbols in publishing, and Knopf is widely known for its founder\u2019s work to maintain high standards in the industry.\n\nFrom the beginning Knopf set out to make his books distinctive. He paid close attention to typesetting, earning praises from the Typophiles, who later printed his personal memoirs. He also looked for distinctive cover designs and insisted on the highest-quality printing of his books, winning more awards from the American Institute of Graphic Arts than any other mass-market publisher except Little, Brown. Because of the standards Knopf set for his books, he adopted modern business practices to keep down the prices. He divided his company into divisions that focused on producing, distributing, marketing, and selling the books. He employed advertising ideas that made direct, personal appeals to the reader with attractive new art styles, and he is known for introducing the idea of the \u201csandwich board\u201d: He paid people to walk about with large advertising signs hanging over their shoulders.\n\n### Bibliography\n\nKnopf, Alfred A. _Portrait of a Publisher, 1915-1965_ . New York: The Typophiles, 1965.\n\n\\_\\_\\_\\_\\_\\_\\_. _Publishing Then and Now, 1912-1964_ . New York: New York Public Library, 1964. These two books contain a collection of talks given by and notes made by Knopf. They contain his opinions of and his recollections of the publishing industry throughout his career.\n\nMadison, Charles Allan. _Jewish Publishing in America: The Impact of Jewish Writing on American Culture_ . New York: Sanhedrin Press, 1976. This book helps explain the role Knopf played as a publisher, giving a brief summary of Knopf as the first Jew to break into mainstream American publishing.\n\nTebbel, John. _Between Covers: The Rise and Transformation of American Book Publishing_ . New York: Oxford University Press, 1987. This book follows the American publishing industry from its rise in antebellum America as a luxury reserved for the rich through the modern phase of corporate mergers, where the financial viability of a book is the chief concern. It places Knopf within the historical context of his contributions to publishing, and it chronicles his relationships (both good and bad) with other publishers, describes his innovations, and tells of the times when he followed the crowd in order to preserve his business.\n\nWycherley, H. Alan. \u201cMencken and Knopf: The Editor and His Publisher.\u201d _American Quarterly_ 16, no. 3 (Autumn, 1964): 460-472. This article chronicles one of the strangest relationships in Knopf\u2019s life. Though accused of being anti-Semitic, Mencken maintained a close professional relationship with Knopf throughout his life.\n\n## More like this Related articles\n\n### Related articles (3)\n\n## Related articles (3)\n\n* [Former Knopf Associate Publicity Director Michelle Somers Dies at 50.](https://www.ebsco.com/articles/history/50ae1aa2-eed3-562c-9085-740c4486cb7e/former-knopf-associate-publicity-director-michelle-somers-dies-at-50/)\n  \n  Published in: Publishers Weekly (Online), 2024. P. 1\n  \n  Authored by: Stewart, Sophia\n  \n  Publication type: Trade Publication\n* [Knopf Bets on Dann McDorman.](https://www.ebsco.com/articles/history/4144dcb4-867c-5db3-8ca9-d617149cc0bd/knopf-bets-on-dann-mcdorman/)\n  \n  Published in: Publishers Weekly, 2023, v. 270, n. 9. P. 10\n  \n  Authored by: Stewart, Sophia\n  \n  Publication type: Trade Publication\n* [Robert Gottlieb, star editor of best-sellers Toni Morrison, Robert Caro, and John le Carr\u00e9, dies at 92.](https://www.ebsco.com/articles/literature-and-writing/13cbf19a-855e-51fa-90bf-95014019c2f2/robert-gottlieb-star-editor-of-best-sellers-toni-morrison-robert-caro-and-john-le-carre-dies-at-92/)\n  \n  Published in: Fortune.com, 2023. P. N.PAG\n  \n  Authored by: Italie, Hillel\n  \n  Publication type: Periodical\n\n## Full article\n\n**PUBLISHER**\n\n_An innovative publisher, Knopf developed the use of corporate structures and advertising to sell books to a broad public. He insisted on maintaining literary and production quality while seeking ways to keep prices ",
+  "http://www.randomhouse.com/knopf/about/": "| | |\n| --- | --- |\n\n| |\n| --- |\n|Borzoi News Poems Recipes |\n|* * * [](http://www.randomhouse.com/knopf/survey/) [Complete our Survey](http://www.randomhouse.com/knopf/survey/) |\n|Fill out our [user survey](http://www.randomhouse.com/knopf/survey/) \\-- each month three who respond will be selected to receive a box of some of the latest Knopf titles. [Check out the survey page for details.](http://www.randomhouse.com/knopf/survey/) * * * |\n| |\n|\\- [Search](http://www.randomhouse.com/knopf/authors/) \\- [Behind the Book features](http://www.randomhouse.com/knopf/index/index.html) \\- [Author Events Guide](http://www.randomhouse.com/knopf/authors/events.html) |\n\nHere you will find:\n\n1. The history of Alfred A. Knopf\n2. [About us: _The Borzoi Reader Online_](http://www.randomhouse.com/knopf/about.html)\n3. [Knopf award winners](http://www.randomhouse.com/knopf/award.html)\n4. [Articles from the original _Borzoi Reader_](http://www.randomhouse.com/knopf/archive.html)\n\nFounded in 1915 by Alfred A. Knopf\nand his wife Blanche W. Knopf, the house of Knopf has long been one of\nAmerica's foremost book publishers\u2014known for both the quality of its\nauthors and for the high level of its book design and production.\n\nThroughout its history, Knopf has been dedicated to publishing\ndistinguished fiction and nonfiction. Fully 21 Knopf authors have been\nhonored with the Nobel Prize; 29 have won the National Book Award; 49\nhave received the Pulitzer Prize; 25 have won the National Book Critics\nCircle Award; and countless others have won awards of a more specific\nnature.\n\nKnopf's list of [**authors**](http://www.randomhouse.com/authors/) has included Willa Cather, John Hersey, Thomas\nMann, H.L. Mencken, Andre Gide, Albert Camus, Kahlil Gibran, William\nMaxwell, John Cheever, Raymond Carver, Peter Taylor, Richard Hofstadter,\nand Barbara W. Tuchman, as well as the poets Wallace Stevens and\nLangston Hughes. In 1968 direction of the firm passed to Robert\nGottlieb and, in 1987, to Sonny Mehta. The current Knopf list includes\nToni Morrison, John Updike, V.S. Naipaul, Anne Tyler, Richard Ford, Anne\nRice, Alice Munro, Jane Smiley, Robert A. Caro, Gabriel Garcia Marquez,\nMichael Ondaatje, Kazuo Ishiguro, Elie Wiesel, Oliver Sacks, Cormac\nMcCarthy, Haruki Murakami, Sue Miller, Allan Gurganus, Carl Hiaasen,\nJames Ellroy, John Keegan, Dr. Andrew Weil, Ernest J. Gaines, and David\nAllen Sibley, to name a few.\n\nKnopf is one of the country's foremost publishers of [**poetry**](http://www.randomhouse.com/poetry/) . Poets\ncurrently published under the Knopf imprint include James Merrill, John\nHollander, Marge Piercy, Anne Carson, Mark Strand, Sharon Olds, Anthony\nHecht, W.S. Merwin, Kenneth Koch, Mary Jo Salter, Philip Levine, J.D.\nMcClatchy, and Daniel Halpern.\n\nKnopf is also known as a leading publisher of [**cookbooks**](http://www.randomhouse.com/cooking/) . Authors\ninclude Julia Child, Jacques Pepin, James Beard, Marion Cunningham, Edna\nLewis, Joan Nathan, Claudia Roden, Penelope Casas, Rosie Daley, Marcella\nHazan, Nina Simonds, Andre Soltner, Anna Thomas, and many others.\n\nIn 1991 Knopf relaunched [**Everyman's Library**](http://www.randomhouse.com/classics/about.html) , a series of classics of\nworld literature in beautifully printed, affordable hardcover editions,\noriginally published at the turn of the century in England. The series\nhas grown over the years to hundreds of volumes, and now also includes\nlines of Children's Classics and Pocket Poets. Other Knopf series\ninclude the vastly successful [**National Audubon Society Field Guides**](http://www.randomhouse.com/nature/about.html) ; the\nbestselling [**National Audubon Society Sibley Guide to Birds**](http://www.randomhouse.com/nature/sibleyguides.html) (first in a\nseries); and the [**Knopf Guides**](http://www.randomhouse.com/travel/about.html) , illustrated culture and travel companions\nto worldwide destinations.\n\nIn 1960 Alfred A. Knopf became part of [**Random House, Inc.**](http://www.randomhouse.com/) , which is now the world's largest English-language trade book publisher. Random House is a division of Bertelsmann AG, one of the foremost global media companies. [The history of Alfred A. Knopf](http://www.randomhouse.com/knopf/index.html) | [About _The Borzoi Reader Online_](http://www.randomhouse.com/knopf/about.html) | [Knopf award winners](http://www.randomhouse.com/knopf/award.html) | [Articles from the original _Borzoi Reader_](http://www.randomhouse.com/knopf/archive.html)\n\n| |\n| --- |",
+  "https://newbedford.emuseum.com/people/77544/alfred-a-knopf": "---\ntitle: Alfred A. Knopf\ndescription: Alfred A. Knopf, Inc. is an American publishing house that was founded by Blanche Knopf and Alfred A. Knopf Sr. in 1915. Blanche and Alfred traveled abroad regularly a \u2026\n---\n\n[New Bedford Whaling Museum](https://www.whalingmuseum.org)\n\n![Alfred A. Knopf](https://newbedford.emuseum.com/internal/media/dispatcher/88974/preview)\n\nRights restricted: This image cannot be enlarged, viewed at full screen, or downloaded\n\nAlfred A. Knopf\n\nPreviousNext\n\n[PZ7 .D957 Ch 1945\\_001.jpeg (Original)](https://newbedford.emuseum.com/internal/media/dispatcher/88974?download=) [800 x 800 (full)](https://newbedford.emuseum.com/internal/media/dispatcher/88974/full?download=) [500 x auto (preview)](https://newbedford.emuseum.com/internal/media/dispatcher/88974/preview?download=) [327 x auto (thumbnail)](https://newbedford.emuseum.com/internal/media/dispatcher/88974/thumbnail?download=) [auto x 125 (postagestamp)](https://newbedford.emuseum.com/internal/media/dispatcher/88974/postagestamp?download=)\n\n# Alfred A. Knopf\n\nfounded 1915\n\n[View All Works](https://newbedford.emuseum.com/people/77544/alfred-a-knopf/objects)\n\nBiographyAlfred A. Knopf, Inc. is an American publishing house that was founded by Blanche Knopf and Alfred A. Knopf Sr. in 1915. Blanche and Alfred traveled abroad regularly and were known for publishing European, Asian, and Latin American writers in addition to leading American literary trends. It was acquired by Random House in 1960, and is now part of the Knopf Doubleday Publishing Group division of Penguin Random House which is owned by the German conglomerate Bertelsmann.  \n  \n The Knopf publishing house is associated with the borzoi logo in its colophon, which was designed by co-founder Blanche Knopf in 1925.\n\nPerson TypeInstitution\n\n- [Discover More](#similarWorksTab)\n\n[![Gustin, Chris](https://newbedford.emuseum.com/internal/media/dispatcher/124006/thumbnail)](https://newbedford.emuseum.com/people/99072/gustin-chris)\n\n[Gustin, Chris](https://newbedford.emuseum.com/people/99072/gustin-chris)\n\n[View All Works Related to Gustin, Chris (2)](https://newbedford.emuseum.com/people/99072/gustin-chris/objects)\n\n[![G.P. Putnam's Sons](https://newbedford.emuseum.com/internal/media/dispatcher/97024/thumbnail)](https://newbedford.emuseum.com/people/80497/gp-putnams-sons)\n\n[G.P. Putnam's Sons](https://newbedford.emuseum.com/people/80497/gp-putnams-sons)\n\n[View All Works Related to G.P. Putnam's Sons (54)](https://newbedford.emuseum.com/people/80497/gp-putnams-sons/objects)\n\n[![Rockwell Kent](https://newbedford.emuseum.com/internal/media/dispatcher/122376/thumbnail)](https://newbedford.emuseum.com/people/69778/rockwell-kent)\n\n[Rockwell Kent](https://newbedford.emuseum.com/people/69778/rockwell-kent)\n\nAmerican , 1882 - 1971\n\n[View All Works Related to Rockwell Kent (22)](https://newbedford.emuseum.com/people/69778/rockwell-kent/objects)\n\n[![Kelly \\& Walsh, LD.](https://newbedford.emuseum.com/internal/media/dispatcher/119342/thumbnail)](https://newbedford.emuseum.com/people/108756/kelly--walsh-ld)\n\n[Kelly & Walsh, LD.](https://newbedford.emuseum.com/people/108756/kelly--walsh-ld)\n\n[View All Works Related to Kelly & Walsh, LD. (1)](https://newbedford.emuseum.com/people/108756/kelly--walsh-ld/objects)\n\n[![Hubbard Brothers Publishing](https://newbedford.emuseum.com/internal/media/dispatcher/121637/thumbnail)](https://newbedford.emuseum.com/people/81439/hubbard-brothers-publishing)\n\n[Hubbard Brothers Publishing](https://newbedford.emuseum.com/people/81439/hubbard-brothers-publishing)\n\n[View All Works Related to Hubbard Brothers Publishing (5)](https://newbedford.emuseum.com/people/81439/hubbard-brothers-publishing/objects)\n\n[Image Not Available for Frank Leslie](https://newbedford.emuseum.com/people/93340/frank-leslie)\n\n[Frank Leslie](https://newbedford.emuseum.com/people/93340/frank-leslie)\n\nEnglish, 1821 - 1880\n\n[View All Works Related to Frank Leslie (2)](https://newbedford.emuseum.com/people/93340/frank-leslie/objects)\n\n[![Molly Tocktoo](https://newbedford.emuseum.com/internal/media/dispatcher/96486/thumbnail)](https://newbedford.emuseum.com/people/109969/molly-tocktoo)\n\n[Molly Tocktoo](https://newbedford.emuseum.com/people/109969/molly-tocktoo)\n\nI\u00f1upiaq, 1925 - 2010\n\n[View All Works Related to Molly Tocktoo (1)](https://newbedford.emuseum.com/people/109969/molly-tocktoo/objects)\n\n[![2023.26](https://newbedford.emuseum.com/internal/media/dispatcher/66741/thumbnail)](https://newbedford.emuseum.com/people/96238/alfred-thompson-bricher)\n\n[Alfred Thompson Bricher](https://newbedford.emuseum.com/people/96238/alfred-thompson-bricher)\n\nAmerican, 1837 - 1908\n\n[View All Works Related to Alfred Thompson Bricher (1)](https://newbedford.emuseum.com/people/96238/alfred-thompson-bricher/objects)\n\n[![John Ross Key](https://newbedford.emuseum.com/internal/media/dispatcher/87351/thumbnail)](https://newbedford.emuseum.com/people/106847/john-ross-key)\n\n[John Ross Key](https://newbedford.emuseum.com/people/106847/john-ross-key)\n\nAmerican, 1832 - 1920\n\n[View All Works Related to John Ross Key (1)](https://newbedford.emuseum.com/people/106847/john-ross-key/objects)\n\n[![Doubleday, Doran \\& Company](https://newbedford.emuseum.com/internal/media/dispatcher/122196/thumbnail)](https://newbedford.emuseum.com/people/79622/doubleday-doran--company)\n\n[Doubleday, Doran & Company](https://newbedford.emuseum.com/people/79622/doubleday-doran--company)\n\n[View All Works Related to Doubleday, Doran & Company (72)](https://newbedford.emuseum.com/people/79622/doubleday-doran--company/objects)\n\n[![W. B. Conkey Company](https://newbedford.emuseum.com/internal/media/dispatcher/121700/thumbnail)](https://newbedford.emuseum.com/people/87732/w-b-conkey-company)\n\n[W. B. Conkey Company](https://newbedford.emuseum.com/people/87732/w-b-conkey-company)\n\n[View All Works Related to W. B. Conkey Company (1)](https://newbedford.emuseum.com/people/87732/w-b-conkey-company/objects)\n\n[![Alfred Gibbs (Ship)](https://newbedford.emuseum.com/internal/media/dispatcher/22428/thumbnail)](https://newbedford.emuseum.com/people/52081/alfred-gibbs-ship)\n\n[Alfred Gibbs (Ship)](https://newbedford.emuseum.com/people/52081/alfred-gibbs-ship)\n\nAmerican, built 1851\n\n[View All Works Related to Alfred Gibbs (Ship) (6)](https://newbedford.emuseum.com/people/52081/alfred-gibbs-ship/objects)\n\nFunded, in part, by the Massachusetts Office of Travel and Tourism.\n\n[![Massachusetts massvacations.com](https://www.whalingmuseum.org//wp-content/themes/nbwm/images/massvacation.png)](https://massvacation.com)\n\n[![SE Mass Visitors Bureau - all here and all near](https://www.whalingmuseum.org//wp-content/themes/nbwm/images/semassvisitorsbureau.png)](https://massvacation.com)\n\n\u00a92024 New Bedford Whaling Museum\n\n[Designed & developed by designprinciples.com](https://www.designprinciples.com/)",
+  "https://en.wikipedia.org/wiki/Alfred%20A.%20Knopf": "This article is about the publishing house. For the person, see [Alfred A. Knopf Sr.](https://en.wikipedia.org/wiki/Alfred_A._Knopf_Sr. \"Alfred A. Knopf Sr.\") For other people named \"Knopf\", see [Knopf (surname)](https://en.wikipedia.org/wiki/Knopf_\\(surname\\) \"Knopf (surname)\") .\n\n|[](https://en.wikipedia.org/wiki/File:Knopf_Borzoi_1920.png) | |\n| --- | --- |\n|[Parent company](https://en.wikipedia.org/wiki/Parent_company \"Parent company\") |[Penguin Random House](https://en.wikipedia.org/wiki/Penguin_Random_House \"Penguin Random House\") |\n|Founded |1915 ; 111 years ago |\n|Founder |[Blanche Wolf Knopf](https://en.wikipedia.org/wiki/Blanche_Wolf_Knopf \"Blanche Wolf Knopf\") and [Alfred A. Knopf Sr.](https://en.wikipedia.org/wiki/Alfred_A._Knopf_Sr. \"Alfred A. Knopf Sr.\") |\n|Country of origin |United States |\n|Headquarters location |[New York City](https://en.wikipedia.org/wiki/New_York_City \"New York City\") , U.S. |\n|Official website |[knopfdoubleday .com /imprint /knopf /](https://knopfdoubleday.com/imprint/knopf/) [Edit this at Wikidata](https://www.wikidata.org/wiki/Q1431868 \"Edit this at Wikidata\") |\n\n**Alfred A. Knopf, Inc.** ( [/ k \u0259 n \u0252 p f /](https://en.wikipedia.org/wiki/Help:IPA/English \"Help:IPA/English\") ) is an American publishing house that was founded by [Blanche Knopf](https://en.wikipedia.org/wiki/Blanche_Knopf \"Blanche Knopf\") and [Alfred A. Knopf Sr.](https://en.wikipedia.org/wiki/Alfred_A._Knopf_Sr. \"Alfred A. Knopf Sr.\") in 1915. [[ 1 ]]() Blanche and Alfred traveled abroad regularly and were known for publishing European, Asian, and Latin American writers in addition to leading American literary trends. It was acquired by [Random House](https://en.wikipedia.org/wiki/Random_House \"Random House\") in 1960, and is now part of the Knopf Doubleday Publishing Group division of [Penguin Random House](https://en.wikipedia.org/wiki/Penguin_Random_House \"Penguin Random House\") which is owned by the German conglomerate [Bertelsmann](https://en.wikipedia.org/wiki/Bertelsmann \"Bertelsmann\") . [[ 2 ]]() [[ 3 ]]()\n\nThe Knopf publishing house is associated with the [borzoi](https://en.wikipedia.org/wiki/Borzoi \"Borzoi\") logo in its [colophon](https://en.wikipedia.org/wiki/Colophon_\\(publishing\\) \"Colophon (publishing)\") , which was designed by co-founder [Blanche Knopf](https://en.wikipedia.org/wiki/Blanche_Knopf \"Blanche Knopf\") in 1925. [[ 4 ]]()\n\n## History\n\n[ [edit](https://en.wikipedia.org/w/index.php?title=Alfred_A._Knopf&action=edit&section=1 \"Edit section: History\") ]\n\n### Founding\n\n[ [edit](https://en.wikipedia.org/w/index.php?title=Alfred_A._Knopf&action=edit&section=2 \"Edit section: Founding\") ]\n\n[](https://en.wikipedia.org/wiki/File:Portrait_of_Alfred_Knopf_and_Blanche_Knopf_LCCN2004663143_\\(cropped\\).jpg) Portrait of [Blanche Knopf](https://en.wikipedia.org/wiki/Blanche_Knopf \"Blanche Knopf\") and [Alfred A. Knopf Sr.](https://en.wikipedia.org/wiki/Alfred_A._Knopf_Sr. \"Alfred A. Knopf Sr.\") by [Carl Van Vechten](https://en.wikipedia.org/wiki/Carl_Van_Vechten \"Carl Van Vechten\") in 1932\n\nKnopf was founded in 1915 by [Alfred A. Knopf Sr.](https://en.wikipedia.org/wiki/Alfred_A._Knopf_Sr. \"Alfred A. Knopf Sr.\") along with [Blanche Knopf](https://en.wikipedia.org/wiki/Blanche_Knopf \"Blanche Knopf\") , on a $5,000 advance from his father, Samuel Knopf. [[ 4 ]]() [[ 5 ]]() The first office was located in New York's [Candler Building](https://en.wikipedia.org/wiki/Candler_Building_\\(New_York_City\\) \"Candler Building (New York City)\") . [[ 6 ]](\u201347-6) The publishing house was officially incorporated in 1918, with Alfred Knopf as president, Blanche Knopf as vice president, and Samuel Knopf as treasurer. [[ 7 ]](\u201357-7)\n\nFrom the start, Knopf focused on European translations and high-brow works of literature. Among their initial publications were French author [\u00c9mile Augier](https://en.wikipedia.org/wiki/%C3%89mile_Augier \"\u00c9mile Augier\") 's _Four Plays_ , Russian writer [Nikolai Gogol](https://en.wikipedia.org/wiki/Nikolai_Gogol \"Nikolai Gogol\") 's _[Taras Bulba](https://en.wikipedia.org/wiki/Taras_Bulba \"Taras Bulba\")_ , Polish novelist [Stanis\u0142aw Przybyszewski](https://en.wikipedia.org/wiki/Stanis%C5%82aw_Przybyszewski \"Stanis\u0142aw Przybyszewski\") 's novel _[Homo Sapiens](https://en.wikipedia.org/wiki/Homo_sapiens_\\(novel\\) \"Homo sapiens (novel)\")_ , and French writer [Guy de Maupassant](https://en.wikipedia.org/wiki/Guy_de_Maupassant \"Guy de Maupassant\") 's _Yvette, a Novelette, and Ten Other Stories_ . [[ 6 ]](\u201347-6) During World War I these books were cheap to obtain and helped establish Knopf as an American firm publishing European works. [[ 8 ]]() Their first bestseller was a new edition of _[Green Mansions](https://en.wikipedia.org/wiki/Green_Mansions \"Green Mansions\")_ , a novel by [W. H. Hudson](https://en.wikipedia.org/wiki/William_Henry_Hudson \"William Henry Hudson\") which went through nine printings by 1919 and sold over 20,000 copies. [[ 6 ]](\u201347-6) Their first original American novel, _The Three Black Pennys_ by [Joseph Hergesheimer](https://en.wikipedia.org/wiki/Joseph_Hergesheimer \"Joseph Hergesheimer\") , was published in 1917. [[ 6 ]](\u201347-6)\n\n#### 1920s\n\n[ [edit](https://en.wikipedia.org/w/index.php?title=Alfred_A._Knopf&action=edit&section=3 \"Edit section: 1920s\") ]\n\n[](https://en.wikipedia.org/wiki/File:RR_v01_d077_russian_literature_-_advertisement_by_alfred_a_knopf.jpg) Advertisement by Knopf\n\nWith the start of the 1920s Knopf began using innovative advertising techniques to draw attention to their books and authors. Beginning in 1920, Knopf produced a [chapbook](https://en.wikipedia.org/wiki/Chapbook \"Chapbook\") for the purpose of promoting new books. _The Borzoi_ was published periodically over the years, the first being a hardback called _The Borzoi_ [[ 9 ]]() and sometimes quarterly as _The Borzoi Quarterly_ . [[ 10 ]]() For Floyd Dell's coming-of-age novel, _Moon-Calf_ , they paid men to walk the streets of the financial and theatre districts dressed in artist costumes with [sandwich boards](https://en.wikipedia.org/wiki/Sandwich_board \"Sandwich board\") . The placards had a copy of the book for browsing and directed interested buyers to local book shops. [[ 11 ]](\u201378-11)\n\nThe unique look of their books along with their expertise in advertising their authors drew [Willa Cather](https://en.wikipedia.org/wiki/Willa_Cather \"Willa Cather\") to leave her previous publisher [Houghton Mifflin](https://en.wikipedia.org/wiki/Houghton_Mifflin_Harcourt \"Houghton Mifflin Harcourt\") to join Alfred A. Knopf. [[ 12 ]](\u201363-12) As she was still under contract for her novels, the Knopfs suggested publishing a collection of her short stories, _[Youth and the Bright Medusa](https://en.wikipedia.org/wiki/Youth_and_the_Bright_Medusa \"Youth and the Bright Medusa\")_ , in 1920. [[ 12 ]](\u201363-12) Cather was pleased with the results and the advertisement of the book in _[The New Republic](https://en.wikipedia.org/wiki/The_New_Republic \"The New Republic\")_ and would go on to publish sixteen books with Knopf, including their first [Pulitzer Prize](https://en.wikipedia.org/wiki/Pulitzer_Prize \"Pulitzer Prize\") winner, _[One of Ours](https://en.wikipedia.org/wiki/One_of_Ours \"One of Ours\")_ . [[ 12 ]](\u201363-12)\n\nBefore they had married, Alfred had promised Blanche that they would be equal partners in the publishing company, but it was clear by the company's fifth anniversary that this was not to be the case. Knopf published a celebratory fifth-anniversary book in which Alfred was the focus of anecdotes by authors and Blanche's name was only mentioned once to note that \"Mrs. Knopf\" had found a manuscript. This despite ample evidence from authors and others that Blanche was in fact the soul of the company. This was covered extensively in _The Lady with the Borzoi_ by Laura Claridge. [[ 1 ]]()\n\nIn 1923, Knopf also started publishing periodicals, beginning with _[The American Mercury](https://en.wikipedia.org/wiki/The_American_Mercury \"The American Mercury\")_ , founded by [H. L. Mencken](https://en.wikipedia.org/wiki/H._L._Mencken \"H. L. Mencken\") and [George Jean Nathan](https://en.wikipedia.org/wiki/George_Jean_Nathan \"George Jean Nathan\") , which it published through 1934. [[ 13 ]]()\n\nAlso in 1923, Knopf published [Kahlil Gibran](https://en.wikipedia.org/wiki/Kahlil_Gibran \"Kahlil Gibran\") 's _[The Prophet](https://en.wikipedia.org/wiki/The_Prophet_\\(book\\) \"The Prophet (book)\")_ . Knopf had published Gibran's earlier works which had disappointing sales. In its first year, _The Prophet_ only sold 1,159 copies. It would double sales the next year and keep doubling becoming one of the firm's most successful books. In 1965 the book sold 240,000 copies. [[ 14 ]](\u201383-14) Approaching its 100 year anniversary in 2023, _The Prophet_ has been translated into over 100 languages and has never gone out of print for Knopf. [[ 15 ]]()\n\nIn the 1920s, Knopf sometimes withdrew or censored their books when threatened by [John Sumner](https://en.wikipedia.org/wiki/John_S._Sumner \"John S. Sumner\") , such as [Floyd Dell](https://en.wikipedia.org/wiki/Floyd_Dell \"Floyd Dell\") 's _Janet March_ or [George Egerton](https://en.wikipedia.org/wiki/George_Egerton \"George Egerton\") 's 1899 translation of _[Hunger](https://en.wikipedia.org/wiki/Hunger_\\(Hamsun_novel\\) \"Hunger (Hamsun novel)\")_ . [[ 16 ]]() [[ 17 ]]() [[ 18 ]]()\n\n#### 1930s\n\n[ [edit](https://en.wikipedia.org/w/index.php?title=Alfred_A._Knopf&action=edit&section=4 \"Edit section: 1930s\") ]\n\nSamuel Knopf died in 1932. William A. Koshland joined the company in 1934, and worked with the firm for more than fifty years, rising to take the positions of president and chairman of the board. Blanche became president in 1957 when Alfred became chairman of the board, and worked steadily for the firm until her death in 1966. Alfred Knopf retired in 1972, becoming chairman emeritus of the firm until his death in 1984. Alfred Knopf also had a summer home in [Purchase, New York](https://en.wikipedia.org/wiki/Purchase,_New_York \"Purchase, New York\") . [ _[citation needed \u200a](https://en.wikipedia.org/wiki/Wikipedia:Citation_needed \"Wikipedia:Citation needed\")_ ]\n\n#### 1940s\n\n[ [edit](https://en.wikipedia.org/w/index.php?title=Alfred_A._Knopf&action=edit&section=5 \"Edit section: 1940s\") ]\n\nFollowing the [Good Neighbor policy](https://en.wikipedia.org/wiki/Good_Neighbor_policy \"Good Neighbor policy\") , Blanche Knopf visited South America in 1942, so the firm could start producing texts from there. She was one of the first publishers to visit Europe after World War II. Her trips, and those of other editors, brought in new writers from Europe, South America, and Asia. Alfred traveled to Brazil in 1961, which spurred a corresponding interest on his part in South America. Penn Publishing Company was acquired in 1943. The Knopfs' son, Alfred \"Pat\" Jr., was hired on as secretary and trade books manager after the war. [ _[citation needed \u200a](https://en.wikipedia.org/wiki/Wikipedia:Citation_needed \"Wikipedia:Citation needed\")_ ]\n\n#### 1950s\n\n[ [edit](https://en.wikipedia.org/w/index.php?title=Alfred_A._Knopf&action=edit&section=6 \"Edit section: 1950s\") ]\n\nIn 1957, editor [Judith Jones](https://en.wikipedia.org/wiki/Judith_Jones \"Judith Jones\") joined Knopf. [[ 19 ]]() Jones, who had discovered _[Anne Frank](https://en.wikipedia.org/wiki/The_Diary_of_a_Young_Girl \"The Diary of a Young Girl\") : Diary of a Young Girl_ while working at Doubleday, acquired [Simone Beck](https://en.wikipedia.org/wiki/Simone_Beck \"Simone Beck\") , [Louisette Bertholle](https://en.wikipedia.org/wiki/Louisette_Bertholle \"Louisette Bertholle\") and [Julia Child](https://en.wikipedia.org/wiki/Julia_Child \"Julia Child\") 's _Mastering the Art of French Cooking_ for Knopf. [[ 20 ]](\u2013298-20) Jones would remain with Knopf, retiring in 2011 as a senior editor and vice-president after a career that included working with [John Updike](https://en.wikipedia.org/wiki/John_Updike \"John Updike\") and [Anne Tyler](http",
+  "http://id.loc.gov/authorities/n81024714": "skip navigation\n\n[Library of Congress](https://loc.gov/)\n\nSearch Linked Data Services Everything at Loc.gov Audio Recordings Books/Printed Material Films, Videos Legislation Manuscripts/Mixed Material Maps Notated Music Newspapers Periodicals Personal Narratives Photos, Prints, Drawings Software, E-Resources Archived Web Sites Web Pages 3D Objects\n\nSuggestions enabled.\n\nSearch Search toggle\n\nmenu\n\n* [Discover](https://loc.gov/discover/)\n* [Services](https://loc.gov/services-and-programs/)\n* [Visit](https://loc.gov/visit/)\n* [Education](https://loc.gov/education/)\n* [Connect](https://loc.gov/connect/)\n* [About](https://loc.gov/about/)\n\n* [Ask a Librarian](http://ask.loc.gov/)\n* [Help](https://loc.gov/help/)\n* [Contact](https://loc.gov/contact/)\n\n* [Search Online Catalog](https://catalog.loc.gov/)\n* [Copyright.gov](http://copyright.gov/)\n* [Congress.gov](https://www.congress.gov/)\n\n[The Library of Congress](http://www.loc.gov/) > [Linked Data Service](http://id.loc.gov/) > LC Name Authority File (LCNAF)\n\n# Columbia University\n\n# \u54e5\u4f26\u6bd4\u4e9a\u5927\u5b66\n\n  \n* [Columbia University was founded 1754 as King's College. In 1784, the name changed to Columbia College, followed by a 1896 reorganization as Columbia University.]\n* ### URI(s)\n  \n    + <http://id.loc.gov/authorities/names/n81024714>\n* ### Variants\n  \n    + Ko-lun-pi-ya ta hs\u00fceh\n    + Kolumbi\u012dski\u012d universitet\n    + Panepist\u0113mion Columbia\n    + Universit\u00e9 de Columbia\n    + Columbia University in the City of New York\n    + Gelunbiya da xue\n    + \u54e5\u4f26\u6bd4\u4e9a\u5927\u5b66\n* ### Identifies LC/NAF Real World Object (RWO)\n  \n    + <http://id.loc.gov/rwo/agents/n81024714>\n* ### Identifies Real World Object (RWO)\n  \n    + [https://viaf.org/viaf/124804870 Offsite link](https://viaf.org/viaf/124804870)\n    + [https://isni.org/isni/0000000419368729 Offsite link](https://isni.org/isni/0000000419368729)\n* + ### Activity Start\n        \n        1896\n    + ### Descriptor\n        \n        Universities and colleges\n    + ### Associated Locale\n        \n        [United States; \ubbf8\uad6d; \u0410\u043c\u0435\u0440\u0438\u043a; \u0397.\u03a0.\u0391.; \u0648\u0644\u0627\u064a\u0627\u062a \u0627\u0644\u0645\u062a\u062d\u062f\u0629](http://id.loc.gov/rwo/agents/n78095330)\n    + ### Field Of Activity\n        \n            * Field Of Activity: [Education, Higher](http://id.loc.gov/authorities/subjects/sh85041065)\n    + ### Associated Language\n        \n        [English](http://id.loc.gov/vocabulary/languages/eng)\n* \n* \n* ### Additional Related Forms\n  \n    + [Adler, Moshe](http://id.loc.gov/authorities/names/n2009041286)\n    + [Alberro, Alexander](http://id.loc.gov/authorities/names/nb97077177)\n    + [Andersen, Wayne, 1928-2014](http://id.loc.gov/authorities/names/n50021499)\n    + [Andrasik, Michele P.](http://id.loc.gov/authorities/names/no2022041922)\n    + [Angelis, Francesco de, 1968-](http://id.loc.gov/authorities/names/nb2001079389)\n    + [Angerhofer, Julie](http://id.loc.gov/authorities/names/no2025136197)\n    + [Anidjar, Gil](http://id.loc.gov/authorities/names/n2001101367)\n    + [Arthur W. Diamond Law Library](http://id.loc.gov/authorities/names/no97061012)\n    + [Asif, Manan Ahmed](http://id.loc.gov/authorities/names/n2012004038)\n    + [Avery Library](http://id.loc.gov/authorities/names/n80087582)\n    + [Bagnall, Roger S.](http://id.loc.gov/authorities/names/n79058284)\n    + [Bahrani, Zainab, 1962-](http://id.loc.gov/authorities/names/n00109533)\n    + [Barnard College](http://id.loc.gov/authorities/names/n79065105)\n    + [Baron, Salo W. (Salo Wittmayer), 1895-1989](http://id.loc.gov/authorities/names/n79073700) ; [\u05d1\u05d0\u05e8\u05d5\u05df, \u05e9\u05dc\u05d5\u05dd](http://id.loc.gov/authorities/names/n79073700)\n    + [Beal, Fannie, 1883-1976](http://id.loc.gov/authorities/names/no2019043963)\n    + [Begleiter, Ralph, 1949-](http://id.loc.gov/authorities/names/no2021036807)\n    + [Bekker, Koos, 1952-](http://id.loc.gov/authorities/names/no2023069229)\n    + [Belanger, Terry](http://id.loc.gov/authorities/names/n81057207)\n    + [Berssenbrugge, Mei-mei, 1947-](http://id.loc.gov/authorities/names/n82148038)\n    + [Bevington, Helen, 1906-2001](http://id.loc.gov/authorities/names/n50009521)\n    + [Biddle, Stephen D.](http://id.loc.gov/authorities/names/n88204285)\n    + [Billows, Richard A.](http://id.loc.gov/authorities/names/n88010009)\n    + [Bloomberg, Linda Dale](http://id.loc.gov/authorities/names/n2007063590)\n    + [Bohn, Babette, 1950-](http://id.loc.gov/authorities/names/n86854926)\n    + [Boivin, Katherine M. (Katherine Morris), 1984-](http://id.loc.gov/authorities/names/no2020134738)\n    + [Bonanno, George A.](http://id.loc.gov/authorities/names/n00096996)\n    + [Bovie, Smith Palmer](http://id.loc.gov/authorities/names/n50045311)\n    + [Bower, Erica (Erica Rose)](http://id.loc.gov/authorities/names/no2023099878)\n    + [Boylan, Jennifer Finney, 1958-](http://id.loc.gov/authorities/names/n88058554)\n    + [Braham, Persephone](http://id.loc.gov/authorities/names/n2003045426)\n    + [Brietzke, Zander, 1960-](http://id.loc.gov/authorities/names/n2001026977)\n    + [Brodsky, Jeffrey H., 1974-2023](http://id.loc.gov/authorities/names/no2024042601)\n    + [Bulliet, Richard W.](http://id.loc.gov/authorities/names/n50056213)\n    + [Burton, Judith M.](http://id.loc.gov/authorities/names/no2012121888)\n    + [Calkins, Lucy, 1951-](http://id.loc.gov/authorities/names/n83173072)\n    + [Cameron, Alan, 1938-2017](http://id.loc.gov/authorities/names/n50031530)\n    + [Carlebach, Elisheva](http://id.loc.gov/authorities/names/n90659825) ; [\u05e7\u05e8\u05dc\u05d9\u05d1\u05da, \u05d0\u05dc\u05d9\u05e9\u05d1\u05e2](http://id.loc.gov/authorities/names/n90659825)\n    + [Carpenter, John A. (John Alcott), 1921-1978](http://id.loc.gov/authorities/names/no91028062)\n    + [Center for International Earth Science Information Network](http://id.loc.gov/authorities/names/nr99029910)\n    + [Ciccone, Timothy M.](http://id.loc.gov/authorities/names/n2003065062)\n    + [Clark, Mary Marshall](http://id.loc.gov/authorities/names/n2011021425)\n    + [Cohen, Evelyn M.](http://id.loc.gov/authorities/names/n2001055381)\n    + [Cohen, Steven, 1953 September 6-](http://id.loc.gov/authorities/names/n87848892) ; [\u0643\u0648\u0647\u064a\u0646\u060c \u0633\u062a\u064a\u0641\u0646\u060c 1953-](http://id.loc.gov/authorities/names/n87848892)\n    + [Cole, Jonathan R.](http://id.loc.gov/authorities/names/n78092004)\n    + [Columbia College (Columbia University)](http://id.loc.gov/authorities/names/n83182850)\n    + [Columbia College (New York, N.Y.)](http://id.loc.gov/authorities/names/n84136055)\n    + [Columbia Earth Institute](http://id.loc.gov/authorities/names/no99037229) ; [\u54e5\u4f26\u6bd4\u4e9a\u5927\u5b66\u5730\u7403\u7814\u7a76\u9662](http://id.loc.gov/authorities/names/no99037229)\n    + [Columbia Radiation Laboratory](http://id.loc.gov/authorities/names/no2017143482)\n    + [Columbia University. African American and African Diaspora Studies Department](http://id.loc.gov/authorities/names/no2026046421)\n    + [Columbia University. Armenian Center](http://id.loc.gov/authorities/names/n88666318)\n    + [Columbia University. Casa italiana](http://id.loc.gov/authorities/names/n81020322)\n    + [Columbia University. Center for American Culture Studies](http://id.loc.gov/authorities/names/n88680368)\n    + [Columbia University. Center for Intersectionality and Social Policy Studies](http://id.loc.gov/authorities/names/no2016135365)\n    + [Columbia University. Center for Iranian Studies](http://id.loc.gov/authorities/names/n81134880)\n    + [Columbia University. Center for Science and Society](http://id.loc.gov/authorities/names/no2020015354)\n    + [Columbia University. Committee on Oriental Studies](http://id.loc.gov/authorities/names/n88021248)\n    + [Columbia University. Department of Art History and Archaeology](http://id.loc.gov/authorities/names/n83231549)\n    + [Columbia University. Department of Astronomy](http://id.loc.gov/authorities/names/no95039994)\n    + [Columbia University. Department of Biological Sciences](http://id.loc.gov/authorities/names/no2005080312)\n    + [Columbia University. Department of Botany](http://id.loc.gov/authorities/names/n2018188297)\n    + [Columbia University. Department of Business](http://id.loc.gov/authorities/names/n81013493)\n    + [Columbia University. Department of Chemical Engineering](http://id.loc.gov/authorities/names/n78038734)\n    + [Columbia University. Department of Chemical Engineering and Applied Chemistry](http://id.loc.gov/authorities/names/n79038368)\n    + [Columbia University. Department of Chemistry](http://id.loc.gov/authorities/names/n89632077)\n    + [Columbia University. Department of Civil Engineering](http://id.loc.gov/authorities/names/no2011075069)\n    + [Columbia University. Department of Civil Engineering and Engineering Mechanics](http://id.loc.gov/authorities/names/n84110741)\n    + [Columbia University. Department of Classical Philology](http://id.loc.gov/authorities/names/no2006024871)\n    + [Columbia University. Department of Classics](http://id.loc.gov/authorities/names/no2014169865)\n    + [Columbia University. Department of Computer Science](http://id.loc.gov/authorities/names/no98130857)\n    + [Columbia University. Department of Earth and Environmental Sciences](http://id.loc.gov/authorities/names/no2023031022)\n    + [Columbia University. Department of Economics](http://id.loc.gov/authorities/names/n85810715)\n    + [Columbia University. Department of Electrical Engineering](http://id.loc.gov/authorities/names/no96053185)\n    + [Columbia University. Department of English and Comparative Literature](http://id.loc.gov/authorities/names/n87149585)\n    + [Columbia University. Department of Geography](http://id.loc.gov/authorities/names/n85087614)\n    + [Columbia University. Department of Geological Sciences](http://id.loc.gov/authorities/names/n84119195)\n    + [Columbia University. Department of Geology](http://id.loc.gov/authorities/names/n82011991)\n    + [Columbia University. Department of Germanic Languages](http://id.loc.gov/authorities/names/n78000422)\n    + [Columbia University. Department of Graphics](http://id.loc.gov/authorities/names/n79144974)\n    + [Columbia University. Department of Hispanic Languages](http://id.loc.gov/authorities/names/nr90011295)\n    + [Columbia University. Department of Industrial Engineering](http://id.loc.gov/authorities/names/n85007410)\n    + [Columbia University. Department of Industrial Engineering and Operations Research](http://id.loc.gov/authorities/names/no97012890)\n    + [Columbia University. Department of Italian](http://id.loc.gov/authorities/names/no2006137112)\n    + [Columbia University. Department of Linguistics](http://id.loc.gov/authorities/names/n88126387)\n    + [Columbia University. Department of Music](http://id.loc.gov/authorities/names/n85082374)\n    + [Columbia University. Department of Near and Middle East Languages](http://id.loc.gov/authorities/names/no2004066876)\n    + [Columbia University. Department of Physics](http://id.loc.gov/authorities/names/no95039996)\n    + [Columbia University. Department of Political Science](http://id.loc.gov/authorities/names/n79100023)\n    + [Columbia University. Department of Psychology](http://id.loc.gov/authorities/names/no2022086511)\n    + [Columbia University. Department of Radiology](http://id.loc.gov/authorities/names/n79015949)\n    + [Columbia University. Department of Religion](http://id.loc.gov/authorities/names/nr96003944)\n    + [Columbia University. Department of Slavic Languages](http://id.loc.gov/authorities/names/n82274740)\n    + [Columbia University. Department of Statistics](http://id.loc.gov/authorities/names/no2022114416)\n    + [Columbia University. Faculty of Political Science](http://id.loc.gov/authorities/names/nr89017228)\n    + [Columbia University. Fantasy and Science Fiction Society](http://id.loc.gov/authorities/names/no2016067541)\n    + [Columbia University. Graduate School of Business](http://id.loc.gov/authorities/names/n81013492)\n    + [Columbia University. Institute for Israel and Jewish Studies](http://id.loc.gov/authorities/names/no2014074139)\n    + [Columbia University. Institute on East Central Europe](http://id.loc.gov/authorities/names/n82274738)\n    + [Columbia University. Law Library](http://id.loc.gov/authorities/names/no89019598)\n    + [Columbia University. Libra",
+  "https://www.britannica.com/topic/Columbia-University": "Search Britannica Click here to search\n[Encyclopedia Britannica](https://www.britannica.com/) Search Britannica Click here to search\n\n* [Games & Quizzes](https://www.britannica.com/quiz/browse)\n* [Videos](https://www.britannica.com/videos)\n* [Today in History](https://www.britannica.com/on-this-day)\n* [Dictionary](https://www.britannica.com/dictionary)\n* [New Articles](https://www.britannica.com/new-articles)\n\n[Biographies](https://www.britannica.com/Biographies)\n\n* [Browse Biographies](https://www.britannica.com/browse/biographies)\n\n[Animals & Nature](https://www.britannica.com/Animals-Nature)\n\n* [Birds, Reptiles & Other Vertebrates](https://www.britannica.com/browse/Birds-Reptiles-Vertebrates)\n* [Environment](https://www.britannica.com/browse/Environment)\n* [Fossils & Geologic Time](https://www.britannica.com/browse/Fossil-Geologic-Time)\n* [Insects & Other Invertebrates](https://www.britannica.com/browse/Bugs-Mollusks-Invertebrates)\n* [Mammals](https://www.britannica.com/browse/Mammals)\n* [Plants](https://www.britannica.com/browse/Plants)\n\n[History & Society](https://www.britannica.com/History-Society)\n\n* [History](https://www.britannica.com/browse/World-History)\n* [Philosophy & Religion](https://www.britannica.com/browse/Philosophy-Religion)\n* [Politics, Law & Government](https://www.britannica.com/browse/Politics-Law-Government)\n* [Society & Social Issues](https://www.britannica.com/browse/Lifestyles-Social-Issues)\n\n[Science & Tech](https://www.britannica.com/Science-Tech)\n\n* [Health & Medicine](https://www.britannica.com/browse/Health-Medicine)\n* [Science](https://www.britannica.com/browse/Science)\n* [Technology](https://www.britannica.com/browse/Technology)\n\n[Geography & Travel](https://www.britannica.com/Geography-Travel)\n\n* [Geography & Travel](https://www.britannica.com/browse/Geography-Travel)\n\n[Arts & Culture](https://www.britannica.com/Arts-Culture)\n\n* [Entertainment & Pop Culture](https://www.britannica.com/browse/Entertainment-Pop-Culture)\n* [Literature](https://www.britannica.com/browse/Literature)\n* [Sports & Recreation](https://www.britannica.com/browse/Sports-Recreation)\n* [Visual Arts](https://www.britannica.com/browse/Visual-Arts)\n\n* [Image Galleries](https://www.britannica.com/gallery/browse)\n* [Podcasts](https://www.britannica.com/podcasts)\n* [Summaries](https://www.britannica.com/summary)\n* [Top Questions](https://www.britannica.com/question)\n* [Lists and Stories](https://www.britannica.com/lists-and-stories)\n\n* [Britannica Kids](https://kids.britannica.com/)\n\n[Ask the Chatbot](https://www.britannica.com/chatbot) [Games & Quizzes](https://www.britannica.com/quiz/browse) [History & Society](https://www.britannica.com/History-Society) [Science & Tech](https://www.britannica.com/Science-Tech) [Biographies](https://www.britannica.com/Biographies) [Animals & Nature](https://www.britannica.com/Animals-Nature) [Geography & Travel](https://www.britannica.com/Geography-Travel) [Arts & Culture](https://www.britannica.com/Arts-Culture) [ProCon](https://www.britannica.com/procon) [Money](https://www.britannica.com/money) [Videos](https://www.britannica.com/videos)\n\n[Columbia University](https://www.britannica.com/topic/Columbia-University)\n\n[Introduction](https://www.britannica.com/topic/Columbia-University) [References & Edit History](https://www.britannica.com/topic/Columbia-University/additional-info) [Quick Facts & Related Topics](https://www.britannica.com/facts/Columbia-University)\n\n[Images](https://www.britannica.com/topic/Columbia-University/images-videos)\n\n[Nassau Hall, King's College](https://cdn.britannica.com/85/70385-050-89E66638/Nassau-Hall-first-building-Kings-College-1756.jpg)\n\nQuick Facts\n\nDate:\n    1754 - present\n\n_(Show more)_\n\nNotable Alumni:\n    [Nicholas Murray Butler](https://www.britannica.com/biography/Nicholas-Murray-Butler)\n    [John Oliver Killens](https://www.britannica.com/biography/John-Oliver-Killens)\n    [Robert A.M. Stern](https://www.britannica.com/biography/Robert-A-M-Stern)\n    [Chelsea Clinton](https://www.britannica.com/biography/Chelsea-Clinton)\n    [Hermann Joseph Muller](https://www.britannica.com/biography/Hermann-Joseph-Muller)\n\n_(Show more)_\n\nRelated People:\n    [Nicholas Murray Butler](https://www.britannica.com/biography/Nicholas-Murray-Butler)\n    [Seth Low](https://www.britannica.com/biography/Seth-Low)\n    [Frederick Barnard](https://www.britannica.com/biography/Frederick-Barnard)\n\n_(Show more)_\n\n[See all related content](https://www.britannica.com/facts/Columbia-University)\n\nBritannica AI Icon\n\nContents\n\n[Society & Social Issues](https://www.britannica.com/browse/Lifestyles-Social-Issues) [Education](https://www.britannica.com/browse/Education)\n\nAdd us on Google Adding us as a **Preferred Source** tells Google you trust our content, so our articles show up more often in your Google Search, Discover feed, and AI Overviews.\n\nCite\n\n_verified_ Cite\n\nWhile every effort has been made to follow citation style rules, there may be some discrepancies.\nPlease refer to the appropriate style manual or other sources if you have any questions.\n\nSelect Citation Style\n\nMLA APA Chicago Manual of Style Copy Citation\n\n[Print](https://www.britannica.com/print/article/127009)\n\nShare\n\nShare\n\nShare to social media\n\n[Facebook](https://www.facebook.com/BRITANNICA/) [X](https://x.com/britannica)\n\nURL\n\n<https://www.britannica.com/topic/Columbia-University>\n\nFeedback\n\nExternal Websites\n\nFeedback\n\nCorrections? Updates? Omissions? Let us know if you have suggestions to improve this article (requires login).\n\nFeedback Type Select a type (Required) Factual Correction Spelling/Grammar Correction Link Correction Additional Information Other\n\nYour Feedback Submit Feedback\n\nThank you for your feedback\n\nOur editors will review what you\u2019ve submitted and determine whether to revise the article.\n\nExternal Websites\n\n* [Official Site of the Columbia University in the City of New York, United States](https://www.columbia.edu/)\n\nBritannica Websites\n\nArticles from Britannica Encyclopedias for elementary and high school students.\n\n* [Columbia University - Student Encyclopedia (Ages 11 and up)](https://kids.britannica.com/students/article/Columbia-University/310788)\n\n# Columbia University\n\nuniversity, New York City, New York, United States\n\nAsk Anything Homework Help\n\nAlso known as: Columbia College, King\u2019s College\n\nWritten and fact-checked by\n\n[Britannica Editors Encyclopaedia Britannica's editors oversee subject areas in which they have extensive knowledge, whether from years of experience gained by working on that content or via study for an advanced degree....](https://www.britannica.com/editor/The-Editors-of-Encyclopaedia-Britannica/4419)\n\nBritannica Editors\n\nLast updated\n\nDec. 9, 2026 \u2022 [History](https://www.britannica.com/topic/Columbia-University/additional-info)\n\nBritannica AI Icon Britannica AI\n\nAsk Anything\n\nTable of Contents\n\nTable of Contents Ask Anything\n\n## News \u2022\n\n[NYPD arrests man for allegedly spitting at Columbia Jewish students](https://www.jpost.com/diaspora/antisemitism/article-917423) \u2022 Dec. 7, 2026, 1:14 PM ET (Jerusalem Post) ... (Show more)\n\n[Tiny flaws in a strange metal unlock a century-old quantum mystery](https://www.sciencedaily.com/releases/2026/12/261201200727.htm) \u2022 Dec. 6, 2026, 5:58 PM ET (Science Daily)\n\n[Revolutionary multi-organ chip reveals how cancer spreads through the human body](https://www.sciencedaily.com/releases/2026/11/261128193137.htm) \u2022 Nov. 30, 2026, 7:58 PM ET (Science Daily)\n\n[Columbia Is Keeping Its Gates Closed, Raising The Question of What Universities Owe Their Neighborhoods](https://www.usnews.com/news/national-news/articles/2026-11-27/columbia-is-keeping-its-gates-closed-raising-the-question-of-what-universities-owe-their-neighborhoods) \u2022 Nov. 27, 2026, 3:00 AM ET (U.S. News & World Report)\n\n[India sitting on 'economic disaster': Rahul Gandhi at Columbia University](https://www.thehindu.com/news/national/india-sitting-on-economic-disaster-rahul-gandhi-at-columbia-university/article71714437.ece) \u2022 Nov. 17, 2026, 10:56 PM ET (The Hindu)\n\nShow less\n\n**Columbia University** , major private institution of [higher education](https://www.britannica.com/topic/higher-education) in [New York](https://www.britannica.com/place/New-York-City) , [New York](https://www.britannica.com/place/New-York-state) , U.S. It is one of the eight [Ivy League](https://www.britannica.com/topic/Ivy-League) schools, widely regarded for their high academic standards, selectivity in admissions, and social [prestige](https://www.merriam-webster.com/dictionary/prestige) .\n\nFounded in 1754 as King\u2019s College, it was renamed Columbia College when it reopened in 1784 after the [American Revolution](https://www.britannica.com/event/American-Revolution) . It became Columbia University in 1912. Columbia College was the undergraduate [liberal arts](https://www.britannica.com/topic/liberal-arts) school for men until 1983, when women began to be admitted. Besides Columbia College, the [university](https://www.britannica.com/topic/university) includes two other undergraduate schools (the School of Engineering and Applied Science and the School of General Studies) and the [affiliated](https://www.merriam-webster.com/dictionary/affiliated) Barnard and Teachers colleges.\n\n[Barnard College](https://www.britannica.com/topic/Barnard-College) , one of the [Seven Sisters](https://www.britannica.com/topic/Seven-Sisters-college-organization) schools, was founded in 1889 (when it also became affiliated with Columbia); it remains an undergraduate liberal arts school for women only. The college was named for Columbia\u2019s 10th president, [Frederick Barnard](https://www.britannica.com/biography/Frederick-Barnard) , whose campaign to have women admitted to Columbia resulted in a [Collegiate](https://www.merriam-webster.com/dictionary/Collegiate) Course for Women in the early 1880s. Women completing the curriculum were awarded a diploma from Columbia, but they had to pursue their courses of study independently. The program was soon abandoned, leading to the establishment of Barnard. The college moved to its present location, across the street from Columbia in the Morningside Heights section of [Manhattan](https://www.britannica.com/place/Manhattan-New-York-City) , in 1898.\n\nHow Everything Works Logo\n\nDiscover how ordinary objects work, and expand your understanding of the familiar.\n\nHow Everything Works Image\n\n\" height=\"20\" alt=\"HEW Logo\">\n\nThank you for signing up!\"\n\n[Back to homepage](https://www.britannica.com/?abExternalOpen=true)\n\nBy clicking \"Sign Up\", you consent to the Britannica [Privacy Policy](https://corporate.britannica.com/privacy-policy?abExternalOpen=true) and [Terms of Use](https://corporate.britannica.com/termsofuse.html?abExternalOpen=true) .\n\nMost courses at the university are open to students of both colleges, and their cultural resources are shared. Upon graduation, a Barnard student receives her degree from Columbia. Total enrollment (excluding Barnard and Teachers colleges) is about 32,000; enrollment at Barnard is about 2,500 and at Teachers about 5,000.\n\nShaped by the [dynamic](https://www.merriam-webster.com/dictionary/dynamic) [culture](https://www.merriam-webster.com/dictionary/culture) of New York City, Columbia has been less affected by tradition than other private Eastern universities of comparable age and esteem. From the outset it differed from other colleges in its heavier emphasis on such subjects as commerce, government, and navigation. It has numerous strong graduate and professional schools and various institutes for research and advanced study that have a [cosmopolitan](https://www.merriam-webster.com/dictionary/cosmopolitan) outlook. Its [Teachers College](https://www.britannica.com/place/Teachers-College) (1887), with the city for a laboratory, is one of the best known in the nation, and the College of Physicians and Surgeons (1767), together with the Presbyterian Hospital and allied institutions, forms the nucleus of o",
+  "https://facultyhandbook.columbia.edu/content/chronology": "[Columbia University in the City of New York](https://www.columbia.edu/)\n\nToggle search\n\n* + \n    + - \n                -\n\nColumbia University\n\n[Faculty Handbook](https://facultyhandbook.columbia.edu/)\n\nToggle search\n\n* + \n    + - \n                -\n* \n*\n\n## Main navigation expanded\n\n* [**The University**](https://facultyhandbook.columbia.edu/content/university)\n* [**Policies**](https://facultyhandbook.columbia.edu/content/policies-and-rules)\n* [**Officers of Instruction**](https://facultyhandbook.columbia.edu/content/officers-instruction)\n* [**Officers of Research**](https://facultyhandbook.columbia.edu/content/officers-research)\n* [**Benefits**](https://facultyhandbook.columbia.edu/content/benefits-officers-instruction-and-research)\n* [**Student Officers**](https://facultyhandbook.columbia.edu/content/student-officers)\n* [**Visitors**](https://facultyhandbook.columbia.edu/content/visitors)\n* [**Appendices**](https://facultyhandbook.columbia.edu/content/appendices)\n\nFaculty Handbook\n\nYou are here:\n\n1. [Home](https://facultyhandbook.columbia.edu/)\n2. [The University](https://facultyhandbook.columbia.edu/content/university)\n3. Chronology\n\n# Chronology\n\n1754\n    King's College founded; 1784, name changed to Columbia College\n\n    1767\n    School of Medicine established; 1813, merged with College of Physicians and Surgeons; 1814, disaffiliated from the College; 1860, informal reaffiliation; 1891, College of Physicians and Surgeons incorporated into Columbia University as its medical school; 2017, renamed the Columbia University Roy and Diana Vagelos College of Physicians and Surgeons\n\n    1857\n    Columbia College moved to Forty-Ninth Street and Madison Avenue\n\n    1858\n    School of Law established\n\n    1864\n    School of Mines established; 1896, became School of Mines, Engineering, and Chemistry; 1926, renamed School of Engineering; 1961, became School of Engineering and Applied Science; since 1997, The Fu Foundation School of Engineering and Applied Science\n\n    1880\n    Faculty of Political Science established, followed by Faculty of Philosophy in 1890, and Faculty of Pure Science in 1892; 1979, merged as the Graduate School of Arts and Sciences\n\n    1887\n    School of Library Economy founded; 1889, disaffiliated and transferred to State Library in Albany as New York State Library School; 1926, merged with Library School of New York Public Library and reintegrated into the University as School of Library Service; 1993, closed\n\n    1896\n    School of Architecture established; 1973, renamed Graduate School of Architecture and Planning; since 1986, Graduate School of Architecture, Planning and Preservation\n\n    1896\n    Trustees changed the name of the institution to Columbia University\n\n    1897\n    University moved to Morningside Heights\n\n    1898\n    Affiliation agreement with Teachers College incorporated it into the University\n\n    1900\n    Affiliation agreement with Barnard College incorporated it into the University\n\n    1904\n    Extension Teaching established; 1921, renamed University Extension; since 1947, School of General Studies\n\n    1906\n    School of Fine Arts established; 1914, dissolved; 1948, Schools of Dramatic Arts and of Painting and Sculpture established; 1958, became Program in the Arts; since 1965, School of the Arts\n\n    1912\n    University name legally changed to The Trustees of Columbia University in the City of New York by order of the Supreme Court of New York State\n\n    1912\n    School of Journalism established; 1935, became Graduate School of Journalism\n\n    1916\n    School of Business established; 1949, became Graduate School of Business\n\n    1917\n    School of Dental and Oral Surgery established; 1923, New York College of Dental and Oral Surgery merged with the School; 2006, renamed College of Dental Medicine\n\n    1921\n    Institute of Public Health established; 1926, renamed DeLamar Institute of Public Health of the College of Physicians and Surgeons; 1945, became School of Public Health and Administrative Medicine; 1972, renamed School of Public Health; 1998, renamed the Mailman School of Public Health\n\n    1921\n    Permanent affiliation agreement with Presbyterian Hospital; with merger with the New York Hospital in 1998, became the New York-Presbyterian Hospital\n\n    1924\n    Affiliation agreement with the New York State Psychiatric Institute\n\n    1928\n    College of Physicians and Surgeons moved from Tenth Avenue between Fifty-Ninth and Sixtieth Streets to Washington Heights with the opening of the Columbia-Presbyterian Medical Center; 2004, renamed Columbia University Medical Center; 2017, renamed Columbia University Irving Medical Center (CUIMC)\n\n    1928\n    Affiliation agreement with Union Theological Seminary\n\n    1937\n    School of Nursing of Presbyterian Hospital incorporated into the University as Department of Nursing of the Faculty of Medicine; 1974, became School of Nursing\n\n    1940\n    Affiliation agreement with New York School of Social Work (founded in 1898 as the Summer School in Philanthropic Work); 1959, incorporated into the University; 1963, renamed Columbia University School of Social Work\n\n    1946\n    School of International Affairs established; 1981, renamed School of International and Public Affairs\n\n    1992\n    Faculty of Arts and Sciences established\n\n    2000\n    Faculties of Health Sciences, Nursing, and Public Health established\n\n    2002\n    School of Continuing Education established; 2015, renamed School of Professional Studies\n\n    2016\n    Manhattanville campus in West Harlem established\n\n    2020\n    Climate School established\n\n_**Next Section:**_ [Administration](https://facultyhandbook.columbia.edu/content/administration \"Administration\")\n\n_Updated October 18, 2022_\n\nOffice of the Vice Provost for Faculty Affairs 535 West 116th Street, 310 Low Memorial Library | Mail Code 4326 \u00b7 New York, NY 10027\n\n## Phone\n\n[(212) 854-2255](tel:2128542255)\n\n* \n\n*\n\n[Columbia University Columbia University Logo](http://www.columbia.edu/)\n\nBack to Top\n\nClose",
+  "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Columbia_University": "Main menu\n\nMain menu\n\nmove to sidebar hide\n\nDisplay Options\n\n[Wikisource](https://en.wikisource.org/wiki/Main_Page)\n\n[Search](https://en.wikisource.org/wiki/Special:Search \"Search Wikisource [f]\")\n\nSearch\n\nAppearance\n\n* [Donate](https://donate.wikimedia.org/?wmf_source=donate&wmf_medium=sidebar&wmf_campaign=en.wikisource.org&uselang=en)\n* \n* \n\nPersonal tools\n\n* [Donate](https://donate.wikimedia.org/?wmf_source=donate&wmf_medium=sidebar&wmf_campaign=en.wikisource.org&uselang=en)\n* \n* \n\n# 1911 Encyclop\u00e6dia Britannica/Columbia University\n\nAdd languages\n\n[Add links](https://www.wikidata.org/wiki/Special:EntityPage/Q84644665 \"Add interlanguage links\")\n\n* [Page](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Columbia_University \"View the content page [c]\")\n* [Source](https://en.wikisource.org/wiki/Index:EB1911_-_Volume_06.djvu \"Scanned edition used to establish this text\")\n* [Discussion](https://en.wikisource.org/w/index.php?title=Talk:1911_Encyclop%C3%A6dia_Britannica/Columbia_University&action=edit&redlink=1 \"Discussion about the content page (page does not exist) [t]\")\n\nEnglish\n\n* [Read](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Columbia_University)\n* [Edit](https://en.wikisource.org/w/index.php?title=1911_Encyclop%C3%A6dia_Britannica/Columbia_University&action=edit \"Edit this page [e]\")\n* [View history](https://en.wikisource.org/w/index.php?title=1911_Encyclop%C3%A6dia_Britannica/Columbia_University&action=history \"Past revisions of this page [h]\")\n\nTools\n\nTools\n\nmove to sidebar hide\n\nActions\n\n* [Read](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Columbia_University)\n* [Edit](https://en.wikisource.org/w/index.php?title=1911_Encyclop%C3%A6dia_Britannica/Columbia_University&action=edit \"Edit this page [e]\")\n* [View history](https://en.wikisource.org/w/index.php?title=1911_Encyclop%C3%A6dia_Britannica/Columbia_University&action=history \"Past revisions of this page [h]\")\n\nGeneral\n\n* [What links here](https://en.wikisource.org/wiki/Special:WhatLinksHere/1911_Encyclop%C3%A6dia_Britannica/Columbia_University \"A list of all wiki pages that link here [j]\")\n* [Related changes](https://en.wikisource.org/wiki/Special:RecentChangesLinked/1911_Encyclop%C3%A6dia_Britannica/Columbia_University \"Recent changes in pages linked from this page [k]\")\n* [Permanent link](https://en.wikisource.org/w/index.php?title=1911_Encyclop%C3%A6dia_Britannica/Columbia_University&oldid=14012159 \"Permanent link to this revision of this page\")\n* [Page information](https://en.wikisource.org/w/index.php?title=1911_Encyclop%C3%A6dia_Britannica/Columbia_University&action=info \"More information about this page\")\n* [Cite this page](https://en.wikisource.org/w/index.php?title=Special:CiteThisPage&page=1911_Encyclop%C3%A6dia_Britannica%2FColumbia_University&id=14012159&wpFormIdentifier=titleform \"Information on how to cite this page\")\n* [Get shortened URL](https://en.wikisource.org/w/index.php?title=Special:UrlShortener&url=https%3A%2F%2Fen.wikisource.org%2Fwiki%2F1911_Encyclop%25C3%25A6dia_Britannica%2FColumbia_University)\n* [Switch to legacy parser](https://en.wikisource.org/w/index.php?title=1911_Encyclop%C3%A6dia_Britannica/Columbia_University&useparsoid=0)\n\nPrint/export\n\n* Printable version\n* [Download EPUB](https://ws-export.wmcloud.org/?format=epub&lang=en&page=1911_Encyclop%C3%A6dia_Britannica%2FColumbia_University \"Download an EPUB version of this work\")\n* [Download MOBI](https://ws-export.wmcloud.org/?format=mobi&lang=en&page=1911_Encyclop%C3%A6dia_Britannica%2FColumbia_University \"Download a MOBI version of this work\")\n* [Download PDF](https://ws-export.wmcloud.org/?format=pdf&lang=en&page=1911_Encyclop%C3%A6dia_Britannica%2FColumbia_University \"Download a PDF version of this work\")\n* [Other formats](https://ws-export.wmcloud.org/?lang=en&title=1911_Encyclop%C3%A6dia_Britannica%2FColumbia_University \"Open a form to choose other formats and fonts etc.\")\n\nIn other projects\n\n* [Wikidata item](https://www.wikidata.org/wiki/Special:EntityPage/Q84644665 \"Link to connected data repository item [g]\")\n\nAppearance\n\nmove to sidebar hide\n\n[Download](https://ws-export.wmcloud.org/?format=epub&lang=en&page=1911_Encyclop%C3%A6dia_Britannica%2FColumbia_University \"Download an EPUB version of this work\")\n\nFrom Wikisource\n\n< [1911 Encyclop\u00e6dia Britannica](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica \"1911 Encyclop\u00e6dia Britannica\")\n\n| | | | | | |\n| --- | --- | --- | --- | --- | --- |\n\n\u2190\n\n[Columbia River](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Columbia_River \"1911 Encyclop\u00e6dia Britannica/Columbia River\")\n\n[1911 _Encyclop\u00e6dia Britannica_](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica \"1911 Encyclop\u00e6dia Britannica\") , [Volume 6](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Volume_6 \"1911 Encyclop\u00e6dia Britannica/Volume 6\") Columbia University\n\n[Columbine (pantomime)](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Columbine_\\(pantomime\\) \"1911 Encyclop\u00e6dia Britannica/Columbine (pantomime)\")\n\n\u2192\n\n* [Related Portals](https://en.wikisource.org/wiki/Portal:Portals \"Portal:Portals\") [related portals](https://en.wikisource.org/wiki/Portal:Portals \"Portal:Portals\") : [New York](https://en.wikisource.org/wiki/Portal:New_York \"Portal:New York\")\n* [Sister Projects](https://en.wikisource.org/wiki/Special:SiteMatrix \"Special:SiteMatrix\") [sister projects](https://en.wikisource.org/wiki/Special:SiteMatrix \"Special:SiteMatrix\") : [Wikipedia article](https://en.wikipedia.org/wiki/Columbia%20University \"w:Columbia University\") , [Wikidata item](https://www.wikidata.org/wiki/Q84644665 \"d:Q84644665\")\n\n**See also** [Columbia University](https://en.wikipedia.org/wiki/Columbia%20University \"w:Columbia University\") on [Wikipedia](https://en.wikipedia.org/wiki/Main_Page \"w:Main Page\") ; [the 1922 update](https://en.wikisource.org/wiki/1922_Encyclop%C3%A6dia_Britannica/Columbia_University \"1922 Encyclop\u00e6dia Britannica/Columbia University\") ; and our [1911 Encyclop\u00e6dia Britannica disclaimer](https://en.wikisource.org/wiki/Wikisource:WikiProject_1911_Encyclop%C3%A6dia_Britannica/Project_Disclaimer \"Wikisource:WikiProject 1911 Encyclop\u00e6dia Britannica/Project Disclaimer\") .\n\n549834 [1911 _Encyclop\u00e6dia Britannica_](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica \"1911 Encyclop\u00e6dia Britannica\") , [Volume 6](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Volume_6 \"1911 Encyclop\u00e6dia Britannica/Volume 6\") \u2014 Columbia University\n\n\u200b **COLUMBIA UNIVERSITY,** one of the oldest and most important of the higher institutions of learning in the United States, located for the most part on Morningside Heights, New York city. It embraces Columbia College, founded as King\u2019s College in 1754; a school of medicine (the College of Physicians and Surgeons) founded in 1767, in West 59th Street; a school of law, founded in 1858; schools of applied science, including a school of mines and schools of chemistry and engineering, separately organized in 1896; a school of architecture, organized in 1881; graduate schools of political science, organized in 1880, philosophy, organized in 1890, and pure science, organized in 1892; and a school of journalism; closely affiliated with it are the College of Pharmacy, founded in 1829, in West 68th Street; Teachers\u2019 College, founded in 1886, as the New York College for the Training of Teachers, and essentially a part of the university since 1899; and Barnard College (for women) founded in 1889, and essentially a part of the university since 1900. Reciprocal relations also exist between the university and both the General Theological Seminary of the Protestant Episcopal Church and the Union Theological Seminary, thus practically adding to the university a theological department. Columbia also nominates the American professors who lecture at German universities by the reciprocal arrangement made in 1905, the German professors lecturing in America being nominated by the Prussian ministry of education. Women are now admitted to all the university courses except those in law, medicine, technology and architecture. Since 1900 a summer session has been held for six weeks and attended largely by teachers. Teachers and others, under the direction of the Teachers\u2019 College, are afforded an opportunity to pursue courses _in absentia_ and so meet some of the requirements for an academic degree or a teacher\u2019s diploma. All students of good ability are enabled to complete the requirements for the bachelor\u2019s degree together with any one of the professional degrees by six years of study at the university. Several courses of lectures designed especially for the public\u2014notably the Hewitt Lectures, in co-operation with Cooper Union\u2014are delivered at different places in the city and at the university.\n\nIn 1908 there were in Columbia University in all departments 609 instructors and 4096 students; of these 420 were in Barnard College, 850 were in the Teachers\u2019 College, and 229 were in the College of Pharmacy. The numerous University publications \u200b include works embodying the results of original research published by the University Press; \u201cStudies\u201d published in the\nform of a series by each of several departments, various periodicals\nedited by some members of the faculty, such as the _Columbia University Quarterly_ , the _Political Science Quarterly_ ,\nand the _School of Mines Quarterly_ ; and several papers or\nperiodicals published by the students, among which are the _Columbia Spectator_ , a daily paper, the _Columbia Law Review_ ,\nthe _Columbia Monthly_ and the _Columbia Jester_ .\n\nWith two or three unimportant exceptions the buildings of\nthe university on Morningside Heights have been erected since\n1896\\. They include, besides the several department buildings,\na library building, a university hall (with gymnasium), Earl\nHall (for social purposes), St Paul\u2019s chapel (dedicated in 1907),\ntwo residence halls for men, and one for women. The library\ncontains about 450,000 volumes exclusive of duplicates and\nunbound pamphlets. The highest authority in the government\nof the institution is vested in a board of twenty-four trustees,\nvacancies in which are filled by co-optation; but the immediate\neducational interests are directed largely by the members of the\nuniversity council, which is composed of the president of the\nuniversity, the dean and one other representative from the\nfaculty of each school. The institution is maintained by the\nproceeds from an endowment fund exceeding $15,000,000, by\ntuition fees ranging, according to the school, from $150 to $250\nfor each student, and by occasional gifts for particular objects.\n\nThe charter (1754) providing for the establishment of King\u2019s\nCollege was so free from narrow sectarianism as to name ministers\nof five different denominations for ex-officio governors, and the\npurpose of the institution as set forth by its first president,\nDr Samuel Johnson (1696\u20131772) was about as broad as that\nnow realised. In 1756 the erection of the first building was\nbegun at the lower end of Manhattan Island, near the Hudson,\nand the institution prospered from the beginning. From 1776\nto 1784, during the War of Independence, the exercises of the\ncollege were suspended and the library and apparatus were\nstored in the New York city hall. In 1784 the name was changed\nto Columbia College, and an act of the legislature was passed for\ncreating a state university, of which Columbia was to be the\nbasis. But the plan was not a success, and three years later, in\n1787, the act was repealed and the administration of Columbia\nwas entrusted to a board of trustees of which the present board\nis a successor. In 1857 there was an extensive re-organization\nby which the scope of the institution was much enlarged, and at\nthe same time it was removed to a new site on Madison Avenue\nbetween 49th and 50th Streets. From 1890 to 1895 much\ncentralization in its administration was effe",
+  "https://secretary.columbia.edu/sites/default/files/content/University%20Statutes_January2022.pdf": "# CHARTERS AND STATUTES\n\n## Columbia University\n\n### in the City of New York\n\nEdition of April 6, 1959 With Amendments as of January 2022\n\nThe Charters and Statutes are maintained by The Office of the Secretary 211 Low Memorial Library 535 West 116th Street, MC 4324 New York, NY 10027 212-854-5017 (voice) secretary@columbia.edu http://www.columbia.edu/cu/secretary\n\niii\n\n### CONTENTS\n\n**Preface**\n\n### v\n\n**Part One** **Charters (in brief)**\n\nof 1754 ..................................................................................... 3\n\nof 1784 ..................................................................................... 3\n\nof 1787 ..................................................................................... 3\n\nof 1810 ..................................................................................... 3\n\nChange of Corporate Name ...................................................... 9\n\n**Part Two** **Statutes**\n\nI The President ........................................................ 13\n\nII The University Senate ............................................ 16\n\nIII Faculties and Administrative Boards .................... 29\n\nIV Departments .......................................................... 32\n\nV Officers of Administration ..................................... 35\n\nVI Officers of Instruction and Research .................... 39\n\nVII Code of Academic Freedom and Tenure .............. 53\n\nVIII Retirement Program and Employee Benefits ....... 72\n\nIX The Libraries ......................................................... 74\n\nX Religious Activities ................................................. 76\n\nXI Columbia College ................................................... 79\n\nXII Faculty of Law ...................................................... 80\n\nXIII Faculty of Medicine (College of\n\nPhysicians and Surgeons) .................................. 82\n\nXIV Faculty of Engineering and Applied Science ........ 84\n\nXV Graduate School of Arts and Sciences .................. 86\n\nXVI [Deleted] .................................................................. 90\n\nXVII Faculty of Architecture, Planning\n\nand Preservation ................................................ 91\n\nXVIII Faculty of Journalism ............................................ 92\n\nXIX Faculty of Business ................................................. 93\n\nXX Faculty of Dental Medicine .................................... 94\n\niv\n\nXXI Faculty of Climate ..................................................... 96\n\nXXII Faculty of General Studies ..................................... 97\n\nXXIII Barnard College ...................................................... 98\n\nXXIV Teachers College .................................................... 102\n\nXXV Faculty of Professional Studies ............................. 105\n\nXXVI Union Theological Seminary ................................. 106\n\nXXVII Faculty of Social Work ........................................... 107\n\nXXVIII International Studies.............................................. 108\n\nXXIX Faculty of Arts and Sciences .................................. 110\n\nXXX Faculty of the Arts .................................................. 112\n\nXXXI Faculty of Nursing .................................................. 113\n\nXXXII Faculty of Public Health ........................................ 114\n\nXXXIII Faculty of Health Sciences ..................................... 115\n\nXXXIV Summer Session ..................................................... 117\n\nXXXV Institutes ................................................................. 118\n\nXXXVI The American Assembly......................................... 119\n\nXXXVII Fees ......................................................................... 120\n\nXXXVIII Students ................................................................. 122\n\nXXXIX Academic Calendar ................................................ 124\n\nXL Academic Costume ................................................. 126\n\nXLI [Deleted] .................................................................. 129\n\nXLII Foundations ............................................................ 130\n\nXLIII Externally Funded Research and Instruction ....... 132\n\nXLIV Rules of University Conduct .................................. 136\n\nXLV Amendments ........................................................... 160\n\nIndex ................................................................................ 161\n\n### PREFACE\n\nSo far as can be ascertained, this is the forty-eighth edition of the Statutes of King\u2019s College, Columbia College, and Columbia Univer- sity, which comprise a consecutive series covering a period of 205 years. The first Statutes were adopted by the Governors of the College of the Province of New York in the City of New York in America on June 3, 1755, and they are entered in full on the minutes of that date. These Statutes were revised in 1763. Subsequent editions were published in 1785, 1788, 1811, 1816, 1821, 1827, 1830, 1836, 1843, 1848, 1851, 1853, 1856, 1857, 1859, 1860, 1865, 1866, 1870, 1874, 1878, 1880, 1882, 1884, 1885, and 1887.\n\nIn 1890 an exhaustive study was made of the then existing Stat- utes and of all previous legislation of the Trustees as far back as 1820, with a view to the codification of the Statutes, resolutions, and administrative practice, and for the purpose of establishing the prac- tice of embodying in the Statutes and Bylaws all resolutions of con- tinuous operation. A complete revision of the Statutes had become necessary at this time owing to the fact that the College had grown into a university and had thereby become a far more complex organi- zation, calling for definitions and delimitations of power as to offices, schools, and departments. As the result of this study, a revised edition of the Statutes was published in 1892, and at the same time much obsolete legislation was repealed.\n\nSince 1890 the Statutes have been printed with amendments in 1891, 1892, 1894, 1896, 1897, 1899, 1900, 1902, 1905, 1908, 1909, 1911, 1916, 1922, 1926, 1930, 1938, 1947, 1952, and 1956, and, as contained in the present edition, they constitute the organic adminis- trative law of the University as it now exists.\n\nGeorge E. Warren, Clerk April 1959\n\n\\* \\* \\* \\*\n\nv\n\n### **Part one\u2013charters**\n\n### (in brief)\n\nPart One\u2014Charters (in brief) 1\n\n### **charters**\n\nOn October 31, 1754, in the twenty-eighth year of the reign of George II, a royal charter was granted by Letters Patent to the Governors of the College of the Province of New York, in the City of New York, in America, creating them a \u201cBody Corporate to erect and maintain a col- lege to be known as King\u2019s College for the Instruction and Education of Youth in the Learned Languages and Liberal Arts and Sciences\u201d; with power to elect their successors, to hold property, to appoint a president, fellows, professors, and tutors, and to confer degrees.\n\nThis charter remained in force until May 1, 1784, when the Legis-\n\nlature, at its first session after the adoption of the Constitution of the\n\nState of New York, passed an act entitled \u201cAn Act for granting certain\n\nprivileges to the college heretofore called King\u2019s College, for altering\n\nthe name and charter thereof, and erecting a university within this\n\nstate.\u201d\n\nBy the terms of this act the franchises and property of the Gover- nors of King\u2019s College were vested in a corporation styled the Regents of the University of the State of New York, who were thereby empow- ered to appoint a president and professors and to make ordinances for the government of King\u2019s College, the name of which was changed to Columbia College, and of such other colleges as they should found, composing the University.\n\nThis act was repealed by \u201cAn Act to institute an university within this state and for other purposes therein mentioned,\u201d which was passed April 13, 1787, largely through the efforts of Alexander Hamilton, then a member of the Legislature, and a regent of the University. By the terms of the repealing act, the original charter granted to the Governors of King\u2019s College was amended, ratified, and confirmed, and the fran- chises and property formerly enjoyed by the Governors of King\u2019s Col- lege were vested in the Trustees of Columbia College in the City of New York, who were named in the act and declared and constituted Trustees of Columbia College, in perpetual succession, according to the true intent and meaning of said charter.\n\nOn March 23, 1810, the original charter was further amended by the following act:\n\ncharters 3\n\n4 charters\n\nAn Act Relative to Columbia College\n\nin the City of New York\n\n[Laws of 1810\u2014Chapter 85]\n\nWHEREAS the Trustees of Columbia College in the City of New\n\nYork have represented, that sundry impediments to their trust, and\n\nto the interest of literature in the college, are found by experience\n\nfrom certain restrictions and defects in their charter, and have prayed\n\nrelief, and that their charter, when amended, may be comprised in\n\none act: Therefore,\n\nI. Be it enacted by the people of the State of New York repre- sented in Senate and Assembly, That John H. Livingston, Richard Varick, Brockholst Livingston, Abraham Beach, John Lawrence, Gershom Seixas, Richard Hairson, John Watts, William Moore, Cornelius I. Bogart, John M. Mason, Edward Dunscomb, George C. Anthon, John N. Abeel, James Tillary, John H. Hobart, Benjamin Moore, Egbert Benson, Gouverneur Morris, Jacob Radcliff, Rufus King, Samuel Miller, Oliver Wolcott, and John B. Romeyn, the present Trustees of the said college, and their successors, shall be and remain forever hereafter, a body politic and corporate, in fact and in name, by the name of The Trustees of Columbia College in the City of New York, and by that name shall and may have continual succession for ever hereafter, and shall be able in law to sue and be sued, implead and be impleaded, answer and be answered unto, defend and be defended, in all courts and places whatsoever, and may have a common seal, and may change and alter the same at their pleasure, and also, shall be able in law to take by purchase, gift, grant, devise, or in any other manner, and to hold any real and personal estate whatsoever; Provided always, The clear yearly value of the real estate to be so acquired, shall not exceed the sum of twenty thousand dollars; and also that they and their successors shall have power to give, grant, bargain, sell, demise, or otherwise dispose of, all or any part of the said real and personal estate, as to them shall seem best for the interest of the said college.\n\ncharters 5\n\nII. And be it further enacted, That the said Trustees, and their successors, shall forever here-after have full power and author- ity to direct and prescribe the course of study, and the disci- pline to be observed in the said college, and also to select by ballot or otherwise, a president of the said college, who shall hold his office during good behavior; and such professor or professors, tutor or tutors, to Tutors, and assist the President in the government and education Officers of the students belonging to the said college, and such other officer or offi- cers, as to the said Trustees shall seem meet, all of whom shall hold their offices during the pleasure of the Trustees; Pro- vided always, That no such professors, tutor, or other assistant officer shall be Trustee.\n\nIII. And be it further enacted, That if complaint shall be made in writing to the said Trustees, or their successors, by any mem- ber of the said corporation of any misbehavior in office by the President, it shall be lawful for the said Trustees, or their suc- cessors, from time to time, upon examination, and such due proof of misbehavior, to suspend or discharge such President, and to appoint another in his place.\n\nIV. And be it further enacted, That eleven of the said Trustees, lawfully convened, as is hereinafter directed, shall be a quo- rum for the despatch of al",
+  "https://c250.columbia.edu/c250_forum/question_of_the_week/archive_16.html": "| | | |\n| --- | --- | --- |\n\n| |Curious about Columbia? | |\n| --- | --- | --- |\n| | | |\n\n| |_Q: How did Columbia get its name?_ | |\n| --- | --- | --- |\n| | | |\n\n| | | | | |\n| --- | --- | --- | --- | --- |\n| |Originally founded as King's College in 1754 by royal charter of England's King George II, what is now Columbia University suspended instruction in 1776. In 1784, Governor DeWitt Clinton, Mayor James Duane and Assemblyman Alexander Hamilton revived the former Anglican institution by persuading the New York Legislature to create a \"state university\" that would assume the property of King's College under a new charter and a new name. The name, Columbia College, reflected a desire to appear to be a new world, non-British (that is to say, republican), more public and statewide institution\u2014particularly since most of the College's governors, faculty, and students sided with the crown during the Revolutionary War. | | |\n\n| |**Question of the Week archive** | |\n| --- | --- | --- |\n| |\\-- Choose a Question -- Q: Which one-time Columbia student recorded one of the best-selling records in history? Q: Which prominent Columbian was a Republican Party candidate for the presidency and the vice presidency? Q: Which Columbian delivered the keynote address at the 2004 Democratic National Convention? Q: Which Columbian wrote speeches for President Richard M. Nixon and then became a famous television personality? Q: Which Columbian published a best seller at the age of 93? Q: Which Columbian and Founding Father died in a duel 200 years ago? Q: Which Columbian helped to draft the Declaration of Independence? Q: Which three Columbians were key figures in the Harlem Renaissance? Q: Who was the first chairman of the Columbia Trustees and in what other capacity did he serve New York? Q: Which Columbian influenced international laws governing warfare? Q: What role did Columbians play in the landmark U.S. Supreme Court case that ended school segregation? Q: Which Columbian holds the record for longevity of service in the United States House of Representatives? Q: Which architect associated with Columbia gave the United States Postal Service its unofficial motto? Q: Which Columbian served as the Republic of China's first prime minister? Q: What 1950s-style band formed at Columbia in the late 1960s? Q: How many Columbians are, literally, on the money? Q: Which Columbian is credited with inventing the flush toilet? Q: Which Columbian served as personal physician to the father of our country? Q: How many Columbians have been president of the United States? Q: Which Beatle was quoted by a Columbia president at commencement? Q: How did Columbia get its name? Q: What New York City landmark was built on land given to Columbia in 1814? Q: Which Columbian cast a legislative vote against U.S. military action in Vietnam? Q: Which famous New York publishing houses were founded by Columbians? Q: How did Columbia's mascot come to introduce Hollywood movies? Q: What is the biggest victory in Lions football history? Q: What Revolutionary War battle was fought on the site of today's Morningside Heights campus? Q: Which remarkable Columbian had Horatio Alger as a tutor? Q: Which Columbian was the first to map the ocean floor using sonar? Q: Which Columbia social scientist devised the concept of the focus group? Q: What nonconformist 20th Century social and artistic movement was born at Columbia University? Q: Which three Columbians were key figures in the Harlem Renaissance? Q: What Columbian invented FM radio? Q: How many Columbia alumni are in the Baseball Hall of Fame? Q: For which Columbian did Jerome Kern and Oscar Hammerstein II write a song? Q: Who served as the inspiration for the face of Alma Mater? | |\n\n| | | |\n| --- | --- | --- |\n\n| |Stand Columbia  \nThe first single-volume interpretive history of the University in a hundred years. [](http://c250.columbia.edu/c250_celebrates/books/stand_columbia.html)  \n  \nColumbia Through Time  \nThe first 250 years. [](http://c250.columbia.edu/c250_celebrates/people_and_ideas/index.html)  \n  \nAhead of their time Historic and contemporary Columbians who have shaped the world and how we see it. [](https://c250.columbia.edu/c250_celebrates/remarkable_columbians/index.html) | |\n| --- | --- | --- |\n\n| | | |\n| --- | --- | --- |\n\n| | | | |\n| --- | --- | --- | --- |\n| | | | |\n| | | | |\n| |[C250 Celebrates](https://c250.columbia.edu/c250_celebrates) | [C250 Perspectives](https://c250.columbia.edu/c250_perspectives) | [C250 Forum](https://c250.columbia.edu/c250_forum) | [C250 Events](https://c250.columbia.edu/c250_events) | [C250 To Go](https://c250.columbia.edu/c250_to_go) |  \n\n| | | |",
+  "https://www.nytimes.com/1960/04/17/archives/alfred-a-knopf-inc-was-founded-by-a-man-who-gave-time-to-authors.html": "In the eighteen months he stayed with that job, he promoted Conrad's works enthusiastically. Later, George H. Doran, the publisher, said: \"To Knopf more than any one person, Conrad owes his fame and popularity, and the reading public a debt of gratitude.\" Company Founded in 1915 Mr. Knopf and Blanche Wolf founded Alfred A. Knopf, Inc., in 1915. The next year they were married. Mrs."
+ },
+ "item": {
+  "id": "frames_558",
+  "question": "Use this information: -The Dragonfly Sea is a novel by Yvonne Adhiambo Owuor. -It has a publisher. -The publisher has two co-founders.  What was the original name of the university where the male co-founder of this publisher studied?",
+  "gold": "King's College",
+  "reasoning_types": "Multiple constraints | Post processing",
+  "kind": "factual"
+ }
+}

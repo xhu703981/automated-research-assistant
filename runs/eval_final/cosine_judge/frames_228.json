@@ -1,0 +1,1029 @@
+{
+ "objective": "The US Naval ship that sunk in Havana Harbor on February 15, 1898, is named for a state that was admitted to the Union while what woman was serving as First Lady?",
+ "kind": "factual",
+ "config": {
+  "filter": "cosine+judge",
+  "max_rounds": 3,
+  "max_fetches": 100,
+  "min_notes_per_subq": 2,
+  "stall_threshold": 2,
+  "min_subq": 3,
+  "max_subq": 5,
+  "search_results": 20,
+  "cosine_top_k": 6,
+  "passages_per_page": 3,
+  "chunk_chars": 1000,
+  "page_max_chars": 12000,
+  "judge_batch": 16,
+  "relevance_threshold": 1.0,
+  "max_passages_to_extractor": 8,
+  "answered_threshold": 0.7,
+  "covered_threshold": 0.5,
+  "quality_drop_max": 0.5,
+  "order_by_score": false,
+  "concurrency": 8,
+  "exclude_url_substrings": [
+   "huggingface.co",
+   "frames-benchmark",
+   "google/frames",
+   "kaggle.com"
+  ]
+ },
+ "provider": "parallel",
+ "extractor": "chained",
+ "embedder": "local:BAAI/bge-small-en-v1.5",
+ "status": "complete",
+ "rounds": 3,
+ "answer": "The US Naval ship that sunk in Havana Harbor on February 15, 1898, is named for the state of Maine, which was admitted to the Union while Elizabeth Kortright Monroe was serving as First Lady.",
+ "report": "# USS Maine and the First Lady\n\n**Answer:** The US Naval ship that sunk in Havana Harbor on February 15, 1898, is named for the state of Maine, which was admitted to the Union while Elizabeth Kortright Monroe was serving as First Lady.\n\n## Summary\nThe American battleship USS Maine exploded and sank in Havana Harbor on February 15, 1898 [1, 2, 3, 4, 5, 6]. The ship was named for the state of Maine [7, 8, 9, 10]. Maine was admitted to the United States as the 23rd state on March 15, 1820 [11, 12, 13, 14, 15, 16]. The First Lady of the United States during the period of March 4, 1817, to March 4, 1825, was Elizabeth Kortright Monroe [17, 18, 19]. Therefore, Maine was admitted to the Union while Elizabeth Kortright Monroe was serving as First Lady.\n\n## Key findings\n*   The USS Maine, an American battleship, sank in Havana Harbor on February 15, 1898, following an explosion [1, 2, 3, 4, 5, 6].\n*   The USS Maine was named after the state of Maine [7, 8, 9, 10].\n*   Maine was admitted to the Union as the 23rd state on March 15, 1820 [11, 12, 13, 14, 15, 16].\n*   Elizabeth Kortright Monroe served as the First Lady of the United States from 1817 to 1825 [17, 18, 19].\n\n## Gaps and caveats\nThe provided evidence notes do not specify the exact date of admission of Maine to the Union in relation to the specific dates of Elizabeth Kortright Monroe's tenure as First Lady, beyond the general years. However, the admission date of March 15, 1820, falls squarely within her term of 1817-1825.\n\n## Sources\n[1] February 15 - Naval History and Heritage Command - https://www.history.navy.mil/today-in-history/february-15.html\n[2] Today in History February 15 | Explosion of the USS Maine | Britannica - https://www.britannica.com/today-in-history/February-15-The-Headline-That-Led-America-to-War\n[3] Today in History - February 15 | Library of Congress - https://www.loc.gov/item/today-in-history/february-15\n[4] Destruction of the USS Maine| U.S. Naval History, USS Maine, Spanish-American War, Cuban War of Independence, Yellow Journalism, & History | Britannica - https://www.britannica.com/event/destruction-of-the-Maine\n[5] Today in History: February 15, USS Maine explodes in Havana Harbor | AP News - https://apnews.com/today-in-history/february-15\n[6] Introduction - Sinking of the Maine: Topics in Chronicling America - Research Guides at Library of Congress - https://guides.loc.gov/chronicling-america-sinking-maine\n[7] \"American divers at work,\" wreck of the USS \"Maine,\" Havana, 1898 - Maine Memory Network - http://mainememory.net/record/103377\n[8] USS Maine (ACR-1) - Graces Guide - https://www.gracesguide.co.uk/USS_Maine_(ACR-1)\n[9] On November 18, 1889, the battleship USS Maine (ACR \u2014 NARA and DVIDS Public Domain Archives - https://nara.getarchive.net/media/on-november-18-1889-the-battleship-uss-maine-acr-999477\n[10] USS Maine - Wikipedia - https://en.wikipedia.org/wiki/USS_Maine\n[11] Maine Admitted to the Union | History | Research Starters | EBSCOhost - https://www.ebsco.com/research-starters/history/maine-admitted-union\n[12] Maine | Geography, History, Facts, Map, & Points of Interest | Britannica - https://www.britannica.com/place/Maine-state/Statehood-and-government\n[13] Maine 200th Anniversary (23rd state): March 15, 2020 - https://www.census.gov/newsroom/stories/maine-admission-anniversary.html\n[14] Today in History - March 15 | Library of Congress - https://www.loc.gov/item/today-in-history/march-15\n[15] Arc 200 Exhibit Early - https://digitalmaine.com/arc_200_exhibit_early/\n[16] An Act of Admission of the State of Maine into the Union, March 3, 1820 | View | Openaccess - https://digitalarchives.maine.gov/collection/13342/an-act-of-admission-of-the-state-of-maine-into-the-union-march-3-1820\n[17] Elizabeth Monroe - https://www.elizabethmonroe.org/\n[18] Elizabeth Kortright Monroe | whitehouse.gov - https://obamawhitehouse.archives.gov/1600/first-ladies/elizabethmonroe\n[19] Elizabeth Kortright Monroe - Great American Biographies - https://constitutionallawreporter.com/great-american-biographies/elizabeth-kortright-monroe\n",
+ "sources": {
+  "1": {
+   "url": "https://www.history.navy.mil/today-in-history/february-15.html",
+   "title": "February 15 - Naval History and Heritage Command"
+  },
+  "2": {
+   "url": "https://www.britannica.com/today-in-history/February-15-The-Headline-That-Led-America-to-War",
+   "title": "Today in History February 15 | Explosion of the USS Maine | Britannica"
+  },
+  "3": {
+   "url": "https://www.loc.gov/item/today-in-history/february-15",
+   "title": "Today in History - February 15  | Library of Congress"
+  },
+  "4": {
+   "url": "https://www.britannica.com/event/destruction-of-the-Maine",
+   "title": "Destruction of the USS Maine| U.S. Naval History, USS Maine, Spanish-American War, Cuban War of Independence, Yellow Journalism, & History | Britannica"
+  },
+  "5": {
+   "url": "https://apnews.com/today-in-history/february-15",
+   "title": "Today in History: February 15, USS Maine explodes in Havana Harbor | AP News"
+  },
+  "6": {
+   "url": "https://guides.loc.gov/chronicling-america-sinking-maine",
+   "title": "Introduction - Sinking of the Maine: Topics in Chronicling America - Research Guides at Library of Congress"
+  },
+  "7": {
+   "url": "http://mainememory.net/record/103377",
+   "title": "\"American divers at work,\" wreck of the USS \"Maine,\" Havana, 1898 - Maine Memory Network"
+  },
+  "8": {
+   "url": "https://www.gracesguide.co.uk/USS_Maine_(ACR-1)",
+   "title": "USS Maine (ACR-1) - Graces Guide"
+  },
+  "9": {
+   "url": "https://nara.getarchive.net/media/on-november-18-1889-the-battleship-uss-maine-acr-999477",
+   "title": "On November 18, 1889, the battleship USS Maine (ACR \u2014 NARA and DVIDS Public Domain Archives"
+  },
+  "10": {
+   "url": "https://en.wikipedia.org/wiki/USS_Maine",
+   "title": "USS Maine - Wikipedia"
+  },
+  "11": {
+   "url": "https://www.ebsco.com/research-starters/history/maine-admitted-union",
+   "title": "Maine Admitted to the Union | History | Research Starters | EBSCOhost"
+  },
+  "12": {
+   "url": "https://www.britannica.com/place/Maine-state/Statehood-and-government",
+   "title": "Maine | Geography, History, Facts, Map, & Points of Interest | Britannica"
+  },
+  "13": {
+   "url": "https://www.census.gov/newsroom/stories/maine-admission-anniversary.html",
+   "title": "Maine 200th Anniversary (23rd state): March 15, 2020"
+  },
+  "14": {
+   "url": "https://www.loc.gov/item/today-in-history/march-15",
+   "title": "Today in History - March 15  | Library of Congress"
+  },
+  "15": {
+   "url": "https://digitalmaine.com/arc_200_exhibit_early/",
+   "title": "Arc 200 Exhibit Early"
+  },
+  "16": {
+   "url": "https://digitalarchives.maine.gov/collection/13342/an-act-of-admission-of-the-state-of-maine-into-the-union-march-3-1820",
+   "title": "An Act of Admission of the State of Maine into the Union, March 3, 1820 | View | Openaccess"
+  },
+  "17": {
+   "url": "https://www.elizabethmonroe.org/",
+   "title": "Elizabeth Monroe"
+  },
+  "18": {
+   "url": "https://obamawhitehouse.archives.gov/1600/first-ladies/elizabethmonroe",
+   "title": "Elizabeth Kortright Monroe | whitehouse.gov"
+  },
+  "19": {
+   "url": "https://constitutionallawreporter.com/great-american-biographies/elizabeth-kortright-monroe",
+   "title": "Elizabeth Kortright Monroe - Great American Biographies"
+  }
+ },
+ "notes": [
+  {
+   "fact": "An explosion sinks the battleship Maine, anchored in Havana Harbor, Cuba, on February 15, 1898.",
+   "url": "https://www.history.navy.mil/today-in-history/february-15.html",
+   "title": "February 15 - Naval History and Heritage Command",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 0,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "The American battleship USS Maine sank in Havana Harbor on February 15, 1898.",
+   "url": "https://www.britannica.com/today-in-history/February-15-The-Headline-That-Led-America-to-War",
+   "title": "Today in History February 15 | Explosion of the USS Maine | Britannica",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 1,
+   "source_quality": 1.96
+  },
+  {
+   "fact": "The USS Maine was a 324-foot American battleship.",
+   "url": "https://www.britannica.com/today-in-history/February-15-The-Headline-That-Led-America-to-War",
+   "title": "Today in History February 15 | Explosion of the USS Maine | Britannica",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 2,
+   "source_quality": 1.96
+  },
+  {
+   "fact": "The USS Maine was at anchor in Havana Harbor, Cuba, when it exploded.",
+   "url": "https://www.britannica.com/today-in-history/February-15-The-Headline-That-Led-America-to-War",
+   "title": "Today in History February 15 | Explosion of the USS Maine | Britannica",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 3,
+   "source_quality": 1.96
+  },
+  {
+   "fact": "In 1912 the Maine was raised from Havana Harbor.",
+   "url": "https://www.britannica.com/today-in-history/February-15-The-Headline-That-Led-America-to-War",
+   "title": "Today in History February 15 | Explosion of the USS Maine | Britannica",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 4,
+   "source_quality": 1.96
+  },
+  {
+   "fact": "The Maine was re-sunk in deeper water after a recovery operation.",
+   "url": "https://www.britannica.com/today-in-history/February-15-The-Headline-That-Led-America-to-War",
+   "title": "Today in History February 15 | Explosion of the USS Maine | Britannica",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 5,
+   "source_quality": 1.96
+  },
+  {
+   "fact": "On February 15, 1898, an explosion of unknown origin sank the battleship U.S.S. Maine in the Havana, Cuba harbor.",
+   "url": "https://www.loc.gov/item/today-in-history/february-15",
+   "title": "Today in History - February 15  | Library of Congress",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 6,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "The sinking of the Maine incited United States\u2019 passions against Spain.",
+   "url": "https://www.loc.gov/item/today-in-history/february-15",
+   "title": "Today in History - February 15  | Library of Congress",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 7,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "The ship, one of the first American battleships and built at a cost of more than two million dollars, had been blown up by a mine.",
+   "url": "https://www.loc.gov/item/today-in-history/february-15",
+   "title": "Today in History - February 15  | Library of Congress",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 8,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "He filmed the Wreck of the Battleship \u201cMaine\u201d in the Havana harbor.",
+   "url": "https://www.loc.gov/item/today-in-history/february-15",
+   "title": "Today in History - February 15  | Library of Congress",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 9,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "The sinking of the Maine incited United States\u2019 passions against Spain, eventually leading to a naval blockade of Cuba and a declaration of war.",
+   "url": "https://www.loc.gov/item/today-in-history/february-15",
+   "title": "Today in History - February 15  | Library of Congress",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 10,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "The U.S. battleship Maine sank in the harbor of Havana.",
+   "url": "https://www.britannica.com/event/destruction-of-the-Maine",
+   "title": "Destruction of the USS Maine| U.S. Naval History, USS Maine, Spanish-American War, Cuban War of Independence, Yellow Journalism, & History | Britannica",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 11,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "The destruction of the Maine occurred on February 15, 1898.",
+   "url": "https://www.britannica.com/event/destruction-of-the-Maine",
+   "title": "Destruction of the USS Maine| U.S. Naval History, USS Maine, Spanish-American War, Cuban War of Independence, Yellow Journalism, & History | Britannica",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 12,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "An explosion sank the ship Maine on February 15.",
+   "url": "https://www.britannica.com/event/destruction-of-the-Maine",
+   "title": "Destruction of the USS Maine| U.S. Naval History, USS Maine, Spanish-American War, Cuban War of Independence, Yellow Journalism, & History | Britannica",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 13,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "The USS Maine was destroyed in the harbor of Havana.",
+   "url": "https://www.britannica.com/event/destruction-of-the-Maine",
+   "title": "Destruction of the USS Maine| U.S. Naval History, USS Maine, Spanish-American War, Cuban War of Independence, Yellow Journalism, & History | Britannica",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 14,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "The incident involved the sinking of the U.S. battleship Maine in Havana harbor.",
+   "url": "https://www.britannica.com/event/destruction-of-the-Maine",
+   "title": "Destruction of the USS Maine| U.S. Naval History, USS Maine, Spanish-American War, Cuban War of Independence, Yellow Journalism, & History | Britannica",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 15,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "The USS Maine exploded in Havana Harbor.",
+   "url": "https://apnews.com/today-in-history/february-15",
+   "title": "Today in History: February 15, USS Maine explodes in Havana Harbor | AP News",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 16,
+   "source_quality": 1.96
+  },
+  {
+   "fact": "The USS Maine was destroyed on Feb. 15, 1898.",
+   "url": "https://apnews.com/today-in-history/february-15",
+   "title": "Today in History: February 15, USS Maine explodes in Havana Harbor | AP News",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 17,
+   "source_quality": 1.96
+  },
+  {
+   "fact": "The USS Maine was anchored in the Havana harbor, Cuba.",
+   "url": "https://apnews.com/today-in-history/february-15",
+   "title": "Today in History: February 15, USS Maine explodes in Havana Harbor | AP News",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 18,
+   "source_quality": 1.96
+  },
+  {
+   "fact": "The USS Maine was a battleship.",
+   "url": "https://apnews.com/today-in-history/february-15",
+   "title": "Today in History: February 15, USS Maine explodes in Havana Harbor | AP News",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 19,
+   "source_quality": 1.96
+  },
+  {
+   "fact": "The sinking of the USS Maine was a catalyst for the Spanish-American War.",
+   "url": "https://apnews.com/today-in-history/february-15",
+   "title": "Today in History: February 15, USS Maine explodes in Havana Harbor | AP News",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 20,
+   "source_quality": 1.96
+  },
+  {
+   "fact": "A mysterious explosion sinks the USS Maine to the bottom of the Havana Harbor on the evening of February 15, 1898.",
+   "url": "https://guides.loc.gov/chronicling-america-sinking-maine",
+   "title": "Introduction - Sinking of the Maine: Topics in Chronicling America - Research Guides at Library of Congress",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 21,
+   "source_quality": 2.0
+  },
+  {
+   "fact": "The Maine explodes in Havana Harbor, killing 266 men on February 15, 1898.",
+   "url": "https://guides.loc.gov/chronicling-america-sinking-maine",
+   "title": "Introduction - Sinking of the Maine: Topics in Chronicling America - Research Guides at Library of Congress",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 22,
+   "source_quality": 2.0
+  },
+  {
+   "fact": "President William McKinley sends the battleship USS Maine to Havana on January 24, 1898.",
+   "url": "https://guides.loc.gov/chronicling-america-sinking-maine",
+   "title": "Introduction - Sinking of the Maine: Topics in Chronicling America - Research Guides at Library of Congress",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 23,
+   "source_quality": 2.0
+  },
+  {
+   "fact": "A mysterious explosion sank the USS Maine in Havana Harbor on February 15, 1898.",
+   "url": "https://guides.loc.gov/chronicling-america-sinking-maine",
+   "title": "Introduction - Sinking of the Maine: Topics in Chronicling America - Research Guides at Library of Congress",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 24,
+   "source_quality": 2.0
+  },
+  {
+   "fact": "Named for the state of Maine",
+   "url": "http://mainememory.net/record/103377",
+   "title": "\"American divers at work,\" wreck of the USS \"Maine,\" Havana, 1898 - Maine Memory Network",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.99,
+   "seq": 25,
+   "source_quality": 1.79
+  },
+  {
+   "fact": "USS Maine (ACR-1) was the first United States Navy ship to be named after the state of Maine.",
+   "url": "https://www.gracesguide.co.uk/USS_Maine_(ACR-1)",
+   "title": "USS Maine (ACR-1) - Graces Guide",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.98,
+   "seq": 26,
+   "source_quality": 1.34
+  },
+  {
+   "fact": "She was the first US Navy warship to be named after the state of Maine.",
+   "url": "https://nara.getarchive.net/media/on-november-18-1889-the-battleship-uss-maine-acr-999477",
+   "title": "On November 18, 1889, the battleship USS Maine (ACR \u2014 NARA and DVIDS Public Domain Archives",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.97,
+   "seq": 27,
+   "source_quality": 1.82
+  },
+  {
+   "fact": "Four ships of the United States Navy have borne the name USS Maine, named for the 23rd state.",
+   "url": "https://en.wikipedia.org/wiki/USS_Maine",
+   "title": "USS Maine - Wikipedia",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.95,
+   "seq": 28,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "The ballistic missile submarine is named the USS Maine.",
+   "url": "https://www.newscentermaine.com/article/news/local/uss-maine-comes-to-maine-sub-sailors-connect-to-its-namesake-state-military-history/97-22f6161f-8e9e-44ad-a0cb-86076ce18f50",
+   "title": "USS Maine comes to Maine: Sub sailors connect to namesake state | newscentermaine.com",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.67,
+   "seq": 29,
+   "source_quality": 1.66
+  },
+  {
+   "fact": "The USS Maine has only made a single visit to the state she is named for.",
+   "url": "https://www.newscentermaine.com/article/news/local/uss-maine-comes-to-maine-sub-sailors-connect-to-its-namesake-state-military-history/97-22f6161f-8e9e-44ad-a0cb-86076ce18f50",
+   "title": "USS Maine comes to Maine: Sub sailors connect to namesake state | newscentermaine.com",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.67,
+   "seq": 30,
+   "source_quality": 1.66
+  },
+  {
+   "fact": "Crew members of the USS Maine visit the state their submarine was named after.",
+   "url": "https://www.newscentermaine.com/article/news/local/uss-maine-comes-to-maine-sub-sailors-connect-to-its-namesake-state-military-history/97-22f6161f-8e9e-44ad-a0cb-86076ce18f50",
+   "title": "USS Maine comes to Maine: Sub sailors connect to namesake state | newscentermaine.com",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.67,
+   "seq": 31,
+   "source_quality": 1.66
+  },
+  {
+   "fact": "Ida McKinley was Wife to President William McKinley 1897-1901.",
+   "url": "https://home.nps.gov/fila/learn/historyculture/first-ladies.htm",
+   "title": "First Ladies of the United States - First Ladies National Historic Site (U.S. National Park Service)",
+   "subq_id": "sq4",
+   "root": "sq4",
+   "relevance": 1.89,
+   "seq": 32,
+   "source_quality": 1.98
+  },
+  {
+   "fact": "Frances Cleveland was Wife to President Grover Cleveland 1886-1889 1893-1897.",
+   "url": "https://home.nps.gov/fila/learn/historyculture/first-ladies.htm",
+   "title": "First Ladies of the United States - First Ladies National Historic Site (U.S. National Park Service)",
+   "subq_id": "sq4",
+   "root": "sq4",
+   "relevance": 1.89,
+   "seq": 33,
+   "source_quality": 1.98
+  },
+  {
+   "fact": "Caroline Harrison was Wife to President Benjamin Harrison 1889-1893.",
+   "url": "https://home.nps.gov/fila/learn/historyculture/first-ladies.htm",
+   "title": "First Ladies of the United States - First Ladies National Historic Site (U.S. National Park Service)",
+   "subq_id": "sq4",
+   "root": "sq4",
+   "relevance": 1.89,
+   "seq": 34,
+   "source_quality": 1.98
+  },
+  {
+   "fact": "Mary McKee was Daughter to President Benjamin Harrison 1892-1893.",
+   "url": "https://home.nps.gov/fila/learn/historyculture/first-ladies.htm",
+   "title": "First Ladies of the United States - First Ladies National Historic Site (U.S. National Park Service)",
+   "subq_id": "sq4",
+   "root": "sq4",
+   "relevance": 1.89,
+   "seq": 35,
+   "source_quality": 1.98
+  },
+  {
+   "fact": "Rose Cleveland was Sister to President Grover Cleveland 1885-1886.",
+   "url": "https://home.nps.gov/fila/learn/historyculture/first-ladies.htm",
+   "title": "First Ladies of the United States - First Ladies National Historic Site (U.S. National Park Service)",
+   "subq_id": "sq4",
+   "root": "sq4",
+   "relevance": 1.89,
+   "seq": 36,
+   "source_quality": 1.98
+  },
+  {
+   "fact": "Maine was admitted to the United States on March 15, 1820.",
+   "url": "https://www.ebsco.com/research-starters/history/maine-admitted-union",
+   "title": "Maine Admitted to the Union | History | Research Starters | EBSCOhost",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 2.0,
+   "seq": 37,
+   "source_quality": 1.29
+  },
+  {
+   "fact": "Maine became the 23rd state.",
+   "url": "https://www.ebsco.com/research-starters/history/maine-admitted-union",
+   "title": "Maine Admitted to the Union | History | Research Starters | EBSCOhost",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 2.0,
+   "seq": 38,
+   "source_quality": 1.29
+  },
+  {
+   "fact": "Maine was admitted to the union on March 15, 1820, as the 23rd state.",
+   "url": "https://www.britannica.com/place/Maine-state/Statehood-and-government",
+   "title": "Maine | Geography, History, Facts, Map, & Points of Interest | Britannica",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 2.0,
+   "seq": 39,
+   "source_quality": 1.98
+  },
+  {
+   "fact": "Maine was admitted to the Union as a separate state on March 15, 1820.",
+   "url": "https://www.census.gov/newsroom/stories/maine-admission-anniversary.html",
+   "title": "Maine 200th Anniversary (23rd state): March 15, 2020",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 2.0,
+   "seq": 40,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "Maine was admitted as the 23rd state.",
+   "url": "https://www.census.gov/newsroom/stories/maine-admission-anniversary.html",
+   "title": "Maine 200th Anniversary (23rd state): March 15, 2020",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 2.0,
+   "seq": 41,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "Maine became a state on March 15, 1820.",
+   "url": "https://www.loc.gov/item/today-in-history/march-15",
+   "title": "Today in History - March 15  | Library of Congress",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 2.0,
+   "seq": 42,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "On March 15, 1820, the District of Maine officially became a state.",
+   "url": "https://digitalmaine.com/arc_200_exhibit_early/",
+   "title": "Arc 200 Exhibit Early",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.99,
+   "seq": 43,
+   "source_quality": 1.98
+  },
+  {
+   "fact": "The Act of Separation was passed by Congress and signed by President James Monroe on March 15, 1820.",
+   "url": "https://digitalmaine.com/arc_200_exhibit_early/",
+   "title": "Arc 200 Exhibit Early",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.99,
+   "seq": 44,
+   "source_quality": 1.98
+  },
+  {
+   "fact": "The Act of Admission of the State of Maine into the Union was passed by the U.S. Congress on March 3, 1820.",
+   "url": "https://digitalarchives.maine.gov/collection/13342/an-act-of-admission-of-the-state-of-maine-into-the-union-march-3-1820",
+   "title": "An Act of Admission of the State of Maine into the Union, March 3, 1820 | View | Openaccess",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.97,
+   "seq": 45,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "The Act officially established Maine as the 23rd state.",
+   "url": "https://digitalarchives.maine.gov/collection/13342/an-act-of-admission-of-the-state-of-maine-into-the-union-march-3-1820",
+   "title": "An Act of Admission of the State of Maine into the Union, March 3, 1820 | View | Openaccess",
+   "subq_id": "sq3.r1",
+   "root": "sq3",
+   "relevance": 1.97,
+   "seq": 46,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "William King's term as governor began on June 2, 1820.",
+   "url": "https://blainehouse.org/history/governors-of-maine?catid=8%3Agovernors&id=3%3Awilliam-king-1820-1821&view=article",
+   "title": "William King",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.56,
+   "seq": 47,
+   "source_quality": 1.97
+  },
+  {
+   "fact": "Maine became a state in 1820.",
+   "url": "https://blainehouse.org/history/governors-of-maine?catid=8%3Agovernors&id=3%3Awilliam-king-1820-1821&view=article",
+   "title": "William King",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.56,
+   "seq": 48,
+   "source_quality": 1.97
+  },
+  {
+   "fact": "Ann N. Frazier is listed as the FIRST LADY for Governor William King.",
+   "url": "https://blainehouse.org/history/governors-of-maine?catid=8%3Agovernors&id=3%3Awilliam-king-1820-1821&view=article",
+   "title": "William King",
+   "subq_id": "sq4.r1",
+   "root": "sq4",
+   "relevance": 1.56,
+   "seq": 49,
+   "source_quality": 1.97
+  },
+  {
+   "fact": "Elizabeth Kortright Monroe was the First Lady of the United States from 1817 to 1825.",
+   "url": "https://www.elizabethmonroe.org/",
+   "title": "Elizabeth Monroe",
+   "subq_id": "sq4.r2",
+   "root": "sq4",
+   "relevance": 1.85,
+   "seq": 50,
+   "source_quality": 0.86
+  },
+  {
+   "fact": "Elizabeth Monroe was First Lady from March 4, 1817 to March 4, 1825.",
+   "url": "https://www.elizabethmonroe.org/",
+   "title": "Elizabeth Monroe",
+   "subq_id": "sq4.r2",
+   "root": "sq4",
+   "relevance": 1.85,
+   "seq": 51,
+   "source_quality": 0.86
+  },
+  {
+   "fact": "Elizabeth Kortright Monroe served as First Lady of the United States from 1817 to 1825.",
+   "url": "https://obamawhitehouse.archives.gov/1600/first-ladies/elizabethmonroe",
+   "title": "Elizabeth Kortright Monroe | whitehouse.gov",
+   "subq_id": "sq4.r2",
+   "root": "sq4",
+   "relevance": 1.68,
+   "seq": 52,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "Elizabeth Kortright Monroe was the wife of the fifth President, James Monroe.",
+   "url": "https://obamawhitehouse.archives.gov/1600/first-ladies/elizabethmonroe",
+   "title": "Elizabeth Kortright Monroe | whitehouse.gov",
+   "subq_id": "sq4.r2",
+   "root": "sq4",
+   "relevance": 1.68,
+   "seq": 53,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "Elizabeth Kortright Monroe was born in New York City in 1768.",
+   "url": "https://obamawhitehouse.archives.gov/1600/first-ladies/elizabethmonroe",
+   "title": "Elizabeth Kortright Monroe | whitehouse.gov",
+   "subq_id": "sq4.r2",
+   "root": "sq4",
+   "relevance": 1.68,
+   "seq": 54,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "Elizabeth Monroe died on September 23, 1830.",
+   "url": "https://obamawhitehouse.archives.gov/1600/first-ladies/elizabethmonroe",
+   "title": "Elizabeth Kortright Monroe | whitehouse.gov",
+   "subq_id": "sq4.r2",
+   "root": "sq4",
+   "relevance": 1.68,
+   "seq": 55,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "Elizabeth Monroe accompanied her husband to France in 1794 when President Washington appointed him United States Minister.",
+   "url": "https://obamawhitehouse.archives.gov/1600/first-ladies/elizabethmonroe",
+   "title": "Elizabeth Kortright Monroe | whitehouse.gov",
+   "subq_id": "sq4.r2",
+   "root": "sq4",
+   "relevance": 1.68,
+   "seq": 56,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "Elizabeth Monroe served as First Lady of the United States from 1817 to 1825.",
+   "url": "https://constitutionallawreporter.com/great-american-biographies/elizabeth-kortright-monroe",
+   "title": "Elizabeth Kortright Monroe - Great American Biographies",
+   "subq_id": "sq4.r2",
+   "root": "sq4",
+   "relevance": 1.68,
+   "seq": 57,
+   "source_quality": 0.98
+  },
+  {
+   "fact": "Elizabeth Monroe was the wife of James Monroe.",
+   "url": "https://constitutionallawreporter.com/great-american-biographies/elizabeth-kortright-monroe",
+   "title": "Elizabeth Kortright Monroe - Great American Biographies",
+   "subq_id": "sq4.r2",
+   "root": "sq4",
+   "relevance": 1.68,
+   "seq": 58,
+   "source_quality": 0.98
+  },
+  {
+   "fact": "James Monroe was elected President of the United States in 1816.",
+   "url": "https://constitutionallawreporter.com/great-american-biographies/elizabeth-kortright-monroe",
+   "title": "Elizabeth Kortright Monroe - Great American Biographies",
+   "subq_id": "sq4.r2",
+   "root": "sq4",
+   "relevance": 1.68,
+   "seq": 59,
+   "source_quality": 0.98
+  }
+ ],
+ "drafts": [
+  {
+   "round": 1,
+   "answer": "The US Naval ship that sunk in Havana Harbor on February 15, 1898, is named for the state of Maine, which was admitted to the Union while Caroline Harrison was serving as First Lady.",
+   "p_answered": 0.39,
+   "coverage": {
+    "sq1": 0.99,
+    "sq2": 0.98,
+    "sq3": 0.38,
+    "sq4": 0.66
+   },
+   "gaps": [
+    [
+     "sq3",
+     "When was that state admitted to the Union?  [only 0 supporting page(s), need 2; verifier coverage 0.38]"
+    ],
+    [
+     "sq4",
+     "Who was the First Lady of the United States at that time?  [only 1 supporting page(s), need 2]"
+    ]
+   ],
+   "gate_failed": [
+    "sq3",
+    "sq4"
+   ],
+   "verdict": "not_achieved",
+   "notes": 37,
+   "fetches_used": 2,
+   "round_wall_s": 29.43
+  },
+  {
+   "round": 2,
+   "answer": "The US Naval ship that sunk in Havana Harbor on February 15, 1898, is named for the state of Maine, which was admitted to the Union while James Monroe was serving as President, and therefore no woman was serving as First Lady at that specific time.",
+   "p_answered": 0.23,
+   "coverage": {
+    "sq1": 0.99,
+    "sq2": 0.98,
+    "sq3": 0.98,
+    "sq4": 0.16
+   },
+   "gaps": [
+    [
+     "sq4",
+     "Who was First Lady when Maine became a state in 1820?  [verifier coverage 0.16]"
+    ]
+   ],
+   "gate_failed": [],
+   "verdict": "not_achieved",
+   "notes": 50,
+   "fetches_used": 4,
+   "round_wall_s": 16.24
+  },
+  {
+   "round": 3,
+   "answer": "The US Naval ship that sunk in Havana Harbor on February 15, 1898, is named for the state of Maine, which was admitted to the Union while Elizabeth Kortright Monroe was serving as First Lady.",
+   "p_answered": 0.96,
+   "coverage": {
+    "sq1": 0.99,
+    "sq2": 0.99,
+    "sq3": 0.99,
+    "sq4": 0.86
+   },
+   "gaps": [],
+   "gate_failed": [],
+   "verdict": "achieved",
+   "notes": 60,
+   "fetches_used": 10,
+   "round_wall_s": 24.3
+  }
+ ],
+ "goal": {
+  "objective": "The US Naval ship that sunk in Havana Harbor on February 15, 1898, is named for a state that was admitted to the Union while what woman was serving as First Lady?",
+  "status": "complete",
+  "phase": "executing",
+  "rounds": 3,
+  "stall_count": 1,
+  "sub_questions": [
+   {
+    "id": "sq1",
+    "root": "sq1",
+    "text": "What was the name of the US Naval ship that sank in Havana Harbor on February 15, 1898?",
+    "round": 0
+   },
+   {
+    "id": "sq2",
+    "root": "sq2",
+    "text": "For which US state is the USS Maine named?",
+    "round": 0
+   },
+   {
+    "id": "sq3",
+    "root": "sq3",
+    "text": "When was that state admitted to the Union?",
+    "round": 0
+   },
+   {
+    "id": "sq4",
+    "root": "sq4",
+    "text": "Who was the First Lady of the United States at that time?",
+    "round": 0
+   },
+   {
+    "id": "sq3.r1",
+    "root": "sq3",
+    "text": "What year was Maine admitted to the Union as a state?",
+    "round": 1
+   },
+   {
+    "id": "sq4.r1",
+    "root": "sq4",
+    "text": "Who was First Lady when Maine became a state in 1820?",
+    "round": 1
+   },
+   {
+    "id": "sq4.r2",
+    "root": "sq4",
+    "text": "Who was the First Lady of the United States on March 15, 1820?",
+    "round": 2
+   }
+  ],
+  "history": [
+   {
+    "event": "goal_created",
+    "round": 0,
+    "objective": "The US Naval ship that sunk in Havana Harbor on February 15, 1898, is named for a state that was admitted to the Union while what woman was serving as First Lady?"
+   },
+   {
+    "event": "planned",
+    "round": 0,
+    "sub_questions": [
+     "What was the name of the US Naval ship that sank in Havana Harbor on February 15, 1898?",
+     "For which US state is the USS Maine named?",
+     "When was that state admitted to the Union?",
+     "Who was the First Lady of the United States at that time?"
+    ]
+   },
+   {
+    "event": "round_started",
+    "round": 1,
+    "open": [
+     "sq1",
+     "sq2",
+     "sq3",
+     "sq4"
+    ]
+   },
+   {
+    "event": "verdict",
+    "round": 1,
+    "verdict": "not_achieved",
+    "p_answered": 0.39,
+    "gaps": [
+     "sq3",
+     "sq4"
+    ]
+   },
+   {
+    "event": "rewritten",
+    "round": 1,
+    "sub_questions": [
+     "What year was Maine admitted to the Union as a state?",
+     "Who was First Lady when Maine became a state in 1820?"
+    ]
+   },
+   {
+    "event": "round_started",
+    "round": 2,
+    "open": [
+     "sq3.r1",
+     "sq4.r1"
+    ]
+   },
+   {
+    "event": "verdict",
+    "round": 2,
+    "verdict": "not_achieved",
+    "p_answered": 0.23,
+    "gaps": [
+     "sq4"
+    ]
+   },
+   {
+    "event": "rewritten",
+    "round": 2,
+    "sub_questions": [
+     "Who was the First Lady of the United States on March 15, 1820?"
+    ]
+   },
+   {
+    "event": "round_started",
+    "round": 3,
+    "open": [
+     "sq4.r2"
+    ]
+   },
+   {
+    "event": "verdict",
+    "round": 3,
+    "verdict": "achieved",
+    "p_answered": 0.96,
+    "gaps": []
+   }
+  ]
+ },
+ "metrics": {
+  "total_wall_s": 74.63,
+  "stage_busy_s": {
+   "plan": 1.81,
+   "search": 6.67,
+   "embed_snippets": 8.28,
+   "embed_chunks": 79.38,
+   "fetch": 89.15,
+   "judge_relevance": 1.08,
+   "extract": 21.21,
+   "synthesize": 9.79,
+   "verify": 0.33,
+   "rewrite": 2.85
+  },
+  "stage_calls": {
+   "plan": 1,
+   "search": 7,
+   "embed_snippets": 7,
+   "embed_chunks": 48,
+   "fetch": 7,
+   "judge_relevance": 7,
+   "extract": 7,
+   "synthesize": 3,
+   "verify": 3,
+   "rewrite": 2
+  },
+  "models": {
+   "deepseek/deepseek-v3.2": {
+    "calls": 30,
+    "prompt_tokens": 24959,
+    "completion_tokens": 2498,
+    "cost_usd": 0.007772732,
+    "latency_s": 66.68655753135681
+   },
+   "jev:typesafe/jev-1.14-20261014": {
+    "calls": 16,
+    "prompt_tokens": 76700,
+    "completion_tokens": 3960,
+    "cost_usd": 0.0032214,
+    "latency_s": 1.9525444507598877
+   },
+   "google/gemini-2.5-flash-lite": {
+    "calls": 3,
+    "prompt_tokens": 4131,
+    "completion_tokens": 1427,
+    "cost_usd": 0.0009839,
+    "latency_s": 9.791516542434692
+   }
+  },
+  "tokens_total": 113675,
+  "cost_usd": 0.011978,
+  "counters": {
+   "searches": 7,
+   "duplicate_urls_skipped": 3,
+   "snippets_embedded": 137,
+   "fetch_method:parallel_extract": 33,
+   "disk_cache_hits": 31,
+   "fetch_method:direct_html:trafilatura": 1,
+   "fetch_method:tavily_extract": 5,
+   "chunks_embedded": 390,
+   "judge_calls": 13,
+   "passages_judged": 119,
+   "pages_dropped_low_quality": 1,
+   "fetch_method:excerpt": 2,
+   "pages_fetch_attempted": 10,
+   "pages_snippet_fallback": 2,
+   "fetch_fail_reason:parallel_extract_empty": 2,
+   "fetch_fail_reason:http_403": 2,
+   "fetch_fail_reason:jina_too_short": 2,
+   "pages_fetched_ok": 8,
+   "pages_kept": 22,
+   "illegal_citations_removed": 0,
+   "illegal_urls_removed": 0,
+   "rewrites": 2,
+   "page_cache_hits": 1,
+   "embedding_cache_hits": 1
+  }
+ },
+ "page_text": {
+  "https://www.history.navy.mil/today-in-history/february-15.html": "[# Naval History and Heritage Command](https://www.history.navy.mil/)\n\nSocial Media\n\nSearch\n\nShare\n\nConnect\n\n* [](https://www.facebook.com/USNHistory/ \"NHHC's Facebook\")\n* [](http://www.youtube.com/usnavyhistory \"NHHC's Youtube\")\n* [](https://www.instagram.com/usnhistory/ \"NHHC's Instagram\")\n\nClose\n\nToday in Naval History\n\nFebruary 15\n\n<\n\nJavascript required!\n\n|Please enable javascript in your browser to use this feature. |\n| --- |\n\n>\n\n[Year at a Glance](https://www.history.navy.mil/year-at-a-glance.html)\n\n* * *\n\n1898: An explosion sinks the battleship Maine, anchored in Havana Harbor, Cuba, killing 266 members of its 358-man crew.\n\nOn This day\n\n1898\n\nAn explosion sinks the battleship [_Maine_](https://www.history.navy.mil/research/histories/ship-histories/danfs/m/maine-i.html) , anchored in Havana Harbor, Cuba, killing 266 members of its 358-man crew. A subsequent court of inquiry headed by Captain William T. Sampson concludes that the battleship\u2019s sinking is the result of an underwater mine, igniting a wave of anger on the part of Americans against Spain. \u201cRemember the _Maine_ \u201d becomes a rallying cry for an entire nation. Subsequent research points to an internal cause of the explosion: heat from a fire in one of the ship\u2019s coal bunkers igniting the ammunition in an adjacent magazine. Ironically, a report delivered to the Secretary of the Navy less than a month before _Maine_ \u2019s sinking pointed to the danger of this occurring.\n\n1944\n\nLieutenant (j.g.) Nathan G. Gordon of VP-34 makes four landings under intense enemy fire off Kavieng, New Ireland, to rescue crews of three downed Army Air Forces bombers. All told, 15 men are pulled into his PBY Catalina and flown to safety. Gordon is awarded the [Medal of Honor](https://www.history.navy.mil/browse-by-topic/heritage/awards/decorations/medal-of-honor.html) for his heroism.\n\n1945\n\nTask Group 78.3, under Rear Admiral [Arthur D. Struble](https://www.history.navy.mil/content/history/nhhc/research/library/research-guides/modern-biographical-files-ndl/modern-bios-s/struble-arthur-dewey.html) , lands Army troops near Mariveles Harbor, Bataan, Luzon in the Philippines. The following day Army forces go ashore on Corregidor and, between 16 and 28 February, a support force of six destroyers under Captain [Robert W. Cavenaugh](https://www.history.navy.mil/research/library/research-guides/modern-biographical-files-ndl/modern-bios-c/cavenagh-robert-william.html) provides accurate fire support for the troops on Corregidor.\n\n1967\n\nThe Navy\u2019s minesweeping effort in the channel waters leading to Saigon, South Vietnam, suffers a setback as _MSB-45_ is destroyed by a mine and _MSB-49_ is heavily damaged by recoilless rifle fire from ashore. One American is killed and 16 are wounded.\n\n* [Accessibility/Section 508](http://dodcio.defense.gov/DoDSection508/Std_Stmt.aspx) |\n* [Employee Login](https://hq.ahf.nmci.navy.mil/nhhc) |\n* [FOIA](https://www.history.navy.mil/foia.html) |\n* [NHHC IG](https://www.history.navy.mil/nhhc-ig.html) |\n* [Privacy](https://www.history.navy.mil/privacy-policy.html) |\n* [Webmaster](mailto:NHHCWebmaster@navy.mil) |\n* [Navy.mil](http://www.navy.mil/) |\n* [Navy Recruiting](http://www.navy.com/) |\n* [Careers](https://www.history.navy.mil/get-involved/employment.html) |\n* [USA.gov](http://www.usa.gov/) |\n* [USA Jobs](http://www.usajobs.gov/)\n\n* [No Fear Act](http://prhome.defense.gov/nofear) |\n* [Site Map](https://www.history.navy.mil/site-map.html) |\n* This is an official U.S. Navy web site",
+  "https://www.britannica.com/today-in-history/February-15-The-Headline-That-Led-America-to-War": "[Today in History\u2014February 15: The Headline That Led America to War](https://www.britannica.com/today-in-history/February-15-The-Headline-That-Led-America-to-War)\n\n[Introduction](https://www.britannica.com/today-in-history/February-15-The-Headline-That-Led-America-to-War) [References & Edit History](https://www.britannica.com/today-in-history/February-15-The-Headline-That-Led-America-to-War/additional-info) [Related Topics](https://www.britannica.com/facts/February-15-The-Headline-That-Led-America-to-War)\n\n[Images](https://www.britannica.com/today-in-history/February-15-The-Headline-That-Led-America-to-War/images-videos)\n\n[February 15, 1898: How an uncertain explosion launched a war](https://cdn.britannica.com/34/284634-050-CA87B1AE/today-in-history-uss-maine.jpg)\n\nContents\n\n[Literature](https://www.britannica.com/browse/Literature) [Journalism](https://www.britannica.com/browse/Journalism)\n\nAdd us on Google Adding us as a **Preferred Source** tells Google you trust our content, so our articles show up more often in your Google Search, Discover feed, and AI Overviews.\n\nCite\n\n_verified_ Cite\n\nWhile every effort has been made to follow citation style rules, there may be some discrepancies.\nPlease refer to the appropriate style manual or other sources if you have any questions.\n\nSelect Citation Style\n\nMLA APA Chicago Manual of Style Copy Citation\n\n[Print](https://www.britannica.com/print/article/2288030)\n\nShare\n\nShare\n\nShare to social media\n\n[Facebook](https://www.facebook.com/BRITANNICA/) [X](https://x.com/britannica)\n\nURL\n\n<https://www.britannica.com/today-in-history/February-15-The-Headline-That-Led-America-to-War>\n\nFeedback\n\nFeedback\n\nCorrections? Updates? Omissions? Let us know if you have suggestions to improve this article (requires login).\n\nFeedback Type Select a type (Required) Factual Correction Spelling/Grammar Correction Link Correction Additional Information Other\n\nYour Feedback Submit Feedback\n\nThank you for your feedback\n\nOur editors will review what you\u2019ve submitted and determine whether to revise the article.\n\nExternal Websites\n\n[Today In History](https://www.britannica.com/on-this-day/February-15) [February 15](https://www.britannica.com/on-this-day/February-15)\n\n# Today in History\u2014February 15: The Headline That Led America to War\n\nAsk Anything Homework Help\n\nWritten by\n\n[Michele Metych Michele Metych is the lead editor for _Today in History_ at _Encyclop\u00e6dia Britannica_ .](https://www.britannica.com/editor/Michele-Metych/9760897)\n\nMichele Metych\n\nFact-checked by\n\n[Britannica Editors Encyclopaedia Britannica's editors oversee subject areas in which they have extensive knowledge, whether from years of experience gained by working on that content or via study for an advanced degree....](https://www.britannica.com/editor/The-Editors-of-Encyclopaedia-Britannica/4419)\n\nBritannica Editors\n\n[History](https://www.britannica.com/today-in-history/February-15-The-Headline-That-Led-America-to-War/additional-info)\n\nTable of Contents\n\nTable of Contents Ask Anything\n\n[February 15, 1898: How an uncertain explosion launched a war](https://cdn.britannica.com/34/284634-050-CA87B1AE/today-in-history-uss-maine.jpg)\n\n[February 15, 1898: How an uncertain explosion launched a war](https://cdn.britannica.com/34/284634-050-CA87B1AE/today-in-history-uss-maine.jpg) (more)\n\nOn a pitch-black night in 1898, as the 324-foot American battleship [USS _Maine_](https://www.britannica.com/event/destruction-of-the-Maine) lay at anchor in Havana Harbor, Cuba, an explosion burst beneath the enlisted men\u2019s quarters. Most sailors were in their bunks. Casualties were enormous.\n\nThe blast shook buildings and knocked out power and telephone lines onshore. Ships rushed to help in the darkness, eerily lit by the flames of the _Maine_ \u2019s burning hull. Onshore, Spanish officers joined efforts to aid the stricken crew. Of the 354 men on board, fewer than 50 escaped injury. (The officers\u2019 quarters, aft of the ship, went largely unscathed.)\n\nNews of the disaster reached the U.S., and outrage quickly outpaced evidence.\n\nToday in History\n\nDiscover the fascinating events that shaped the world, straight from our editors.\n\nBy clicking \u201cSign Up\u201d, you consent to the Britannica [Privacy Policy](https://corporate.britannica.com/privacy-policy?abExternalOpen=true&abExternalOpen=true) and [Terms of Use](https://corporate.britannica.com/termsofuse.html?abExternalOpen=true&abExternalOpen=true) .\n\nThe _Maine_ had been sent to [Cuba](https://www.britannica.com/place/Cuba) in January, a show of American resolve in the face of growing tensions between Spain and [Cuban independence](https://www.britannica.com/event/Cuban-Independence-Movement) fighters. Cuba\u2019s rebellion against Spanish rule had begun in 1895, and the U.S. felt compelled to defend its interests on the island. The _Maine_ was meant to project stability. Instead, it became a [geopolitical](https://www.britannica.com/topic/geopolitics) crisis.\n\nImmediately after the explosion, questions\u2014and accusations\u2014flew. Because distrust was running so high, only divers of American origin examined the wreckage. A hole near the forward gunpowder magazines was consistent with a [mine](https://www.britannica.com/technology/mine-weapon) or [torpedo](https://www.britannica.com/technology/torpedo) . But investigators could not rule out an internal blast, which would make the tragedy a grave accident but not an act of war.\n\nA Spanish court quickly determined the explosion had been internal; a month later a U.S. court reached the opposite finding. No formal responsibility was assigned. But in the American press and public imagination, the verdict was in: \u201cRemember the _Maine_ , to hell with Spain!\u201d The tragedy happened at the height of the sensationalist [yellow journalism](https://www.britannica.com/topic/yellow-journalism) era, and daily newspapers\u2014eager to outsell one another\u2014misreported or outright made up evidence for splashy headlines that blamed Spain and inflamed the public.\n\nIndeed, two months later, the U.S. declared war, the country\u2019s first major military engagement since the [Civil War](https://www.britannica.com/event/American-Civil-War) . The [Spanish-American War](https://www.britannica.com/event/Spanish-American-War) lasted just four months\u2014but it reshaped the world map. Spain ceded [Guam](https://www.britannica.com/place/Guam) , [Puerto Rico](https://www.britannica.com/place/Puerto-Rico) , and the [Philippines](https://www.britannica.com/place/Philippines) ; Cuba gained independence (under strong U.S. influence).\n\nFun Fact\n\nSailors sometimes call the _Maine_ the \u201clongest ship in the U.S. Navy\u201d: one mast rests at [Arlington National Cemetery](https://www.britannica.com/place/Arlington-National-Cemetery) , the other at the [Naval Academy](https://www.britannica.com/topic/United-States-Naval-Academy) in Annapolis\u2014about 40 miles apart.\n\nIn 1912 the _Maine_ \u2014still resting in Havana Harbor in about 35 feet of water\u2014was raised. Officials again concluded that the blast had been external. A recovery operation was completed, and the _Maine_ was towed into deeper water and re-sunk with full military honors.\n\nIn 1976 a new analysis suggested a less dramatic possibility: Spontaneous combustion in the coal bunkers could have ignited the magazines.\n\nIt may have been [spontaneous combustion](https://www.britannica.com/science/spontaneous-combustion) . It certainly sparked something.\n\nRelated Links\n\n* [How Did the Cuban Independence Movement Start?](https://www.britannica.com/event/Cuban-Independence-Movement)\n* [More About the Spanish-American War](https://www.britannica.com/event/Spanish-American-War)\n* [What Is Geopolitics?](https://www.britannica.com/topic/geopolitics)\n* [Take a Look at the Wreck of the Battleship Here](https://www.britannica.com/video/Wreck-battleship-USS-Maine-Havana-Cuba-harbour/-100041)\n\nBy the Numbers\n\n* **620 fathoms:** Depth of the _Maine_ \u2019s final resting place\n* **29 tons:** Weight of each of the four guns on the _Maine_\n* **24,000 cubic yards:** Clay added to construct a dam around the _Maine_ to raise it\n\nAlso On This Day\n\n* **1879:** Law passes admitting women lawyers as members of the [Supreme Court](https://www.britannica.com/procon/US-Supreme-Court-debate) bar\n* **1953:** Figure skater [Tenley Albright](https://www.britannica.com/biography/Tenley-Albright) becomes first U.S. woman to win world title\n* **1965:** Canada officially adopts the [Maple Leaf Flag](https://www.britannica.com/topic/flag-of-Canada)\n\nFamous Birthdays\n\n[Sigismund](https://www.britannica.com/biography/Sigismund-Holy-Roman-emperor)\n\n[1368: Sigismund\u2014Holy Roman emperor](https://www.britannica.com/biography/Sigismund-Holy-Roman-emperor)\n\n[Galileo](https://www.britannica.com/biography/Galileo-Galilei)\n\n[1564: Galileo\u2014Italian astronomer](https://www.britannica.com/biography/Galileo-Galilei)\n\n[Susan B. Anthony](https://www.britannica.com/biography/Susan-B-Anthony)\n\n[1820: Susan B. Anthony\u2014American suffragist](https://www.britannica.com/biography/Susan-B-Anthony)\n\n[The Simpsons Movie](https://www.britannica.com/biography/Matt-Groening)\n\n[1954: Matt Groening\u2014American cartoonist, created _The Simpsons_](https://www.britannica.com/biography/Matt-Groening)\n\n[Michele Metych](https://www.britannica.com/editor/Michele-Metych/9760897)",
+  "https://www.loc.gov/item/today-in-history/february-15": "Remember the Maine!\nOn February 15, 1898, an explosion of unknown origin sank the battleship U.S.S. Maine in the Havana, Cuba harbor, killing 266 of the 354 crew members. The sinking of the Maine incited United States\u2019 passions against Spain, eventually leading to a naval blockade of Cuba and a declaration of war.\nOstensibly on a friendly visit, the Maine had been sent to Cuba to protect the interests of Americans there after riots broke out in Havana in January. An official U.S. Naval Court of Inquiry reported on March 28 that the ship, one of the first American battleships and built at a cost of more than two million dollars, had been blown up by a mine without laying blame on any person or nation in particular, but public opinion in the United States blamed the Spanish military occupying Cuba anyway. Subsequent diplomatic communications failed to resolve the matter, leading to the start of the Spanish-American War by the end of April.\nThe Spanish-American War is notable as the first U.S. war documented by the motion picture camera. The Edison Manufacturing Company, for example, sent cameraman William Paley to Key West, Florida, where he filmed Burial of the \u201cMaine\u201d Victims on March 27, 1898. In late March he also filmed the Wreck of the Battleship \u201cMaine\u201d in the Havana harbor, and in late April and early May of that year he filmed, in Florida, military preparations for the war. A special \u201cWar Extra\u201d, issued on May 20, 1898, as a supplement to the Edison Manufacturing Company catalog, promised that these motion pictures \u201cwould be sure to satisfy the craving of the general public for absolutely true and accurate details regarding the movements of the United States Army getting ready for the invasion of Cuba.\u201d\nLearn More\n- The Spanish-American War in Motion Pictures collection features 68 motion pictures, produced between 1898 and 1901, of the Spanish-American War and the subsequent Philippine Revolution. For an overview of the films in this collection, with essays offering an historical context, view the special presentation The Motion Picture Camera Goes to War.\n- Spanish-American War: A Resource Guide links to a wide variety of digital materials relating to the Spanish-American War available on the Library\u2019s website as well as to external sites. The guide also includes a selected bibliography.\n- The World of 1898: International Perspectives on the Spanish American War is a presentation of the Library of Congress Hispanic Division. The site contains chronologies, bibliographies, and a variety of pictorial and textual materials from bilingual sources, supplemented by an overview essay about the war and the period.\n- To find additional images of the ill-fated battleship and its crew, search on Maine Battleship in the Library\u2019s digital collections containing prints and photographs.\n- Search Chronicling America to find historic American newspaper pages about the Spanish-American War. In addition, the Newspaper & Current Periodical Reading Room has created newspaper topics guides on the major events of the Spanish American War and the sinking of the Maine.\n- See the Today in History features on the arrival of the first U.S. Marines at Guant\u00e1namo Bay on June 10, 1898, the Battle of San Juan Hill on July 1, and the October 18 raising of the U.S. flag in Puerto Rico.",
+  "https://www.britannica.com/event/destruction-of-the-Maine": "Date:\n\nFebruary 15, 1898\n\nParticipants:\n\n[Spain](https://www.britannica.com/place/Spain)\n\n[United States](https://www.britannica.com/place/United-States)\n\n**Preferred Source**tells Google you trust our content, so our articles show up more often in your Google Search, Discover feed, and AI Overviews.\n\n*verified*Cite\n\n![The USS Maine in the Havana Harbor, 1898.](https://cdn.britannica.com/72/2272-050-4F2B948D/battleship-harbour-USS-Maine-Havana-1900.jpg?w=400&h=300&c=crop)\n\n[The USS](https://cdn.britannica.com/72/2272-050-4F2B948D/battleship-harbour-USS-Maine-Havana-1900.jpg)A photograph from the Library of Congress of the USS\n\n*Maine*in the Havana Harbor, 1898.\n\n*Maine*half-submerged in the Havana harbor.\n\n# destruction of the Maine\n\n### What was the USS *Maine* incident?\n\n*Maine*incident?\n\n### What role did yellow journalism play in the *Maine* incident?\n\n*Maine*incident?\n\n### What was the initial conclusion about the cause of the *Maine*\u2019s destruction?\n\n*Maine*\u2019s destruction?\n\n### What did the 1976 investigation reveal about the *Maine* explosion?\n\n*Maine*explosion?\n\n![Explore the ruins of the battleship USS Maine in Havana harbor, Cuba](https://cdn.britannica.com/20/99820-138-BD9737D3/Wreck-battleship-USS-Maine-Havana-Cuba-harbour.jpg?w=800&h=450&c=crop)\n\n*Maine*in Havana harbor, CubaWreck of the battleship USS Maine in Havana harbor, Cuba.\n\n[See all videos for this article](https://www.britannica.com/event/destruction-of-the-Maine/images-videos)\n\n**destruction of the Maine**, (February 15, 1898), an incident preceding the [Spanish-American War](https://www.britannica.com/event/Spanish-American-War) in which a mysterious explosion sank the U.S. [battleship](https://www.britannica.com/technology/battleship-naval-ship) *Maine* in the harbor of [Havana](https://www.britannica.com/place/Havana). The destruction of the *Maine* was one of a series of incidents that [precipitated](https://www.britannica.com/dictionary/precipitated) the [United States\u2019](https://www.britannica.com/place/United-States) intervention in the [Cuban struggle for independence](https://www.britannica.com/event/Cuban-Independence-Movement) from [Spain](https://www.britannica.com/place/Spain), which had begun in 1895.\n\n![USS Maine](https://cdn.britannica.com/63/200263-050-8B46A0A0/USS-Maine.jpg?w=300)\n\n[USS Maine](https://cdn.britannica.com/63/200263-050-8B46A0A0/USS-Maine.jpg)The USS Maine before its destruction in 1898.\n\nIn January 1898 the *Maine* had been sent to Havana partly as a conciliatory gesture to Spanish authorities and partly to safeguard U.S. citizens and property following unrest in the city. Then, on February 15, an explosion sank the [ship](https://www.britannica.com/technology/ship), carrying 260 Navy crewmen and officers to their deaths. Shortly following the explosion, a U.S. Naval Court of Inquiry concluded that the *Maine* had been destroyed by an underwater mine, and suspicion quickly fell on Spain. [Certain U.S. newspapers](https://www.britannica.com/topic/yellow-journalism) seized upon the incident and coined the popular slogan, \u201cRemember the \u2018Maine,\u2019 to hell with Spain!\u201d in an effort to whip up public [sentiment](https://www.merriam-webster.com/dictionary/sentiment) in favor of armed intervention, which followed in April.\n\nIn 1976 a subsequent U.S. naval investigation determined that the explosion most likely resulted from an internal fire that ignited the ship\u2019s ammunition, rather than from a Spanish mine or deliberate sabotage.\n\n[Britannica Quiz Disasters of Historic Proportion](https://www.britannica.com/quiz/disasters-of-historic-proportion)\n\n![Warm water fuels Hurricane Katrina. This image depicts a 3-day average of actual dea surface temperatures for the Caribbean Sea and Atlantic Ocean, from August 25-27, 2005.](https://cdn.britannica.com/49/93649-131-FB06761E/Satellite-image-sea-surface-temperatures-display-Hurricane-Aug-27-2005.jpg)\n\n[The Editors of Encyclopaedia Britannica](https://www.britannica.com/editor/The-Editors-of-Encyclopaedia-Britannica/4419)This article was most recently revised and updated by\n\n[Katie Angell](https://www.britannica.com/editor/katie-angell/13084906).",
+  "https://en.wikipedia.org/wiki/USS_Maine": "# USS Maine\n\nList of ships with the same or similar names\n\nFour ships of the United States Navy have borne the name USS Maine, named for the 23rd state:\n\n- USS\u00a0Maine\u00a0(ACR-1), was a battleship whose 1898 sinking precipitated the Spanish\u2013American War.\n- USS\u00a0Maine\u00a0(BB-10), launched in 1901, was the lead ship of her class of battleships. She participated in the voyage of the Great White Fleet, and was decommissioned in 1920 to be sold for scrap in 1923.\n- USS\u00a0Maine\u00a0(BB-69) was to be a Montana-class battleship, and was cancelled in 1943.\n- USS\u00a0Maine\u00a0(SSBN-741), launched in 1994, is an Ohio-class nuclear ballistic missile submarine, in active service as of 2026.\n",
+  "https://nara.getarchive.net/media/on-november-18-1889-the-battleship-uss-maine-acr-999477": "Not developed or endorsed by NARA or DVIDS. Part of the World's largest public domain source PICRYL.com.\n\nNARA and DVIDS Public Domain Archives\n\n* Home\n* Collections\n* About\n* Upgrade\n* [Support us](https://donorbox.org/getarchive)\n* ...\n* History\n\nclose\n\n* [Home](https://nara.getarchive.net/)\n* [Public Domain Media](https://nara.getarchive.net/media)\n* [On November 18, 1889, the battleship USS Maine (ACR](https://nara.getarchive.net/media/on-november-18-1889-the-battleship-uss-maine-acr-999477)\n\nOn November 18, 1889, the battleship USS Maine (ACR\n\n# On November 18, 1889, the battleship USS Maine (ACR\n\n2000 - 2022 \u00b7 Defense Visual Information Distribution Service\n\nGet the image\n\nDownload Order Print\n\nNeed to prove or clear it?\n\nDocumentation for your legal or production needs\n\nCopyright note ?\n\nCopyright clearance ?\n\ndescription\n\nSummary\n\nOn November 18, 1889, the battleship USS Maine (ACR 1) is launched at the New York Navy Yard. She was commissioned in 1895, and was the first US Navy warship to be named after the state of Maine. She gains national attention when she exploded suddenly on February 15, 1898 while in Havana Harbor, Cuba. The Hampton Roads Naval Museum contains a detailed model of the USS Maine in their gallery. Behind the model is the Naval Jack from the Maine. Divers investigating the explosion on the battleship recovered the jack from the Maine. On the reverse, it reads \u201cUnion No. 3 Navy Yard New York 1892.\u201d The Maine was launched in 1892. (US Navy Photo by Max Lonzanida/Released)\n\ndate\\_range\n\nDate\n\n2000 - 2022\n\nplace\n\nLocation\n\nNorfolk Police Department, [36\\.84881, -76.29142](https://maps.google.com/maps?ll=36.84881,-76.29142&q=36.84881,-76.291427&hl=local&t=m&z=12)\n\ncreate\n\nSource\n\nDefense Visual Information Distribution Service\n\nlink\n\nLink\n\n<https://www.dvidshub.net/>\n\n## SOURCE LINK, CLEARANCE & RESEARCH\n\n**SOURCE URL** : https://www.dvidshub.net/... **_subscribe to see full url_**\n\n* USS Maine (ACR 1) builders model [Image 2 of 10] - DVIDS\n* [9 Uss maine acr 1 builders model Images - PICRYL](https://picryl.com/topics/uss+maine+acr+1+builders+model)\n* 10 Builders model Images: PICRYL - Collections - GetArchive\n* Us flag ship model hi-res stock photography and images - Alamy\n* Battleship maine exploded Stock Photos and Images - Alamy\n* On November 18, 1889, The Battleship USS Maine (ACR 1) Is, 48 ...\n* On November 18, 1889, the battleship USS Maine (ACR 1 ... - Alamy\n\ncopyright\n\nCopyright info\n\nPublic Domain Dedication. Public Use Notice of Limitations: https://www.dvidshub.net/about/copyright\n\ntoc\n\nOn this page\n\n* Related media\n* Visually similar media\n* Explore Uss Maine Acr 1 Builders Model, Builders Model, Uss Maine Acr 1\n\n## Related\n\n[On November 18, 1889, the battleship USS Maine (ACR](https://nara.getarchive.net/media/on-november-18-1889-the-battleship-uss-maine-acr-f65fa8)\n\n[On November 18, 1889, the battleship USS Maine (ACR](https://nara.getarchive.net/media/on-november-18-1889-the-battleship-uss-maine-acr-c661fd)\n\n[On November 18, 1889, the battleship USS Maine (ACR](https://nara.getarchive.net/media/on-november-18-1889-the-battleship-uss-maine-acr-3f3c62)\n\n[On November 18, 1889, the battleship USS Maine (ACR](https://nara.getarchive.net/media/on-november-18-1889-the-battleship-uss-maine-acr-a46d80)\n\n[On November 18, 1889, the battleship USS Maine (ACR](https://nara.getarchive.net/media/on-november-18-1889-the-battleship-uss-maine-acr-3c907a)\n\n[On November 18, 1889, the battleship USS Maine (ACR](https://nara.getarchive.net/media/on-november-18-1889-the-battleship-uss-maine-acr-a44f34)\n\nMore\n\n## Similar\n\n[Passengers aboard a Coronado ferry greet the guided-missile](https://nara.getarchive.net/media/passengers-aboard-a-coronado-ferry-greet-the-guided-missile-5717fc)\n\n[Coast Guard Cutter Hamilton, San Diego, California](https://nara.getarchive.net/media/coast-guard-cutter-hamilton-eac9d7)\n\nMore\n\n[getarchive logo](https://nara.getarchive.net/)\n\n## NARA and DVIDS Public Domain Archives\n\n* [](https://www.facebook.com/picryl)\n* [](https://twitter.com/getarchive)\n* [](https://www.linkedin.com/company/getarchive-llc)\n* [](https://www.instagram.com/picryl/)\n* [](https://www.pinterest.com/picryl/)\n* [](https://picryl.tumblr.com/)\n\nThe objects in this collection are from The U.S. National Archives and Defense Visual Information Distribution Service. The U.S. National Archives and Records Administration (NARA) was established in 1934 by President Franklin Roosevelt. NARA keeps those Federal records that are judged to have continuing value\u2014about 2 to 5 percent of those generated in any given year. There are approximately 10 billion pages of textual records; 12 million maps, charts, and architectural and engineering drawings; 25 million still photographs and graphics; 24 million aerial photographs; 300,000 reels of motion picture film; 400,000 video and sound recordings; and 133 terabytes of electronic data. The Defense Visual Information Distribution Service provides a connection between world media and the American military personnel serving at home and abroad. All of these materials are preserved because they are important to the workings of Government, have long-term research worth, or provide information of value to citizens.\n\nDisclaimer: A work of the U.S. National Archives and DVIDS is \"a work prepared by an officer or employee\" of the federal government \"as part of that person's official duties.\" In general, under section 105 of the Copyright Act, such works are not entitled to domestic copyright protection under U.S. law and are therefore in the public domain. This website is developed as a part of the world's largest public domain archive, PICRYL.com, and not developed or endorsed by the U.S. National Archives or DVIDS. [https://www.picryl.com](https://www.picryl.com/)\n\n* en English (English)\n* de Deutsch (German)\n* ru \u0420\u0443\u0441\u0441\u043a\u0438\u0439 (Russian)\n\nDeveloped by [GetArchive](https://getarchive.net/) , 2015-2026",
+  "https://www.gracesguide.co.uk/USS_Maine_(ACR-1)": "[Graces Guide](https://www.gracesguide.co.uk/Main_Page \"Visit the main page\")\n\n# [Grace's Guide To British Industrial History](https://www.gracesguide.co.uk/Main_Page \"Main Page\")\n\nRegistered UK Charity (No. 1154342)\n\n**Grace's Guide** is the leading source of historical information on industry and\nmanufacturing in Britain. This web publication contains **174,241 pages** of\ninformation and **250,321 images** on early companies, their products and the\npeople who designed and built them.\n\n[Support Grace's Guide](https://www.paypal.com/donate/?hosted_button_id=G4C44FFX44HF6)\n\n**Grace's Guide** is the leading source of historical information on industry and\nmanufacturing in Britain. This web publication contains **147,919 pages** of\ninformation and **233,587 images** on early companies, their products and the\npeople who designed and built them.\n\n[Support Grace's Guide](https://www.paypal.com/donate/?hosted_button_id=G4C44FFX44HF6)\n\n# USS Maine (ACR-1)\n\nFrom Graces Guide\n\nJump to: navigation , search\n\n[](https://www.gracesguide.co.uk/File:Im1891Ev51-p051.jpg) 1891\\. [](https://www.gracesguide.co.uk/File:Im1898EnV85-p255.jpg) 1898\\.\n\nUSS Maine (ACR-1), commissioned in 1895, was the first United States Navy ship to be named after the state of Maine. Originally classified as an armored cruiser, she was built in response to the Brazilian battleship Riachuelo and the increase of naval forces in Latin America. Maine and her near-sister ship Texas reflected the latest European naval developments, with the layout of her main armament resembling that of the British ironclad Inflexible and comparable Italian ships. Her two gun turrets were staggered en \u00e9chelon, one sponsoned out on each side of the ship, with cutaways in the superstructure to allow both to fire ahead, astern or across her deck. She dispensed with full masts thanks to the increased reliability of steam engines by the time of her construction. [[ 1 ]]()\n\n## See Also\n\nLoading...\n\n## Sources of Information\n\n1. \u2191 [Wikipedia](http://en.wikipedia.org/wiki/USS_Maine_\\(ACR-1\\))\n\nRetrieved from \" [https://admin.gracesguide.co.uk/index.php?title=USS\\_Maine\\_(ACR-1)&oldid=713963](https://admin.gracesguide.co.uk/index.php?title=USS_Maine_\\(ACR-1\\)&oldid=713963) \"\n\n[Category](https://www.gracesguide.co.uk/Special:Categories \"Special:Categories\") :\n\n* [Ships](https://www.gracesguide.co.uk/Category:Ships \"Category:Ships\")\n\nThis page was last edited on 25 March 2015, at 16:29.\n\n[Privacy policy](https://www.gracesguide.co.uk/Graces_Guide:Privacy_policy \"Graces Guide:Privacy policy\") [Disclaimers](https://www.gracesguide.co.uk/Graces_Guide:General_disclaimer \"Graces Guide:General disclaimer\") [About Grace\u2019s Guide](https://www.gracesguide.co.uk/About_Grace's_Guide \"GracesGuide:About\") [Contact Grace\u2019s Guide](https://www.gracesguide.co.uk/Contact_Us \"GracesGuide:Contact us\")\n\ntext of this web site is available under the [Creative Commons Attribution-ShareAlike License](http://creativecommons.org/licenses/by-sa/4.0/) ; additional terms may apply. By using this site, you agree to the [Terms of Use](https://www.gracesguide.co.uk/GracesGuide:General_disclaimer) and [Privacy Policy](https://www.gracesguide.co.uk/GracesGuide:Privacy_policy) .\n\nMW1.43",
+  "http://mainememory.net/record/103377": "[Maine Memory Network](https://www.mainememory.net/)\n\n# Maine Memory Network\n\nhttps://www.mainememory.net/record/103377\n\n* \n* \n* [About](https://mainememory.net/aboutus)\n\nQuick Search Search\n\n## \"American divers at work,\" wreck of the USS \"Maine,\" Havana, 1898\n\n### Contributed by [Maine Historical Society](https://www.mainememory.net/search/more?cp=MHSLibrary)\n\n\"American divers at work,\" wreck of the USS \"Maine,\" Havana, 1898\n\n[Share](https://www.addtoany.com/share=https%3A%2F%2Fwww.mainememory.net%2Frecord%2F103377&title=%22American%20divers%20at%20work%2C%22%20wreck%20of%20the%20USS%20%22Maine%2C%22%20Havana%2C%201898%20-%20Maine%20Memory%20Network)\n\n* **MMN # 103377**\n* print page\n* [download web image](https://mainememory.net/record/103377/download/web)\n\n**Purchase a reproduction** of this item on [VintageMaineImages.com](http://www.vintagemaineimages.com/record/103377/ \"Link to VintageMaineImages.com\") .\n\n### Description\n\nThe American battleship USS \"Maine\" sunk off the coast of Havana, Cuba on February 15, 1898. Named for the state of Maine, but built in New York, the ship was sent to the Caribbean to protect American interests during the Cuban War of Independence. The disaster, which killed many the officers and crew on board, was used as a propaganda tool in the months leading up to the Spanish-American War. The slogan \"Remember the Maine!\" embodied the media uproar which followed the disaster.  \n  \nShortly after the explosion, American divers reviewed the wreckage to determine the cause of the explosion. Official reports at the time concluded a sea mine was to blame (with fingers unofficially pointed at Spain). Later 20th century research contradicted such findings, attributing the blast to an accidental explosion below deck. A number of conspiracy theories also surround the international incident.  \n  \nIn keeping with the vessel's name, there were Maine sailors aboard the ship when she met her fate. Five Maine men died in the explosion: Millard F. Harris of Boothbay Harbor, Clarence Lowell of South Gardiner, Bernard Lynch or Portland, Frank Talbot of Bath and William Tinsman of East Deering (Portland).\n\nView/Add Comments\n\n* * *\n\n### About This Item\n\n* **Title:** \"American divers at work,\" wreck of the USS \"Maine,\" Havana, 1898\n* **Creator:** [Strohmeyer & Wyman Publishers](https://www.mainememory.net/search/?entity=Strohmeyer+%26+Wyman+Publishers)\n* **Creation Date:** 1898\n* **Subject Date:** 1898\n* **Location:** Havana, Cuba\n* **Media:** Stereograph\n* **Dimensions:** 8\\.9 cm x 17.8 cm\n* **Local Code:** Coll. 797, Box 5 - Vessels\n* **Collection:** Stereo view cards of Maine towns and scenes\n* **Object Type:** Image\n\n* * *\n\n### Cross Reference Searches\n\n#### Standardized Subject Headings\n\n* [Divers](https://www.mainememory.net/search/?loc_headings=Divers)\n* [Maine (Battleship)](https://www.mainememory.net/search/?loc_headings=Maine+\\(Battleship\\))\n* [Salvage--Cuba--Havana](https://www.mainememory.net/search/?loc_headings=Salvage--Cuba--Havana)\n* [Shipwrecks--Cuba](https://www.mainememory.net/search/?loc_headings=Shipwrecks--Cuba)\n* [Spanish-American War, 1898](https://www.mainememory.net/search/?loc_headings=Spanish-American+War%2C+1898)\n\n#### Other Keywords\n\n* [salvage](https://www.mainememory.net/search/?keywords=salvage)\n* [shipwreck](https://www.mainememory.net/search/?keywords=shipwreck)\n* [Stereo View](https://www.mainememory.net/search/?keywords=Stereo+View)\n* [Stereoscopic](https://www.mainememory.net/search/?keywords=Stereoscopic)\n* [Stereoview](https://www.mainememory.net/search/?keywords=Stereoview)\n* [U.S.S. Maine](https://www.mainememory.net/search/?keywords=U.S.S.+Maine)\n\n* * *\n\n#### For more information about this item, contact:\n\n**Maine Historical Society**  \n485 Congress Street, Portland, ME 04101  \n(207) 774-1822 x230  \n[Website](http://www.mainehistory.org/)\n\n* * *\n\n[Copyright Not Evaluated](http://rightsstatements.org/vocab/CNE/1.0/) [More Info](http://rightsstatements.org/vocab/CNE/1.0/)\n\nThe copyright and related rights status of this item have not been evaluated. Please contact the contributing repository for more information.\n\n[How to cite content on this site](https://mainememory.net/pdf_files/resources/How_to_Cite_Content_from_MMN_082823.pdf)\n\n* * *\n\n### More to Consider\n\n#### Item 10245\n\n[Ventilation cowl from USS 'Maine,' ca. 1890](https://mainememory.net/record/10245)\n\nVentilation cowl from USS 'Maine,' ca. 1890\n\n* * *\n\nPlease post your comment below to share with others. If you'd like to privately share a comment or correction with MMN staff, please [send us a message](https://mainememory.net/record/103377/feedback) with this link.\n\nOther MHS Websites\n\n* [Maine Historical Society](https://www.mainehistory.org/)\n* [Maine Memory Network](https://www.mainememory.net/)\n* [HW Longfellow](https://www.hwlongfellow.org/)\n* [Vintage Maine Images](https://www.vintagemaineimages.com/)\n\n[Follow us on X](https://twitter.com/mainehistory \"Follow us on X (in a new window)\") [Follow us on Facebook](https://www.facebook.com/MaineMemoryNetwork/ \"Follow us on Facebook (in a new window)\") [Follow us on Instagram](https://www.instagram.com/mainehistory/ \"Follow us on Instagram (in a new window)\")\n\n[Sign up for Maine Stories](https://www.mainehistory.org/sign-up/ \"Sign up for Maine Stories (in a new window)\")\n\n**Many images on this website are for sale on** [VintageMaineImages.com](https://www.vintagemaineimages.com/) .\n\nMaine Memory Network is a project of the Maine Historical Society. Except for classroom educational use, images and content may not be reproduced without permission. [See Terms of Use](https://mainememory.net/aboutus/aboutus_disclaimers.shtml) .\n\n\u2713\n\nThanks for sharing!\n\n[AddToAny](https://www.addtoany.com/ \"Share Buttons\")\n\nMore\u2026",
+  "https://apnews.com/today-in-history/february-15": "# Today in History: February 15, USS Maine explodes in Havana Harbor\n\nLifeboats rescue surviving crewmen of the wrecked USS Maine after an underground explosion destroyed the battleship on the night of Feb. 15 as it was anchored in the Havana harbor, Cuba, in 1898. About 260 U.S. Naval personnel were killed in the explosion. The sinking of the U.S. warship was a catalyst for the outbreak of the Spanish-American War and the U.S. officially waged war on April 25. (AP Photo)\n\nBy [THE ASSOCIATED PRESS](https://apnews.com/author/the-associated-press)",
+  "https://guides.loc.gov/chronicling-america-sinking-maine": "[Library of Congress](https://www.loc.gov/) [Research Guides](https://guides.loc.gov/)\n\nSearch this Guide Search\n\n1. [Library of Congress](https://www.loc.gov/)\n2. [Research Guides](https://guides.loc.gov/)\n3. [Newspapers & Current Periodicals](https://guides.loc.gov/newspapers-periodicals)\n4. [Sinking of the Maine: Topics in Chronicling America](https://guides.loc.gov/chronicling-america-sinking-maine)\n5. Introduction\n\n# Sinking of the Maine: Topics in Chronicling America\n\nA mysterious explosion sank the USS Maine in Havana Harbor on February 15, 1898. This guide provide information on researching the topic of the \"sinking of the Maine\" in the Chronicling America digital collection of historic newspapers.\n\n* [Introduction](https://guides.loc.gov/chronicling-america-sinking-maine/introduction)\n* [Search Strategies & Selected Articles](https://guides.loc.gov/chronicling-america-sinking-maine/selected-articles)\n\n## Newspapers & Current Periodicals : [Ask a Librarian](https://ask.loc.gov/newspapers-periodicals \"Ask a Librarian\")\n\nHave a question? Need assistance? Use our [**online form**](https://ask.loc.gov/newspapers-periodicals) to ask a librarian for help.\n\n[**Chat with a librarian**](https://ask.loc.gov/newspapers-periodicals) , Monday through Friday, 12-2 pm Eastern Time (except Federal Holidays).\n\n## About Chronicling America\n\n**[Chronicling America](https://www.loc.gov/collections/chronicling-america/)** is a searchable digital collection of historic newspaper pages through 1963 sponsored jointly by the National Endowment for the Humanities and the Library of Congress.\n\n### Read more about it!\n\nFollow Chronicling America by [subscribing](https://guides.loc.gov/chronicling-america/subscription-updates) to email alerts and RSS feeds.\n\nAlso, see the **[Directory of U.S. Newspapers in American Libraries](https://www.loc.gov/collections/directory-of-us-newspapers-in-american-libraries/?searchType=advanced)** , a searchable index to newspapers published in the United States since 1690, which helps researchers identify what titles exist for a specific place and time, and how to access them.\n\n# Introduction\n\n[](https://www.loc.gov/resource/sn85066387/1898-02-22/ed-1/?sp=1) _[Illustration of the USS Maine en route to doom.](https://www.loc.gov/resource/sn85066387/1898-02-22/ed-1/?sp=1)_ February 22, 1898. _The San Francisco Call_ (San Francisco, California), Image 1. Chronicling America: Historic American Newspapers.\n\nBreaking residential windows and shaking the city of Havana to its core, a mysterious explosion sinks the USS _Maine_ to the bottom of the Havana Harbor on the evening of February 15, 1898. The American \"yellow press\" blame Spain in banner headlines, outraging the public and inciting the rallying cry, \"Remember the Maine! To hell with Spain!\" Over 260 crew members perish in this event, which was a contributing factor in the outbreak of the Spanish-American War. **[Read more about it!](https://guides.loc.gov/chronicling-america-sinking-maine/selected-articles)**\n\nThe information in this guide focuses on primary source materials found in the digitized historic newspapers from the digital collection [Chronicling America](https://www.loc.gov/collections/chronicling-america/about-this-collection/) .\n\nThe timeline below highlights important dates related to this topic and a section of this guide provides some suggested search strategies for further research in the collection.\n\n## Timeline\n\n|January 24, 1898 |President William McKinley sends the battleship USS _Maine_ to Havana to protect U.S. interests in Cuba. |\n| --- | --- |\n|February 15, 1898 |The _Maine_ explodes in Havana Harbor, killing 266 men. |\n|March 25, 1898 |An inquiry conducted by the U.S Navy concludes that the explosion was caused by the detonation of a mine under the ship. |\n|April 19-20, 1898 |The U.S. Congress adopts a joint resolution for war with Spain and sends an ultimatum to the Spanish government. |\n|April 21, 1898 |The U.S. orders a blockade of Cuba. |\n|April 23, 1898 |Spain declares war on the United States, and the U.S. Congress responds on April 25 by issuing a formal declaration of war. |\n\n* \n* [**Next:** Search Strategies & Selected Articles >>](https://guides.loc.gov/chronicling-america-sinking-maine/selected-articles)\n\n* Last Updated: Jun 12, 2025 1:49 PM\n* URL: https://guides.loc.gov/chronicling-america-sinking-maine\n* Print Page\n\n[Login to LibApps](https://loc.libapps.com/libapps/login.php?site_id=9874&target64=L2xpYmd1aWRlcy9hZG1pbl9jLnBocD9nPTk0NjAwMiZwPTY4MTk5NzU=)\n\nSubjects: * [Topics in Chronicling America](https://guides.loc.gov/sb.php?subject_id=160255)\n* [U.S. History](https://guides.loc.gov/sb.php?subject_id=159909)\n\nBack to top\n\nHosted by Springshare\n\n[Library of Congress Legal](https://www.loc.gov/legal/) [SpringShare Privacy Policy](https://springshare.com/privacy.html)",
+  "https://digitalmaine.com/arc_200_exhibit_early/": "Early Statehood | Maine: From District to Statehood | Maine State Library\n\nSkip to main content\n\nMaine: From District to Statehood\n\n# [Early Statehood](https://digitalmaine.com/arc_200_exhibit_early)\n\n## Governor: William King (1768-1852)\n\nKing was born in Scarborough. At 13 he left school for work. He would go on to own 10 ships, the first cotton mill in Maine and start a bank. King served in the Massachusetts Legislature between 1795 and 1819 representing Thomaston then...\n\n[View More](https://digitalmaine.com/arc_200_exhibit_first_leaders/4)\n\n[Governor: William King (1768-1852)](https://digitalmaine.com/arc_200_exhibit_first_leaders/4)\n\n## Secretary of State: Ashur Ware (1782-1873)\n\nBorn in 1782 in Sherborn. Ware studied law at Harvard University. As well as practicing law, Ware worked as a newspaper editor both in Boston and in Portland. Ware moved to Portland in 1817. He served as secretary of state from 1820 to...\n\n[View More](https://digitalmaine.com/arc_200_exhibit_first_leaders/3)\n\n[Secretary of State: Ashur Ware (1782-1873)](https://digitalmaine.com/arc_200_exhibit_first_leaders/3)\n\n## Treasurer: Joseph C. Boyd (1760-1823)\n\nBorn in 1760 in Newbury. Boyd became a successful merchant in Portland. He was appointed as bankruptcy commissioner for Maine in 1802, though he never served due to an absence from the area, he as also nominated in 1803 to be Marshal of...\n\n[View More](https://digitalmaine.com/arc_200_exhibit_first_leaders/2)\n\n[Treasurer: Joseph C. Boyd (1760-1823)](https://digitalmaine.com/arc_200_exhibit_first_leaders/2)\n\n## Attorney General: Erastus Foote (1777-1856)\n\nBorn in 1777 in Waterbury, Connecticut. Foote studied law in working at law firms in Concord and Camden. In 1811 he was appointed County Attorney of Lincoln County. He also served in the Massachusetts Senate in 1819, before becoming the...\n\n[View More](https://digitalmaine.com/arc_200_exhibit_first_leaders/1)\n\n[Attorney General: Erastus Foote (1777-1856)](https://digitalmaine.com/arc_200_exhibit_first_leaders/1)\n\n* Previous\n* Next\n\n* 1\n* 2\n* 3\n* 4\n\nOn March 15, 1820, the District of Maine officially\nbecame a state when the Act of Separation was passed by Congress and signed by President James Monroe. Now the state had to set about creating its own government and laws.\n\nThe first election was held on April 3, 1820. William King ran unopposed for governor. The first legislative session started on May 31, and the inauguration of Governor King on June 2. In his address King outlined his thoughts of how to build on the ideas of the Constitution.\n\nFor the month of June 1820 the first legislature\ndebated and passed the first Act and Resolves of the state and confirmed the Constitutional\nofficers: the Secretary of State, Treasurer, and\nAttorney General..\n\nPrinting is not supported at the primary Gallery Thumbnail page. Please first navigate to a specific Image before printing.\n\n[Follow](https://network.bepress.com/api/follow/subscribe?publication=MmFmOGM0NzdmNjBiMDAxYjZlMzk1MzkwZDE1NjEzZDE%3D&format=html \"Follow Early Statehood\")\n\n* [Description of the Device of the Seal and Arms of the State of Maine](https://digitalmaine.com/arc_200_exhibit_early/1)\n  \n  ## [Description of the Device of the Seal and Arms of the State of Maine](https://digitalmaine.com/arc_200_exhibit_early/1)\n* [Map of the State of Maine used by the Board of Commissioners, Moses Greenleaf Esq. surveyor by Moses Greenleaf and Board of Commissioners](https://digitalmaine.com/act_of_separation/7)\n  \n  ## [Map of the State of Maine used by the Board of Commissioners, Moses Greenleaf Esq. surveyor](https://digitalmaine.com/act_of_separation/7)\n  \n  _Moses Greenleaf and Board of Commissioners_\n* [Appointment of Erastus Foote as Attorney General by William King](https://digitalmaine.com/arc_200_exhibit_early/2)\n  \n  ## [Appointment of Erastus Foote as Attorney General](https://digitalmaine.com/arc_200_exhibit_early/2)\n  \n  _William King_\n* [Appointment of Prentiss Mellen as Chief Justice of the Supreme Judicial Court by William King](https://digitalmaine.com/arc_200_exhibit_early/3)\n  \n  ## [Appointment of Prentiss Mellen as Chief Justice of the Supreme Judicial Court](https://digitalmaine.com/arc_200_exhibit_early/3)\n  \n  _William King_\n* [Proclamation stating that Maine has been admitted to the Union by William King](https://digitalmaine.com/arc_200_exhibit_early/4)\n  \n  ## [Proclamation stating that Maine has been admitted to the Union](https://digitalmaine.com/arc_200_exhibit_early/4)\n  \n  _William King_\n* [House Journal 1820 by Maine State Legislature (1st: 1820-1821)](https://digitalmaine.com/arc_leg_journals/1)\n  \n  ## [House Journal 1820](https://digitalmaine.com/arc_leg_journals/1)\n  \n  _Maine State Legislature (1st: 1820-1821)_\n* [Senate Journal 1820-21 by Maine State Legislature (1st: 1820-1821)](https://digitalmaine.com/arc_leg_journals/6)\n  \n  ## [Senate Journal 1820-21](https://digitalmaine.com/arc_leg_journals/6)\n  \n  _Maine State Legislature (1st: 1820-1821)_\n* [An Act extending the powers of Towns to restrain cattle running at large by Maine State Legislature and William King](https://digitalmaine.com/arc_act-resolves-1820/19)\n  \n  ## [An Act extending the powers of Towns to restrain cattle running at large](https://digitalmaine.com/arc_act-resolves-1820/19)\n  \n  _Maine State Legislature and William King_\n  \n  Inscription of the text:\n  \n  An Act extending the powers of Towns to restrain cattle running at large  \n  BE it enacted by the Senate and House of Representatives in Legislature assembled, That the inhabitants of any town in this State, may at any legal town-meeting, order and direct that any particular description of neat cattle or other commonable beasts shall not go at large within certain particular part of such town, without a keeper, under the penalties now provided by law in similar cases, and to be recovered in the same manner.\n  \n  [This Act passed June 27, 1820.]\n* [An Act To establish Courts of Sessions by Maine State Legislature and William King](https://digitalmaine.com/arc_act-resolves-1820/27)\n  \n  ## [An Act To establish Courts of Sessions](https://digitalmaine.com/arc_act-resolves-1820/27)\n  \n  _Maine State Legislature and William King_\n  \n  Inscription of the text:\n  \n  An Act To establish Courts of Sessions.\n  \n  SECT. 1. BE it enacted by the Senate and House of Representatives in Legislature assembled, That there shall be a Court of Sessions in the several counties within this State, to consist of one Chief Justice and not exceeding four nor less than two Associate Justices at the discretion of the Governor and Councill, a majority of whom appointed for any county may constitute a quorum for doing business; to be appointed and commissioned by the Governor with advice and consent of Council, as soon as conveniently may be, who are hereby vested with all powers relative to the erection and repair of gaols, and other county buildings, the allowance and settlement of county accounts, the estimate, apportionment and issuing warrants, for assessing county taxes, granting licences, laying out, altering and discontinuing highways, appointing Committees and ordering Juries for that purpose; as well as all other duties appertaining to a Court of Sessions.  \n  SECT. 2. BE it further enacted, That the Courts of Sessions of the shall be holden within and for the several counties in this State, at the times and places following, to wit: within and for the county York at York, on the Tuesday next preceding the third Monday of April, and at Alfred on the Tuesday next preceding the second Monday in September; within and for the county of Oxford, at Paris on the third Tuesday of June and first Tuesday of October; within and for the county of Cumberland, at Portland, on the fourth Tuesday in March, and on the second Tuesday in September; within and for the county of Kennebec, at Augusta, on the last Tuesday in April and on the first Tuesday in August; within and for the county of Somerset, at Norridgewock, on the second Tuesday in March, and on the second Tuesday in September; within and for the county of Lincoln, at Wiscasset, on the Thursday succeeding the fourth Monday in April; at Warren, on the Thursday succeeding the second Monday in January; at Topsham, on the Thursday, succeeding the fourth Monday in August; within and for the county of Hancock, at Castine, on the Thursday next succeeding the third Tuesday of March, and on the Thursday next succeeding the third Tuesday of November; within and for the county of Washington, at Machias, on the first Tuesday in March, and on the first Tuesday in September; within and for the county of Penobscot, at Bangor on the first Tuesday of March, and on the first Tuesday of September.  \n  SECT. 3. BE it further enacted, That all matters, taken for, returnable to, or are now pending in the several Courts of Session, shall be returnable to, have day, be proceeded in, and determined by the respective Courts of Sessions, within and for the same counties, at the term thereof next to be holden as by this Act provided. And the Clerks of the Circuit Court of Common Pleas, within the several counties shall be Clerks of the Court of Sessions.  \n  SECT. 4. BE it further enacted, That the Justices of the Court of Sessions, shall receive for their services three dollars for each day, during their attendance in said Court, and one dollar for every ten miles travel, to be paid out of the county Treasury.  \n  SECT. 5. BE it further enacted, That at whenever it shall happen, that there is not a majority of said Justices, assembled at the time for holding the said Court, any one or more of said Justices, shall have power to adjourn said Court, until a quorum shall be assembled.  \n  SECT. 6. Be it jU1'thel' enacted, That all acts heretofore made respecting Courts of Sessions, and which are inconsistent with the provisions of this act, be, and the same are hereby repealed.\n  \n  [This Act passed June 27, 1820.]\n* [An Act to modify and limit the terms and conditions of the Act for Separation relative to Bowdoin College and encourage Literature and the arts and sciences by Maine State Legislature and William King](https://digitalmaine.com/arc_act-resolves-1820/7)\n  \n  ## [An Act to modify and limit the terms and conditions of the Act for Separation relative to Bowdoin College and encourage Literature and the arts and sciences](https://digitalmaine.com/arc_act-resolves-1820/7)\n  \n  _Maine State Legislature and William King_\n  \n  Inscription of the text:\n  \n  An Act to modify and limit the terms and conditions of the Act for Separation relative to Bowdoin College and encourage Literature and the Arts and Sciences. BE it enacted by the Senate and House of Representatives in Legislature assembled, That provided the Legislature of the Commonwealth of Massachusetts shall agree thereto, the President and Trustees and the Overseers of Bowdoin College, having already assented thereto, the terms and conditions mentioned in the Act of the Commonwealth of Massachusetts, passed on the nineteenth day of June, in the year of our Lord one thousand eight hundred and nineteen, entitled \"Inscription of the text:\n  \n  An Act relating to the Separation of the District of Maine from Massachusetts proper, and forming the same into a separate and Independent State,\" be and they hereby are so far modified, limited or annulled, as that the said President and Trustees and the Overseers of Bowdoin College shall have, hold and enjoy their powers and privileges in all respects, subject, however, to be altered, limited, restrained or extended by the Legislature of the State of Maine, as shall by said Legislature be judged necessary to promote the best interests of said institution.\n  \n  [This Act passed June 16, 1820.]\n* [An Act to prevent the introduction of Paupers from foreign ports or places by Maine State Legislature and William King](https://digitalmaine.com/arc_act-resolves-1820/29)\n  \n  ## [An Act to prevent the i",
+  "https://www.ebsco.com/research-starters/history/maine-admitted-union": "RESEARCH STARTER\n\n# Maine Admitted to the Union\n\nMaine, the largest state in New England, was admitted to the United States on March 15, 1820, becoming the 23rd state. The region has a rich history dating back to prehistoric times, with early human inhabitants known as the Red Paint People. European interest in Maine began with Viking exploration, notably by Leif Ericson, and continued through various European expeditions, including those by John Cabot and Giovanni da Verrazano. The first significant European settlement occurred in 1604 under French leadership, but it faced challenges, including harsh winters and conflicts with Indigenous peoples.\n\nFor over a century, Maine was part of the political turmoil between England and France, with shifting control that included a period under the Massachusetts Bay Colony. Throughout the late 17th and early 18th centuries, Maine's population fluctuated due to Native American wars and resettlement efforts promoted by Massachusetts. The push for statehood gained momentum following the American Revolution, ultimately leading to Maine's admission as a free state through the Missouri Compromise, which aimed to balance the power of free and slave states. Upon statehood, Maine's population was approximately 298,335, and its capital was later moved from Portland to Augusta in 1832.\n\nPublished in: 2022 1 of 2\n\n## Full article\n\n### Maine Admitted to the Union\n\nMaine, the largest of the New England states, was admitted to the Union on March 15, 1820, as the 23rd state. Archaeological evidence indicates that humans inhabited the area as early as prehistoric times. The earliest inhabitants are called the Red Paint People because their graves customarily contained various quantities of a bright red pigment, powdered hematite. Later tribes in Newfoundland and New England used this pigment to color their huts, canoes, weapons, and bodies.\n\nEuropean exploration of the area probably began with Leif Ericson, the Viking son of Eric the Red, in the 10th or 11th century. Five hundred years passed without further exploration, until Columbus discovered the New World in 1492. During the years 1497\u20131499, the explorer John Cabot made several voyages to the North Atlantic coast of the Americas in the service of England's King Henry VII. England later based its territorial claims on Cabot's voyages, although for many years thereafter it more or less ignored the new land.\n\nGiovanni da Verrazano (or Verrazzano), an Italian navigator in the service of France, sighted Maine in 1524, a year before the Spanish explorer Estevan G\u00f3mez. In subsequent years many Europeans came but most of them, seeking a route to the Indies, merely sailed past Maine. In the first decade of the 17th century, the kings of England and France each granted charters for the area of the New World that included Maine. There followed over a century of bitter competition, filled with raids, claims, and counterclaims. Under charter from France's King Henry IV in 1604, Pierre du Guast, Sieur de Monts, accompanied by adventurers such as the famous Samuel de Champlain, established the first Maine colony on St. Croix Island at the mouth of the St. Croix River. After a hard winter, the French colonists left St. Croix and moved across the Bay of Fundy to Port Royal (later Annapolis Royal), Nova Scotia. Champlain, however, continued to explore Maine, discovering many of its rivers, providing the first detailed maps of the islands off the mainland, and mapping the jagged coastline with its many natural harbors. The French, including the many missionaries who later followed the Sieur de Monts to the New World, were more successful in establishing friendly relations with the Native Americans than were the English explorers who arrived later.\n\nThe first British newcomer, Captain George Weymouth (or Waymouth), landed at Monhegan Island in 1605. He obtained valuable information that helped future English colonists, but also guaranteed those colonists a hostile reception by kidnapping five natives to take back to England. That infamous act, plus subsequent years of continual incursions by white men and constant breaking of treaties, ensured long years of warfare in Maine.\n\nWhen he returned to England with his five captives, Weymouth's adventures caught the imagination of many of his countrymen, including Sir Ferdinando Gorges, military governor of Plymouth, England. In 1606, when King James I granted a charter to the Plymouth Company, Sir Ferdinando and Sir John Popham underwrote an expedition to the New World to be led by Sir John's nephew, George Popham. Arriving at Allen's Island, one of the present Georges Islands, on Sunday, August 9, 1607, the colonists gathered for prayers of thanksgiving, the first English religious service on New England soil. The Popham colony was established near the mouth of the Kennebec River on the Sagadahoc Peninsula.\n\nThe colonists, however, had not brought sufficient supplies, and more than half of them returned to England in December 1607, promising to send supplies as soon as possible. George Popham stayed, but, like several of the other settlers, he did not survive the harsh winter. In the spring, the ship bringing supplies from England arrived with news of the death of Sir John Popham. Rather than face another Maine winter, the disheartened colonists returned home in September 1608 aboard the first ship to be built in the New World, the *Virginia of Sagadahoc*.\n\nThe name New England was apparently given to the area by Captain John Smith, who in 1614 put in briefly at Monhegan Island and the abandoned Popham colony site and charted the coast from Rhode Island to Nova Scotia. He returned to England with a rich cargo of furs and fish and reported that the land was suitable for settlement. However, the hardships suffered by the Popham colony were not put aside easily. To prove that Europeans could endure the climate, Captain Richard Vines and his 16-man crew spent the winter of 1616\u20131617 at a site at the mouth of the Saco River. A few years later, Vines returned and established the first successful settlement at Saco, an achievement that was followed by other coastal settlements west of Penobscot Bay.\n\nIn 1635 Sir Ferdinando Gorges, appointed governor-general of New England, sent his nephew William Gorges to act as his deputy in the New World. The latter set about organizing the government, and in 1639 Maine's first legislative and judicial court was held at Saco. In 1639 Sir Ferdinando received the charter for \u201cThe Province and Countie of Maine\u201d from Charles I of England. The name Maine was probably taken from the region of Maine in northwest France as a salute to Charles's queen consort, Henrietta Maria, daughter of King Henry IV of France.\n\nAfter Sir Ferdinando's death in 1647, Parliament invalidated his grant, but his heirs, disregarding Parliament's action, sent a deputy governor to Maine. With the confusion of grants and leadership, Maine settlers tried to form their own body politic. Their effort met with no great success, and the province of Maine came under the rule of the Massachusetts Bay Colony in 1652, despite the protests of the Maine settlers. King Charles II restored the charter for the province of Maine to Ferdinando Gorges, grandson of the earlier Sir Ferdinando, in 1664. Massachusetts judges were ordered out of Maine, and royal commissioners went in to establish an independent government. There followed a long period of political upheaval, squabbling about rights, and native warfare, which reduced the number of Maine settlements to three or four. In 1677, during this period, Gorges sold all rights to Maine to Massachusetts for 1,250 English pounds.\n\nThe British sovereigns William and Mary gave Massachusetts its second charter in 1691, and the province of Maine became the district of Maine, governed by Massachusetts. By 1732 the European population of Maine had been either wiped out or driven out by the long years of native wars. To stimulate resettlement, Massachusetts offered free land in Maine. Within a decade Maine's settler population grew to 12,000, but again the settlers were entangled by warfare with the native tribes.\n\nThe people of the District of Maine began to agitate for separation from Massachusetts at the close of the American Revolution. They did not succeed until 1820, when Maine was admitted to the Union as a free state through the Missouri Compromise, in which Missouri was also admitted to the Union but as a slave state in order to preserve the political balance between the free states in the North and the slave states in the South. Maine's population at that time was 298,335. Its capital, first at Portland, was moved to Augusta in 1832.\n\n## Full article\n\n### Maine Admitted to the Union\n\nMaine, the largest of the New England states, was admitted to the Union on March 15, 1820, as the 23rd state. Archaeological evidence indicates that humans inhabited the area as early as prehistoric times. The earliest inhabitants are called the Red Paint People because their graves customarily contained various quantities of a bright red pigment, powdered hematite. Later tribes in Newfoundland and New England used this pigment to color their huts, canoes, weapons, and bodies.\n\nEuropean exploration of the area probably began with Leif Ericson, the Viking son of Eric the Red, in the 10th or 11th century. Five hundred years passed without further exploration, until Columbus discovered the New World in 1492. During the years 1497\u20131499, the explorer John Cabot made several voyages to the North Atlantic coast of the Americas in the service of England's King Henry VII. England later based its territorial claims on Cabot's voyages, although for many years thereafter it more or less ignored the new land.\n\nGiovanni da Verrazano (or Verrazzano), an Italian navigator in the service of France, sighted Maine in 1524, a year before the Spanish explorer Estevan G\u00f3mez. In subsequent years many Europeans came but most of them, seeking a route to the Indies, merely sailed past Maine. In the first decade of the 17th century, the kings of England and France each granted charters for the area of the New World that included Maine. There followed over a century of bitter competition, filled with raids, claims, and counterclaims. Under charter from France's King Henry IV in 1604, Pierre du Guast, Sieur de Monts, accompanied by adventurers such as the famous Samuel de Champlain, established the first Maine colony on St. Croix Island at the mouth of the St. Croix River. After a hard winter, the French colonists left St. Croix and moved across the Bay of Fundy to Port Royal (later Annapolis Royal), Nova Scotia. Champlain, however, continued to explore Maine, discovering many of its rivers, providing the first detailed maps of the islands off the mainland, and mapping the jagged coastline with its many natural harbors. The French, including the many missionaries who later followed the Sieur de Monts to the New World, were more successful in establishing friendly relations with the Native Americans than were the English explorers who arrived later.\n\nThe first British newcomer, Captain George Weymouth (or Waymouth), landed at Monhegan Island in 1605. He obtained valuable information that helped future English colonists, but also guaranteed those colonists a hostile reception by kidnapping five natives to take back to England. That infamous act, plus subsequent years of continual incursions by white men and constant breaking of treaties, ensured long years of warfare in Maine.\n\nWhen he returned to England with his five captives, Weymouth's adventures caught the imagination of many of his countrymen, including Sir Ferdinando Gorges, military governor of Plymouth, England. In 1606, when King James I granted a charter to the Plymouth Company, Sir Ferdinando and Sir John Popham underwrote an expedition to the New World to be led by Sir John's nephew, George Popham. Arriving at Allen's Isla",
+  "https://digitalarchives.maine.gov/collection/13342/an-act-of-admission-of-the-state-of-maine-into-the-union-march-3-1820": "# An Act of Admission of the State of Maine into the Union, March 3, 1820\n\n[Browse this collection](https://digitalarchives.maine.gov/browse/collection/13342)\n\nThe Act of Admission of the State of Maine into the Union, passed by the U.S. Congress on March 3, 1820, officially established it as the 23rd state. This Act formalized Maine's transition from a district of Massachusetts to a sovereign state within the United States. The Act of Admission was passed as part of the Missouri Compromise, which also admitted Missouri as a slave state.\n\n* * *\n\n## Records\n\n[Act Of Admission Of Maine To The Union](https://digitalarchives.maine.gov/view/212391/act-of-admission-of-maine-to-the-union)\n\n[Browse this collection](https://digitalarchives.maine.gov/browse/collection/13342)\n\n## Collection organization\n\n| |Level of Description |Summary |Catalog Record |\n| --- | --- | --- | --- |\n|Load error! | | | |\n\n## Quick Links\n\n* [State Archives](https://www.maine.gov/sos/arc/)\n* [MSA catalog](https://archives.maine.gov/)\n* [Secretary of State Home](https://www.maine.gov/sos/)\n* [Maine.gov](https://www.maine.gov/portal/index.html)\n* [MSA Statute](https://legislature.maine.gov/statutes/5/title5sec95-C.html)\n\n## Contact Information\n\nTelephone: 207-287-5790  \nEmail: [maine.archives@maine.gov](mailto:maine.archives@maine.gov)\n\n## Open to Collaborate\n\nOpen to Collaborate image\n\nMaine State Archives is committed to the development of new modes of collaboration, engagement, and partnership with Indigenous peoples for the care and stewardship of past and future heritage collections.\n\n[_Learn more about this notification_](https://localcontexts.org/notice/open-to-collaborate/)\n\n## Accessibility of Information\n\nIf content on this website is not accessible and you would like to request the information in a different format, please contact (207) 626-8400.\n\n[_Language Access_](https://www.maine.gov/sos/language/index.html)",
+  "https://www.britannica.com/place/Maine-state/Statehood-and-government": "[Encyclopedia Britannica](https://www.britannica.com/)\n\nSearch Britannica Click here to search\n\n[Encyclopedia Britannica](https://www.britannica.com/) Search Britannica Click here to search\n\n[SUBSCRIBE](https://premium.britannica.com/premium-membership/?utm_source=premium&utm_medium=global-nav&utm_campaign=blue-evergreen)\n\n[SUBSCRIBE](https://premium.britannica.com/premium-membership/?utm_source=premium&utm_medium=global-nav-mobile&utm_campaign=blue-evergreen)\n\nhttps://premium.britannica.com/premium-membership/?utm\\_source=premium&utm\\_medium=nav-login-box&utm\\_campaign=evergreen\n\n[SUBSCRIBE](https://premium.britannica.com/premium-membership/?utm_source=premium&utm_medium=hamburger-menu&utm_campaign=blue)\n\n[Maine](https://www.britannica.com/place/Maine-state)\n\n* [Introduction & Quick Facts](https://www.britannica.com/place/Maine-state)\n* [Land](https://www.britannica.com/place/Maine-state)\n  \n    + [Relief](https://www.britannica.com/place/Maine-state)\n  \n  \n    + [Drainage and soils](https://www.britannica.com/place/Maine-state)\n  \n  \n    + [How big is Maine?](https://www.britannica.com/place/Maine-state)\n  \n  \n    + [Climate](https://www.britannica.com/place/Maine-state)\n  \n  \n    + [Plant and animal life](https://www.britannica.com/place/Maine-state/Plant-and-animal-life)\n* [People](https://www.britannica.com/place/Maine-state/Plant-and-animal-life)\n  \n    + [Population composition](https://www.britannica.com/place/Maine-state/Plant-and-animal-life)\n  \n  \n    + [Settlement patterns](https://www.britannica.com/place/Maine-state/Plant-and-animal-life)\n* [Economy](https://www.britannica.com/place/Maine-state/Economy)\n  \n    + [Agriculture, forestry, and fishing](https://www.britannica.com/place/Maine-state/Economy)\n  \n  \n    + [Resources and power](https://www.britannica.com/place/Maine-state/Economy)\n  \n  \n    + [Manufacturing, services, and taxation](https://www.britannica.com/place/Maine-state/Economy)\n  \n  \n    + [Transportation](https://www.britannica.com/place/Maine-state/Economy)\n* [Government and society](https://www.britannica.com/place/Maine-state/Economy)\n  \n    + [Constitutional framework](https://www.britannica.com/place/Maine-state/Economy)\n  \n  \n    + [Health and welfare](https://www.britannica.com/place/Maine-state/Health-and-welfare)\n  \n  \n    + [Education](https://www.britannica.com/place/Maine-state/Health-and-welfare)\n* [Cultural life](https://www.britannica.com/place/Maine-state/Health-and-welfare)\n* [History](https://www.britannica.com/place/Maine-state/Health-and-welfare)\n  \n    + [Explorations and disputes](https://www.britannica.com/place/Maine-state/Health-and-welfare)\n  \n  \n    + [Statehood](https://www.britannica.com/place/Maine-state/Statehood)\n        \n        - [Economic growth](https://www.britannica.com/place/Maine-state/Statehood)\n        \n        \n        - [Political development](https://www.britannica.com/place/Maine-state/Statehood)\n\n[References & Edit History](https://www.britannica.com/place/Maine-state/additional-info) [Facts & Stats](https://www.britannica.com/facts/Maine-state)\n\n[Images, Videos & Interactives](https://www.britannica.com/place/Maine-state/images-videos)\n\n[Maine: flag](https://cdn.britannica.com/69/2269-050-C7C3CFAF/Maine-state-flags-military-troops-flag-arms-1820.jpg) [State seal of Maine](https://cdn.britannica.com/71/2271-050-6A6624E9/state-seal-Maine-coat-of-arms-top-1820.jpg) [Maine's state bird is the chickadee.](https://cdn.britannica.com/88/94588-004-79346499/state-bird-Maine.jpg) [Maine's state flower is the white pine cone and tassel.](https://cdn.britannica.com/63/64163-004-A93D7057/state-flower-Maine-tassel.jpg) [Map of Maine](https://cdn.britannica.com/70/2270-050-515A6F24/Maine-map-boundaries-MAP-locator-cities-CORE.jpg) [Acadia National Park: Frenchman Bay](https://cdn.britannica.com/51/193851-050-E2842467/coastline-Frenchman-Bay-Acadia-National-Park-Maine.jpg) [Maine](https://cdn.britannica.com/04/195704-050-A9036375/Maine-united-states-locator-map.jpg) [Baxter State Park, Maine](https://cdn.britannica.com/72/94172-050-30B402FD/Mount-Katahdin-Maine-Baxter-State-Park.jpg) [Maine](https://cdn.britannica.com/20/20620-050-129E59D7/Maine-map-features-MAP-locator-CORE-ARTICLES.jpg) [United States: New England](https://cdn.britannica.com/35/4835-050-E5C28112/New-England.jpg)\n\nFor Students\n\n[Camden, Maine](https://www.britannica.com/summary/Maine-state)\n\n[Maine summary](https://www.britannica.com/summary/Maine-state)\n\nQuizzes\n\n[Texas State Capitol building in Austin, Texas. United States](https://www.britannica.com/quiz/us-state-capitals-quiz)\n\n[U.S. State Capitals Quiz](https://www.britannica.com/quiz/us-state-capitals-quiz)\n\n[Extruded map of the United States of America with states borders on national flag background. (3-d rendering)](https://www.britannica.com/quiz/guess-the-us-state-by-its-neighbors)\n\n[Guess the U.S. State by Its Neighbors](https://www.britannica.com/quiz/guess-the-us-state-by-its-neighbors)\n\n[USA, United States watercolor map Illustration in rainbow colors](https://www.britannica.com/quiz/50-states-50-fun-facts-quiz)\n\n[50 States, 50 Fun Facts Quiz](https://www.britannica.com/quiz/50-states-50-fun-facts-quiz)\n\n[State capitol building in Austin, Texas.](https://www.britannica.com/quiz/usa-capitals-and-nicknames-quiz)\n\n[USA Capitals and Nicknames Quiz](https://www.britannica.com/quiz/usa-capitals-and-nicknames-quiz)\n\n[Color map of United States. Color USA map. Color USA map. Color dot USA map. Hompepage blog 2009, history and society, geography and travel, explore discovery](https://www.britannica.com/quiz/anywhere-usa)\n\n[Anywhere USA](https://www.britannica.com/quiz/anywhere-usa)\n\nRelated Questions\n\n* [Who are historically the U.S.\u2019s allies?](https://www.britannica.com/question/Who-are-historically-the-U-S-s-allies)\n* [What are the two major political parties in the U.S.?](https://www.britannica.com/question/What-are-the-two-major-political-parties-in-the-U-S)\n\nQuick Summary Ask the Chatbot a Question\n\n[](https://cdn.britannica.com/70/2270-050-515A6F24/Maine-map-boundaries-MAP-locator-cities-CORE.jpg)\n\n[Map of Maine](https://cdn.britannica.com/70/2270-050-515A6F24/Maine-map-boundaries-MAP-locator-cities-CORE.jpg) (more)\n\n# Maine\n\nstate, United States\n\nQuick Summary\n\nAsk the Chatbot\n\nPrint\n\nCite\n\nShare\n\nFeedback\n\nExternal Websites\n\nAlso known as: Pine Tree State\n\nWritten by\n\n[Edmund S. Muskie United States Secretary of State, 1980\u201381. U.S. Senator from Maine, 1959\u201380; Governor, 1955\u201359. Author of _Journeys._](https://www.britannica.com/contributor/Edmund-S-Muskie/2092)\n\nEdmund S. Muskie [All](https://www.britannica.com/place/Maine-state/additional-info)\n\nFact-checked by\n\n[Britannica Editors Encyclopaedia Britannica's editors oversee subject areas in which they have extensive knowledge, whether from years of experience gained by working on that content or via study for an advanced degree....](https://www.britannica.com/editor/The-Editors-of-Encyclopaedia-Britannica/4419)\n\nBritannica Editors\n\nLast updated\n\nJan. 7, 2026 \u2022 [History](https://www.britannica.com/place/Maine-state/additional-info)\n\nTable of Contents\n\nTable of Contents Quick Summary Ask the Chatbot a Question\n\nTop Questions\n\n* Where is Maine located in the United States?\n* What is the capital city of Maine?\n* What types of natural landscapes can be found in Maine?\n* What is Maine known for in terms of food or industry?\n* How has Maine's history influenced its culture and people?\n* What are some popular attractions or activities for visitors in Maine?\n\n## News \u2022\n\n[Winter storms bring snow, ice and school and road closures to New England. More bad weather's coming](https://www.britannica.com/news/358648/8e63a2205f92db0a73e8df5f08c68e73) \u2022 Jan. 7, 2026, 4:56 PM ET (AP) ... (Show more)\n\n[Rescuers use drone technology to find dog that escaped along New Jersey Turnpike](https://www.britannica.com/news/358648/40d062442d718a2c3f9006784d6fb64c) \u2022 Jan. 7, 2026, 3:16 PM ET (AP)\n\n[Appeals court says Medicaid funding cuts for Planned Parenthood can stand while lawsuit proceeds](https://www.britannica.com/news/358648/6a244a4ac2d7361a06ff87c911e51c1b) \u2022 Dec. 31, 2025, 4:04 PM ET (AP)\n\n[Fire in Old Port of Portland, Maine, damages its historic waterfront and sinks at least 1 boat](https://www.britannica.com/news/358648/4be7305011426c71cb2f8b0a9c9746eb) \u2022 Dec. 27, 2025, 4:15 PM ET (AP)\n\nShow less\n\n[1 of 2](https://cdn.britannica.com/51/193851-050-E2842467/coastline-Frenchman-Bay-Acadia-National-Park-Maine.jpg)\n\n[Acadia National Park: Frenchman Bay](https://cdn.britannica.com/51/193851-050-E2842467/coastline-Frenchman-Bay-Acadia-National-Park-Maine.jpg) Rocky coastline of Frenchman Bay, Acadia National Park, near Bar Harbor, Maine. (more)\n\n[2 of 2](https://cdn.britannica.com/04/195704-050-A9036375/Maine-united-states-locator-map.jpg)\n\n[Maine](https://cdn.britannica.com/04/195704-050-A9036375/Maine-united-states-locator-map.jpg) (more)\n\n**Maine** , [constituent](https://www.merriam-webster.com/dictionary/constituent) [state](https://www.britannica.com/topic/state-United-States-political-subdivision) of the [United States of America](https://www.britannica.com/place/United-States) . The largest of the six [New England](https://www.britannica.com/place/New-England) states in area, it lies at the northeastern corner of the country. Its total area, including about 2,300 square miles (6,000 square km) of inland water, represents nearly half of the total area of New England. Maine is bounded to the northwest and northeast by the Canadian provinces of [Quebec](https://www.britannica.com/place/Quebec-province) and [New Brunswick](https://www.britannica.com/place/New-Brunswick-province) , respectively, and to the west by [New Hampshire](https://www.britannica.com/place/New-Hampshire-state) . The famed rocky coastline of the state is angled from southwest to northeast along the [Atlantic Ocean](https://www.britannica.com/place/Atlantic-Ocean) . Maine was admitted to the union on March 15, 1820, as the 23rd state; its capital is [Augusta](https://www.britannica.com/place/Augusta-Maine) . The [Algonquian](https://www.britannica.com/topic/Algonquian-languages) \\-speaking peoples [inhabiting](https://www.britannica.com/dictionary/inhabiting) the region called it \u201cLand of the Frozen Ground,\u201d and there are two theories of the derivation of the state\u2019s English name: that it was named for the former French province of Maine and that it was so named for being the \u201cmainland,\u201d as opposed to the coastal islands.\n\n[](https://cdn.britannica.com/72/94172-050-30B402FD/Mount-Katahdin-Maine-Baxter-State-Park.jpg)\n\n[Baxter State Park, Maine](https://cdn.britannica.com/72/94172-050-30B402FD/Mount-Katahdin-Maine-Baxter-State-Park.jpg) Sunset at Mount Katahdin, Baxter State Park, Maine. (more)\n\nMaine is the most sparsely populated state east of the [Mississippi River](https://www.britannica.com/place/Mississippi-River) . More than four-fifths of its total land area is under forest cover. By most statistical measures Maine is an economically depressed state, yet the rugged beauty and challenge of its climate and landscape and the character of its people have given Maine an importance beyond its economic and political power. Limited [economic growth](https://www.britannica.com/money/economic-growth) has contributed to the preservation of much of its natural appearance. Since 1970, however, one-third of the state\u2019s southern coastal counties have recorded accelerating growth rates, increased residential and commercial construction, and increased revenues. Maine\u2019s economy has become increasingly dependent on services, while the traditional industry, the manufacture of paper and paper products, has declined. Fishing, forestry, mining, and agriculture [comprise](https://www.merriam-webster.com/dictionary/comprise) the second most important sector. The state thus epitomizes the increasingly difficult national choices between preservation of environmental quality and potential economic e",
+  "https://www.census.gov/newsroom/stories/maine-admission-anniversary.html": "U.S. flag\n\nAn official website of the United States government\n\nHere\u2019s how you know\n\nHere\u2019s how you know\n\n//* [Census.gov](https://www.census.gov/en.html) /\n* [Newsroom](https://www.census.gov/newsroom.html) /\n* [Stats for Stories](https://www.census.gov/newsroom/stories.html) /\n* Maine 200th Anniversary (23rd state): March 15, 2020\n\n# Stats for Stories: Maine 200th Anniversary (23rd state): March 15, 2020\n\n# Stats for Stories: Maine 200th Anniversary (23rd state): March 15, 2020\n\nMarch 15, 2020\n\n**Press Release Number:** CB20-SFS.41\n\n[stories-maine-1300x867](https://www.census.gov/content/dam/Census/newsroom/stories/2020/stories-maine-1300x867.jpg)\n\nFrom the [Guide to 2010 State and Local Census Geography \u2014 Maine \u2014 History](https://www.census.gov/geographies/reference-files/2010/geo/state-local-geo-guides-2010/maine.html \"Maine\") :\n\nMaine was originally part of Massachusetts. It was included in the Charter of New England in 1620 and the Charter of Massachusetts Bay in 1629; the latter became the Constitution of the Massachusetts Bay Colony, predecessor to the Commonwealth of Massachusetts.\n\nIn 1819, Massachusetts agreed to allow its district of Maine to petition for statehood. Maine was admitted to the Union as a separate state on March 15, 1820, as the 23rd state. The state\u2019s boundary with Canada was not formally established until the Webster-Ashburton Treaty of 1842, when Maine assumed generally the same boundary as the present state.\n\nCensus data for Maine are available beginning with the 1790 census. Maine was enumerated as a separate district within the state of Massachusetts in the 1790, 1800, and 1810 censuses. Presentation of data as a separate state began with the 1820 census. The population of the legal area of Massachusetts (of which the area of Maine was a part) was 700,745 in 1810; 574,564 in 1800; and 475,327 in 1790.\n\nData for the legally established state of Maine are available beginning with the 1820 census.\n\n## Key Stats\n\nFrom QuickFacts: statistics for all states and counties, and for cities and towns with a population of 5,000 or more.\n\n* [external-link.svg United States; Maine; Portland city, Maine; Lewiston city, Maine; Bangor city, Maine; Augusta city, Maine](https://www.census.gov/quickfacts/fact/table/US,ME,portlandcitymaine,lewistoncitymaine,bangorcitymaine,augustacitymaine/PST045218 \"United States; Maine; Portland city, Maine; Lewiston city, Maine; Bangor city, Maine; Augusta city, Maine \")\n\n[](https://www.census.gov/quickfacts/fact/table/US,ME,portlandcitymaine,lewistoncitymaine,bangorcitymaine,augustacitymaine/PST045218)\n\nNote: The dashboard shown above is cropped at the bottom. Click on the image to see the full dashboard. Click [here](https://www.census.gov/quickfacts/fact/table/ME,US,portlandcitymaine,lewistoncitymaine,bangorcitymaine,augustacitymaine/PST045218 \"Maine\") to see the table view showing the United States; Maine; Portland city, Maine; Lewiston city, Maine; Bangor city, Maine; Augusta city, Maine (state capital).\n\n## More Stats\n\nFrom [data.census.gov](https://data.census.gov/cedsci/) \u2014 the U.S. Census Bureau's new dissemination platform, replacing American FactFinder (AFF) which will be taken offline on March 31, 2020.\n\n* [external-link.svg Maine Profile](https://data.census.gov/cedsci/profile?g=0400000US23&q=Maine \"Maine Profile\")\n\nSource: 2018 [American Community Survey (ACS)](https://www.census.gov/programs-surveys/acs) , 1-Year Estimates.\n\n* [external-link.svg TableID DP05, ACS Demographic and Housing Estimates, Maine & United States](https://data.census.gov/cedsci/table?q=DP05%3A%20ACS%20DEMOGRAPHIC%20AND%20HOUSING%20ESTIMATES&g=0100000US_0400000US23&tid=ACSDP1Y2018.DP05&hidePreview=true&vintage=2018 \"TableID DP05, ACS Demographic and Housing Estimates, Maine & United States\")\n\nFrom the [Statistics in Schools](https://www.census.gov/schools/) program:\n\n* * * *\n  \n  [Visualization State Facts for Students October 13, 2023 Brings data close to home by helping students collect, analyze, and compare kid-friendly information about their own state.](https://www.census.gov/library/visualizations/interactive/state-facts-for-students.html \"State Facts for Students\")\n  \n* * *\n\nFrom [Census Business Builder: Regional Analyst Edition - 3.0](https://cbb.census.gov/rae/) :\n\n* [external-link.svg Region: Maine](https://cbb.census.gov/rae/=map&industry0=00&geoType=state&dataVariable=1&centerX=-8036160&centerY=5547636&level=7&geoId=23&dynHeader=Maine \"Region: Maine \")\n* [external-link.svg Local Business Profile, All Sectors - Maine](https://cbb.census.gov/rae/=regionreport&industry0=00&dynHeader=My+region&reportType=detailed&dynGeo_state=23 \"Local Business Profile, All Sectors - Maine \")\n\nFrom the [State Data Center (SDC) Program](https://www.census.gov/about/partners/sdc.html \"State Data Center (SDC) Program\") :\n\n* [external-link.svg Maine](https://www.census.gov/about/partners/sdc/member-network/maine.html \"Maine\")\n\nFrom Foreign Trade > [U.S. International Trade Data](https://www.census.gov/foreign-trade/data/index.html) :\n\n* [external-link.svg State Exports from Maine](https://www.census.gov/foreign-trade/statistics/state/data/me.html? \"State Exports from Maine \")\n* [external-link.svg State Imports to Maine](https://www.census.gov/foreign-trade/statistics/state/data/imports/me.html? \"State Imports to Maine \")\n* [external-link.svg USA Trade Online, the Official Source of Trade Statistics (FREE to all users).](https://usatrade.census.gov/? \"USA Trade Online, the Official Source of Trade Statistics (FREE to all users). \")\n\nNote: After you create an account, select options for State Export Data (Origin of Movement) or State Import Data (State of Destination) by HS or NAICS. Select State (Maine) and Measures, Commodity, Country and/or Time for data. For more information, see [Quick Start Guide](https://www.census.gov/foreign-trade/statistics/dataproducts/uto-help/uto-help.html) .\n\n### Outside Links\n\nShare\n\n[Facebook](https://www.facebook.com/sharer/sharer.php?quote=Maine+joined+the+Union+on+March+15%2C+1820%2C+as+the+23rd+state.+Nickname%28s%29%3A+The+Pine+Tree+State%2C+Vacationland.+Motto%3A+%22Dirigo%22+%28Latin+for+%22I+direct%22%29.&u=https://www.census.gov/newsroom/stories/maine-admission-anniversary.html \"Facebook\") [X (Twitter)](https://twitter.com/intent/tweet?url=https://www.census.gov/newsroom/stories/maine-admission-anniversary.html&text=Maine+joined+the+Union+on+March+15%2C+1820%2C+as+the+23rd+state.+Nickname%28s%29%3A+The+Pine+Tree+State%2C+Vacationland.+Motto%3A+%22Dirigo%22+%28Latin+for+%22I+direct%22%29. \"X (Twitter)\") [LinkedIn](https://www.linkedin.com/sharing/share-offsite/?url=https://www.census.gov/newsroom/stories/maine-admission-anniversary.html&title=Stats+for+Stories%3A+Maine+200th+Anniversary+%2823rd+state%29%3A+March+15%2C+2020&text=Maine+joined+the+Union+on+March+15%2C+1820%2C+as+the+23rd+state.+Nickname%28s%29%3A+The+Pine+Tree+State%2C+Vacationland.+Motto%3A+%22Dirigo%22+%28Latin+for+%22I+direct%22%29.&source=U.S.+Census+Bureau \"LinkedIn\")\n\n### You May Be Interested In\n\nFacts for Features & Special Editions [Facts for Features Facts for Features consist of collections of statistics from the Census Bureau's demographic and economic subject areas.](https://www.census.gov/newsroom/facts-for-features.html)\n\nVisualization [Census Infographics & Visualizations Explore Census data with infographics and visualizations covering a broad range of topics.](https://www.census.gov/library/visualizations.html)\n\nAmerica Counts Story [America Counts: Stories Tells the stories behind the numbers in a new inviting way. It features stories on various topics such as housing, employment and population.](https://www.census.gov/AmericaCounts)\n\nPage Last Revised - December 16, 2021\n\n\u2715\n\nIs this page helpful?  \nThumbs Up Image Yes Thumbs Down Image No\n\n\u2715\n\nNO THANKS\n\n255 characters maximum 255 characters maximum reached\n\n\u2715\n\nThank you for your feedback.  \nComments or suggestions?\n\nTop\n\nBack to Header\n\nReceive Updates\n\nTo sign up for updates please enter your email address.\n\nEnter your email address Subscribe\n\n* * *\n\n* * *\n\nMeasuring America's People, Places, and Economy",
+  "https://www.loc.gov/item/today-in-history/march-15": "Top of page\n\nSkip to main content\n\n[Library of Congress](https://www.loc.gov/)\n\nSearch Everything Audio Recordings Books/Printed Material Films, Videos Legislation Manuscripts/Mixed Material Maps Notated Music Newspapers Periodicals Personal Narratives Photos, Prints, Drawings Software, E-Resources Web Archives Web Pages 3D Objects\n\nSearch Search toggle\n\nmenu\n\n* [Discover](https://www.loc.gov/discover/)\n* [Services](https://www.loc.gov/services-and-programs/)\n* [Visit](https://www.loc.gov/visit/)\n* [Education](https://www.loc.gov/education/)\n* [Connect](https://www.loc.gov/connect/)\n* [Shop _external link_](https://library-of-congress-shop.myshopify.com/)\n* [Donate](https://www.loc.gov/programs/support-the-library-of-congress/about-this-program/)\n* [About](https://www.loc.gov/about/)\n\n* [Ask a Librarian](https://ask.loc.gov/)\n* [Help](https://www.loc.gov/help/)\n* [Contact](https://www.loc.gov/contact/)\n\n* [Search Online Catalog](https://catalog.loc.gov/)\n* [Copyright.gov](http://copyright.gov/)\n* [Congress.gov](https://www.congress.gov/)\n\n[Library of Congress](https://www.loc.gov/) [Digital Collections](https://www.loc.gov/collections/) [Today in History](https://www.loc.gov/collections/today-in-history/) [March](https://www.loc.gov/collections/today-in-history/?fa=partof:march&sb=date) 15\n\nShare\n\n* Facebook\n* X\n* Copy Link\n\n# Today in History - March 15\n\n## March 15\n\n[](https://www.loc.gov/item/today-in-history/march-14 \"Previous Day\") [](https://www.loc.gov/item/today-in-history/march-16 \"Next Day\")\n\nSelect date\n\n## Today's Stories:\n\n* Ruth Bader Ginsburg\n* The Pine Tree State\n\n[Listen to this page](https://app-na.readspeaker.com/cgi-bin/rsent?customerid=6927&lang=en_us&readid=read-this&url=https://www.loc.gov/item/today-in-history/march-15/ \"Listen to this page using ReadSpeaker\")\n\n# Ruth Bader Ginsburg\n\nBorn Joan Ruth Bader on March 15, 1933 in Brooklyn, New York, Ruth Bader Ginsburg served as an associate justice on the Supreme Court of the United States for 27 years. An exceptional student, Ginsburg graduated at the top of her class from [Cornell University](https://www.loc.gov/resource/ds.02587/) . From 1956-1958, Ginsburg was a student at Harvard Law School, where she was the first woman member and editor of the Harvard Law Review. In 1958, Ginsburg moved to New York. She was admitted to Columbia Law School, where she graduated, tied for first in her class, in 1959. Ginsburg became the first woman tenured faculty member at Columbia Law School in 1972.\n\nDuring the 1970s, Ginsburg was the founding director of the Women\u2019s Rights Project at the American Civil Liberties Union. In this position, Ginsburg successfully argued for the plaintiff in gender discrimination cases before the Supreme Court, including _Frontiero v. Richardson_ (1973), where the Court ruled that husbands could be considered their wives\u2019 dependents for U.S. military benefits. In _Weinberger v. Wiesenfeld_ , Ginsburg argued before the Supreme Court that the Social Security Act unlawfully discriminated on the basis of gender when denying survivors\u2019 benefits to widowers. The Supreme Court agreed, ruling in favor of the plaintiff.\n\n[](https://www.loc.gov/resource/ppmsca.58222/) [Ruth Bader Ginsburg testifies at her confirmation hearing before the Senate Judiciary Cmte.[Committee] / R. Michael Jenkins, Congressional Quarterly](https://www.loc.gov/item/2019630721/) . R. Michael Jenkins, photographer, 1993. [Washington, D.C.: Congressional Quarterly, 7-21-93] Prints & Photographs Division\n\nIn 1980, [President Jimmy Carter](https://www.loc.gov/resource/cph.3b52090/) appointed Ginsburg to the U.S. Court of Appeals for the District of Columbia. [President Bill Clinton](https://www.loc.gov/resource/cph.3c07700/) appointed Ruth Bader Ginsburg to the [Supreme Court](https://www.loc.gov/resource/highsm.13879/) in 1993. Justice Ginsburg wrote opinions on numerous cases involving gender discrimination. In 1996, Justice Ginsburg wrote the majority opinion in _United States v. Virginia_ , ruling that the Virginia Military Institute could not deny admission to qualified female applicants.\n\nGinsburg died at her home in Washington, D.C., on September 18, 2020, at the age of 87. Ruth Bader Ginsburg became the first woman to [lie in state](https://history.house.gov/Institution/Lie-In-State/Lie-In-State-Honor/) in National Statuary Hall at the U.S. Capitol.\n\n## Learn More\n\n* Search results for Ruth Bader Ginsburg\u2019s Supreme Court decisions in [_United States Reports_](https://www.loc.gov/collections/united-states-reports/?fa=contributor:ginsburg,+ruth+bader&q=ruth+bader+ginsburg) .\n* The [Ruth Bader Ginsburg Papers](https://findingaids.loc.gov/repositories/19/resources/6193) are available in the Manuscript Reading Room at the Library of Congress.\n* Watch [Justice Ruth Bader Ginsburg Visits the Young Readers Center](https://www.loc.gov/item/webcast-7822/) . March 16, 2017.\n* Watch [U.S. Supreme Court Justice Ruth Bader Ginsburg](https://www.loc.gov/item/webcast-8808/) at the 2019 National Book Festival.\n* Find books by and about Ruth Bader Ginsburg listed in the Library\u2019s [online catalog](https://catalog.loc.gov/) . Search on her name as an author and a subject.\n* Read about the [ACLU\u2019s Women\u2019s Rights Project _External_](https://www.aclu.org/other/about-aclu-womens-rights-project) .\n\n# The Pine Tree State\n\nMaine, formerly part of Massachusetts, faced a complicated journey to become the 23rd state of the Union. At the time of Maine\u2019s request for statehood, there were an equal number of free and slaveholding states. Pro-slavery United States congressmen saw the admission of another free state, Maine, as a threat to the balance between slaveholding and free states. The pro-slavery wing of Congress would only grant statehood to Maine if Missouri, a slaveholding territory, would be admitted to the Union as a slave state. [Maine _External_](https://www.mainememory.net/sitebuilder/site/899/page/1310/display?page=6) became a state on **March 15** , 1820, following the Missouri Compromise, which allowed Missouri to enter the Union as a slave-holding state and Maine as a free state.\n\n[](https://www.loc.gov/resource/det.4a09315) [Devil\u2019s Pulpit, Bald Head Cliff, York, Maine](https://www.loc.gov/item/2016808958/) . [ca.1900]. [Detroit Publishing Company](https://www.loc.gov/collections/detroit-publishing-company/about-this-collection/) . Prints & Photographs Division\n\nCongressional representative John Holmes, a delegate to the Maine constitutional convention, explained his position on the Missouri Compromise in a [letter](https://www.loc.gov/resource/mtj1.051_1220_1223/) to the people of Maine. Maine\u2019s admission to the Union revealed the United States\u2019 sectional conflict over slavery.\n\nMaine is noted for its picturesque coastline and dense woodlands. Even today, ninety percent of Maine remains forested.\n\n[](https://www.loc.gov/resource/highsm.46579/) [An October 2017 aerial view of the forest and tidal marshes near Wells, Maine](https://www.loc.gov/item/2017883327/) . Carol M. Highsmith, photographer, 10-18-2017. [Highsmith (Carol M.) Archive](https://www.loc.gov/collections/carol-m-highsmith/about-this-collection/) . Prints & Photographs Division\n\nExplorer [Samuel de Champlain](https://www.loc.gov/resource/cph.3a33803/) reached the coast of Maine in 1604 and claimed it as part of the French province of Acadia. France and Britain disputed ownership until 1763, when the region was ceded to the British during negotiations ending the French and Indian War.\n\nIn the nineteenth century, jobs in the timber industry lured many French-speaking Canadians to Maine. Vital Martin, a Canadian who moved to Maine in 1898, found the woods of Penobscot County crowded in comparison to rural Canada. \u201cMe, I don\u2019t like to go out in the woods to hunt here,\u201d Martin admitted in a 1938 [American Life Histories](https://www.loc.gov/collections/federal-writers-project/about-this-collection/) interview. \u201cIt is too dangerous,\u201d he continued, \u201cYou never can tell when someone will kill you for something else.\u201d For the most part, the French speaking Martin preferred the civilized comforts of Old Town, Maine to the isolated country life he knew as a child in Canada:\n\n> I wouldn\u2019t want to go back there,\u2026This is a much better place\u2026This job is steady the year around, an\u2019 she\u2019s not hard. I have a little garden there an\u2019 I Keep the hen\u2026The work is much easier now for the womans. She have the washer, the Frigidhaire [sic], an\u2019 the electric light, an\u2019 she have the water on the sink. Yes sir, the world has improved very much since I live in Canada.\n> \n> [_Personal History of Vital Martin_](https://www.loc.gov/item/wpalh000601/) . Robert Grady, interviewer; Old Town, Maine, 1938. [American Life Histories: Manuscripts from the Federal Writers\u2019 Project, 1936 to 1940](https://www.loc.gov/collections/federal-writers-project/about-this-collection/) . Manuscript Division\n> \n> \n\n[](https://www.loc.gov/resource/fsac.1a33844/) [Children Gathering Potatoes\u2026, vicinity of Caribou, Aroostook County, Me](https://www.loc.gov/item/2017877412/) . Jack Delano, photographer, Oct. 1940. [Farm Security Administration/Office of War Information Color Photographs](https://www.loc.gov/collections/fsa-owi-color-photographs/about-this-collection/) . Prints & Photographs Division [](https://www.loc.gov/resource/pan.6a05666/) [Kennebunkport, Maine](https://www.loc.gov/item/2007660992/) . Smith Bros. Printing Co., c1911. [Panoramic Photographs](https://www.loc.gov/collections/panoramic-photographs/about-this-collection/) . Prints & Photographs Division\n\nMaine is the most sparsely populated state east of the Mississippi. Over the years, city dwellers have sought solitude in its forests and along its rocky coast. A fashionable resort since the early twentieth century, Kennebunkport remains a favorite vacation destination for members of the Bush family.\n\n## Learn More\n\n* The twenty-nine [WPA Life Histories from Maine](https://www.loc.gov/collections/federal-writers-project/?fa=location%3Amaine) touch upon a broad array of subjects, including folklore, religion, industries, French Canadians, bilingualism, and Native Americans. Search the collection on _Maine_ and one of these keywords to find material on Maine-related topics.\n* Use the [Maine: State Resource Guide](https://guides.loc.gov/maine-state-guide) to identify additional resources related to Maine, including selected print materials and external websites.\n* Search on the term _Maine_ in [Map Collections](https://www.loc.gov/maps/collections) to access [maps](https://www.loc.gov/collections/general-maps/?fa=location%3Amaine) pertinent to the state. See, for example, an [1875 bird\u2019s-eye view map of Bangor, Maine](https://www.loc.gov/resource/g3734b.pm002428/) .\n* To locate additional pictures of the state, search on _Maine_ in [Panoramic Photographs](https://www.loc.gov/collections/panoramic-photographs/about-this-collection/) , and [Farm Security Administration/Office of War Information Color Photographs](https://www.loc.gov/collections/fsa-owi-color-photographs/about-this-collection/) .\n* Read [Today in History](https://www.loc.gov/collections/today-in-history/) features about two nineteenth-century sons of Maine\u2014poet Henry Wadsworth Longfellow and martyred abolitionist Elijah Parish Lovejoy. Or, see the Today in History feature on [Acadia National Park](https://www.loc.gov/item/today-in-history/february-26) , the first national park east of the Mississippi.\n\n## March 15\n\n[](https://www.loc.gov/item/today-in-history/march-14 \"Previous Day\") [](https://www.loc.gov/item/today-in-history/march-16 \"Next Day\")\n\nSelect date\n\nBack to top\n\n[Follow Us](https://www.loc.gov/connect/)\n\n* [Library of Congress Facebook](https://www.facebook.com/libraryofcongress/ \"Library of Congress Facebook\")\n* [Library of Congress X](https://x.com/librarycongress \"Library of Congress X\")\n* [Library of Congress Youtube](https://www.youtube.com/libraryofcongress/ \"Library of Congre",
+  "https://www.elizabethmonroe.org/": "# Elizabeth Monroe\n\nElizabeth Kortright Monroe was born in New York on June 30, 1768 and died on September 23, 1830 at her home, Oak Hill, in Virginia. She was the First Lady of the United States from 1817 to 1825, as the wife of President James Monroe.\n\n## Pages\n\n* [Elizabeth Monroe](https://www.elizabethmonroe.org/)\n* [James Monroe](http://www.jamesmonroe.net/)\n* [Forgotten First Ladies](http://www.forgottenfirstladies.com/)\n* [Sarah Jay](http://www.sarahlivingstonjay.org/)\n* [Martha Washington](http://www.marthawashington.org/)\n* [Abigail Adams](http://www.abigailadams.us/)\n* [Dolley Madison](http://www.dolleymadison.org/)\n* [Article The First](http://www.articlethefirst.net/)\n* [America's Four United Republics](http://www.americasfourrepublics.com/)\n* [Commentary](http://www.stanklos.org/p/commentary.html)\n* [HISTORIC.US](http://www.historic.us/)\n* [No Taxation Without PROPER Representation](https://www.facebook.com/pages/No-Taxation-Without-PROPER-Representation/114545218562911?ref=hl)\n\n## Wednesday, July 24, 2013\n\n### [Elizabeth Monroe](https://www.elizabethmonroe.org/2013/07/elizabeth-monroe.html)\n\n# **_Elizabeth Kortright Monroe_**\n\n**_  \n_**\n\n[](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhvzPONvUMpIUyGDTRm6cS-eSFUIxj5ZivxuLRpnZvLZNpNudkF9HjkoECfCrd_C4b_FFNAWexbSGUOLjbvJ2S060f9cn_npkjpvqCsvqqjCqBbPyTFFd7Qm5LJiSLBnPIR5cE0IA5V92F/s1600/Monroe-Gold-Proof-Coin.jpg)\n\n**  \n** ### **(1768 - 1830)**\n\n**  \n**\n\n[](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgaBV0eXIBhLCGd6NxWejzgCgYhkrtniCcY-SQlRcwnLL2zDy4l50-itJd9-qG8uDxLVaSzN8gYBXS8IsIYWYHy-f8cuDkSjNbI5RzK0MUz5Bvqz0uR5t8sMlB7H3XWr3oLB9bJTOjUkRU/s1600/em3.jpg)\n\n**  \n** #### **First Lady from March 4, 1817 to March 4, 1825**\n\n**_  \n_**\n\n**_Elizabeth Kortright Monroe_ , born in New York city in 1768; died in Loudon county, Virginia, in 1830, was the daughter of Lawrence Kortright, a captain in the British army. She married James Monroe in 1786, accompanied him in his missions abroad in 1794 and 1803, and while he was United States minister to France she effected the release of Madame de Lafayette, who was confined in the prison of LaForce, hourly expecting to be executed.**\n\n**  \n**\n\n[](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrF5mxBJ6uGlh34zF4hJjZVPQczfY_d4W7ZHscJ-gYiZjUMUweHBch7uDJ7w2C6zmHByJ67PCO8mZGkttJjZsAuJjAU2_H96ixQNb6uqjvuCWFFhcaQZTVRLLeyVx13KzD0WE7SbpmjFMW/s1600/Monroe+Elizabeth+Kortright+Monroe.jpg)\n\n**  \n**\n\n**On the accession of her husband to the presidency, Mrs. Monroe became the mistress of the White House; but she mingled little in society on account of her delicate health. She is described by a contemporary writer as _\"an elegant and accomplished woman, with a dignity of manner that peculiarly fitted her for the station.\"_**  \n**_  \n_**\n\n[](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3FTKRBOx6z8C666O83ylYPZmhmcZQnq_GnLWjbhUrdYZQnMo6POIUwNfVo3-iFsNomvK2VdmEyL-rstHhVviLaa9g1G0CcztI8IqWIx2NGYPRszkOMcQyJqHrslX_TbsBW4A-obyguug/s1600/Elizabeth+Monroe+vingette.jpg)\n\n**  \n**\n\n[](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1dtBH8HLbXJjRV_dS0J4n1SiB_pjoFhRu0GwWw25vk5M4Zo1tgnDoN54gKMK1aaAwRf3GUaz3XY24zBwIqRuxsGs26qGUWEnW8_DBLH8V_P92Jiz28tX00P-hJ1HquEsyuOkqDTzJ2vYp/s1600/monroe+vingette.jpg)\n\n**  \n**\n\n**The accompanying vignette is copied from the only portrait that was ever made of Mrs. Monroe, which was executed in Paris in 1796.**  \n**  \n**  \n[](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEidfxVmsOhOVMtlIYmNhnujUdLg0IUQUBpJHNr4QYtga_jJ93eq9h-dYRSi9Uob2jQfrJebeOGHfolNdVRri4DJ1vSnRV5gG4DsxE_6U7uGbTHuNjCHkzKpaWOzh3X5PZB5OzymgUpC88K9/s1600/monroe+e+k.jpg)\n\n**  \n**\n\n**ELIZABETH KORTRIGHT was the daughter of a retired captain in the British Army, who, after the peace of 1783, remained in New York. She married Mr. Monroe there during a session of Congress, but later the seat of government was removed to Philadelphia, where they resided until 1794, when Monroe was made Envoy Extraordinary and Minister Plenipotentiary to France. Her husband's several foreign positions of trust obliged them to live much abroad. She saved the life of Madame de Lafayette, who, upon the very day of Mrs. Monroe's call at the prison, was to have been beheaded; but the powerful support of the American Minister's wife caused her liberation.  \n** **  \n** **Mrs. Monroe was elegant, accomplished, dignified and charming, and her \"drawing rooms\" were more ceremonious than those of Mrs. Madison. She died suddenly, one year before her husband, who spent the remainder of his life with his daughter Mrs. Gouverneur in New York.**\n\n|[](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDlcw4pMhD76tm4V5yj7SX3SS8TekMy_7zj-GIadAaijVMESN7nzuHpktVLFC2_H7-5Pl5QTssKfWYge6nG-7ZjMlfXmz_yiaFDmeJQL6ivHLCxXr6SVWjoB1pOZwR4qYjqJaC9EaGWUE/s1600/em2.jpg) |\n| --- |\n|> \n> > Last page of an autograph letter signed, published with the owner's permission, in the hand of Elizabeth Monroe. On its verso, the letter is docketed by James Monroe.\n> |\n\n******United Colonies and States First Ladies******\n\n******1774-1788******\n\n  \n****  \n****\n\n  \n|**United Colonies Continental Congress** |**President** |**18 th Century Term** |**Age** |\n| --- | --- | --- | --- |\n|**[Elizabeth \"Betty\" Harrison Randolph](http://www.peytonrandolph.com/p/betty-randolph.html)** (1745-1783) |[Peyton Randolph](http://peytonrandolph.com/) |09/05/74 \u2013 10/22/74 |29 |\n|**[Mary Williams Middleton](http://www.henrymiddleton.com/p/mary-baker-middleton.html)** (1741- 1761) Deceased |Henry Middleton |10/22\u201326/74 |n/a |\n|**[Elizabeth \"Betty\" Harrison Randolph](http://www.peytonrandolph.com/p/betty-randolph.html)** (1745\u20131783) |[Peyton Randolph](http://peytonrandolph.com/) |05/20/ 75 - 05/24/75 |30 |\n|**[Dorothy Quincy Hancock Scott](http://www.johnhancock.org/p/dorothy-quincy-hancock-dorothy-quincy.html)** (1747-1830) |[John Hancock](http://johnhancock.org/) |05/25/75 \u2013 07/01/76 |28 |\n| | | | |\n|**United States Continental Congress** |**President** |**Term** |**Age** |\n|**[Dorothy Quincy Hancock Scott](http://www.johnhancock.org/p/dorothy-quincy-hancock-dorothy-quincy.html)** (1747-1830) |[John Hancock](http://johnhancock.org/) |07/02/76 \u2013 10/29/77 |29 |\n|**[Eleanor Ball Laurens](http://www.henrylaurens.com/p/eleanor-laurens.html)** (1731- 1770) Deceased |Henry Laurens |11/01/77 \u2013 12/09/78 |n/a |\n|**[Sarah Livingston Jay](http://www.sarahlivingstonjay.org/)** (1756-1802) |[John Jay](http://johnjay.net/) |12/ 10/78 \u2013 09/28/78 |21 |\n|**[Martha Huntington](http://www.samuelhuntington.org/p/martha-huntington.html)** (1738/39\u20131794) |[Samuel Huntington](http://samuelhuntington.org/) |09/29/79 \u2013 02/28/81 |41 |\n| | | | |\n|**United States in Congress Assembled** |**President** |**Term** |**Age** |\n|**[Martha Huntington](http://www.samuelhuntington.org/p/martha-huntington.html)** (1738/39\u20131794) |[Samuel Huntington](http://samuelhuntington.org/) |03/01/81 \u2013 07/06/81 |42 |\n|**[Sarah Armitage McKean](http://www.thomasmckean.com/p/blog-page.html)** (1756-1820) |[Thomas McKean](http://thomasmckean.com/) |07/10/81 \u2013 11/04/81 |25 |\n|**[Jane Contee Hanson](http://www.johnhanson.net/p/jane-hanson.html)** (1726-1812) |[John Hanson](http://johnhanson.net/) |11/05/81 - 11/03/82 |55 |\n|**[Hannah Stockton Boudinot](http://www.eliasboudinot.com/p/hannah-stockton-boudinot-was-born-21.html)** (1736-1808) |[Elias Boudinot](http://eliasboudinot.com/) |11/03/82 - 11/02/83 |46 |\n|**[Sarah Morris Mifflin](http://www.thomasmifflin.com/p/sarah-morris-mifflin.html)** (1747-1790) |[Thomas Mifflin](http://thomasmifflin.com/) |11/03/83 - 11/02/84 |36 |\n|**[Anne Gaskins Pinkard Lee](http://www.richardhenrylee.org/p/anne-lee.html)** (1738-1796) |[Richard Henry Lee](http://richardhenrylee.org/) |11/20/84 - 11/19/85 |46 |\n|**[Dorothy Quincy Hancock Scott](http://www.johnhancock.org/p/dorothy-quincy-hancock-dorothy-quincy.html)** (1747-1830) |[John Hancock](http://johnhancock.org/) |11/23/85 \u2013 06/06/86 |38 |\n|**[Rebecca Call Gorham](http://www.nathanielgorham.com/p/rebecca-call-was-born-to-caleb-vall.html)** (1744-1812) |[Nathaniel Gorham](http://nathanielgorham.com/) |06/06/86 - 02/01/87 |42 |\n|**[Phoebe Bayard St. Clair](http://www.arthurstclair.com/p/phoebe-bayard-st-clair.html)** (1743-1818) |[Arthur St. Clair](http://arthurstclair.com/) |02/02/87 - 01/21/88 |43 |\n|**[Christina Stuart Griffin](http://www.cyrusgriffin.com/p/ladychristina-stuart-daughter-of-6th.html)** (1751-1807) |[Cyrus Griffin](http://cyrusgriffin.com/) |01/22/88 - 01/29/89 |36 |\n\n  \n****  \n****\n\n  \n|**_Constitution of 1787_** ** First Ladies** |**President** |**Term** |**Age** |\n| --- | --- | --- | --- |\n|**[Martha Washington](http://www.marthawashington.org/)** |[George Washington](http://georgewashington.us/) |April 30, 1789 \u2013 March 4, 1797 |57 |\n|**[Abigail Adams](http://www.abigailadams.us/)** |[John Adams](http://www.johnadams.us/) |March 4, 1797 \u2013 March 4, 1801 |52 |\n|Martha Wayles Jefferson Deceased |[Thomas Jefferson](http://thomasjefferson.us/) |September 6, 1782 (Aged 33) |n/a |\n|**[Dolley Madison](http://www.dolleymadison.org/)** |[James Madison](http://jamesmadison.us/) |March 4, 1809 \u2013 March 4, 1817 |40 |\n|**[Elizabeth Monroe](http://www.elizabethmonroe.org/)** |[James Monroe](http://jamesmonroe.net/) |March 4, 1817 \u2013 March 4, 1825 |48 |\n|**[Louisa Adams](http://www.johnqadams.org/p/louisa-catherine-johnson-adams-born.html)** |[John Quincy Adams](http://www.johnqadams.org/) |March 4, 1825 \u2013 March 4, 1829 |50 |\n|**[Rachel Jackson Deceased](http://www.andrewjackson.org/p/jackson-rachel-born-in-1767-died-at.html)** |[Andrew Jackson](http://andrewjackson.org/) |December 22, 1828 (aged 61) |n/a |\n|**[Hannah Van Buren Deceased](http://www.uspresidency.com/p/martin-van-buren.html)** |[Martin Van Buren](http://www.uspresidency.com/p/martin-van-buren.html) |February 5, 1819 (aged 35) |n/a |\n|**[Anna Harrison](http://www.uspresidency.com/p/william-henry-harrison.html)** |[William H. Harrison](http://unitedstaespresidency.blogspot.com/p/william-henry-harrison.html) |March 4, 1841 \u2013 April 4, 1841 |65 |\n|**[Letitia Tyler](http://www.uspresidency.com/p/john-tyler.html)** |[John Tyler](http://unitedstaespresidency.blogspot.com/p/john-tyler.html) |April 4, 1841 \u2013 September 10, 1842 |50 |\n|**[Julia Tyler](http://www.uspresidency.com/p/john-tyler.html)** |[John Tyler](http://unitedstaespresidency.blogspot.com/p/john-tyler.html) |June 26, 1844 \u2013 March 4, 1845 |23 |\n|**[Sarah Polk](http://www.jameskpolk.org/p/sarah-polk.html)** |[James K. Polk](http://jameskpolk.org/) |March 4, 1845 \u2013 March 4, 1849 |41 |\n|**[Margaret Taylor](http://www.uspresidency.com/p/zachary-taylor.html)** |[Zachary Taylor](http://www.uspresidency.com/p/zachary-taylor.html) |March 4, 1849 \u2013 July 9, 1850 |60 |\n|**[Abigail Fillmore](http://www.millardfillmore.org/p/abigail-powers-fillmore-march-13-1798.html)** |[Millard Fillmore](http://millardfillmore.org/) |July 9, 1850 \u2013 March 4, 1853 |52 |\n|**[Jane Means Pierce](http://www.uspresidency.com/p/franklin-pierce.html)** |[Franklin Pierce](http://unitedstaespresidency.blogspot.com/p/franklin-pierce.html) |March 4, 1853 \u2013 March 4, 1857 |46 |\n|**[Lifelong Bachelor](http://www.jamesbuchanan.org/)** |[James Buchanan](http://jamesbuchanan.org/) |n/a |n/a |\n|**[Mary Todd Lincoln](http://www.abrahamlincoln.us/p/mary-todd-was-carefully-educated-in.html)** |[Abraham Lincoln](http://abrahamlincoln.us/) |March 4, 1861 \u2013 April 15, 1865 |42 |\n|**[Varina Davis](http://www.uspresidency.com/p/jefferson-davis.html)** \\* |[Jefferson Davis\\*](http://unitedstaespresidency.blogspot.com/p/jefferson-davis.html) |February 22, 1862 \u2013 May 10, 1865 | |\n|**[Eliza McCardle Johnson](http://www.andrewjohnson.org/p/his-wife-eliza-mccardle-johnson-born-in.html)** |[Andrew Johnson](http://andrewjohnson.org/) |April 15, 1865 \u2013 March 4, 1869 |54 |\n|**[Julia Boggs Dent Grant](http://www.ulyssessgrant.org/p/julia-grant-julia-dent-grant-born-in-st.html)** |[Ulysses S. Grant](http://ulyssessgrant.org/) |March 4, 18",
+  "https://obamawhitehouse.archives.gov/1600/first-ladies/elizabethmonroe": "This is historical material \u201cfrozen in time\u201d. The website is no longer updated and links to external websites and some internal pages may not work.\n\n[Home](https://obamawhitehouse.archives.gov/ \"Home\")\n\n* [Home](https://obamawhitehouse.archives.gov/)\n* [Briefing Room](https://obamawhitehouse.archives.gov/briefing-room)\n  \n        + From the News Room\n        \n        - [Latest News](https://obamawhitehouse.archives.gov/blog \"Read the latest blog posts from 1600 Pennsylvania Ave\") Read the latest blog posts from 1600 Pennsylvania Ave\n        - [Share-Worthy](https://obamawhitehouse.archives.gov/share \"Check out the most popular infographics and videos\") Check out the most popular infographics and videos\n        - [Photos](https://obamawhitehouse.archives.gov/photos \"View the photo of the day and other galleries\") View the photo of the day and other galleries\n        \n        \n        - [Video Gallery](https://obamawhitehouse.archives.gov/video \"Watch behind-the-scenes videos and more\") Watch behind-the-scenes videos and more\n        - [Live Events](https://obamawhitehouse.archives.gov/live \"Tune in to White House events and statements as they happen\") Tune in to White House events and statements as they happen\n        - [Music & Arts Performances](https://obamawhitehouse.archives.gov/performances \"See the lineup of artists and performers at the White House\") See the lineup of artists and performers at the White House\n\n## Search form\n\nSearch\n\n## You are here\n\n1. [Home](https://obamawhitehouse.archives.gov/)\n2. [1600 Penn](https://obamawhitehouse.archives.gov/1600)\n3. [First Ladies](https://obamawhitehouse.archives.gov/1600/first-ladies)\n\n## History & Grounds\n\n* [Presidents](https://obamawhitehouse.archives.gov/1600/Presidents)\n* [First Ladies](https://obamawhitehouse.archives.gov/1600/first-ladies)\n* [The Vice President's Residence & Office](https://obamawhitehouse.archives.gov/1600/vp-residence)\n* [Eisenhower Executive Office Building](https://obamawhitehouse.archives.gov/1600/eeob)\n* [Camp David](https://obamawhitehouse.archives.gov/1600/camp-david)\n* [Air Force One](https://obamawhitehouse.archives.gov/1600/air-force-one)\n\n# Elizabeth Kortright Monroe\n\nElizabeth Kortright Monroe served as First Lady of the United States from 1817 to 1825 as the wife of the fifth President, James Monroe.\n\nRomance glints from the little that is known about Elizabeth Kortright's early life. She was born in New York City in 1768, daughter of an old New York family. Her father, Lawrence, had served the Crown by privateering during the French and Indian War and made a fortune. He took no active part in the War of Independence; and James Monroe wrote to his friend Thomas Jefferson in Paris in 1786 that he had married the daughter of a gentleman, \"injured in his fortunes\" by the Revolution.\n\nStrange choice, perhaps, for a patriot veteran with political ambitions and little money of his own; but Elizabeth was beautiful, and love was decisive. They were married in February 1786, when the bride was not yet 18.\n\nThe young couple planned to live in Fredericksburg, Virginia, where Monroe began his practice of law. His political career, however, kept them on the move as the family increased by two daughters and a son who died in infancy.\n\nIn 1794, Elizabeth Monroe accompanied her husband to France when President Washington appointed him United States Minister. Arriving in Paris in the midst of the French Revolution, she took a dramatic part in saving Lafayette's wife, imprisoned and expecting death on the guillotine. With only her servants in her carriage, the American Minister's wife went to the prison and asked to see Madame Lafayette. Soon after this hint of American interest, the prisoner was set free. The Monroes became very popular in France, where the diplomat's lady received the affectionate name of la belle Americaine.\n\nFor 17 years Monroe, his wife at his side, alternated between foreign missions and service as governor or legislator of Virginia. They made the plantation of Oak Hill their home after he inherited it from an uncle, and appeared on the Washington scene in 1811 when he became Madison's Secretary of State.\n\nElizabeth Monroe was an accomplished hostess when her husband took the Presidential oath in 1817. Through much of the administration, however, she was in poor health and curtailed her activities. Wives of the diplomatic corps and other dignitaries took it amiss when she decided to pay no calls--an arduous social duty in a city of widely scattered dwellings and unpaved streets.\n\nMoreover, she and her daughter Eliza changed White House customs to create the formal atmosphere of European courts. Even the White House wedding of her daughter Maria was private, in \"the New York style\" rather than the expansive Virginia social style made popular by Dolley Madison. A guest at the Monroes' last levee, on New Year's Day in 1825, described the First Lady as \"regal-looking\" and noted details of interest: \"Her dress was superb black velvet; neck and arms bare and beautifully formed; her hair in puffs and dressed high on the head and ornamented with white ostrich plumes; around her neck an elegant pearl necklace. Though no longer young, she is still a very handsome woman.\"\n\nIn retirement at Oak Hill, Elizabeth Monroe died on September 23, 1830; and family tradition says that her husband burned the letters of their life together.\n\n* * *\n\nLearn more about Elizabeth Kortright Monroe's spouse, [James Monroe](https://obamawhitehouse.archives.gov/about/presidents/jamesmonroe) .\n\n* * *\n\n[Previous First Lady](https://obamawhitehouse.archives.gov/1600/first-ladies/dolleymadison) | [Next First Lady](https://obamawhitehouse.archives.gov/1600/first-ladies/louisaadams)\n\nShare This: [Twitter](http://twitter.com/intent/tweet?url=http%3A%2F%2Fgo.wh.gov%2Felizabethmonroe&text=Before%20she%20was%20First%20Lady%2C%20Elizabeth%20Monroe%20helped%20save%20the%20Marquis%20de%20Lafayette%27s%20wife%20during%20the%20... \"Twitter\") [Facebook](http://facebook.com/sharer.php?u=http%3A%2F%2Fgo.wh.gov%2Felizabethmonroe \"Facebook\") [Email](mailto:?to=&subject=&body=%0A%09Elizabeth%20Kortright%20Monroe%20served%20as%20First%20Lady%20of%20the%20United%20States%20from%201817%20to%201825%20as%20the%20wife%20of%20the%20fifth%20President%2C%20James%20Monroe.%0A%0Ahttp%3A%2F%2Fgo.wh.gov%2Felizabethmonroe \"Email\")\n\nFollow Us:\n\n* [Twitter](https://twitter.com/obamawhitehouse \"Twitter\")\n* [Facebook](https://www.facebook.com/obamawhitehouse \"Facebook\")\n* [Instagram](http://instagram.com/obamawhitehouse \"Instagram\")\n* [Youtube](https://www.youtube.com/user/obamawhitehouse \"Youtube\")\n* [Email](https://obamawhitehouse.archives.gov/get-email-updates \"Email\")",
+  "https://constitutionallawreporter.com/great-american-biographies/elizabeth-kortright-monroe": "[Constitutional Law Reporter](https://constitutionallawreporter.com/ \"Constitutional Law Reporter\")\n\n[Award](https://scarincihollenbeck.com/firm-news/constitutional-law-blog-top-100/)\n\nHot-Topics\n\nNovember 30, 2026 | [Supreme Court Limits Federal Preemption of State Law Claims Against Military Contractors](https://constitutionallawreporter.com/2026/11/30/claims-against-military-contractors-hencely-fluor/)\n\nSearch Site\n\n[A](https://constitutionallawreporter.com/great-american-biographies/) [B](https://constitutionallawreporter.com/great-american-biographies/) [C](https://constitutionallawreporter.com/great-american-biographies/) [D](https://constitutionallawreporter.com/great-american-biographies/) [E](https://constitutionallawreporter.com/great-american-biographies/) [F](https://constitutionallawreporter.com/great-american-biographies/) [G](https://constitutionallawreporter.com/great-american-biographies/) [H](https://constitutionallawreporter.com/great-american-biographies/) [I](https://constitutionallawreporter.com/great-american-biographies/) [J](https://constitutionallawreporter.com/great-american-biographies/) [K](https://constitutionallawreporter.com/great-american-biographies/) [L](https://constitutionallawreporter.com/great-american-biographies/) [M](https://constitutionallawreporter.com/great-american-biographies/) [N](https://constitutionallawreporter.com/great-american-biographies/) [O](https://constitutionallawreporter.com/great-american-biographies/) [P](https://constitutionallawreporter.com/great-american-biographies/) [Q](https://constitutionallawreporter.com/great-american-biographies/) [R](https://constitutionallawreporter.com/great-american-biographies/) [S](https://constitutionallawreporter.com/great-american-biographies/) [T](https://constitutionallawreporter.com/great-american-biographies/) [U](https://constitutionallawreporter.com/great-american-biographies/) [V](https://constitutionallawreporter.com/great-american-biographies/) [W](https://constitutionallawreporter.com/great-american-biographies/) [X](https://constitutionallawreporter.com/great-american-biographies/) [Y](https://constitutionallawreporter.com/great-american-biographies/) [Z](https://constitutionallawreporter.com/great-american-biographies/)  \n[<< Back](https://constitutionallawreporter.com/great-american-biographies/)\n\n* * *\n\n# Elizabeth Kortright Monroe\n\nElizabeth Kortright Monroe By Eben F. Comens after John Vanderlyn ref \u2013 The White House Collection, Public Domain, https://commons.wikimedia.org/w/index.php?curid=532144\n\nElizabeth Monroe, the wife of James Monroe, served as First Lady of the United States from 1817 to 1825. During her tenure, she modeled the White House after a European Court, seeking to raise the stature of the country in the eyes of its allies across the Atlantic.\n\n### Early Life\n\nElizabeth Kortright Monroe was born on June 30, 1768, in New York City, New York. Her family was wealthy, although her Loyalist father lost most of his fortune in the Revolutionary War. In 1786, James Monroe wrote to his friend Thomas Jefferson that he had married the daughter of a gentleman, \u201cinjured in his fortunes\u201d by the Revolution.\n\nElizabeth married James Monroe in February of 1786, at the age of 17. They had two daughters and a son who died in infancy.\n\n### Wife of a Politician\n\nElizabeth Monroe travelled with her husband as he pursued his political ambitions. In 1794, President George Washington appointed James United States Minister to France, and the couple moved to Paris in the midst of the French Revolution. Elizabeth Monroe became beloved among the French after her courageous visit to Adrienne de Noiolles de Lafayette, the imprisoned wife of the Revolutionary War hero Marquis de Lafayette. Lafayette was facing death on the guillotine, when Elizabeth Monroe visited her in prison, sending an \u201cunofficial\u201d message that the United States supported her release. Lafayette was freed, and Elizabeth became known as \u201cla belle americaine.\u201d\n\nThe Monroes returned to the United States in 1797. Elizabeth lived in Richmond while her James served as governor of Virginia. The couple returned to Europe three years later when James was appointed Foreign Minister to France and Britain. The couple moved to Washington, D.C. in 1811, when James was appointed President James Madison\u2019s secretary of state.\n\n### First Lady of the United States\n\nJames Monroe was elected President of the United States in 1816. As First Lady, Elizabeth Monroe changed the customs established by her predecessor Dolley Madison. Her social style reflected the formal atmosphere of European courts.\n\nDue to her fragile health, Elizabeth Monroe discontinued the practice of making social calls on the wives of diplomats and other dignitaries. However, because Elizabeth and James did not publicly disclose her health issues, which were likely due to a form of epilepsy, many interpreted her aloof.\n\n### Later Life\n\nJust one year after her husband\u2019s presidency ended, Elizabeth Monroe suffered a seizure and fell into open fireplace, resulting in severe burns. She died three years later on September 23, 1830. Following her death, James Monroe reportedly burned the letters they had exchanges throughout the marriage.\n\n#### [Previous Articles](https://constitutionallawreporter.com/all-articles)\n\n##### SCOTUS Stays Ruling in FCC Political Ad Rate Suit\n\nby DONALD SCARINCI on November 16, 2026\n\nSCOTUS Stays Ruling in FCC Political Ad Rate Suit\n\nIn Federal Communications Commission v. Brown, 610 U.S. \\_\\_\\_\\_ (2026), the U.S. Supreme Court stayed ...\n\n[Read More](https://constitutionallawreporter.com/2026/11/16/mandamus-order-fcc-political-ad-rate-suit/)\n\n##### Supreme Court Rules Compassion Release Can\u2019t Substitute for Post-conviction Relief\n\nby DONALD SCARINCI on November 12, 2026\n\nSupreme Court Rules Compassion Release Can\u2019t Substitute for Post-conviction Relief\n\nIn Fernandez v. United States, 608 U.S. \\_\\_\\_\\_ (2026), the U.S. Supreme Court held that federal priso...\n\n[Read More](https://constitutionallawreporter.com/2026/11/12/compassionate-release-fernandez-v-united-states/)\n\n##### Unanimous Supreme Court Affirms Arbitration Exemption for \u201cLast-mile\u201d Drivers\n\nby DONALD SCARINCI on November 5, 2026\n\nUnanimous Supreme Court Affirms Arbitration Exemption for \u201cLast-mile\u201d Drivers\n\nIn Flowers Foods, Inc. v. Brock, 608 U.S. \\_\\_\\_\\_ (2026), the U.S. Supreme Court unanimously held that...\n\n[Read More](https://constitutionallawreporter.com/2026/11/05/last-mile-delivery-drivers-faa-arbitration-exemption/)\n\n[All Posts](https://constitutionallawreporter.com/all-articles/)\n\n#### The Amendments\n\n* ##### Amendment 1\n  \n    + Establishment ClauseFree Exercise Clause\n    + Freedom of Speech\n    + Freedoms of Press\n    + Freedom of Assembly, and Petitition\n  \n  [Read More](https://constitutionallawreporter.com/amendment-01/)\n* ##### Amendment 2\n  \n    + The Right to Bear Arms\n  \n  [Read More](https://constitutionallawreporter.com/amendment-02/)\n* ##### Amendment 4\n  \n    + Unreasonable Searches and Seizures\n  \n  [Read More](https://constitutionallawreporter.com/amendment-04/)\n* ##### Amendment 5\n  \n    + Due Process\n    + Eminent Domain\n    + Rights of Criminal Defendants\n  \n  [Read More](https://constitutionallawreporter.com/amendment-05/)\n\n#### Preamble to the Bill of Rights\n\nCongress of the United States begun and held at the City of New-York, on Wednesday the fourth of March, one thousand seven hundred and eighty nine.\n\nTHE Conventions of a number of the States, having at the time of their adopting the Constitution, expressed a desire, in order to prevent misconstruction or abuse of its powers, that further declaratory and restrictive clauses should be added: And as extending the ground of public confidence in the Government, will best ensure the\nbeneficent ends of its institution.\n\n[Read More](https://constitutionallawreporter.com/preamble-to-the-bill-of-rights/)\n\n#### More Recent Posts\n\n* [Supreme Court Clarifies Applicability of First Step Act to Vacated Sentences](https://constitutionallawreporter.com/2025/09/04/supreme-court-clarifies-applicability-of-first-step-act-to-vacated-sentences/)\n* [SCOTUS Rules E-Cigarette Retailers Can Challenge FDA Order in Fifth Circuit](https://constitutionallawreporter.com/2025/09/04/scotus-rules-e-cigarette-retailers-can-challenge-fda-order-in-fifth-circuit/)\n* [Supreme Court Expands Judicial Review of Agency Actions](https://constitutionallawreporter.com/2025/09/04/supreme-court-expands-judicial-review-of-agency-actions/)\n* [Supreme Court Pauses Order Reinstating CPSC Commissioners](https://constitutionallawreporter.com/2025/08/21/supreme-court-pauses-order-reinstating-cpsc-commissioners/)\n\n#### [Constitutional Law Reporter Twitter](https://constitutionallawreporter.com/constitutional-law-reporter-twitter-feeds/)\n\n[A Twitter List by S\\_H\\_Law](https://twitter.com/S_H_Law/lists/constitutional-law?ref_src=twsrc%5Etfw)\n\n#### [Constitutional Law Reporter RSS](https://constitutionallawreporter.com/constitutional-law-reporter-rss-feeds/)\n\ndonald scarinci constitutional law attorney\n\n### Editor\n\n[Donald Scarinci](https://scarincihollenbeck.com/attorneys/donald-scarinci/)\n\n#### Managing Partner\n\n[Scarinci Hollenbeck](https://scarincihollenbeck.com/)\n\n(201) 806-3364\n\n### Awards\n\n### Follow me\n\n* [](https://www.facebook.com/ScarinciHollenbeck/)\n* [](https://twitter.com/S_H_Law?ref_src=twsrc%5Etfw)\n* [](http://feeds.feedburner.com/rssmix/nwZt)\n\nPrior results do not guarantee a similar outcome. Attorney Advertising"
+ },
+ "item": {
+  "id": "frames_228",
+  "question": "The US Naval ship that sunk in Havana Harbor on February 15, 1898, is named for a state that was admitted to the Union while what woman was serving as First Lady?",
+  "gold": "Elizabeth Monroe",
+  "reasoning_types": "Multiple constraints | Temporal reasoning",
+  "kind": "factual"
+ }
+}

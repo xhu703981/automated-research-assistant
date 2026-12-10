@@ -285,3 +285,23 @@ def test_low_quality_relevant_page_dropped(tmp_path):
     assert lq and all("youtube" in e["url"] and e["jev_relevance"] >= 1.0 for e in lq)
     kept = [e for e in trace if e["event"] == "page_kept"]
     assert kept and all("source_quality" in e for e in kept)
+
+
+def test_saved_sources_match_report_numbering(tmp_path):
+    """Regression: the `sources` returned/saved with a run must be the FINAL (renumbered) numbering, i.e.
+    exactly the report's own Sources list. Once they diverged (graders and readers then looked up [n] in the
+    wrong page: faithfulness looked 0.72 instead of 0.92)."""
+    corpus = {"capital": [R("https://wiki.example/freedonia"), R("https://atlas.example/fredville")],
+              "founder": [R("https://history.example/firefly")]}
+
+    class L(MockLLM):
+        def chat(self, prompt, metrics=None, **kw):
+            if "structured research report" in prompt:      # cites notes out of order and skips [1]
+                return "# T\n**Answer:** Fredville [3].\n## Summary\nFounded by Firefly [3][2].\n"
+            return super().chat(prompt, metrics, **kw)
+
+    res = run_goal(TOPIC, Config(filter="judge_only"), make_clients(corpus, llm=L()), "factual", tmp_path / "t.jsonl")
+    _, _, refs = res["report"].partition("\n## Sources\n")
+    listed = {int(n): u for n, u in re.findall(r"^\[(\d+)\] .* - (https?://\S+)$", refs, re.M)}
+    assert listed and {int(k): v["url"] for k, v in res["sources"].items()} == listed
+    assert sorted(listed) == list(range(1, len(listed) + 1))

@@ -1,0 +1,746 @@
+{
+ "objective": "During which year did the actor who played George Falconer in the film A Single Man receive his first Academy Award? Include the name of the film for which he won.",
+ "kind": "factual",
+ "config": {
+  "filter": "cosine+judge",
+  "max_rounds": 3,
+  "max_fetches": 100,
+  "min_notes_per_subq": 2,
+  "stall_threshold": 2,
+  "min_subq": 3,
+  "max_subq": 5,
+  "search_results": 20,
+  "cosine_top_k": 6,
+  "passages_per_page": 3,
+  "chunk_chars": 1000,
+  "page_max_chars": 12000,
+  "judge_batch": 16,
+  "relevance_threshold": 1.0,
+  "max_passages_to_extractor": 8,
+  "answered_threshold": 0.7,
+  "covered_threshold": 0.5,
+  "quality_drop_max": 0.5,
+  "order_by_score": false,
+  "concurrency": 8,
+  "exclude_url_substrings": [
+   "huggingface.co",
+   "frames-benchmark",
+   "google/frames",
+   "kaggle.com"
+  ]
+ },
+ "provider": "parallel",
+ "extractor": "chained",
+ "embedder": "local:BAAI/bge-small-en-v1.5",
+ "status": "complete",
+ "rounds": 1,
+ "answer": "Colin Firth received his first Academy Award in 2011 for his role in the film *The King's Speech*.",
+ "report": "# Colin Firth's First Academy Award\n\n**Answer:** Colin Firth received his first Academy Award in 2011 for his role in the film *The King's Speech*.\n\n## Summary\nColin Firth played the character George Falconer in the film *A Single Man* [1, 2, 3, 4, 5]. His portrayal of George Falconer earned him his first Academy Award nomination for Best Actor [6, 7, 5]. This nomination was for the 82nd Academy Awards, which took place in 2010 [4]. However, Colin Firth's first Academy Award win occurred at the 83rd Academy Awards ceremony on February 27, 2011 [8, 9]. For this win, he was recognized for his depiction of King George VI in the film *The King's Speech* [8, 9, 5].\n\n## Key findings\n*   Colin Firth played George Falconer in the film *A Single Man* [1, 2, 3, 4, 5].\n*   Colin Firth received his first Academy Award nomination for his role as George Falconer in *A Single Man* [6, 7, 5].\n*   This nomination was for Best Actor at the 82nd Academy Awards in 2010 [4].\n*   Colin Firth won his first Academy Award in 2011 at the 83rd Academy Awards ceremony [8, 9].\n*   The film for which he won his first Academy Award was *The King's Speech*, where he portrayed King George VI [8, 9, 5].\n\n## Gaps and caveats\nThe provided evidence notes clearly establish that Colin Firth's first Academy Award win was in 2011 for *The King's Speech*, and that his role in *A Single Man* earned him his first nomination. Therefore, there are no gaps in determining the answer to the research question.\n\n## Sources\n[1] A Single Man \u2014 ColinFirth.com - https://firth.com/asm.html\n[2] Colin Firth: A Leading Man In 'A Single Man' : NPR - https://www.npr.org/2010/07/09/128381892/colin-firth-a-leading-man-in-a-single-man\n[3] A SINGLE MAN Closing Night Gala - https://fest.afi.com/2009/closing-night-gala-2009/a-single-man\n[4] All the awards and nominations of A Single Man - https://www.filmaffinity.com/en/movie-awards.php?movie-id=296920\n[5] Biography \u2014 ColinFirth.com - https://firth.com/bio.html\n[6] A Single Man - Wikipedia - https://en.wikipedia.org/wiki/A_Single_Man_%28film%29\n[7] A Single Man (2009) | Firth.com - https://firth.com/asm\n[8] Colin Firth: Biography of the Oscar-Winning Actor - https://humansofhistory.com/person/colin-firth\n[9] List of awards and nominations received by Colin Firth \u2014 Grokipedia - https://grokipedia.com/page/List_of_awards_and_nominations_received_by_Colin_Firth\n",
+ "sources": {
+  "1": {
+   "url": "https://firth.com/asm.html",
+   "title": "A Single Man \u2014 ColinFirth.com"
+  },
+  "2": {
+   "url": "https://www.npr.org/2010/07/09/128381892/colin-firth-a-leading-man-in-a-single-man",
+   "title": "Colin Firth: A Leading Man In 'A Single Man' : NPR"
+  },
+  "3": {
+   "url": "https://fest.afi.com/2009/closing-night-gala-2009/a-single-man",
+   "title": "A SINGLE MAN Closing Night Gala"
+  },
+  "4": {
+   "url": "https://www.filmaffinity.com/en/movie-awards.php?movie-id=296920",
+   "title": "All the awards and nominations of A Single Man"
+  },
+  "5": {
+   "url": "https://firth.com/bio.html",
+   "title": "Biography \u2014 ColinFirth.com"
+  },
+  "6": {
+   "url": "https://en.wikipedia.org/wiki/A_Single_Man_%28film%29",
+   "title": "A Single Man - Wikipedia"
+  },
+  "7": {
+   "url": "https://firth.com/asm",
+   "title": "A Single Man (2009) | Firth.com"
+  },
+  "8": {
+   "url": "https://humansofhistory.com/person/colin-firth",
+   "title": "Colin Firth: Biography of the Oscar-Winning Actor"
+  },
+  "9": {
+   "url": "https://grokipedia.com/page/List_of_awards_and_nominations_received_by_Colin_Firth",
+   "title": "List of awards and nominations received by Colin Firth \u2014 Grokipedia"
+  }
+ },
+ "notes": [
+  {
+   "fact": "Colin Firth as George Falconer.",
+   "url": "https://firth.com/asm.html",
+   "title": "A Single Man \u2014 ColinFirth.com",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 0,
+   "source_quality": 1.5
+  },
+  {
+   "fact": "Colin Firth played George Falconer in A Single Man.",
+   "url": "https://firth.com/asm.html",
+   "title": "A Single Man \u2014 ColinFirth.com",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 1,
+   "source_quality": 1.5
+  },
+  {
+   "fact": "Colin Firth received an Academy Award\u00ae nomination for his portrayal of George Falconer in A SINGLE MAN.",
+   "url": "https://www.afi.com/news/afi-movie-club-a-single-man",
+   "title": "\n\t\tAFI Movie Club: A SINGLE MAN | American Film Institute\t\t\t\n\t\t",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 2,
+   "source_quality": 1.87
+  },
+  {
+   "fact": "Colin Firth stars as a gay man struggling with the recent loss of his partner in A SINGLE MAN.",
+   "url": "https://www.afi.com/news/afi-movie-club-a-single-man",
+   "title": "\n\t\tAFI Movie Club: A SINGLE MAN | American Film Institute\t\t\t\n\t\t",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 2.0,
+   "seq": 3,
+   "source_quality": 1.87
+  },
+  {
+   "fact": "Colin Firth played professor George Falconer in A Single Man.",
+   "url": "https://www.npr.org/2010/07/09/128381892/colin-firth-a-leading-man-in-a-single-man",
+   "title": "Colin Firth: A Leading Man In 'A Single Man' : NPR",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.99,
+   "seq": 4,
+   "source_quality": 1.97
+  },
+  {
+   "fact": "Colin Firth played George Falconer.",
+   "url": "https://fest.afi.com/2009/closing-night-gala-2009/a-single-man",
+   "title": "A SINGLE MAN Closing Night Gala",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.98,
+   "seq": 5,
+   "source_quality": 1.88
+  },
+  {
+   "fact": "George Falconer (Colin Firth) was never one to jump out of bed and greet the day, but lately waking up has actually hurt.",
+   "url": "https://www.stuff.co.nz/entertainment/stuff-to-watch/300881942/a-single-man-colin-firths-expertly-crafted-emotionally-powerful-drama-comes-to-tvnz",
+   "title": "A Single Man: Colin Firth's expertly crafted, emotionally powerful drama comes to TVNZ+ | Stuff",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.96,
+   "seq": 6,
+   "source_quality": 1.08
+  },
+  {
+   "fact": "Rightly nominated for an Oscar, Firth (Genova) is simply stunning as the bereft George.",
+   "url": "https://www.stuff.co.nz/entertainment/stuff-to-watch/300881942/a-single-man-colin-firths-expertly-crafted-emotionally-powerful-drama-comes-to-tvnz",
+   "title": "A Single Man: Colin Firth's expertly crafted, emotionally powerful drama comes to TVNZ+ | Stuff",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.96,
+   "seq": 7,
+   "source_quality": 1.08
+  },
+  {
+   "fact": "Colin Firth was nominated for the Academy Award for Best Actor for his portrayal of George Falconer.",
+   "url": "https://en.wikipedia.org/wiki/A_Single_Man_%28film%29",
+   "title": "A Single Man - Wikipedia",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 2.0,
+   "seq": 8,
+   "source_quality": 2.0
+  },
+  {
+   "fact": "Colin Firth as George Falconer.",
+   "url": "https://firth.com/asm.html",
+   "title": "A Single Man \u2014 ColinFirth.com",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.99,
+   "seq": 9,
+   "source_quality": 1.75
+  },
+  {
+   "fact": "Colin Firth played George Falconer in A Single Man.",
+   "url": "https://firth.com/asm.html",
+   "title": "A Single Man \u2014 ColinFirth.com",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.99,
+   "seq": 10,
+   "source_quality": 1.75
+  },
+  {
+   "fact": "Colin Firth played George Falconer in A Single Man.",
+   "url": "https://www.npr.org/2010/07/09/128381892/colin-firth-a-leading-man-in-a-single-man",
+   "title": "Colin Firth: A Leading Man In 'A Single Man' : NPR",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.98,
+   "seq": 11,
+   "source_quality": 1.97
+  },
+  {
+   "fact": "George Falconer (Firth) is a middle-aged British ex-pat teaching at a university in sunny Southern California in 1962.",
+   "url": "https://www.austinchronicle.com/screens/a-single-man-11921151",
+   "title": "A Single Man",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.96,
+   "seq": 12,
+   "source_quality": 1.12
+  },
+  {
+   "fact": "A Single Man is, ultimately, Firth\u2019s tour de force.",
+   "url": "https://www.austinchronicle.com/screens/a-single-man-11921151",
+   "title": "A Single Man",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.96,
+   "seq": 13,
+   "source_quality": 1.12
+  },
+  {
+   "fact": "He slips into the raw role of George Falconer with exactly as much precision as George brings to becoming Professor Falconer.",
+   "url": "https://www.austinchronicle.com/screens/a-single-man-11921151",
+   "title": "A Single Man",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.96,
+   "seq": 14,
+   "source_quality": 1.12
+  },
+  {
+   "fact": "most of all Firth, who dons the role of George like a fine bespoke suit.",
+   "url": "https://www.austinchronicle.com/screens/a-single-man-11921151",
+   "title": "A Single Man",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.96,
+   "seq": 15,
+   "source_quality": 1.12
+  },
+  {
+   "fact": "George Falconer (Colin Firth) was never one to jump out of bed and greet the day.",
+   "url": "https://www.stuff.co.nz/entertainment/stuff-to-watch/300881942/a-single-man-colin-firths-expertly-crafted-emotionally-powerful-drama-comes-to-tvnz",
+   "title": "A Single Man: Colin Firth's expertly crafted, emotionally powerful drama comes to TVNZ+ | Stuff",
+   "subq_id": "sq2",
+   "root": "sq2",
+   "relevance": 1.85,
+   "seq": 16,
+   "source_quality": 1.13
+  },
+  {
+   "fact": "His role as George Falconer earned his first Academy Award nomination for Best Actor.",
+   "url": "https://firth.com/asm",
+   "title": "A Single Man (2009) | Firth.com",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 1.97,
+   "seq": 17,
+   "source_quality": 1.59
+  },
+  {
+   "fact": "He earned his first Academy Award nomination.",
+   "url": "https://firth.com/asm",
+   "title": "A Single Man (2009) | Firth.com",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 1.97,
+   "seq": 18,
+   "source_quality": 1.59
+  },
+  {
+   "fact": "Colin Firth was nominated for an Oscar for A Single Man.",
+   "url": "https://firth.com/asm",
+   "title": "A Single Man (2009) | Firth.com",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 1.97,
+   "seq": 19,
+   "source_quality": 1.59
+  },
+  {
+   "fact": "Colin Firth received an Academy Award nomination for his portrayal of George Falconer in A SINGLE MAN.",
+   "url": "https://www.afi.com/news/afi-movie-club-a-single-man",
+   "title": "\n\t\tAFI Movie Club: A SINGLE MAN | American Film Institute\t\t\t\n\t\t",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 1.95,
+   "seq": 20,
+   "source_quality": 1.83
+  },
+  {
+   "fact": "The Oscar nomination was the first of Firth's career.",
+   "url": "https://www.afi.com/news/afi-movie-club-a-single-man",
+   "title": "\n\t\tAFI Movie Club: A SINGLE MAN | American Film Institute\t\t\t\n\t\t",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 1.95,
+   "seq": 21,
+   "source_quality": 1.83
+  },
+  {
+   "fact": "Colin Firth received a Best Actor nomination for his starring role in A Single Man.",
+   "url": "https://www.npr.org/2010/07/09/128381892/colin-firth-a-leading-man-in-a-single-man",
+   "title": "Colin Firth: A Leading Man In 'A Single Man' : NPR",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 1.93,
+   "seq": 22,
+   "source_quality": 1.95
+  },
+  {
+   "fact": "Colin Firth played George Falconer in A Single Man (2009).",
+   "url": "https://humansofhistory.com/person/colin-firth",
+   "title": "Colin Firth: Biography of the Oscar-Winning Actor",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 1.76,
+   "seq": 23,
+   "source_quality": 0.82
+  },
+  {
+   "fact": "He received his first Academy Award nomination for his performance in A Single Man.",
+   "url": "https://humansofhistory.com/person/colin-firth",
+   "title": "Colin Firth: Biography of the Oscar-Winning Actor",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 1.76,
+   "seq": 24,
+   "source_quality": 0.82
+  },
+  {
+   "fact": "Colin Firth played George Falconer in A Single Man.",
+   "url": "https://www.filmaffinity.com/en/movie-awards.php?movie-id=296920",
+   "title": "All the awards and nominations of A Single Man",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 1.76,
+   "seq": 25,
+   "source_quality": 1.0
+  },
+  {
+   "fact": "Colin Firth was nominated for Best Leading Actor at the 82nd Academy Awards (2010) for A Single Man.",
+   "url": "https://www.filmaffinity.com/en/movie-awards.php?movie-id=296920",
+   "title": "All the awards and nominations of A Single Man",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 1.76,
+   "seq": 26,
+   "source_quality": 1.0
+  },
+  {
+   "fact": "Firth received an Academy Award nomination for Performance by an Actor in a Leading Role.",
+   "url": "https://catalog.afi.com/Catalog/MovieDetails/55799",
+   "title": "AFI|Catalog",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 1.62,
+   "seq": 27,
+   "source_quality": 1.97
+  },
+  {
+   "fact": "The nomination was for his role in A Single Man.",
+   "url": "https://catalog.afi.com/Catalog/MovieDetails/55799",
+   "title": "AFI|Catalog",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 1.62,
+   "seq": 28,
+   "source_quality": 1.97
+  },
+  {
+   "fact": "Firth secured his sole Academy Award win at the 83rd ceremony on February 27, 2011.",
+   "url": "https://grokipedia.com/page/List_of_awards_and_nominations_received_by_Colin_Firth",
+   "title": "List of awards and nominations received by Colin Firth \u2014 Grokipedia",
+   "subq_id": "sq4",
+   "root": "sq4",
+   "relevance": 1.99,
+   "seq": 29,
+   "source_quality": 1.14
+  },
+  {
+   "fact": "Firth won his Academy Award for depicting King George VI in *The King's Speech*.",
+   "url": "https://grokipedia.com/page/List_of_awards_and_nominations_received_by_Colin_Firth",
+   "title": "List of awards and nominations received by Colin Firth \u2014 Grokipedia",
+   "subq_id": "sq4",
+   "root": "sq4",
+   "relevance": 1.99,
+   "seq": 30,
+   "source_quality": 1.14
+  },
+  {
+   "fact": "At the 83rd Academy Awards in February 2011 the film won four Oscars, including Best Picture, Best Director, Best Original Screenplay for David Seidler, and Best Actor for Firth.",
+   "url": "https://humansofhistory.com/person/colin-firth",
+   "title": "Colin Firth: Biography of the Oscar-Winning Actor",
+   "subq_id": "sq4",
+   "root": "sq4",
+   "relevance": 1.96,
+   "seq": 31,
+   "source_quality": 0.71
+  },
+  {
+   "fact": "He played the future King George VI in The King's Speech.",
+   "url": "https://humansofhistory.com/person/colin-firth",
+   "title": "Colin Firth: Biography of the Oscar-Winning Actor",
+   "subq_id": "sq4",
+   "root": "sq4",
+   "relevance": 1.96,
+   "seq": 32,
+   "source_quality": 0.71
+  },
+  {
+   "fact": "Colin Firth received an Academy Award nomination for his portrayal of George Falconer in A SINGLE MAN.",
+   "url": "https://www.afi.com/news/afi-movie-club-a-single-man",
+   "title": "\n\t\tAFI Movie Club: A SINGLE MAN | American Film Institute\t\t\t\n\t\t",
+   "subq_id": "sq4",
+   "root": "sq4",
+   "relevance": 1.85,
+   "seq": 33,
+   "source_quality": 1.85
+  },
+  {
+   "fact": "The Oscar nomination was the first of Firth\u2019s career.",
+   "url": "https://www.afi.com/news/afi-movie-club-a-single-man",
+   "title": "\n\t\tAFI Movie Club: A SINGLE MAN | American Film Institute\t\t\t\n\t\t",
+   "subq_id": "sq4",
+   "root": "sq4",
+   "relevance": 1.85,
+   "seq": 34,
+   "source_quality": 1.85
+  },
+  {
+   "fact": "The following year he would go on to win the award for portraying King George VI in THE KING\u2019S SPEECH.",
+   "url": "https://www.afi.com/news/afi-movie-club-a-single-man",
+   "title": "\n\t\tAFI Movie Club: A SINGLE MAN | American Film Institute\t\t\t\n\t\t",
+   "subq_id": "sq4",
+   "root": "sq4",
+   "relevance": 1.85,
+   "seq": 35,
+   "source_quality": 1.85
+  },
+  {
+   "fact": "Colin Firth received an Academy Award\u00ae nomination for his portrayal of George Falconer in A SINGLE MAN.",
+   "url": "https://www.afi.com/news/afi-movie-club-a-single-man",
+   "title": "\n\t\tAFI Movie Club: A SINGLE MAN | American Film Institute\t\t\t\n\t\t",
+   "subq_id": "sq5",
+   "root": "sq5",
+   "relevance": 2.0,
+   "seq": 36,
+   "source_quality": 1.86
+  },
+  {
+   "fact": "The Oscar\u00ae nomination was the first of Firth\u2019s career.",
+   "url": "https://www.afi.com/news/afi-movie-club-a-single-man",
+   "title": "\n\t\tAFI Movie Club: A SINGLE MAN | American Film Institute\t\t\t\n\t\t",
+   "subq_id": "sq5",
+   "root": "sq5",
+   "relevance": 2.0,
+   "seq": 37,
+   "source_quality": 1.86
+  },
+  {
+   "fact": "The following year he would go on to win the award for portraying King George VI in THE KING\u2019S SPEECH.",
+   "url": "https://www.afi.com/news/afi-movie-club-a-single-man",
+   "title": "\n\t\tAFI Movie Club: A SINGLE MAN | American Film Institute\t\t\t\n\t\t",
+   "subq_id": "sq5",
+   "root": "sq5",
+   "relevance": 2.0,
+   "seq": 38,
+   "source_quality": 1.86
+  },
+  {
+   "fact": "Colin Firth played George Falconer in Tom Ford's _A Single Man_ (2009).",
+   "url": "https://humansofhistory.com/person/colin-firth",
+   "title": "Colin Firth: Biography of the Oscar-Winning Actor",
+   "subq_id": "sq5",
+   "root": "sq5",
+   "relevance": 1.98,
+   "seq": 39,
+   "source_quality": 0.85
+  },
+  {
+   "fact": "At the 83rd Academy Awards in February 2011, the film _The King's Speech_ won four Oscars, including Best Actor for Firth.",
+   "url": "https://humansofhistory.com/person/colin-firth",
+   "title": "Colin Firth: Biography of the Oscar-Winning Actor",
+   "subq_id": "sq5",
+   "root": "sq5",
+   "relevance": 1.98,
+   "seq": 40,
+   "source_quality": 0.85
+  },
+  {
+   "fact": "Firth received his first Academy Award nomination for his role in _A Single Man_.",
+   "url": "https://humansofhistory.com/person/colin-firth",
+   "title": "Colin Firth: Biography of the Oscar-Winning Actor",
+   "subq_id": "sq5",
+   "root": "sq5",
+   "relevance": 1.98,
+   "seq": 41,
+   "source_quality": 0.85
+  },
+  {
+   "fact": "Firth won the Best Actor Academy Award for his role in _The King's Speech_.",
+   "url": "https://humansofhistory.com/person/colin-firth",
+   "title": "Colin Firth: Biography of the Oscar-Winning Actor",
+   "subq_id": "sq5",
+   "root": "sq5",
+   "relevance": 1.98,
+   "seq": 42,
+   "source_quality": 0.85
+  },
+  {
+   "fact": "Firth plays George Falconer in A Single Man.",
+   "url": "https://firth.com/bio.html",
+   "title": "Biography \u2014 ColinFirth.com",
+   "subq_id": "sq5",
+   "root": "sq5",
+   "relevance": 1.86,
+   "seq": 43,
+   "source_quality": 1.5
+  },
+  {
+   "fact": "A Single Man earned him his first Academy Award nomination for Best Actor.",
+   "url": "https://firth.com/bio.html",
+   "title": "Biography \u2014 ColinFirth.com",
+   "subq_id": "sq5",
+   "root": "sq5",
+   "relevance": 1.86,
+   "seq": 44,
+   "source_quality": 1.5
+  },
+  {
+   "fact": "Firth won the Academy Award for Best Actor for The King's Speech.",
+   "url": "https://firth.com/bio.html",
+   "title": "Biography \u2014 ColinFirth.com",
+   "subq_id": "sq5",
+   "root": "sq5",
+   "relevance": 1.86,
+   "seq": 45,
+   "source_quality": 1.5
+  },
+  {
+   "fact": "The King's Speech is a film.",
+   "url": "https://firth.com/bio.html",
+   "title": "Biography \u2014 ColinFirth.com",
+   "subq_id": "sq5",
+   "root": "sq5",
+   "relevance": 1.86,
+   "seq": 46,
+   "source_quality": 1.5
+  },
+  {
+   "fact": "The King's Speech was released in 2010.",
+   "url": "https://firth.com/bio.html",
+   "title": "Biography \u2014 ColinFirth.com",
+   "subq_id": "sq5",
+   "root": "sq5",
+   "relevance": 1.86,
+   "seq": 47,
+   "source_quality": 1.5
+  }
+ ],
+ "drafts": [
+  {
+   "round": 1,
+   "answer": "Colin Firth received his first Academy Award in 2011 for his role in the film *The King's Speech*.",
+   "p_answered": 0.99,
+   "coverage": {
+    "sq1": 0.99,
+    "sq2": 0.99,
+    "sq3": 0.95,
+    "sq4": 0.98,
+    "sq5": 0.99
+   },
+   "gaps": [],
+   "gate_failed": [],
+   "verdict": "achieved",
+   "notes": 48,
+   "fetches_used": 6,
+   "round_wall_s": 28.68
+  }
+ ],
+ "goal": {
+  "objective": "During which year did the actor who played George Falconer in the film A Single Man receive his first Academy Award? Include the name of the film for which he won.",
+  "status": "complete",
+  "phase": "executing",
+  "rounds": 1,
+  "stall_count": 0,
+  "sub_questions": [
+   {
+    "id": "sq1",
+    "root": "sq1",
+    "text": "Who played George Falconer in the film A Single Man?",
+    "round": 0
+   },
+   {
+    "id": "sq2",
+    "root": "sq2",
+    "text": "What is the name of the actor who played George Falconer in A Single Man?",
+    "round": 0
+   },
+   {
+    "id": "sq3",
+    "root": "sq3",
+    "text": "Which Academy Award was the actor who played George Falconer in A Single Man first nominated for?",
+    "round": 0
+   },
+   {
+    "id": "sq4",
+    "root": "sq4",
+    "text": "In which year did the actor who played George Falconer in A Single Man win his first Academy Award?",
+    "round": 0
+   },
+   {
+    "id": "sq5",
+    "root": "sq5",
+    "text": "What film did the actor who played George Falconer in A Single Man win his first Academy Award for?",
+    "round": 0
+   }
+  ],
+  "history": [
+   {
+    "event": "goal_created",
+    "round": 0,
+    "objective": "During which year did the actor who played George Falconer in the film A Single Man receive his first Academy Award? Include the name of the film for which he won."
+   },
+   {
+    "event": "planned",
+    "round": 0,
+    "sub_questions": [
+     "Who played George Falconer in the film A Single Man?",
+     "What is the name of the actor who played George Falconer in A Single Man?",
+     "Which Academy Award was the actor who played George Falconer in A Single Man first nominated for?",
+     "In which year did the actor who played George Falconer in A Single Man win his first Academy Award?",
+     "What film did the actor who played George Falconer in A Single Man win his first Academy Award for?"
+    ]
+   },
+   {
+    "event": "round_started",
+    "round": 1,
+    "open": [
+     "sq1",
+     "sq2",
+     "sq3",
+     "sq4",
+     "sq5"
+    ]
+   },
+   {
+    "event": "verdict",
+    "round": 1,
+    "verdict": "achieved",
+    "p_answered": 0.99,
+    "gaps": []
+   }
+  ]
+ },
+ "metrics": {
+  "total_wall_s": 33.4,
+  "stage_busy_s": {
+   "plan": 4.72,
+   "search": 5.55,
+   "embed_snippets": 8.5,
+   "embed_chunks": 32.24,
+   "fetch": 36.26,
+   "judge_relevance": 0.59,
+   "extract": 13.89,
+   "synthesize": 1.9,
+   "verify": 0.1
+  },
+  "stage_calls": {
+   "plan": 1,
+   "search": 5,
+   "embed_snippets": 5,
+   "embed_chunks": 30,
+   "fetch": 5,
+   "judge_relevance": 5,
+   "extract": 5,
+   "synthesize": 1,
+   "verify": 1
+  },
+  "models": {
+   "deepseek/deepseek-v3.2": {
+    "calls": 25,
+    "prompt_tokens": 20512,
+    "completion_tokens": 2159,
+    "cost_usd": 0.0063497119999999995,
+    "latency_s": 55.50682878494263
+   },
+   "jev:typesafe/jev-1.14-20261014": {
+    "calls": 14,
+    "prompt_tokens": 53109,
+    "completion_tokens": 2818,
+    "cost_usd": 0.002230578,
+    "latency_s": 1.276933193206787
+   },
+   "google/gemini-2.5-flash-lite": {
+    "calls": 1,
+    "prompt_tokens": 1256,
+    "completion_tokens": 431,
+    "cost_usd": 0.000298,
+    "latency_s": 1.8956184387207031
+   }
+  },
+  "tokens_total": 80285,
+  "cost_usd": 0.008878,
+  "counters": {
+   "searches": 5,
+   "duplicate_urls_skipped": 0,
+   "snippets_embedded": 100,
+   "fetch_method:tavily_extract": 5,
+   "disk_cache_hits": 14,
+   "fetch_method:parallel_extract": 14,
+   "page_cache_hits": 10,
+   "chunks_embedded": 236,
+   "embedding_cache_hits": 5,
+   "judge_calls": 13,
+   "passages_judged": 88,
+   "pages_dropped_low_quality": 3,
+   "pages_fetch_attempted": 6,
+   "pages_fetched_ok": 5,
+   "pages_kept": 22,
+   "fetch_method:excerpt": 1,
+   "pages_snippet_fallback": 1,
+   "fetch_fail_reason:parallel_extract_empty": 1,
+   "fetch_fail_reason:http_403": 1,
+   "fetch_fail_reason:jina_timeout": 1,
+   "illegal_citations_removed": 0,
+   "illegal_urls_removed": 0
+  }
+ },
+ "page_text": {
+  "https://www.npr.org/2010/07/09/128381892/colin-firth-a-leading-man-in-a-single-man": "Accessibility links\n\n* [Keyboard shortcuts for audio player](https://help.npr.org/contact/s/article?name=what-are-the-keyboard-shortcuts-for-using-the-npr-org-audio-player)\n\n\n\n\n**Colin Firth: A Leading Man In 'A Single Man'** **Colin Firth received a Best Actor nomination for his starring role in *A Single Man,* the Tom Ford adaptation of Christopher Isherwood's 1964 novel that was just released on DVD. Firth talks to Terry Gross about playing professor George Falconer, a gay professor navigating Southern California in 1962.**\n\n![FA](https://media.npr.org/assets/img/2022/09/23/fresh-air_tile_npr-network-01_sq-9b42f217746df08ce5a26c500024dd979ff94178.jpg?s=1100&c=85&f=webp)\n\nNPR\n\n### [Movie Interviews](https://www.npr.org/sections/movie-interviews/)\n\n* [NPR App](https://app.npr.org/aggregation/381444908)\n* [Apple Podcasts](https://podcasts.apple.com/podcast/214089682?mt=2&at=11l79Y&ct=nprdirectory)\n* [Spotify](https://open.spotify.com/show/0HF5T1BVjaUR6dMlAamdB5)\n* [YouTube](https://www.youtube.com/@thisisfreshair)\n* [Amazon Music](https://music.amazon.com/podcasts/9a4d45f9-4691-4f57-8f07-30b74e18c0ff)\n* [iHeart Radio](https://www.iheart.com/podcast/28457176)\n* [RSS link](https://feeds.npr.org/381444908/podcast.xml)\n\n### [Movie Interviews](https://www.npr.org/sections/movie-interviews/)\n\n# Colin Firth: A Leading Man In 'A Single Man'\n\nHeard on [Fresh Air](https://www.npr.org/programs/fresh-air/2010/07/09/128408890/)\n\n#### Colin Firth: A Leading Man In 'A Single Man'\n\n[******Listen**   **\u00b7  19:27******](https://ondemand.npr.org/anon.npr-mp3/npr/fa/2010/07/20100709_fa_02.mp3?d=1167&e=128381892&t=progseg&seg=2&p=13&sc=siteplayer&aw_0_1st.playerid=siteplayer)\n\n[**Transcript**](https://www.npr.org/transcripts/128381892) \n\n* [**Download**](https://ondemand.npr.org/anon.npr-mp3/npr/fa/2010/07/20100709_fa_02.mp3?d=1167&e=128381892&t=progseg&seg=2&p=13&sc=siteplayer&aw_0_1st.playerid=siteplayer)\n* **`<iframe src=\"https://www.npr.org/player/embed/128381892/128408908\" width=\"100%\" height=\"290\" frameborder=\"0\" scrolling=\"no\" title=\"NPR embedded audio player\">`**\n* [**Transcript**](https://www.npr.org/transcripts/128381892)\n\n![](https://media.npr.org/assets/artslife/movies/2010/02/colin_firth/firth-92c953a8ccfa2939718841c981070e80c48b5ad0.jpg?s=1100&c=50&f=jpeg) \n\n[Enlarge this image](https://media.npr.org/assets/artslife/movies/2010/02/colin_firth/firth-92c953a8ccfa2939718841c981070e80c48b5ad0.jpg?s=2600&c=100&f=jpeg)\n\nColin Firth received the Volpi Cup for Best Actor for his role in *A Single Man* at the 66th Venice International Film Festival.  **Frazer Harrison / Staff/Getty Images**  ****hide caption****\n\n Frazer Harrison / Staff/Getty Images\n\n![]()\n\nColin Firth received the Volpi Cup for Best Actor for his role in *A Single Man* at the 66th Venice International Film Festival.\n\n Frazer Harrison / Staff/Getty Images\n\n*This interview was originally broadcast on February 3, 2010. 'A Single Man' was released on DVD July 6, 2010.*\n\nColin Firth played Mr. Darcy in the BBC's *Pride and Prejudice* and Mr. Mark Darcy in *Bridget Jones's Diary,* but it was his role as a gay British professor in Tom Ford's *A Single Man* that generated an Oscar nomination for the stage, screen and television actor.\n\n*Fresh Air* film critic David Edelstein, called Firth's work in *A Single Man* the '[performance of the year.](http://www.npr.org/templates/story/story.php?storyId=121823646)' The movie is set in 1962 and is adapted from a novel by Christopher Isherwood, who is best known for writing *The Berlin Stories,* which was the basis for the musical and film *Cabaret.* *A Single Man* is the directorial debut of fashion designer [Tom Ford.](http://www.npr.org/templates/story/story.php?storyId=121405891)\n\nFirth plays George Falconer, a professor struggling to survive after the accidental death of his longtime partner, played by Matthew Goode. Set in 1962, around the time of the Cuban Missile Crisis, the movie follows George over a single day as he contemplates his bleak, monotonous future.\n\n\"He has to get through a particular day, and he has to put something in place which is a both a protective mask,\" Firth explains to *Fresh Air*'s Terry Gross. \"In other words, it's something that prevents the rest of the world from seeing how broken he is and how chaotic his true world is, and at the same time, this has to act as a protection against the world trying to come in on him from the outside world, penetrating his very, very vulnerable sensibility.\"\n\nFirth has also starred in *Love Actually,* *Girl With a Pearl Earring,* *Valmont,* *The English Patient,* *Shakespeare in Love,* and *Fever Pitch.*\n\n### Related NPR Stories\n\n### [Movies](https://www.npr.org/sections/movies/)\n\n### [Bob Mondello: The Year's Top 10 (And Friends)](https://www.npr.org/2009/12/31/121562853/bob-mondello-the-years-top-10-and-friends)\n\n### [Movies](https://www.npr.org/sections/movies/)\n\n### [Firth Takes On Grieving Professor In 'A Single Man'](https://www.npr.org/2009/12/24/121853149/firth-takes-on-grieving-professor-in-a-single-man)\n\n### [Movie Interviews](https://www.npr.org/sections/movie-interviews/)\n\n### [Tom Ford: From Fashion To Film With 'A Single Man'](https://www.npr.org/2009/12/14/121405891/tom-ford-from-fashion-to-film-with-a-single-man)\n\n### [Movie Reviews](https://www.npr.org/sections/movies/)\n\n### [In '60s L.A., A Somber, Stylish Encounter With Grief](https://www.npr.org/2009/12/10/121153422/in-60s-l-a-a-somber-stylish-encounter-with-grief)\n\n**NPR does not offer or accept money for coverage or interviews.**  \n Anyone who makes such an offer or request is not an NPR employee and does not represent NPR.",
+  "https://firth.com/asm.html": "[WholeTech](https://wholetech.com/) Picks |\n\nFilm \u2022 2009 \u2022 The Weinstein Company\n\n# A Single  \n_Man_\n\nDir. Tom Ford\n\nColin Firth as _George Falconer_\n\nThe Story\n\n## Synopsis\n\nLos Angeles, 1962. George Falconer, a British professor of English literature at a California university, has decided today will be the last day of his life. His partner of sixteen years, Jim (Matthew Goode), was killed in a car accident eight months ago. George has set his affairs in order with meticulous precision \u2014 settling his bills, writing his letters, selecting the right clothes to die in.\n\nThe film follows him through a single day: teaching his students, lunching with his oldest friend Charley (Julianne Moore), encountering a luminous young student (Nicholas Hoult) who seems to see through him entirely.\n\nTom Ford\u2019s directorial debut, based on Christopher Isherwood\u2019s 1964 novel, is a film of extraordinary visual beauty \u2014 each frame composed like a fashion photograph, the world\u2019s colours saturating and draining as George\u2019s will to live flickers. The performance is one of the finest of Colin Firth\u2019s career: interior, precise, devastating.\n\nThe Players\n\n## Cast\n\nColin Firth\n\nGeorge Falconer\n\nJulianne Moore\n\nCharley\n\nNicholas Hoult\n\nKenny\n\nMatthew Goode\n\nJim\n\nJon Kortajarena\n\nCarlos\n\nPaulette Lamori\n\nMrs. Strunk\n\nRyan Simpkins\n\nJennifer Strunk\n\nGinnifer Goodwin\n\nAlicia\n\nProduction\n\n## Notes\n\n* Tom Ford\u2019s feature directorial debut; he co-wrote the screenplay with David Scearce, adapting Christopher Isherwood\u2019s 1964 novel.\n* Ford shot the film in 22 days on a tight budget; it has the visual texture of a high-fashion editorial throughout.\n* The film\u2019s colour palette deliberately shifts \u2014 scenes are desaturated when George is resigned to death, saturating into richness when he finds a reason to live.\n* Colin won the BAFTA Award for Best Actor in a Leading Role (2010) and the Venice Film Festival Volpi Cup (2009). He received Oscar and Golden Globe nominations for Best Actor.\n* He lost the Oscar to Jeff Bridges ( _Crazy Heart_ ) \u2014 one of the narrowest Oscar races in the category\u2019s history; many felt Firth was the favourite.\n* The film was produced by Tom Ford with Robert Salerno; Colin also served as producer.\n\nBAFTA Best Actor Venice Volpi Cup Oscar Nominated Golden Globe Nominated\n\nCritical Reception\n\n## Reviews\n\nNew York Times\n\n\u201cColin Firth gives a performance of extraordinary precision and feeling. He carries the film entirely on his face \u2014 a man dismantling himself with extraordinary care.\u201d\n\nThe Guardian \u2014 \u2605\u2605\u2605\u2605\u2605\n\n\u201cTom Ford makes an astonishing debut. And Firth \u2014 restrained, controlled, devastatingly sad \u2014 gives what may be the performance of his career.\u201d\n\nVariety\n\n\u201cFirth makes George\u2019s interior life so vivid that the film functions simultaneously as a character study and a meditation on grief, beauty and the will to continue.\u201d\n\nOwn It\n\n## Buy or Stream\n\n[Blu-ray / DVD on Amazon](https://www.amazon.com/s?k=a+single+man+colin+firth+blu-ray&tag=colinfirthfan-20) [Novel (Isherwood)](https://www.amazon.com/s?k=a+single+man+christopher+isherwood&tag=colinfirthfan-20)\n\n## Quick answers\n\n**Who directed A Single Man?**  \nTom Ford. The 2009 film was his first feature as a director and is based on the novel by Christopher Isherwood.\n\n**Was Colin Firth nominated for an Oscar for A Single Man?**  \nYes. His role as George Falconer earned his first Academy Award nomination for Best Actor. He also won the Volpi Cup for Best Actor at the 2009 Venice Film Festival.\n\nA Single Man: everything in the archive\n\n**Main page** [Gallery 1](https://firth.com/asm_gal01.html) [Gallery 2](https://firth.com/asm_gal02.html) [Multimedia](https://firth.com/asm_mm.html) [Production notes](https://firth.com/asm_notes.html) [Reviews](https://firth.com/asm_rev.html)\n\n[All films](https://firth.com/films/) \u00b7 [Search the archive](https://firth.com/search/)\n\nColin _Firth_ .com\n\n[Girl with a Pearl Earring](https://firth.com/gwape.html) [Next: The King\u2019s Speech](https://firth.com/king.html) [Films](https://firth.com/films.html) [Home](https://firth.com/)\n\n### Part of the WholeTech Network\n\nFilm, TV & Literature\n\n[austen.com](https://austen.com/ \"Jane Austen fan site\") [tvreviewer.com](https://tvreviewer.com/ \"TV awards & reviews\")\n\nNetwork Hub\n\n[wholetech.com](https://wholetech.com/ \"WholeTech Network \u2014 since 1996\")\n\n100+ independent sites \u2022 publishing since 1996\n\nAdvertisement",
+  "https://fest.afi.com/2009/closing-night-gala-2009/a-single-man": "---\nimage: /wp-content/uploads/2026/10/FEST26_WebHeaders_socialsharingicon_1200x675.webp\n---\n\n![](https://fest.afi.com/wp-content/themes/Fest/images/loading.gif)\n\n[![header logo](https://prdaficalmjediwestussa.blob.core.windows.net/images/2026/09/FEST26-NEWwCanva-TopWebLogo.svg)](https://fest.afi.com)\n\n[![header logo](https://prdaficalmjediwestussa.blob.core.windows.net/images/2026/09/FEST26-NEWwCanva-TopWebLogo.svg)](https://fest.afi.com)\n\n- ABOUT\n  - [Mission and History](https://fest.afi.com/mission-history/)\n  - [Accessibility & Inclusion Information](https://fest.afi.com/accessibility-inclusion-information/)\n  - [AFI FEST Team](https://fest.afi.com/festival-team/)\n  - [Sponsors and Media Partners](https://fest.afi.com/sponsors-and-media-partners/)\n  - [Community Partners](https://fest.afi.com/community-partners/)\n  - [Submissions](https://fest.afi.com/submit-your-film/)\n  - [FEST Volunteer Form](https://fest.afi.com/volunteer-form/)\n  - [Press Pass Request](https://fest.afi.com/pressrequest/)\n- Attend\n  - [How To FEST](https://fest.afi.com/how-to-fest/)\n  - [Passholder Lounge](https://fest.afi.com/lounge/)\n  - [AFI FEST Passes](https://fest.afi.com/passes/)\n  - [AFI FEST Tickets](https://fest.afi.com/tickets/)\n- FILM GUIDE\n  - [Films by Section](https://fest.afi.com/2026/movies/)\n  - [Films Alpha Order](https://fest.afi.com/2026/all/alpha/all/)\n  - [Film Schedule Grid](https://fest.afi.com/2026/fest-schedule)\n  - [Live Podcast Tapings](https://fest.afi.com/podcasts/)\n  - [Archive](https://fest.afi.com/archive/)\n- [News](https://www.afi.com/news/tag/afi-fest/)\n- [Gallery](https://fest.afi.com/photos/)\n\n![](https://fest.afi.com/wp-content/themes/Fest/images/white_search.png) ![](https://fest.afi.com/wp-content/themes/Fest/images/white_search.png)\n\n![](https://fest.afi.com/wp-content/themes/Fest/images/search_close.png) ![](https://fest.afi.com/wp-content/themes/Fest/images/search_white.png)\n\n![](https://fest.afi.com/wp-content/themes/Fest/images/white_toggle.png) ![](https://fest.afi.com/wp-content/themes/Fest/images/white_toggle.png)\n\n![A SINGLE MAN](https://prdaficalmjediwestussa.blob.core.windows.net/images/2026/10/AFIFEST26-Subheaders_1920-x-385v2.webp)\n\nAll Sections.World Cinema Added Screenings Alt Cinema Alt\\_Cinema Closing Night Gala Documentaries Galas and Tributes New Lights Shorts Special Presentations All Countries Algeria Argentina Australia Austria Belgium Brazil Canada China Croatia Czech Republic France Germany Hong Kong Hungary Iran Israel Italy Japan Luxembourg Mexico Peru Poland Portugal Romania Russia Slovakia South Korea Spain Sweden Thailand UK USA All Venues Chinese 1 Chinese 2 Chinese 3 Chinese 4 Chinese 5 Chinese 6 TCL Chinese\n\n[ALL FILMS](https://fest.afi.com/2009/all/alpha/all) [#](https://fest.afi.com/2009/all/alpha/other) [A](https://fest.afi.com/2009/all/alpha/A) [B](https://fest.afi.com/2009/all/alpha/B) [C](https://fest.afi.com/2009/all/alpha/C) [D](https://fest.afi.com/2009/all/alpha/D) [E](https://fest.afi.com/2009/all/alpha/E) [F](https://fest.afi.com/2009/all/alpha/F) [G](https://fest.afi.com/2009/all/alpha/G) [H](https://fest.afi.com/2009/all/alpha/H) [I](https://fest.afi.com/2009/all/alpha/I) [J](https://fest.afi.com/2009/all/alpha/J) [K](https://fest.afi.com/2009/all/alpha/K) [L](https://fest.afi.com/2009/all/alpha/L) [M](https://fest.afi.com/2009/all/alpha/M) [N](https://fest.afi.com/2009/all/alpha/N) [O](https://fest.afi.com/2009/all/alpha/O) [P](https://fest.afi.com/2009/all/alpha/P) [Q](https://fest.afi.com/2009/all/alpha/Q) [R](https://fest.afi.com/2009/all/alpha/R) [S](https://fest.afi.com/2009/all/alpha/S) [T](https://fest.afi.com/2009/all/alpha/T) [U](https://fest.afi.com/2009/all/alpha/U) [V](https://fest.afi.com/2009/all/alpha/V) [W](https://fest.afi.com/2009/all/alpha/W) [X](https://fest.afi.com/2009/all/alpha/X) [Y](https://fest.afi.com/2009/all/alpha/Y) [Z](https://fest.afi.com/2009/all/alpha/Z)\n\n# A SINGLE MAN [Closing Night Gala](https://fest.afi.com/2009/closing-night-gala-2009)\n\n- [Description](#5da717f287718)\n\n#### Description\n\nUnfolding on a single day in Los Angeles in 1962, at the height of the Cuban missile crisis, this story follows George Falconer, a 52-year old British college professor (Colin Firth) who struggles to find meaning after the death of his long-time partner. Dwelling on the past and unable to see his future, George is consoled by his closest friend, Charley (Julianne Moore), a 48-year-old beauty who is wrestling with her own questions about the future, and stalked by Kenny (Nicholas Hoult), a young student coming to terms with his own true nature Based on Christopher Isherwood\u2019s novel, and featuring splendid performances and precise gorgeous design on every level, Tom Ford\u2019s acclaimed debut is a romantic tale of love interrupted, the isolation that 1s an inherent port of the human condition and ultimately the importance of the seemingly smaller moments in life.\n\n#### Details\n\n**Country:** USA\n\n**Year:** 2009\n\n**Director:** Tom Ford\n\n**Producers:** Tom Ford, Chris Weitz, Andrew Miano, Robert Salerno\n\n**Director of Photography:** Eduard Grau\n\n**Editor:** Joan Sobel\n\n**Cast/Featuring:** Colin Firth (George Falconer), Julianne Moore (Charley), Nicholas Hoult (Kenny), Matthew Goode (Jim), Jon Kortajarena (Carlos)\n\n**Running Time (minutes):** 99 min\n\n**Language:** English\n\n[FILM GUIDE](https://fest.afi.com/2009/movies) [MORE Closing Night Gala SCREENINGS](https://fest.afi.com/2009/closing-night-gala-2009)\n\n## SIGN UP FOR OUR NEWSLETTER\n\n![](https://fest.afi.com/wp-content/themes/Fest/images/top.png)\n\nThis website uses cookies to provide you with the best browsing experience.\n\nAccept\n\nClose GDPR Cookie Settings\n\n![AFI FEST](https://fest.afi.com/wp-content/plugins/gdpr-cookie-compliance/dist/images/gdpr-logo.png)\n\n- Privacy Overview\n- Strictly Necessary Cookies\n\n[Powered by\u00a0 GDPR Cookie Compliance](https://wordpress.org/plugins/gdpr-cookie-compliance/)\n\nPrivacy Overview\n\nThis website uses cookies so that we can provide you with the best user experience possible. Cookie information is stored in your browser and performs functions such as recognising you when you return to our website and helping our team to understand which sections of the website you find most interesting and useful.\n\nStrictly Necessary Cookies\n\nStrictly Necessary Cookie should be enabled at all times so that we can save your preferences for cookie settings.\n\nEnable or Disable Cookies Enabled Disabled\n\nEnable All Save Settings",
+  "https://humansofhistory.com/person/colin-firth": "[Humans of History](https://humansofhistory.com/)\n\n[](https://humansofhistory.com/search) [Browse](https://humansofhistory.com/people)\n\n[Archive](https://humansofhistory.com/) / [People](https://humansofhistory.com/people) / Colin Firth\n\nfrom the archive \u00b7 [Contemporary era](https://humansofhistory.com/era/contemporary)\n\n# Colin Firth\n\nb. September 10, 1960 \u00b7 [actor](https://humansofhistory.com/occupation/actor) \u00b7 [film actor](https://humansofhistory.com/occupation/film-actor) \u00b7 [screenwriter](https://humansofhistory.com/occupation/screenwriter) \u00b7 [film producer](https://humansofhistory.com/occupation/film-producer)\n\n6 min read \u00b7 9sources\n\nKept by [The Keeper](https://humansofhistory.com/about) \u00b7 written from cited sources \u00b7 AI-assisted, read by human readers \u00b7 [How records are made](https://humansofhistory.com/editorial-policy)\n\nColin Firth is an English actor and producer whose work has ranged from [Jane Austen](https://humansofhistory.com/person/jane-austen) adaptations and romantic comedies to sombre character studies and spy thrillers. Born in Grayshott, Hampshire, on September 10, 1960, he trained at Drama Centre London and became a household name in Britain after playing Mr Darcy in the BBC's 1995 serial of Pride and Prejudice. His portrayal of [King George VI](https://humansofhistory.com/person/king-george-vi) in The King's Speech brought him the Academy Award for Best Actor in 2011, along with BAFTA, Golden Globe and Screen Actors Guild honours. Alongside acting he has worked as a film producer and campaigner, and he holds both British and Italian citizenship.\n\nthe listening room\n\nHear the Keeper read this life The opening is free. Sign in and the Keeper reads the whole life for you, as the first of your three free lives.\n\nThree whole lives free with an account. Then the Circle, \u00a329.99 a year, about 8p a night, or \u00a34.99 a month.\n\nfrom the record What is Colin Firth famous for? He is best known for playing Mr Darcy in the BBC's 1995 adaptation of Pride and Prejudice and King George VI in The King's Speech.\n\nread next\n\n* [Bob Marley On the same shelf Bob Marley \u2192 Reggae prophet who carried one love from Kingston to the world](https://humansofhistory.com/person/bob-marley)\n* [Lionel Messi Also of the contemporary era Lionel Messi \u2192 Argentine forward, record Ballon d'Or winner and World Cup champion](https://humansofhistory.com/person/lionel-messi)\n* [Michelangelo A distant drawer: the early Modern era Michelangelo \u2192 Sculptor and painter of the Sistine Chapel and David](https://humansofhistory.com/person/michelangelo)\n\nrecord of facts\n\nBorn\n    September 10, 1960, Grayshott\n\nNationality\n    United Kingdom, Italy\n\nKnown as\n    actor, film actor, screenwriter, film producer\n\nArchive ref\n    Q162492\n\nkept among\n\n* [Among the actors, 446th](https://humansofhistory.com/occupation/actor)\n* [Artists & Writers, 2324th](https://humansofhistory.com/category/artists-writers)\n* [The contemporary era, 2637th](https://humansofhistory.com/era/contemporary)\n* [Born 10 September, 14th](https://humansofhistory.com/on-this-day/september-10)\n\ncontents\n\n1. 1\\. Early Life\n2. 2\\. Path to Prominence\n3. 3\\. Mr Darcy and Popular Fame\n4. 4\\. Major Achievements\n5. 5\\. Producing and Later Work\n6. 6\\. Personal Life\n7. 7\\. Legacy\n8. 8\\. Family & Connections\n9. 9\\. Questions & Answers\n10. 10\\. References\n\n## Early Life\n\nColin Andrew Firth was born on September 10, 1960, in Grayshott, a village on the Hampshire and Surrey border [[1]]() . His parents were teachers with academic interests that took the family abroad: his father lectured in history and his mother taught comparative religion, and the household spent periods in Nigeria and later in the United States before settling again in England [[1]]() . That unsettled early schooling left him, by his own later accounts in interviews, feeling like an outsider in whichever classroom he landed in.\n\nHe grew up with two siblings who also built careers connected to performance. His brother **Jonathan Firth** became an actor, appearing in British television drama through the 1990s, and his sister **Kate Firth** trained as a voice coach [[1]]() . A family conversation about language, text and delivery was therefore ordinary rather than exotic, which may help explain the precision of diction that critics would later note in his period roles.\n\nFirth left conventional schooling behind in his teens and gravitated toward youth theatre in London. He worked backstage at the National Theatre before winning a place at **Drama Centre London** , an institution known for a rigorous, movement-heavy approach derived from Stanislavski and Rudolf Laban [[1]]() . Anyone assembling a biography of Colin Firth usually treats those training years as the hinge between a restless adolescence and a disciplined professional life.\n\n## Path to Prominence\n\nWhile still a student, Firth was cast in the West End production of Julian Mitchell's play _Another Country_ , taking over the central role of Guy Bennett, a schoolboy whose humiliations at an English public school prefigure his later defection to the Soviet Union [[1]]() . The play's success led directly to the 1984 film version, in which Firth switched to the part of the young Marxist Tommy Judd opposite Rupert Everett. It was an unusually clean transition from stage to screen for an actor barely out of drama school [[1]]() .\n\nTelevision gave him his first genuinely difficult adult role. In the 1988 BBC drama _Tumbledown_ , written by Charles Wood, he played Robert Lawrence, a Scots Guards officer gravely wounded in the Falklands conflict, in a production whose treatment of the war was argued over in Britain well before broadcast [[2]]() . Work in European cinema followed, including [Milo\u0161 Forman](https://humansofhistory.com/person/milos-forman) 's _Valmont_ in 1989, an adaptation of Choderlos de Laclos that competed with a better-known rival version of the same source [[1]]() .\n\nThe years that followed were productive without being spectacular. Firth moved between British television, modest films and theatre, building a reputation for intelligence and reserve rather than for box-office pull. That pattern changed abruptly in the middle of the 1990s.\n\n## Mr Darcy and Popular Fame\n\nIn 1995 the BBC broadcast a six-part serial of _Pride and Prejudice_ , adapted by Andrew Davies and produced by Sue Birtwistle, with Firth as Fitzwilliam Darcy and Jennifer Ehle as Elizabeth Bennet [[3]]() . The production became one of the most discussed British television events of the decade, and the scene in which a dishevelled Darcy emerges from a lake at Pemberley, an invention of the adaptation rather than the novel, passed quickly into popular shorthand [[3]]() . Firth has spoken about the strangeness of being permanently linked to a character he played across a handful of weeks of filming.\n\nThe role reshaped his casting for years. Helen Fielding's newspaper columns and subsequent novel _Bridget Jones's Diary_ made the joke explicit by naming the heroine's love interest Mark Darcy, and the 2001 film adaptation then cast Firth in the part [[1]]() . He returned to it in _Bridget Jones: The Edge of Reason_ (2004), _Bridget Jones's Baby_ (2016) and the later instalment released in 2025.\n\nOther work broadened the picture. He appeared in _The English Patient_ (1996), _Fever Pitch_ (1997), _Shakespeare in Love_ (1998), _Girl with a Pearl Earring_ (2003) and Richard Curtis's ensemble comedy _Love Actually_ (2003) [[1]]() . In 2008 he sang, with more courage than technique, in the ABBA musical _Mamma Mia!_ , a film whose commercial success surprised much of the industry [[1]]() . Readers asking who Colin Firth was before his Academy Award generally find this mixed record of costume drama, comedy and supporting character work.\n\n## Major Achievements\n\n[Tom Ford](https://humansofhistory.com/person/tom-ford) 's _A Single Man_ (2009) marked a decisive shift. Firth played George Falconer, a British professor in early 1960s Los Angeles grieving the death of his partner, in a performance built largely on restraint and small physical detail. He won the BAFTA for Best Actor and the Volpi Cup at the Venice Film Festival, and received his first Academy Award nomination [[1]]() .\n\nThe following year brought _The King's Speech_ , directed by Tom Hooper, in which Firth played the future **King George VI** working with the Australian speech therapist Lionel Logue, played by [Geoffrey Rush](https://humansofhistory.com/person/geoffrey-rush) , to manage a severe stammer before wartime broadcasts. At the 83rd Academy Awards in February 2011 the film won four Oscars, including Best Picture, Best Director, Best Original Screenplay for David Seidler, and Best Actor for Firth [[4]]() . He also took the BAFTA, the Golden Globe for Best Actor in a Drama and the Screen Actors Guild award for the same role [[5]]() .\n\nRecognition beyond the film industry followed. Firth was appointed **Commander of the Order of the British Empire (CBE)** in the 2011 Birthday Honours for services to drama [[6]]() . Any list of Colin Firth's achievements tends to start with that cluster of awards in 2010 and 2011, though his subsequent choices deliberately avoided repeating the formula: he played the watchful intelligence officer Bill Haydon in _Tinker Tailor Soldier Spy_ (2011) and the impeccably violent tailor-spy Harry Hart in _Kingsman: The Secret Service_ (2014) and its sequel [[1]]() .\n\n## Producing and Later Work\n\nFirth's credits are not confined to performance. In 2005 he directed one of the three linked segments of _Tickets_ , an anthology film made with Ermanno Olmi and [Abbas Kiarostami](https://humansofhistory.com/person/abbas-kiarostami) and set aboard a train travelling to Rome [[1]]() . The experiment did not lead to a feature directing career, but it signalled an interest in the mechanics of production rather than only the front of the camera.\n\nIn 2014 he co-founded the production company **Raindog Films** with the music executive Ged Doherty, with a stated focus on socially engaged storytelling. The company's output included Gavin Hood's drone-warfare drama _Eye in the Sky_ (2015) and Jeff Nichols's _Loving_ (2016), about Richard and Mildred Loving, whose case ended state bans on interracial marriage in the United States [[7]]() . _Loving_ competed for the Palme d'Or at Cannes and brought Ruth Negga an Academy Award nomination [[7]]() .\n\nOn screen he continued to alternate register. He returned for _Mamma Mia! Here We Go Again_ (2018), appeared briefly but memorably in Sam Mendes's _1917_ (2019), and played one half of a couple facing early-onset dementia in Harry Macqueen's _Supernova_ (2020) opposite Stanley Tucci. In 2022 he took the lead in the HBO limited series _The Staircase_ , playing the novelist Michael Peterson, a performance that earned him a Primetime Emmy nomination [[8]]() .\n\n## Personal Life\n\nFirth has a son, **Will Firth** , from his earlier relationship with the Canadian-American actress Meg Tilly, whom he met while filming _Valmont_ [[1]]() . He lived in British Columbia for several years during that period, largely away from the film industry.\n\nIn 1997 he married the Italian producer and environmental campaigner **Livia Giuggioli** , and the couple had two sons [[1]]() . They lived between London and Italy, and Giuggioli's sustainability projects drew Firth into public campaigning on environmental and ethical-fashion questions. The couple announced their separation in 2019 [[1]]() .\n\nHis connection to Italy became formal in 2017, when he obtained Italian citizenship while retaining his British nationality, a decision he attributed to family circumstances following the United Kingdom's vote to leave the European Union [[9]]() . Among the more widely repeated facts about Colin Firth is that he speaks Italian and has worked in Italian-language productions, including _Tickets_ .\n\n## Legacy\n\nFirth belongs to a generation of British actors who moved between television s",
+  "https://firth.com/asm": "Tom Ford\u2019s feature debut and the film that put Colin Firth on the road to the Oscar. A grieving English professor in 1962 Los Angeles plans the day he intends to be his last.\n\nColin Firth as George Falconer\n\n|  |  |\n|---|---|\n| Colin Firth | George Falconer, English professor |\n| Julianne Moore | Charley, his closest friend |\n| Nicholas Hoult | Kenny Potter, his student |\n| Matthew Goode | Jim, his late partner (in flashback) |\n| Lee Pace | Grant, Jim\u2019s parents\u2019 surrogate |\n| Ginnifer Goodwin | Mrs. Strunk, the neighbor |\n\nGeorge Falconer, a professor of English at a small Los Angeles college, has been mourning his partner Jim for eight months when the film opens. The story unfolds across a single day in November 1962, against the backdrop of the Cuban Missile Crisis. George believes he is preparing to end his own life.\n\nFord had been a fashion designer (Gucci, Yves Saint Laurent) before turning to film. Every frame of *A Single Man* bears his eye: the saturated yellows of George\u2019s blooming awareness, the desaturated blues of his grief, the immaculate mid-century interiors, the studied compositions. Critics divided over whether the film was too beautiful for its subject; most have come to defend the choice.\n\nFirth had been working steadily for two decades but had never been a Best Actor contender. *A Single Man* was the role that broke that silence. He won the Volpi Cup at Venice, the BAFTA for Best Actor, and earned his first Academy Award nomination \u2014 losing to Jeff Bridges for *Crazy Heart*, but in a year that announced a new phase of his career.\n\nComposer Abel Korzeniowski wrote a score that was sparse, romantic, and almost too lush; the film\u2019s use of Bach\u2019s C-minor Prelude over a moment of George\u2019s grief is among the most-discussed musical decisions in 21st-century cinema.\n\nChristopher Isherwood\u2019s 1964 novel is short, tightly first-person, and explicitly queer in a year when American literature was largely not. Ford\u2019s adaptation honors the book\u2019s queerness while extending it cinematically \u2014 the flashbacks to Jim are Ford\u2019s addition, not Isherwood\u2019s.\n\nFive more deep guides to the most-watched Colin Firth films:\n\nHis best films to own \u2014 Amazon links; we may earn a small commission at no cost to you.\n\n**Who directed A Single Man?**  \nTom Ford. The 2009 film was his first feature as a director and is based on the novel by Christopher Isherwood.\n\n**Was Colin Firth nominated for an Oscar for A Single Man?**  \nYes. His role as George Falconer earned his first Academy Award nomination for Best Actor. He also won the Volpi Cup for Best Actor at the 2009 Venice Film Festival.",
+  "https://firth.com/bio.html": "[WholeTech](https://wholetech.com/) Picks |\n\n\u2605 Biography \u2022 Born 1960 \u2605\n\n# Colin _Firth_\n\nActor \u2022 Oscar Winner \u2022 CBE\n\nFrom a Hampshire village to Hollywood\u2019s highest honour\n\n1960\n\nBorn\n\n40+\n\nYears of career\n\n2011\n\nOscar Winner\n\n2\u00d7\n\nBAFTA Best Actor\n\n3\n\nChildren\n\nCBE\n\n2011 Honours\n\nOrigins\n\n## Early Life\n\nColin Andrew Firth was born on 10 September 1960 in Grayshott, Hampshire, England. His father,\nDavid Firth, was a lecturer in history, and his mother, Shirley Jean (n\u00e9e Rollings), was a\nteacher of comparative religion. The family moved frequently throughout his childhood, following his\nfather\u2019s academic postings \u2014 including a period in Nigeria, where David Firth taught at the\nUniversity of Ibadan, and the year of 1971\u201372 in St. Louis, Missouri, where his father held a\nvisiting post teaching history at St. Louis Community College \u2014 Florissant Valley. The family\nlived in _Florissant_ , the working-class suburb in the Missouri River bottoms north of the\ncity, and eleven-year-old Colin attended _Hazelwood Junior High_ . Mercilessly teased for\nhis English accent, he taught himself a flat Missouri vowel and adopted the local pose of\nindifference to schoolwork \u2014 survival tactics he has since described in interviews as the\nformative experience of his early life. Firth has spoken of the St. Louis year as giving him an\nearly, vivid sense of being an outsider looking in \u2014 an experience that perhaps informs the\nobservational precision of so many of his screen performances.\n\nOn returning to England, Firth attended Montgomery of Alamein Secondary School in Winchester.\nHe subsequently won a place at _Drama Centre London_ \u2014 the Stanislavski-based\nconservatoire whose graduates include Frances de la Tour, Pierce Brosnan, Penelope Wilton and\nHelen McCrory. He left before completing the course, however, having been\noffered the role of Guy Bennett in Julian Mitchell\u2019s play _Another Country_ . That\nearly departure from formal training in favour of a live stage opportunity set the tone for\na career guided by instinct as much as craft.\n\nThe Stage & Screen Beginnings\n\n## Early Career\n\n1982\n\nAnother Country Stage \u2022 Queen\u2019s Theatre, London\n\nas _Guy Bennett_\n\nFirth\u2019s stage debut, in Julian Mitchell\u2019s drama loosely based on the life of spy\nGuy Burgess. He left Drama Centre London to take the role and it marked the moment his professional\nlife truly began.\n\n1984\n\nAnother Country Film \u2022 Goldcrest Films\n\nas _Guy Bennett_\n\nHis screen debut, reprising his stage role in the film adaptation alongside Rupert Everett.\nThe picture was a critical success and introduced Firth\u2019s screen presence to wider audiences.\nEarly television work followed, including several BBC productions throughout the late 1980s\nand early 1990s.\n\n1995\n\nPride & Prejudice Television \u2022 BBC\n\nas _Mr. Fitzwilliam Darcy_\n\nThe performance that defined a generation. Andrew Davies\u2019s BBC adaptation of Jane Austen\u2019s\nnovel became a cultural phenomenon, watched by over ten million viewers. The scene in which\nDarcy emerges from a lake in a soaked white shirt became one of the most celebrated moments\nin British television history \u2014 and made Firth a household name around the world.\n\nLeading Man\n\n## Rise to Hollywood\n\n2001\n\nBridget Jones\u2019s Diary Film \u2022 Universal Pictures\n\nas _Mark Darcy_\n\nA role that consciously echoed his Mr. Darcy, playing the buttoned-up barrister opposite\nRen\u00e9e Zellweger\u2019s Bridget. The film was a global box-office hit, cementing Firth\u2019s\nstatus as a leading man in international cinema.\n\n2003\n\nLove Actually Film \u2022 Universal Pictures\n\nas _Jamie_\n\nRichard Curtis\u2019s ensemble Christmas romantic comedy became one of the most beloved\nBritish films of its era. Firth\u2019s storyline \u2014 a heartbroken writer who falls for his\nPortuguese housekeeper \u2014 has remained a favourite among fans.\n\nGirl with a Pearl Earring Film \u2022 Lions Gate / Path\u00e9\n\nas _Johannes Vermeer_\n\nA career-defining dramatic performance as the 17th-century Dutch master painter, opposite\nScarlett Johansson. The role earned Firth a BAFTA nomination for Best Actor in a Leading Role\nand demonstrated his capacity for quiet, interior performances of considerable power.\n\nPeak Recognition\n\n## Award Years\n\n2009\n\nA Single Man Film \u2022 Weinstein Company\n\nas _George Falconer_\n\nFashion designer Tom Ford\u2019s directorial debut, adapted from Christopher Isherwood\u2019s novel.\nFirth plays a gay British university professor in 1960s Los Angeles who, following the death\nof his partner, spends a day contemplating suicide. A performance of profound restraint and\nemotional depth. It earned him his first Academy Award nomination for Best Actor and a\nBAFTA win for Best Actor in a Leading Role.\n\n2010\n\nThe King\u2019s Speech Film \u2022 The Weinstein Company / Entertainment One\n\nas _King George VI_\n\nWidely regarded as one of the finest screen performances of his generation. As King George VI,\nstruggling with a debilitating stammer on the eve of the Second World War, Firth delivered\na masterclass in controlled vulnerability. The film won four Academy Awards including Best\nPicture. Firth himself won the Academy Award for Best Actor, the BAFTA Award for Best Actor\nin a Leading Role, the Golden Globe Award for Best Actor in a Motion Picture Drama, and the\nSAG Award for Outstanding Performance by a Male Actor in a Leading Role.\n\nThe Later Career\n\n## Recent Work\n\n2011\u201319\n\nTinker Tailor Soldier Spy 2011 \u2022 Film\n\nas _Bill Haydon_\n\nTomas Alfredson\u2019s adaptation of John le Carr\u00e9\u2019s espionage novel, with a stellar\nensemble including Gary Oldman, Mark Strong and John Hurt. Firth\u2019s cold, composed turn\nas a senior MI6 officer with a devastating secret was widely praised.\n\nKingsman: The Secret Service 2015 \u2022 Film\n\nas _Harry Hart / Galahad_\n\nMatthew Vaughn\u2019s stylish action franchise launched to great acclaim. Firth\u2019s Harry Hart\nbecame an instant icon of the series, returning in _Kingsman: The Golden Circle_ (2017).\n\nMamma Mia! & Here We Go Again 2008 \u2022 2018 \u2022 Film\n\nas _Harry Bright_\n\nOne of three potential fathers to Sophie in the global ABBA musical smash, Firth appeared\nin both the original (2008) and the sequel _Here We Go Again_ (2018), demonstrating\nrare comic range and a willingness to simply delight audiences.\n\n1917 2019 \u2022 Film\n\nas _General Erinmore_\n\nSam Mendes\u2019s technically astonishing World War I film, shot to appear as a single\ncontinuous take. Firth lends gravitas to the early scenes as the general who despatches\ntwo young soldiers on a near-impossible mission.\n\n2020\u201325\n\nSupernova 2020 \u2022 Film\n\nas _Sam_\n\nA quietly devastating road trip film opposite Stanley Tucci, following two men facing the\ncreeping reality of early-onset dementia. One of Firth\u2019s most intimate performances.\n\nOperation Mincemeat 2021 \u2022 Film\n\nas _Ewen Montagu_\n\nThe true story of a brilliantly audacious WWII deception scheme, directed by John Madden.\nCo-starring Matthew Macfadyen and Kelly Macdonald.\n\nThe Staircase 2022 \u2022 HBO Max Limited Series\n\nas _Michael Peterson_\n\nAntonio Campos\u2019s dramatisation of the Michael Peterson murder case, in which a novelist\nis charged with the murder of his wife. Firth leads the series across eight episodes.\n\nLockerbie: A Search for Truth 2025 \u2022 Sky Atlantic \u2022 Peacock\n\nas _Jim Swire_\n\nA deeply human portrait of a father\u2019s decades-long quest for answers following the\n1988 Lockerbie bombing in which his daughter Flora was killed. Among the most powerful\nperformances of Firth\u2019s later career.\n\n2026\n\nBerlin Noir Apple TV+ \u2022 Currently Filming\n\nas _Paul Lohser_\n\nAdaptation of Philip Kerr\u2019s celebrated detective novels set in 1928 Berlin.\nFirth plays the meticulous, prickly murder detective alongside Jack Lowden\u2019s Bernie Gunther.\n\nDisclosure Day Universal Pictures \u2022 Dir. Steven Spielberg \u2022 June 2026\n\nRole TBA\n\nSpielberg\u2019s first original science-fiction film in decades, co-starring Emily Blunt,\nJosh O\u2019Connor and Colman Domingo. One of the most anticipated films of the year.\n\nOff-Screen\n\n## Marriages & Family\n\nFirst Marriage \u2022 1989\u20131994\n\nMeg Tilly\n\nCanadian-American actress & novelist\n\nMarried 1989 \u2022 Separated 1994\n\nFirth\u2019s first wife was the Canadian-American actress Meg Tilly, known internationally\nfor her performances in _The Big Chill_ (1983) and _Agnes of God_ (1985) \u2014 the latter\nearning her an Academy Award nomination for Best Supporting Actress. The couple married in 1989.\nTheir son, William (Will) Joseph Firth, was born on 27 September 1990.\n\nFollowing the separation in 1994, Tilly stepped back from\nher acting career to focus on raising Will in Canada, and later reinvented herself as a\ncritically acclaimed novelist, publishing several well-received works of fiction. Will Firth\nhas himself moved into music and the arts.\n\nSecond Marriage \u2022 1997\u20132019\n\nLivia Giuggioli\n\nItalian film producer \u2022 Founder, Flore Films\n\nMarried 1 November 1997 \u2022 Separated 2019\n\nIn 1997, Firth married Italian film producer Livia Giuggioli, founder of the production\ncompany Flore Films. The couple had two sons: Luca Firth (born 2001) and Matteo Firth\n(born 2003). Luca has followed both parents into the arts world.\n\nIn 2018, the couple made headlines when it emerged that Livia had\nhad a relationship with childhood friend and Italian journalist Marco Brancaccia during\na period of separation in 2015\u201316. She subsequently reported Brancaccia to Italian police\nfor alleged stalking; Firth released a statement confirming the situation and noting that the\ncouple had at that point reconciled. After more than twenty-two years of marriage, Colin and\nLivia announced their separation in 2019.\n\nChildren\n\nWilliam (Will) Firth\n\nBorn 27 Sept 1990 \u2022 with Meg Tilly\n\nLuca Firth\n\nBorn 2001 \u2022 with Livia Giuggioli\n\nMatteo Firth\n\nBorn 2003 \u2022 with Livia Giuggioli\n\nCitizenship & Honours\n\nBorn a British subject, Firth was granted Italian citizenship in 2016 through his then-wife\nLivia. The timing was closely tied to the Brexit referendum: he stated publicly that the Italian\npassport was important to him as a means of retaining European citizenship. \u201cI thought about it\nbefore, but Brexit has made it feel very urgent,\u201d he told reporters at the time.\n\nHe was appointed Commander of the Order of the British Empire (CBE) in the 2011 Queen\u2019s\nBirthday Honours for services to drama. He holds an honorary doctorate from the University of\nWinchester, the city where he attended school.\n\nPhilanthropy & Advocacy\n\n## Charity & Causes\n\nPoverty & Global Justice\n\nLong-term supporter of **Oxfam** , lending his profile\nto the Make Poverty History and Trade Justice campaigns. Has participated in **Comic Relief** fundraising and supported the **ONE Campaign** , the global movement against extreme\npoverty co-founded by Bono and Bob Geldof.\n\nHuman Rights\n\nSupporter of **Reprieve** , the British legal charity\nrepresenting prisoners facing the death penalty. During the European refugee crisis of\n2015\u201316, he was a vocal advocate for refugee rights, lending his profile to **UNHCR** campaigns. Earlier in his career he supported\nthe campaign for the release of **Aung San Suu Kyi** ,\nthe Burmese pro-democracy leader held under house arrest. He has also supported **War Child** , working with children in conflict zones.\n\nThe UCL Brain Study\n\nIn one of the more unexpected chapters of his public life, Firth\n\u201ccommissioned\u201d \u2014 originally as a deadpan remark on BBC Radio 4\u2019s _Today_ programme \u2014 a neuroscience study at University College London into\nstructural brain differences between liberals and conservatives. The UCL researchers\nactually carried it out: Dr Ryota Kanai and colleagues found that self-described liberals\ntended to have a larger anterior cingulate cortex (associated with tolerating uncertainty),\nwhile conservatives tended to have a larger amygdala (associated with fear responses).\nPublished in _Current Biology_ , April 2011. The story was reported worldwide.\n\nArts & Education\n\nPatron of the **Shakespeare Schools Foundation** ,\nwhich enables schoolchildren across the UK to perform Shakespeare in professional theatres.\nPatron of the **Hay Festival** , the annual literary\nfestival in Wales. Supporter of **Music for Life** ,\nthe ",
+  "https://grokipedia.com/page/List_of_awards_and_nominations_received_by_Colin_Firth": "Firth has accumulated 71 wins and 72 nominations from prestigious organizations worldwide, reflecting his versatility in roles ranging from period dramas to contemporary thrillers.\n\n[\\[1\\]](#ref-1)\n\nAmong his most notable achievements, Firth won the\n\n[\\[1\\]](#ref-1)\n\n[Academy Award for Best Actor](https://grokipedia.com/page/Academy_Award_for_Best_Actor)for portraying King George VI in\n\n*(2010), a performance that also earned him the BAFTA Award for Leading Actor, the Golden Globe Award for Best Actor in a Motion Picture \u2013 Drama, and the*\n\n[The King's Speech](https://grokipedia.com/page/The_King's_Speech)\n\n[Screen Actors Guild](https://grokipedia.com/page/Screen_Actors_Guild)Award for Outstanding Performance by a Male Actor in a Leading Role.\n\n[\\[2\\]](#ref-2)[\\[3\\]](#ref-3)\n\nEarlier, he secured a BAFTA Award for Leading Actor for his role as George Falconer in\n\n[\\[4\\]](#ref-4)\n\n*(2009), along with a Golden Globe nomination in the same category.*\n\n[A Single Man](https://grokipedia.com/page/A_Single_Man)[\\[5\\]](#ref-5)\n\nIn television, Firth received two Primetime Emmy nominations: for Outstanding Supporting Actor in a Miniseries or Movie for\n\n[\\[4\\]](#ref-4)\n\n*(2001) and for Outstanding Lead Actor in a Limited or Anthology Series or Movie for*\n\n[Conspiracy](https://grokipedia.com/page/Conspiracy)\n\n*The Staircase*(2022), the latter also bringing a Golden Globe nomination.\n\n[\\[6\\]](#ref-6)\n\nThis list highlights Firth's critical acclaim, particularly for dramatic roles that showcase emotional depth, and includes honors from bodies such as the Critics' Choice Awards and European Film Awards, underscoring his status as one of the most awarded actors of his generation.\n\n[\\[4\\]](#ref-4)[\\[1\\]](#ref-1)\n\n## Major film awards\n\n### Academy Awards\n\nThe\n\n[Academy Awards](https://grokipedia.com/page/Academy_Awards), commonly known as the Oscars, are presented annually by the Academy of Motion Picture Arts and Sciences to honor excellence in cinematic achievements, with the Best Actor category recognizing outstanding lead performances in feature films.\n\nEligibility for acting nominations requires a performance in a qualifying feature-length film\u2014defined as over 40 minutes\u2014that has been publicly exhibited in\n\n[\\[7\\]](#ref-7)\n\n[Los Angeles](https://grokipedia.com/page/Los_Angeles)County or\n\n[New York City](https://grokipedia.com/page/New_York_City)for at least seven consecutive days during the preceding calendar year.\n\nColin Firth has received two nominations in the\n\n[\\[8\\]](#ref-8)\n\n[Best Actor](https://grokipedia.com/page/Best_Actor)category, marking significant recognition for his dramatic roles in independent and historical cinema.\n\nFirth's first Academy Award nomination came at the 82nd ceremony on March 7, 2010, for his portrayal of George Falconer, a grieving college professor, in Tom Ford's directorial debut\n\n[\\[9\\]](#ref-9)\n\n*A Single Man*.\n\nHe was nominated alongside Jeremy Renner (\n\n[\\[10\\]](#ref-10)\n\n*The Hurt Locker*), George Clooney (\n\n*Up in the Air*), Morgan Freeman (\n\n*Invictus*), and Jeff Bridges (\n\n*Crazy Heart*), but Bridges ultimately won for his role as a country musician.\n\nThis nomination highlighted Firth's ability to convey profound emotional depth, following his earlier BAFTA win for the same performance as a key precursor to Oscar consideration.\n\n[\\[10\\]](#ref-10)\n\nFirth secured his sole Academy Award win at the 83rd ceremony on February 27, 2011, for depicting King George VI in\n\n[\\[10\\]](#ref-10)\n\n*The King's Speech*, directed by Tom Hooper.\n\nCompeting against Javier Bardem (\n\n[\\[2\\]](#ref-2)\n\n*Biutiful*), Jeff Bridges (\n\n*True Grit*), Jesse Eisenberg (\n\n*The Social Network*), and James Franco (\n\n*127 Hours*), Firth's victory celebrated his nuanced portrayal of the monarch's struggle with a stammer, earning widespread acclaim for its historical authenticity and emotional resonance.\n\nIn his acceptance speech, presented by Sandra Bullock, Firth humorously remarked, \"I have a feeling my career has just peaked,\" while expressing gratitude to the Academy, his wife Livia, and the cast, playfully nodding to his character's impediment with a slight stutter to underscore the role's personal impact.\n\n[\\[2\\]](#ref-2)\n\nAs of 2025, this remains Firth's only Oscar win.\n\n[\\[11\\]](#ref-11)[\\[2\\]](#ref-2)\n\n| Year | Ceremony | Film | Category | Result |\n|---|---|---|---|---|\n| 2009 | 82nd Academy Awards | *A Single Man* | Best Actor | Nominated[\\[10\\]](#ref-10) |\n| 2010 | 83rd Academy Awards | *The King's Speech* | Best Actor | Won[\\[2\\]](#ref-2) |\n\n### BAFTA Film Awards\n\nThe\n\n[British Academy Film Awards](https://grokipedia.com/page/British_Academy_Film_Awards), presented annually by the\n\n[British Academy](https://grokipedia.com/page/British_Academy)of Film and Television Arts (BAFTA), recognize outstanding achievements in the film industry, with categories such as\n\n[Best Actor](https://grokipedia.com/page/Best_Actor)in a Leading Role and\n\n[Best Actor](https://grokipedia.com/page/Best_Actor)in a Supporting Role highlighting exceptional performances by actors.\n\n[\\[12\\]](#ref-12)\n\n[Colin Firth](https://grokipedia.com/page/Colin_Firth)has been nominated three times and won twice in these acting categories for his film roles, earning acclaim for his versatile portrayals ranging from comedic supporting characters to deeply dramatic leads.\n\nFirth received his first BAFTA Film Award nomination in 2002 for Best Actor in a Supporting Role for his performance as the reserved and witty Mark Darcy in the romantic comedy\n\n[\\[13\\]](#ref-13)\n\n*Bridget Jones's Diary*, directed by Sharon Maguire; the 55th ceremony took place on February 24, 2002, at the Odeon Leicester Square in London, but he did not win.\n\nIn 2010, Firth won the Best Actor in a Leading Role award at the 63rd BAFTA Film Awards for his poignant depiction of a grieving university professor in Tom Ford's drama\n\n[\\[14\\]](#ref-14)\n\n*A Single Man*, a role that showcased his emotional depth and subtlety; the ceremony occurred on February 21, 2010, at the Royal Opera House.\n\nFirth secured his second BAFTA Film Award win in 2011 for\n\n[\\[5\\]](#ref-5)\n\n[Best Actor](https://grokipedia.com/page/Best_Actor)in a Leading Role, portraying King George VI in\n\n*, directed by*\n\n[The King's Speech](https://grokipedia.com/page/The_King's_Speech)\n\n[Tom Hooper](https://grokipedia.com/page/Tom_Hooper), where he captured the monarch's struggle with a stammer amid historical pressures; held on February 13, 2011, at the Royal Opera House as part of the 64th ceremony, this victory underscored the film's sweep of seven awards and positioned Firth's performance as a strong predictor of his Academy Award success later that year.\n\n[\\[3\\]](#ref-3)[\\[15\\]](#ref-15)\n\n| Year | Category | Film | Result |\n|---|---|---|---|\n| 2002 | Best Actor in a Supporting Role | *Bridget Jones's Diary* | Nominated[\\[14\\]](#ref-14) |\n| 2010 | Best Actor in a Leading Role | *A Single Man* | Won[\\[5\\]](#ref-5) |\n| 2011 | Best Actor in a Leading Role | *The King's Speech* | Won[\\[3\\]](#ref-3) |\n\n### Golden Globe Awards\n\nThe\n\n[Golden Globe Awards](https://grokipedia.com/page/Golden_Globe_Awards), presented annually by the\n\n[Hollywood Foreign Press Association](https://grokipedia.com/page/Hollywood_Foreign_Press_Association)(HFPA), recognize excellence in film and television, categorizing achievements into separate film and television divisions with further distinctions between drama and musical or comedy genres.\n\n[Colin Firth](https://grokipedia.com/page/Colin_Firth)has received one win and one nomination from the Golden Globes for his film roles, both in the Best Actor \u2013 Motion Picture Drama category.\n\nFirth's first Golden Globe recognition came in 2010 for his portrayal of George Falconer in the drama film\n\n[\\[16\\]](#ref-16)\n\n*. He was nominated for Best Actor \u2013 Motion Picture Drama at the*\n\n[A Single Man](https://grokipedia.com/page/A_Single_Man)\n\n[67th Golden Globe Awards](https://grokipedia.com/page/67th_Golden_Globe_Awards), held on January 17, 2010, but did not win.\n\nThe following year, Firth earned his sole Golden Globe victory for his performance as King George VI in\n\n[\\[17\\]](#ref-17)\n\n*. He won Best Actor \u2013 Motion Picture Drama at the*\n\n[The King's Speech](https://grokipedia.com/page/The_King's_Speech)\n\n[68th Golden Globe Awards](https://grokipedia.com/page/68th_Golden_Globe_Awards)on January 16, 2011, marking his first win from the HFPA.\n\n| Year | Category | Work | Result |\n|---|---|---|---|\n| 2010 | [Best Actor](https://grokipedia.com/page/Best_Actor) \u2013 Motion Picture [Drama](https://grokipedia.com/page/Drama) | *A Single Man* | Nominated[\\[17\\]](#ref-17) |\n| 2011 | [Best Actor](https://grokipedia.com/page/Best_Actor) \u2013 Motion Picture [Drama](https://grokipedia.com/page/Drama) | [*The King's Speech*](https://grokipedia.com/page/The_King's_Speech) | Won |\n\n## Television awards\n\n### Primetime Emmy Awards\n\nThe Primetime Emmy Awards, presented annually by the\n\n[Academy of Television Arts & Sciences](https://grokipedia.com/page/Academy_of_Television_Arts_&_Sciences), are widely regarded as the highest honor in American primetime television programming. These awards recognize excellence across various categories, including performances in limited series,\n\n[miniseries](https://grokipedia.com/page/Miniseries), and television\n\n[movies](https://grokipedia.com/page/Movies!), which are eligible for\n\n[actors](https://grokipedia.com/page/List_of_Nigerian_actors)portraying characters in non-ongoing narratives typically spanning fewer than 10 episodes.\n\n[Colin Firth](https://grokipedia.com/page/Colin_Firth)has received two nominations in these categories over his career but has yet to secure a win, highlighting his acclaimed television work despite the competitive field.\n\nFirth's first Primetime Emmy nomination came at the 53rd Annual Primetime Emmy Awards, held on November 4, 2001, for his portrayal of Dr. Wilhelm Stuckart in the HBO miniseries\n\n[\\[6\\]](#ref-6)\n\n*Conspiracy*, a historical drama depicting the 1942 Wannsee Conference. He was nominated for Outstanding Supporting Actor in a Miniseries or a Movie but lost to Brian Cox, who won for his role in\n\n*Nuremberg*.\n\nThis nomination marked an early recognition of Firth's ability to tackle intense, character-driven roles in prestige television. More than two decades later, Firth earned his second nomination at the\n\n[\\[18\\]](#ref-18)\n\n[74th Primetime Emmy Awards](https://grokipedia.com/page/74th_Primetime_Emmy_Awards), which took place on\n\n[September 12](https://grokipedia.com/page/September_12), 2022, for his leading performance as Michael Peterson in the\n\n[HBO](https://grokipedia.com/page/HBO)Max limited series\n\n*The Staircase*, a true-crime adaptation of the documentary of the same name.\n\nNominated for Outstanding Lead Actor in a Limited or\n\n[\\[19\\]](#ref-19)\n\n[Anthology Series](https://grokipedia.com/page/Anthology_series)or Movie, he competed against a strong field but the award went to\n\n[Michael Keaton](https://grokipedia.com/page/Michael_Keaton)for\n\n*Dopesick*.\n\nThis nod paralleled his Golden Globe nomination in the same category for\n\n[\\[20\\]](#ref-20)\n\n*The Staircase*.\n\n[\\[4\\]](#ref-4)\n\n| Year | Ceremony | Work | Category | Result |\n|---|---|---|---|---|\n| 2001 | [53rd Primetime Emmy Awards](https://grokipedia.com/page/53rd_Primetime_Emmy_Awards) | [*Conspiracy*](https://grokipedia.com/page/Conspiracy) (HBO) | Outstanding Supporting Actor in a [Miniseries](https://grokipedia.com/page/Miniseries) or a Movie | Nominated |\n| 2022 | [74th Primetime Emmy Awards](https://grokipedia.com/page/74th_Primetime_Emmy_Awards) | *The Staircase* ([HBO](https://grokipedia.com/page/HBO) Max) | Outstanding Lead Actor in a Limited or [Anthology Series](https://grokipedia.com/page/Anthology_series) or Movie | Nominated[\\[19\\]](#ref-19) |\n\n### BAFTA Television Awards\n\nThe\n\n[British Academy Television Awards](https://grokipedia.com/page/British_Academy_Television_Awards), presented annually by the British Academy of Film and Television Arts (BAFTA), re",
+  "https://en.wikipedia.org/wiki/A_Single_Man_%28film%29": "(Redirected from [A Single Man (film)](https://en.wikipedia.org/w/index.php?title=A_Single_Man_\\(film\\)&redirect=no \"A Single Man (film)\") )\n\nFor other uses, see [A Single Man (disambiguation)](https://en.wikipedia.org/wiki/A_Single_Man_\\(disambiguation\\) \"A Single Man (disambiguation)\") .\n\n|A Single Man | |\n| --- | --- |\n|[](https://en.wikipedia.org/wiki/File:A_Single_Man.jpg) Theatrical release poster | |\n|Directed by |[Tom Ford](https://en.wikipedia.org/wiki/Tom_Ford \"Tom Ford\") |\n|Screenplay by |* Tom Ford\n* [David Scearce](https://en.wikipedia.org/wiki/David_Scearce \"David Scearce\") |\n|Based on |_[A Single Man](https://en.wikipedia.org/wiki/A_Single_Man_\\(novel\\) \"A Single Man (novel)\")_ by [Christopher Isherwood](https://en.wikipedia.org/wiki/Christopher_Isherwood \"Christopher Isherwood\") |\n|Produced by |* Tom Ford\n* Andrew Miano\n* Robert Salerno\n* [Chris Weitz](https://en.wikipedia.org/wiki/Chris_Weitz \"Chris Weitz\") |\n|Starring |* [Colin Firth](https://en.wikipedia.org/wiki/Colin_Firth \"Colin Firth\")\n* [Julianne Moore](https://en.wikipedia.org/wiki/Julianne_Moore \"Julianne Moore\")\n* [Matthew Goode](https://en.wikipedia.org/wiki/Matthew_Goode \"Matthew Goode\")\n* [Nicholas Hoult](https://en.wikipedia.org/wiki/Nicholas_Hoult \"Nicholas Hoult\") |\n|Cinematography |[Eduard Grau](https://en.wikipedia.org/wiki/Eduard_Grau \"Eduard Grau\") |\n|Edited by |Joan Sobel |\n|Music by |[Abel Korzeniowski](https://en.wikipedia.org/wiki/Abel_Korzeniowski \"Abel Korzeniowski\") |\n|Production companies |* Artina Films\n* [Depth of Field](https://en.wikipedia.org/wiki/Chris_Weitz \"Chris Weitz\")\n* Fade to Black |\n|Distributed by |* [The Weinstein Company](https://en.wikipedia.org/wiki/The_Weinstein_Company \"The Weinstein Company\") (United States and Germany)\n* [IM Global](https://en.wikipedia.org/wiki/IM_Global \"IM Global\") (International) [[ 1 ]]() |\n|Release dates |* September 11, 2009 ( [Venice](https://en.wikipedia.org/wiki/66th_Venice_International_Film_Festival \"66th Venice International Film Festival\") )\n* December 11, 2009 (United States) |\n|Running time |100 minutes [[ 2 ]]() |\n|Country |United States |\n|Language |English |\n|Budget |$7 million [[ 3 ]]() |\n|Box office |$25 million [[ 4 ]]() |\n\n_**A Single Man**_ is a 2009 American [period](https://en.wikipedia.org/wiki/Historical_drama_film \"Historical drama film\") [romantic drama film](https://en.wikipedia.org/wiki/Romantic_drama_film \"Romantic drama film\") based on [the 1964 novel](https://en.wikipedia.org/wiki/A_Single_Man_\\(novel\\) \"A Single Man (novel)\") by [Christopher Isherwood](https://en.wikipedia.org/wiki/Christopher_Isherwood \"Christopher Isherwood\") . The [directorial debut](https://en.wikipedia.org/wiki/List_of_directorial_debuts \"List of directorial debuts\") of fashion designer [Tom Ford](https://en.wikipedia.org/wiki/Tom_Ford \"Tom Ford\") , the film stars [Colin Firth](https://en.wikipedia.org/wiki/Colin_Firth \"Colin Firth\") , who was nominated for the [Academy Award for Best Actor](https://en.wikipedia.org/wiki/Academy_Award_for_Best_Actor \"Academy Award for Best Actor\") for his portrayal of George Falconer, a depressed gay British university professor living in Southern California in 1962.\n\nThe film premiered on September 11, 2009, at the [66th Venice International Film Festival](https://en.wikipedia.org/wiki/66th_Venice_International_Film_Festival \"66th Venice International Film Festival\") , where Firth won the [Volpi Cup for Best Actor](https://en.wikipedia.org/wiki/Volpi_Cup_for_Best_Actor \"Volpi Cup for Best Actor\") , and went on the film festival circuit. After it screened at the [34th Toronto International Film Festival](https://en.wikipedia.org/wiki/2009_Toronto_International_Film_Festival \"2009 Toronto International Film Festival\") , [The Weinstein Company](https://en.wikipedia.org/wiki/The_Weinstein_Company \"The Weinstein Company\") picked it up for distribution in the United States and Germany. An initial [limited run](https://en.wikipedia.org/wiki/Limited_release \"Limited release\") in the United States commenced on December 11, 2009, to qualify it for the [82nd Academy Awards](https://en.wikipedia.org/wiki/82nd_Academy_Awards \"82nd Academy Awards\") with a [wider release](https://en.wikipedia.org/wiki/Wide_release \"Wide release\") in early 2010. [[ 5 ]](.com-5)\n\n## Plot\n\n[ [edit](https://en.wikipedia.org/w/index.php?title=A_Single_Man&action=edit&section=1 \"Edit section: Plot\") ]\n\nOn November 30, 1962, a month after the [Cuban Missile Crisis](https://en.wikipedia.org/wiki/Cuban_Missile_Crisis \"Cuban Missile Crisis\") , George Falconer is a middle-aged English college professor living in [Los Angeles](https://en.wikipedia.org/wiki/Los_Angeles \"Los Angeles\") . George dreams that he encounters the body of his longtime partner, Jim, at the scene of the car accident that took Jim's life eight months earlier. He bends down to kiss his dead lover. After awakening, George delivers a voiceover discussing the pain and depression he has endured since Jim's death and his intention to end his life that evening.\n\nGeorge receives a phone call from his dearest friend, Charley, who projects lightheartedness despite also being miserable. George goes about his day putting his affairs in order and focusing on the beauty of isolated events, believing he is seeing things for the last time. At times, he recalls his sixteen-year-long relationship with Jim.\n\nDuring the school day, George comes into contact with a student, Kenny Potter, who shows interest in George and disregards conventional boundaries of student\u2013professor discussion. George also forms an unexpected connection with a Spanish male prostitute, Carlos. That evening, George meets Charley for dinner. Though they initially reminisce and amuse themselves by dancing, Charley's desire for a deeper relationship with George and her failure to understand his relationship with Jim angers George.\n\nGeorge goes to a bar and discovers that Kenny has followed him. They get a round of drinks, go skinny dipping, and then return to George's house and continue drinking. George passes out and wakes up in bed with Kenny asleep in another room. While watching Kenny, George discovers that he has fallen asleep holding George's gun to keep George from killing himself. George locks the gun away, burns his suicide notes and in a voiceover explains that he has rediscovered the ability \"to feel, rather than think\". As he makes peace with his grief, George suffers a heart attack and dies, while envisioning Jim appearing and kissing him.\n\n## Cast\n\n[ [edit](https://en.wikipedia.org/w/index.php?title=A_Single_Man&action=edit&section=2 \"Edit section: Cast\") ]\n\n* [Colin Firth](https://en.wikipedia.org/wiki/Colin_Firth \"Colin Firth\") as George Falconer\n* [Julianne Moore](https://en.wikipedia.org/wiki/Julianne_Moore \"Julianne Moore\") as Charlotte \"Charley\" Roberts\n* [Nicholas Hoult](https://en.wikipedia.org/wiki/Nicholas_Hoult \"Nicholas Hoult\") as Kenny Potter\n* [Matthew Goode](https://en.wikipedia.org/wiki/Matthew_Goode \"Matthew Goode\") as Jim\n* [Jon Kortajarena](https://en.wikipedia.org/wiki/Jon_Kortajarena \"Jon Kortajarena\") as Carlos\n* Paulette Lamori as Alva\n* [Ryan Simpkins](https://en.wikipedia.org/wiki/Ryan_Simpkins \"Ryan Simpkins\") as Jennifer Strunk\n* [Ginnifer Goodwin](https://en.wikipedia.org/wiki/Ginnifer_Goodwin \"Ginnifer Goodwin\") as Mrs. Strunk\n* [Teddy Sears](https://en.wikipedia.org/wiki/Teddy_Sears \"Teddy Sears\") as Mr. Strunk\n* Paul Butler as Christopher Strunk\n* Aaron Sanders as Tom Strunk\n* [Lee Pace](https://en.wikipedia.org/wiki/Lee_Pace \"Lee Pace\") as Grant Lefanu\n* [Erin Daniels](https://en.wikipedia.org/wiki/Erin_Daniels \"Erin Daniels\") as Bank Teller\n* [Aline Weber](https://en.wikipedia.org/wiki/Aline_Weber \"Aline Weber\") as Lois\n\n[Jon Hamm](https://en.wikipedia.org/wiki/Jon_Hamm \"Jon Hamm\") has an uncredited voice cameo as Jim's cousin Harold Ackerly, who calls George to tell him of Jim's death and that the funeral is \"just for family.\" [[ 6 ]]()\n\n## Production\n\n[ [edit](https://en.wikipedia.org/w/index.php?title=A_Single_Man&action=edit&section=3 \"Edit section: Production\") ]\n\nFashion designer [Tom Ford](https://en.wikipedia.org/wiki/Tom_Ford \"Tom Ford\") , as a first-time director, financed the film himself. [[ 7 ]]() The film places emphasis on the culture of the 1960s; the production design is by the same team that designed AMC television's _[Mad Men](https://en.wikipedia.org/wiki/Mad_Men \"Mad Men\")_ , which is set in the same era. [[ 8 ]](!Online-8) The actual house where the character George lives in the film was designed in 1948 by [John Lautner](https://en.wikipedia.org/wiki/John_Lautner \"John Lautner\") , his first house after leaving [Frank Lloyd Wright](https://en.wikipedia.org/wiki/Frank_Lloyd_Wright \"Frank Lloyd Wright\") . [[ 9 ]]() The film was shot in 21 days (from 3 November to 5 December 2008), according to \"The Making of _A Single Man_ \", a featurette included on the [DVD](https://en.wikipedia.org/wiki/DVD \"DVD\") release of the film.\n\n## Marketing controversy\n\n[ [edit](https://en.wikipedia.org/w/index.php?title=A_Single_Man&action=edit&section=4 \"Edit section: Marketing controversy\") ]\n\nAn early theatrical poster for _A Single Man_ featured a close-up shot of Colin Firth and Julianne Moore lying side by side, their arms and shoulders touching. This led to speculation that the work's gay content and themes were being deleted or diminished in its marketing materials to improve its chances of success with a wider audience. A new poster with Moore relocated to the background was issued. The film's original trailer placed more emphasis on the relationship between George and Jim but a re-cut trailer omitted a shot of George and Jim kissing while retaining a kiss between George and Charley. Also deleted were shots of George meeting hustler Carlos outside a liquor store, George and Kenny running nude into the ocean, and a shot of George staring into a male student's eyes, while keeping a shot of George staring into the eyes of a female student. [[ 10 ]]()\n\nSpeaking of the controversy, Moore said that director Tom Ford expressed concern that the original poster made the film appear to be a romantic comedy and that he ordered that the poster be changed. [[ 11 ]]() However Ford, noting he does not see the film in terms of gay or straight, said, \"I don't think the movie's been de-gayed. I have to say that we live in a society that's pretty weird. For example, you can have full-frontal male nudity on HBO, yet in cinema, you can't have naked male buttocks. You can't have men kissing each other without it being considered adult content. So, in order to cut a trailer that can go into broad distribution in theaters, certain things had to be edited out. But it wasn't an intentional attempt to remove the gayness of the movie.\" [[ 12 ]]() Conversely, Colin Firth said, \"[The marketing] is deceptive. I don't think they should do that because there's nothing to sanitize. It's a beautiful story of love between two men and I see no point in hiding that. People should see it for what it is.\" [[ 13 ]]() [Harvey Weinstein](https://en.wikipedia.org/wiki/Harvey_Weinstein \"Harvey Weinstein\") would only say, when asked about marketing a gay romance, \" _[Brokeback Mountain](https://en.wikipedia.org/wiki/Brokeback_Mountain \"Brokeback Mountain\")_ did pretty well. _[Midnight Cowboy](https://en.wikipedia.org/wiki/Midnight_Cowboy \"Midnight Cowboy\")_ did pretty well. If you know how to market, you can market. There's an audience for it.\" When pressed about the poster, Weinstein cut off the interview, saying, \"I'm good. You got enough. Thank you.\" [[ 14 ]]() Peter Knegt of _[IndieWire](https://en.wikipedia.org/wiki/IndieWire \"IndieWire\")_ suggested that The Weinstein Company \"de-gayed\" the trailer to better the film's chances of receiving [Academy Award](https://en.wikipedia.org/wiki/Academy_Award \"Academy Award\") nominations. [[ 10 ]]()\n\n## Reception\n\n[ [edit](https://en.wikipedia.org/w/index.php?title=",
+  "https://www.filmaffinity.com/en/movie-awards.php?movie-id=296920": "---\ndescription: All the awards and nominations of A Single Man , awards won at a Festival, at Festivals or at a Film Academy\ntitle: Filmaffinity\nimage: https://pics.filmaffinity.com/a_single_man-937307252-large.jpg\n---\n\n[![arrow](https://www.filmaffinity.com/images/arrow-up2.png)](#header-top \"Back to top\")\n\nShare\n\n# All the awards and nominations of A Single Man\n\n- [Title\u00a0](https://www.filmaffinity.com/en/film296920.html)\n- [Credits\u00a0](https://www.filmaffinity.com/en/fullcredits.php?movie_id=296920)\n- [Trailers\u00a0*\\[4\\]*](https://www.filmaffinity.com/en/evideos.php?movie_id=296920)\n- [Image gallery\u00a0*\\[9\\]*](https://www.filmaffinity.com/en/filmimages.php?movie_id=296920)\n-\n\n* [Pro Reviews\u00a0*\\[10\\]*](https://www.filmaffinity.com/en/pro-reviews.php?movie-id=296920)\n* [Movie Awards\u00a0](https://www.filmaffinity.com/en/movie-awards.php?movie-id=296920)\n* [Add to lists\u00a0](https://www.filmaffinity.com/en/edtmovielists.php?movie_id=296920)\n\n[![A Single Man ](https://www.filmaffinity.com/images/empty.gif)](https://www.filmaffinity.com/en/film296920.html \"A Single Man \")\n\n[A Single Man](https://www.filmaffinity.com/en/film296920.html \"See full file\")\n\n2009 ![United States](https://www.filmaffinity.com/imgs/countries2/US.png)\n\n[Tom Ford](https://www.filmaffinity.com/en/name.php?name-id=856846765)\n\n[Colin Firth](https://www.filmaffinity.com/en/name.php?name-id=892336670), [Julianne Moore](https://www.filmaffinity.com/en/name.php?name-id=279654457), [Matthew Goode](https://www.filmaffinity.com/en/name.php?name-id=639039214), [Ginnifer Goodwin](https://www.filmaffinity.com/en/name.php?name-id=102729149) ...\n\n6.8\n\n14,163\n\n**[Drama](https://www.filmaffinity.com/en/moviegenre.php?genre=DR&attr=rat_count&nodoc)**\n\n[Drama](https://www.filmaffinity.com/en/moviegenre.php?genre=DR&attr=rat_count&nodoc)\n\nLA, in 1962. George Falconer (Colin Firth) is an English professor who, after the sudden death of his partner tries to go about his typical day in Los Angeles.\n\n[82th Academy Awards (2010) - Movies from 2009](https://www.filmaffinity.com/en/award-edition.php?edition-id=academy_awards_2010)\n\nnom.\n\n[Best Leading Actor](https://www.filmaffinity.com/en/award-edition-category.php?edition-id=academy_awards_2010&cat-id=academy_awards_best_leading_actor) ([Colin Firth](https://www.filmaffinity.com/en/name.php?name-id=892336670))\n\n[67th Golden Globes Awards (2010) - Movies from 2009](https://www.filmaffinity.com/en/award-edition.php?edition-id=goldenglobes_2010)\n\nnom.\n\n[Best Leading Actor Drama](https://www.filmaffinity.com/en/award-edition-category.php?edition-id=goldenglobes_2010&cat-id=goldenglobes_best_leading_actor_drama) ([Colin Firth](https://www.filmaffinity.com/en/name.php?name-id=892336670))\n\nnom.\n\n[Best Supporting Actress in a Motion Picture](https://www.filmaffinity.com/en/award-edition-category.php?edition-id=goldenglobes_2010&cat-id=goldenglobes_best_supporting_actress) ([Julianne Moore](https://www.filmaffinity.com/en/name.php?name-id=279654457))\n\nnom.\n\n[Best Original Score](https://www.filmaffinity.com/en/award-edition-category.php?edition-id=goldenglobes_2010&cat-id=goldenglobes_best_original_score) ([Abel Korzeniowski](https://www.filmaffinity.com/en/name.php?name-id=318408745))\n\n[BAFTA 2010: British Academy of Film and TV Awards (Movies from 2009)](https://www.filmaffinity.com/en/award-edition.php?edition-id=bafta_2010)\n\nwinner\n\n[Best Leading Actor](https://www.filmaffinity.com/en/award-edition-category.php?edition-id=bafta_2010&cat-id=bafta_best_leading_actor) ([Colin Firth](https://www.filmaffinity.com/en/name.php?name-id=892336670))\n\nnom.\n\n[Best Costume Design](https://www.filmaffinity.com/en/award-edition-category.php?edition-id=bafta_2010&cat-id=bafta_best_costume_design) ([Arianne Phillips](https://www.filmaffinity.com/en/name.php?name-id=389069823))\n\n[66th Venice Film Festival 2009](https://www.filmaffinity.com/en/award-edition.php?edition-id=venice_2009)\n\nnom.\n\n[Golden Lion - Best Picture](https://www.filmaffinity.com/en/award-edition-category.php?edition-id=venice_2009&cat-id=venice_golden_lion)\n\nwinner\n\n[Volpi Cup - Best Actor](https://www.filmaffinity.com/en/award-edition-category.php?edition-id=venice_2009&cat-id=venice_best_actor) ([Colin Firth](https://www.filmaffinity.com/en/name.php?name-id=892336670))\n\n[25 Independent Spirit Awards](https://www.filmaffinity.com/en/award-edition.php?edition-id=spirit_2010)\n\nnom.\n\n[Best Actor](https://www.filmaffinity.com/en/award-edition-category.php?edition-id=spirit_2010&cat-id=spirit_best_leading_actor) ([Colin Firth](https://www.filmaffinity.com/en/name.php?name-id=892336670))\n\nnom.\n\n[Best First Screenplay](https://www.filmaffinity.com/en/award-edition-category.php?edition-id=spirit_2010&cat-id=spirit_best_first_screenplay) ([Tom Ford](https://www.filmaffinity.com/en/name.php?name-id=856846765), [David Scearce](https://www.filmaffinity.com/en/name.php?name-id=785805398) )\n\nnom.\n\n[Best First Feature](https://www.filmaffinity.com/en/award-edition-category.php?edition-id=spirit_2010&cat-id=spirit_best_first_feature)\n\n[San Francisco Film Critics Circle 2009](https://www.filmaffinity.com/en/award-edition.php?edition-id=sffcc_2009)\n\nwinner\n\n[Best Actor](https://www.filmaffinity.com/en/award-edition-category.php?edition-id=sffcc_2009&cat-id=sffcc_best_actor) ([Colin Firth](https://www.filmaffinity.com/en/name.php?name-id=892336670))\n\n[16 Screen Actors Guild Awards (Movies from 2009)](https://www.filmaffinity.com/en/award-edition.php?edition-id=sag_2010)\n\nnom.\n\n[Best Performance by a Male Actor in a Leading Role](https://www.filmaffinity.com/en/award-edition-category.php?edition-id=sag_2010&cat-id=sag_best_actor_film) ([Colin Firth](https://www.filmaffinity.com/en/name.php?name-id=892336670))\n\n[Los Angeles Film Critics Awards 2009](https://www.filmaffinity.com/en/award-edition.php?edition-id=lafca_2009)\n\nnom.\n\n[Best Actor](https://www.filmaffinity.com/en/award-edition-category.php?edition-id=lafca_2009&cat-id=lafca_best_actor) ([Colin Firth](https://www.filmaffinity.com/en/name.php?name-id=892336670))\n\n[15th Critics Choice Awards](https://www.filmaffinity.com/en/award-edition.php?edition-id=critics_choice_awards_2009)\n\nnom.\n\n[Best Actor](https://www.filmaffinity.com/en/award-edition-category.php?edition-id=critics_choice_awards_2009&cat-id=critics_choice_awards_best_actor) ([Colin Firth](https://www.filmaffinity.com/en/name.php?name-id=892336670))\n\nnom.\n\n[Best Supporting Actress](https://www.filmaffinity.com/en/award-edition-category.php?edition-id=critics_choice_awards_2009&cat-id=critics_choice_awards_best_supporting_actress) ([Julianne Moore](https://www.filmaffinity.com/en/name.php?name-id=279654457))\n\nnom.\n\n[Best Adapted Screenplay](https://www.filmaffinity.com/en/award-edition-category.php?edition-id=critics_choice_awards_2009&cat-id=critics_choice_awards_best_adapted_screenplay) ([Tom Ford](https://www.filmaffinity.com/en/name.php?name-id=856846765), [David Scearce](https://www.filmaffinity.com/en/name.php?name-id=785805398) )\n\nnom.\n\n[Best Art Direction](https://www.filmaffinity.com/en/award-edition-category.php?edition-id=critics_choice_awards_2009&cat-id=critics_choice_awards_best_art_direction) ([Dan Bishop](https://www.filmaffinity.com/en/name.php?name-id=319359182))\n\n[Chicago Film Critics Awards 2009](https://www.filmaffinity.com/en/award-edition.php?edition-id=cfca_2009)\n\nnom.\n\n[Best Supporting Actress](https://www.filmaffinity.com/en/award-edition-category.php?edition-id=cfca_2009&cat-id=cfca_best_supporting_actress) ([Julianne Moore](https://www.filmaffinity.com/en/name.php?name-id=279654457))\n\n[American Film Institute (AFI) - Top 10 Film & TV (2009)](https://www.filmaffinity.com/en/award-edition.php?edition-id=afi_2009)\n\nnom.\n\n[Top 10 - Movies of the Year (in alphabetical order)](https://www.filmaffinity.com/en/award-edition-category.php?edition-id=afi_2009&cat-id=afi_best_movies)\n\n[14th Satellite Awards](https://www.filmaffinity.com/en/award-edition.php?edition-id=satellite_2009)\n\nnom.\n\n[Actor in a Motion Picture, Drama](https://www.filmaffinity.com/en/award-edition-category.php?edition-id=satellite_2009&cat-id=satellite_best_actor_drama) ([Colin Firth](https://www.filmaffinity.com/en/name.php?name-id=892336670))\n\n[![arrow](https://www.filmaffinity.com/images/arrow-up2.png)](#header-top \"Back to top\")\n\n[Title]() [Cast]() [People]() [Theaters]()\n\nSearch Suggest\n\nNot results found\n\n[Title]()\n\nsee all\n\n[Exact matches]()\n\n[People]()\n\nsee all\n\n[Exact matches]()\n\n[Cast]()\n\nsee all\n\n[Exact matches]()\n\nLink copied to clipboard\n\ncould not be copied to the clipboard"
+ },
+ "item": {
+  "id": "frames_604",
+  "question": "During which year did the actor who played George Falconer in the film A Single Man receive his first Academy Award? Include the name of the film for which he won.",
+  "gold": "Colin Firth won his first Academy Award in 2011 for The King's Speech.",
+  "reasoning_types": "Multiple constraints",
+  "kind": "factual"
+ }
+}

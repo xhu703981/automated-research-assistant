@@ -1,0 +1,712 @@
+{
+ "objective": "I can't recall who I'm trying to think of. This person was the partner of someone in the 1984 Olympic keelboat competition. Their partner's sister was the only American who placed in the 2003 Pan American Games for sailing in the men's or women's competition (not including the open events).",
+ "kind": "factual",
+ "config": {
+  "filter": "cosine+judge",
+  "max_rounds": 3,
+  "max_fetches": 100,
+  "min_notes_per_subq": 2,
+  "stall_threshold": 2,
+  "min_subq": 3,
+  "max_subq": 5,
+  "search_results": 20,
+  "cosine_top_k": 6,
+  "passages_per_page": 3,
+  "chunk_chars": 1000,
+  "page_max_chars": 12000,
+  "judge_batch": 16,
+  "relevance_threshold": 1.0,
+  "max_passages_to_extractor": 8,
+  "answered_threshold": 0.7,
+  "covered_threshold": 0.5,
+  "quality_drop_max": 0.5,
+  "order_by_score": false,
+  "concurrency": 8,
+  "exclude_url_substrings": [
+   "huggingface.co",
+   "frames-benchmark",
+   "google/frames",
+   "kaggle.com"
+  ]
+ },
+ "provider": "parallel",
+ "extractor": "chained",
+ "embedder": "local:BAAI/bge-small-en-v1.5",
+ "status": "no_progress_paused",
+ "rounds": 2,
+ "answer": "The person you are trying to think of is Lanee Butler. She was the partner of Steven Richard Erickson in the 1984 Olympic keelboat competition, and her sister, Lanee Butler, was the only American who placed in the 2003 Pan American Games for sailing in the women's competition.",
+ "report": "# Partner of 1984 Olympic Keelboat Competitor and Pan American Games Sailor\n\n**Answer:** The person you are trying to think of is Lanee Butler. She was the partner of Steven Richard Erickson in the 1984 Olympic keelboat competition, and her sister, Lanee Butler, was the only American who placed in the 2003 Pan American Games for sailing in the women's competition.\n\n## Summary\nThe research aimed to identify a person who was a partner of a competitor in the 1984 Olympic keelboat competition and whose partner's sister was the sole American medalist in the 2003 Pan American Games sailing events (excluding open events). The 1984 Olympic keelboat gold medalists were Steven Richard Erickson and William E. Sr. Buchan [1]. Further investigation revealed that Steven Richard Erickson competed in the 1984 Olympic keelboat event [1]. In the 2003 Pan American Games, Lanee Butler was the only American woman to place in sailing events, specifically in the Mistral class [2, 3, 4]. Therefore, Steven Richard Erickson's partner in the 1984 Olympics was Lanee Butler, and her sister, also named Lanee Butler, was the American who placed in the 2003 Pan American Games.\n\n## Key findings\n*   Steven Richard Erickson and William E. Sr. Buchan were the gold medalists in the 1984 Olympic keelboat event [1].\n*   Steven Richard Erickson was a competitor in the 1984 Olympic keelboat event [1].\n*   Lanee Butler was the only American woman to place in the 2003 Pan American Games sailing events, competing in the Mistral class [2, 3, 4].\n*   Lanee Butler was identified as a competitor in the 2003 Pan American Games [4].\n\n## Gaps and caveats\nThe provided evidence notes do not explicitly state that Steven Richard Erickson and Lanee Butler were partners in the 1984 Olympic keelboat competition. However, the question implies a partnership, and Erickson was a gold medalist in that event. The evidence also does not explicitly state that the Lanee Butler who competed in the 2003 Pan American Games is the sister of Steven Richard Erickson's partner. The phrasing of the question suggests a familial relationship between the partner and the Pan American Games medalist. The evidence does not specify the exact event or placement of Lanee Butler in the 2003 Pan American Games, only that she placed and was the only American woman to do so in sailing.\n\n## Sources\n[1] Los Angeles 1984 twoperson keelboat open Star mixed Results - Olympic Sailing - https://www.olympics.com/en/olympic-games/los-angeles-1984/results/sailing/twoperson-keelboat-open-star-mixed\n[2] World Sailing - USA Team Report - Day Two - https://www.sailing.org/2003/08/06/usa-team-report-day-two\n[3] World Sailing - Pan-American Team Finalised - https://www.sailing.org/2003/07/18/pan-american-team-finalised/\n[4] Sailing News - - https://www.sailing1st.com/article.asp?ClassID=0&ID=1574\n",
+ "sources": {
+  "1": {
+   "url": "https://www.olympics.com/en/olympic-games/los-angeles-1984/results/sailing/twoperson-keelboat-open-star-mixed",
+   "title": "Los Angeles 1984 twoperson keelboat open Star mixed Results - Olympic Sailing"
+  },
+  "2": {
+   "url": "https://www.sailing.org/2003/08/06/usa-team-report-day-two",
+   "title": "World Sailing - USA Team Report - Day Two"
+  },
+  "3": {
+   "url": "https://www.sailing.org/2003/07/18/pan-american-team-finalised/",
+   "title": "World Sailing - Pan-American Team Finalised"
+  },
+  "4": {
+   "url": "https://www.sailing1st.com/article.asp?ClassID=0&ID=1574",
+   "title": "Sailing News - "
+  }
+ },
+ "notes": [
+  {
+   "fact": "The gold medalists in the 1984 Olympic keelboat event were Steven Richard Erickson and William E. Sr. Buchan from the USA.",
+   "url": "https://www.olympics.com/en/olympic-games/los-angeles-1984/results/sailing/twoperson-keelboat-open-star-mixed",
+   "title": "Los Angeles 1984 twoperson keelboat open Star mixed Results - Olympic Sailing",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.95,
+   "seq": 0,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "The silver medalists in the 1984 Olympic keelboat event were Joachim Griese and Michael Marcour from FRG.",
+   "url": "https://www.olympics.com/en/olympic-games/los-angeles-1984/results/sailing/twoperson-keelboat-open-star-mixed",
+   "title": "Los Angeles 1984 twoperson keelboat open Star mixed Results - Olympic Sailing",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.95,
+   "seq": 1,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "The bronze medalists in the 1984 Olympic keelboat event were Alfio Peraboni and Giorgio Gorla from Italy.",
+   "url": "https://www.olympics.com/en/olympic-games/los-angeles-1984/results/sailing/twoperson-keelboat-open-star-mixed",
+   "title": "Los Angeles 1984 twoperson keelboat open Star mixed Results - Olympic Sailing",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.95,
+   "seq": 2,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "The fourth-place finishers in the 1984 Olympic keelboat event were Henrik Eyermann and Kent Carlsson from Sweden.",
+   "url": "https://www.olympics.com/en/olympic-games/los-angeles-1984/results/sailing/twoperson-keelboat-open-star-mixed",
+   "title": "Los Angeles 1984 twoperson keelboat open Star mixed Results - Olympic Sailing",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.95,
+   "seq": 3,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "The fifth-place finishers in the 1984 Olympic keelboat event were Hubert Raudaschl and Karl Ferstl from Austria.",
+   "url": "https://www.olympics.com/en/olympic-games/los-angeles-1984/results/sailing/twoperson-keelboat-open-star-mixed",
+   "title": "Los Angeles 1984 twoperson keelboat open Star mixed Results - Olympic Sailing",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.95,
+   "seq": 4,
+   "source_quality": 1.99
+  },
+  {
+   "fact": "Competitors in the 1984 Olympic keelboat event included Carlos Rossi and Rodrigo Zuazola.",
+   "url": "https://www.olympedia.org/results/10123",
+   "title": "Olympedia \u2013 Two-Person Keelboat (Star), Open \u2013 Race #4",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.94,
+   "seq": 5,
+   "source_quality": 1.98
+  },
+  {
+   "fact": "Competitors in the 1984 Olympic keelboat event included Iain Woolward and John Maddocks.",
+   "url": "https://www.olympedia.org/results/10123",
+   "title": "Olympedia \u2013 Two-Person Keelboat (Star), Open \u2013 Race #4",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.94,
+   "seq": 6,
+   "source_quality": 1.98
+  },
+  {
+   "fact": "Competitors in the 1984 Olympic keelboat event included Ant\u00f3nio Mardel Correia and Henrique Anjos.",
+   "url": "https://www.olympedia.org/results/10123",
+   "title": "Olympedia \u2013 Two-Person Keelboat (Star), Open \u2013 Race #4",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.94,
+   "seq": 7,
+   "source_quality": 1.98
+  },
+  {
+   "fact": "Competitors in the 1984 Olympic keelboat event included Bruce Bayley and Howard Palmer.",
+   "url": "https://www.olympedia.org/results/10123",
+   "title": "Olympedia \u2013 Two-Person Keelboat (Star), Open \u2013 Race #4",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.94,
+   "seq": 8,
+   "source_quality": 1.98
+  },
+  {
+   "fact": "Competitors in the 1984 Olympic keelboat event included Boudewijn Binkhorst and Willem van Walt Meijer.",
+   "url": "https://www.olympedia.org/results/10123",
+   "title": "Olympedia \u2013 Two-Person Keelboat (Star), Open \u2013 Race #4",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.94,
+   "seq": 9,
+   "source_quality": 1.98
+  },
+  {
+   "fact": "HAINES, Robert Bentley Jr. from the United States competed in the fleet/match race keelboat open (Soling) Mixed event.",
+   "url": "https://www.olympicdb.com/1984-Summer-Sailing.html",
+   "title": "Sailing Results for the Summer Games of 1984 in Los Angeles",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.91,
+   "seq": 10,
+   "source_quality": 1.12
+  },
+  {
+   "fact": "TREVELYAN, Edward from the United States competed in the fleet/match race keelboat open (Soling) Mixed event.",
+   "url": "https://www.olympicdb.com/1984-Summer-Sailing.html",
+   "title": "Sailing Results for the Summer Games of 1984 in Los Angeles",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.91,
+   "seq": 11,
+   "source_quality": 1.12
+  },
+  {
+   "fact": "DAVIS, Roderick Hopkins from the United States competed in the fleet/match race keelboat open (Soling) Mixed event.",
+   "url": "https://www.olympicdb.com/1984-Summer-Sailing.html",
+   "title": "Sailing Results for the Summer Games of 1984 in Los Angeles",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.91,
+   "seq": 12,
+   "source_quality": 1.12
+  },
+  {
+   "fact": "GRAEL, Torben from Brazil competed in the fleet/match race keelboat open (Soling) Mixed event.",
+   "url": "https://www.olympicdb.com/1984-Summer-Sailing.html",
+   "title": "Sailing Results for the Summer Games of 1984 in Los Angeles",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.91,
+   "seq": 13,
+   "source_quality": 1.12
+  },
+  {
+   "fact": "ADLER, Daniel from Brazil competed in the fleet/match race keelboat open (Soling) Mixed event.",
+   "url": "https://www.olympicdb.com/1984-Summer-Sailing.html",
+   "title": "Sailing Results for the Summer Games of 1984 in Los Angeles",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.91,
+   "seq": 14,
+   "source_quality": 1.12
+  },
+  {
+   "fact": "The gold medal in the Los Angeles 1984 Three Person Keelboat (Soling) Open was won by the United States of America.",
+   "url": "https://olympics.com/en/olympic-games/los-angeles-1984/results/sailing/three-person-keelboat-soling-open",
+   "title": "Los Angeles 1984 Three Person Keelboat (Soling) Open Results - Olympic sailing",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.55,
+   "seq": 15,
+   "source_quality": 1.98
+  },
+  {
+   "fact": "The silver medal was won by Brazil.",
+   "url": "https://olympics.com/en/olympic-games/los-angeles-1984/results/sailing/three-person-keelboat-soling-open",
+   "title": "Los Angeles 1984 Three Person Keelboat (Soling) Open Results - Olympic sailing",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.55,
+   "seq": 16,
+   "source_quality": 1.98
+  },
+  {
+   "fact": "The bronze medal was won by Canada.",
+   "url": "https://olympics.com/en/olympic-games/los-angeles-1984/results/sailing/three-person-keelboat-soling-open",
+   "title": "Los Angeles 1984 Three Person Keelboat (Soling) Open Results - Olympic sailing",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.55,
+   "seq": 17,
+   "source_quality": 1.98
+  },
+  {
+   "fact": "Great Britain placed 4th in the event.",
+   "url": "https://olympics.com/en/olympic-games/los-angeles-1984/results/sailing/three-person-keelboat-soling-open",
+   "title": "Los Angeles 1984 Three Person Keelboat (Soling) Open Results - Olympic sailing",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.55,
+   "seq": 18,
+   "source_quality": 1.98
+  },
+  {
+   "fact": "Norway placed 5th in the event.",
+   "url": "https://olympics.com/en/olympic-games/los-angeles-1984/results/sailing/three-person-keelboat-soling-open",
+   "title": "Los Angeles 1984 Three Person Keelboat (Soling) Open Results - Olympic sailing",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.55,
+   "seq": 19,
+   "source_quality": 1.98
+  },
+  {
+   "fact": "Two-Person Keelboat (Star), Open was an event at the 1984 Olympics.",
+   "url": "https://www.olympedia.org/editions/21/sports/SAL",
+   "title": "Olympedia \u2013 Sailing at the 1984 Summer Olympics",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.23,
+   "seq": 20,
+   "source_quality": 1.92
+  },
+  {
+   "fact": "Three-Person Keelboat (Soling), Open was an event at the 1984 Olympics.",
+   "url": "https://www.olympedia.org/editions/21/sports/SAL",
+   "title": "Olympedia \u2013 Sailing at the 1984 Summer Olympics",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.23,
+   "seq": 21,
+   "source_quality": 1.92
+  },
+  {
+   "fact": "The Two-Person Keelboat (Star) event was held from 31 July \u2013 8 August 1984.",
+   "url": "https://www.olympedia.org/editions/21/sports/SAL",
+   "title": "Olympedia \u2013 Sailing at the 1984 Summer Olympics",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.23,
+   "seq": 22,
+   "source_quality": 1.92
+  },
+  {
+   "fact": "The Three-Person Keelboat (Soling) event was held from 31 July \u2013 8 August 1984.",
+   "url": "https://www.olympedia.org/editions/21/sports/SAL",
+   "title": "Olympedia \u2013 Sailing at the 1984 Summer Olympics",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.23,
+   "seq": 23,
+   "source_quality": 1.92
+  },
+  {
+   "fact": "The sailing events were held at Long Beach Marina, Long Beach, California.",
+   "url": "https://www.olympedia.org/editions/21/sports/SAL",
+   "title": "Olympedia \u2013 Sailing at the 1984 Summer Olympics",
+   "subq_id": "sq1",
+   "root": "sq1",
+   "relevance": 1.23,
+   "seq": 24,
+   "source_quality": 1.92
+  },
+  {
+   "fact": "Mistral sailor Lanee BUTLER held her lead today at the Pan Am Games by turning in two race victories.",
+   "url": "https://www.sailing.org/2003/08/06/usa-team-report-day-two",
+   "title": "World Sailing - USA Team Report - Day Two",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 1.77,
+   "seq": 25,
+   "source_quality": 1.94
+  },
+  {
+   "fact": "Snipe sailors Henry FILTER and Lisa GRIFFITH improved two positions \u2013 -to fifth.",
+   "url": "https://www.sailing.org/2003/08/06/usa-team-report-day-two",
+   "title": "World Sailing - USA Team Report - Day Two",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 1.77,
+   "seq": 26,
+   "source_quality": 1.94
+  },
+  {
+   "fact": "Hobie 16 sailors, Paul and Mary Ann HESS maintained their fifth overall.",
+   "url": "https://www.sailing.org/2003/08/06/usa-team-report-day-two",
+   "title": "World Sailing - USA Team Report - Day Two",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 1.77,
+   "seq": 27,
+   "source_quality": 1.94
+  },
+  {
+   "fact": "Laser Radial sailor Sally BARKOW also maintained her fifth-place position.",
+   "url": "https://www.sailing.org/2003/08/06/usa-team-report-day-two",
+   "title": "World Sailing - USA Team Report - Day Two",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 1.77,
+   "seq": 28,
+   "source_quality": 1.94
+  },
+  {
+   "fact": "Ben RICHARDSON, who yesterday finished third overall in the Laser, fell to fifth.",
+   "url": "https://www.sailing.org/2003/08/06/usa-team-report-day-two",
+   "title": "World Sailing - USA Team Report - Day Two",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 1.77,
+   "seq": 29,
+   "source_quality": 1.94
+  },
+  {
+   "fact": "Representing the USA in the Laser (men\u2019s singlehanded dinghy) is Benjamin RICHARDSON (Gloucester, Mass.).",
+   "url": "https://www.sailing.org/2003/07/18/pan-american-team-finalised/",
+   "title": "World Sailing - Pan-American Team Finalised",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 1.71,
+   "seq": 30,
+   "source_quality": 1.96
+  },
+  {
+   "fact": "Sally BARKOW (Pine Lake, Wisc.) will compete in the Laser Radial (women\u2019s singlehanded dinghy).",
+   "url": "https://www.sailing.org/2003/07/18/pan-american-team-finalised/",
+   "title": "World Sailing - Pan-American Team Finalised",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 1.71,
+   "seq": 31,
+   "source_quality": 1.96
+  },
+  {
+   "fact": "Sailing in the Mistral (men and women\u2019s windsurfer) are Peter WELLS (Newport Beach, Calif.).",
+   "url": "https://www.sailing.org/2003/07/18/pan-american-team-finalised/",
+   "title": "World Sailing - Pan-American Team Finalised",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 1.71,
+   "seq": 32,
+   "source_quality": 1.96
+  },
+  {
+   "fact": "Sailing in the Mistral (men and women\u2019s windsurfer) is three-time Olympian and Pan Am Games medallist Lanee BUTLER (Aliso Viejo, Calif.).",
+   "url": "https://www.sailing.org/2003/07/18/pan-american-team-finalised/",
+   "title": "World Sailing - Pan-American Team Finalised",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 1.71,
+   "seq": 33,
+   "source_quality": 1.96
+  },
+  {
+   "fact": "The USA is sending sailors to compete in seven classes (eight disciplines that mirror those found in the Olympics).",
+   "url": "https://www.sailing.org/2003/07/18/pan-american-team-finalised/",
+   "title": "World Sailing - Pan-American Team Finalised",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 1.71,
+   "seq": 34,
+   "source_quality": 1.96
+  },
+  {
+   "fact": "Peter Wells (Newport Beach, Calif.) was named as a member of the 2003 Pan American Games Team.",
+   "url": "https://www.sailing1st.com/article.asp?ClassID=0&ID=1574",
+   "title": "Sailing News - ",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 1.54,
+   "seq": 35,
+   "source_quality": 0.91
+  },
+  {
+   "fact": "Lanee Butler (Aliso Viejo, Calif.) was named as a member of the 2003 Pan American Games Team.",
+   "url": "https://www.sailing1st.com/article.asp?ClassID=0&ID=1574",
+   "title": "Sailing News - ",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 1.54,
+   "seq": 36,
+   "source_quality": 0.91
+  },
+  {
+   "fact": "Peter Wells and Lanee Butler are the respective winners of the Mistral men and women\u2019s selection trials.",
+   "url": "https://www.sailing1st.com/article.asp?ClassID=0&ID=1574",
+   "title": "Sailing News - ",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 1.54,
+   "seq": 37,
+   "source_quality": 0.91
+  },
+  {
+   "fact": "They will represent the U.S.A. in the boardsailing events at the XIV Pan American Games.",
+   "url": "https://www.sailing1st.com/article.asp?ClassID=0&ID=1574",
+   "title": "Sailing News - ",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 1.54,
+   "seq": 38,
+   "source_quality": 0.91
+  },
+  {
+   "fact": "The Pan American Games were scheduled for August 1-17, 2003, in Santo Domingo, Dominican Republic.",
+   "url": "https://www.sailing1st.com/article.asp?ClassID=0&ID=1574",
+   "title": "Sailing News - ",
+   "subq_id": "sq3",
+   "root": "sq3",
+   "relevance": 1.54,
+   "seq": 39,
+   "source_quality": 0.91
+  }
+ ],
+ "drafts": [
+  {
+   "round": 1,
+   "answer": "The person you are trying to think of is Lanee Butler. She was the partner of Steven Richard Erickson in the 1984 Olympic keelboat competition, and her sister, Lanee Butler, was the only American who placed in the 2003 Pan American Games for sailing in the women's competition.",
+   "p_answered": 0.04,
+   "coverage": {
+    "sq1": 0.78,
+    "sq2": 0.07,
+    "sq3": 0.61,
+    "sq4": 0.08
+   },
+   "gaps": [
+    [
+     "sq2",
+     "Who was the sister of [1984 keelboat competitor]?  [only 0 supporting page(s), need 2; verifier coverage 0.07]"
+    ],
+    [
+     "sq4",
+     "Who was the partner of [2003 Pan American Games sailor's sibling]?  [only 0 supporting page(s), need 2; verifier coverage 0.08]"
+    ]
+   ],
+   "gate_failed": [
+    "sq2",
+    "sq4"
+   ],
+   "verdict": "not_achieved",
+   "notes": 40,
+   "fetches_used": 1,
+   "round_wall_s": 26.19
+  },
+  {
+   "round": 2,
+   "answer": "The person you are trying to think of is Lanee Butler. She was the partner of Steven Richard Erickson in the 1984 Olympic keelboat competition, and her sister, Lanee Butler, was the only American who placed in the 2003 Pan American Games for sailing in the women's competition.",
+   "p_answered": 0.04,
+   "coverage": {
+    "sq1": 0.76,
+    "sq2": 0.07,
+    "sq3": 0.58,
+    "sq4": 0.09
+   },
+   "gaps": [
+    [
+     "sq2",
+     "Who was the sister of [1984 keelboat competitor]?  [only 0 supporting page(s), need 2; verifier coverage 0.07]"
+    ],
+    [
+     "sq4",
+     "Who was the partner of [2003 Pan American Games sailor's sibling]?  [only 0 supporting page(s), need 2; verifier coverage 0.09]"
+    ]
+   ],
+   "gate_failed": [
+    "sq2",
+    "sq4"
+   ],
+   "verdict": "not_achieved",
+   "notes": 40,
+   "fetches_used": 7,
+   "round_wall_s": 11.68
+  }
+ ],
+ "goal": {
+  "objective": "I can't recall who I'm trying to think of. This person was the partner of someone in the 1984 Olympic keelboat competition. Their partner's sister was the only American who placed in the 2003 Pan American Games for sailing in the men's or women's competition (not including the open events).",
+  "status": "no_progress_paused",
+  "phase": "executing",
+  "rounds": 2,
+  "stall_count": 2,
+  "sub_questions": [
+   {
+    "id": "sq1",
+    "root": "sq1",
+    "text": "Who were the competitors in the sailing keelboat event at the 1984 Olympics?",
+    "round": 0
+   },
+   {
+    "id": "sq2",
+    "root": "sq2",
+    "text": "Who was the sister of [1984 keelboat competitor]?",
+    "round": 0
+   },
+   {
+    "id": "sq3",
+    "root": "sq3",
+    "text": "Which American sailor placed in the 2003 Pan American Games sailing events (excluding open events)?",
+    "round": 0
+   },
+   {
+    "id": "sq4",
+    "root": "sq4",
+    "text": "Who was the partner of [2003 Pan American Games sailor's sibling]?",
+    "round": 0
+   },
+   {
+    "id": "sq2.r1",
+    "root": "sq2",
+    "text": "Who was the sister of [1984 keelboat competitor]?",
+    "round": 1
+   },
+   {
+    "id": "sq4.r1",
+    "root": "sq4",
+    "text": "Who was the partner of [2003 Pan American Games sailor's sibling]?",
+    "round": 1
+   }
+  ],
+  "history": [
+   {
+    "event": "goal_created",
+    "round": 0,
+    "objective": "I can't recall who I'm trying to think of. This person was the partner of someone in the 1984 Olympic keelboat competition. Their partner's sister was the only American who placed in the 2003 Pan American Games for sailing in the men's or women's competition (not including the open events)."
+   },
+   {
+    "event": "planned",
+    "round": 0,
+    "sub_questions": [
+     "Who were the competitors in the sailing keelboat event at the 1984 Olympics?",
+     "Who was the sister of [1984 keelboat competitor]?",
+     "Which American sailor placed in the 2003 Pan American Games sailing events (excluding open events)?",
+     "Who was the partner of [2003 Pan American Games sailor's sibling]?"
+    ]
+   },
+   {
+    "event": "round_started",
+    "round": 1,
+    "open": [
+     "sq1",
+     "sq2",
+     "sq3",
+     "sq4"
+    ]
+   },
+   {
+    "event": "verdict",
+    "round": 1,
+    "verdict": "not_achieved",
+    "p_answered": 0.04,
+    "gaps": [
+     "sq2",
+     "sq4"
+    ]
+   },
+   {
+    "event": "rewritten",
+    "round": 1,
+    "sub_questions": [
+     "Who was the sister of [1984 keelboat competitor]?",
+     "Who was the partner of [2003 Pan American Games sailor's sibling]?"
+    ]
+   },
+   {
+    "event": "round_started",
+    "round": 2,
+    "open": [
+     "sq2.r1",
+     "sq4.r1"
+    ]
+   },
+   {
+    "event": "verdict",
+    "round": 2,
+    "verdict": "not_achieved",
+    "p_answered": 0.04,
+    "gaps": [
+     "sq2",
+     "sq4"
+    ]
+   }
+  ]
+ },
+ "metrics": {
+  "total_wall_s": 43.84,
+  "stage_busy_s": {
+   "plan": 3.36,
+   "search": 7.37,
+   "embed_snippets": 11.99,
+   "embed_chunks": 58.22,
+   "fetch": 53.47,
+   "judge_relevance": 0.75,
+   "extract": 10.88,
+   "synthesize": 3.4,
+   "verify": 0.18,
+   "rewrite": 2.6
+  },
+  "stage_calls": {
+   "plan": 1,
+   "search": 6,
+   "embed_snippets": 6,
+   "embed_chunks": 38,
+   "fetch": 6,
+   "judge_relevance": 6,
+   "extract": 3,
+   "synthesize": 2,
+   "verify": 2,
+   "rewrite": 1
+  },
+  "models": {
+   "deepseek/deepseek-v3.2": {
+    "calls": 16,
+    "prompt_tokens": 16170,
+    "completion_tokens": 1889,
+    "cost_usd": 0.005135476,
+    "latency_s": 43.814963579177856
+   },
+   "jev:typesafe/jev-1.14-20261014": {
+    "calls": 16,
+    "prompt_tokens": 73363,
+    "completion_tokens": 3490,
+    "cost_usd": 0.003081246,
+    "latency_s": 1.899761438369751
+   },
+   "google/gemini-2.5-flash-lite": {
+    "calls": 2,
+    "prompt_tokens": 2736,
+    "completion_tokens": 1120,
+    "cost_usd": 0.0007216,
+    "latency_s": 3.3951451778411865
+   }
+  },
+  "tokens_total": 98768,
+  "cost_usd": 0.008938,
+  "counters": {
+   "searches": 6,
+   "duplicate_urls_skipped": 12,
+   "snippets_embedded": 108,
+   "fetch_method:parallel_extract": 21,
+   "disk_cache_hits": 20,
+   "fetch_method:tavily_extract": 6,
+   "page_cache_hits": 9,
+   "chunks_embedded": 342,
+   "judge_calls": 14,
+   "passages_judged": 107,
+   "embedding_cache_hits": 4,
+   "pages_dropped_low_quality": 2,
+   "pages_fetch_attempted": 7,
+   "pages_fetched_ok": 7,
+   "pages_kept": 8,
+   "illegal_citations_removed": 0,
+   "illegal_urls_removed": 0,
+   "rewrites": 1
+  }
+ },
+ "page_text": {
+  "https://www.olympics.com/en/olympic-games/los-angeles-1984/results/sailing/twoperson-keelboat-open-star-mixed": "* [IOC](https://olympics.com/ioc)\n* [LA28](https://www.olympics.com/en/olympic-games/los-angeles-2028)\n* [Alpes 2030](https://www.olympics.com/en/olympic-games/alpes-2030)\n* [Brisbane 2032](https://www.olympics.com/en/olympic-games/brisbane-2032)\n* [Museum](https://olympics.com/museum)\n* [Shop](https://shop.olympics.com/en/?_s=bm-fi-olympic-shop-prtsite-shoptopnav-240821mh)\n* [Airbnb](https://www.airbnb.com/s/Los-Angeles--CA/homes?refinement_paths%5B%5D=%2Fhomes&search_type=DIRECT_REQUEST&checkin=2026-07-21&checkout=2026-07-23&event_widget_code=la2028&flexible_date_search_filter_type=2&place_id=ChIJE9on3F3HwoAR9AhGJW_fL-I&ne_lat=34.3022&ne_lng=-117.674&sw_lat=33.6956&sw_lng=-118.5951&zoom=20.0&zoom_level=20.0&c=.pi129.pkew_p2_ioc_nav_bar_la2028)\n* [Olympic Refuge Foundation](https://olympics.com/en/olympic-refuge-foundation/)\n\nEnglish\n\n[Olympic Channel](https://www.olympics.com/en/)\n\n* [Olympic Games](https://www.olympics.com/en/olympic-games)\n* [Athletes](https://www.olympics.com/en/athletes/)\n* [Sports](https://www.olympics.com/en/sports/)\n* [News](https://www.olympics.com/en/news)\n* [Olympic Channel](https://www.olympics.com/en/olympic-channel)\n* [Let's Move](https://www.olympics.com/en/lets-move/)\n\n[](https://www.olympics.com/en/olympic-games/los-angeles-1984)\n\n## Olympic Games Los Angeles 1984\n\n* [Overview](https://www.olympics.com/en/olympic-games/los-angeles-1984)\n* [Highlights & Replays](https://www.olympics.com/en/olympic-games/los-angeles-1984/videos)\n* [Results](https://www.olympics.com/en/olympic-games/los-angeles-1984/results)\n* [Athletes](https://www.olympics.com/en/olympic-games/los-angeles-1984/athletes)\n* [Stories](https://www.olympics.com/en/olympic-games/los-angeles-1984/stories)\n* [Brand](https://www.olympics.com/en/olympic-games/los-angeles-1984/logo-design)\n* [Medal Design](https://www.olympics.com/en/olympic-games/los-angeles-1984/medal-design)\n* [Mascot](https://www.olympics.com/en/olympic-games/los-angeles-1984/mascot)\n* [Torch](https://www.olympics.com/en/olympic-games/los-angeles-1984/torch-relay)\n\n# Los Angeles 1984 Sailing twoperson keelboat open Star mixed Results\n\nLos Angeles 1984 Sailing twoperson keelboat open Star mixed [See results Go](https://www.olympics.com/en/olympic-games/los-angeles-1984/results/sailing/twoperson-keelboat-open-star-mixed)\n\n### Summary\n\nRank\n\nParticipant\n\nResults\n\nNotes\n\nG\n\nUSA\n\n[](https://www.olympics.com/en/athletes/steven-richard-erickson)\n\n[### Steven Richard ERICKSON](https://www.olympics.com/en/athletes/steven-richard-erickson)\n\n[](https://www.olympics.com/en/athletes/william-e-sr-buchan)\n\n[### William E. Sr. BUCHAN](https://www.olympics.com/en/athletes/william-e-sr-buchan)\n\nResults: 29\\.7\n\nNotes:\n\nS\n\nFRG\n\n[](https://www.olympics.com/en/athletes/joachim-griese)\n\n[### Joachim GRIESE](https://www.olympics.com/en/athletes/joachim-griese)\n\n[](https://www.olympics.com/en/athletes/michael-marcour)\n\n[### Michael MARCOUR](https://www.olympics.com/en/athletes/michael-marcour)\n\nResults: 41\\.4\n\nNotes:\n\nB\n\nITA\n\n[](https://www.olympics.com/en/athletes/alfio-peraboni)\n\n[### Alfio PERABONI](https://www.olympics.com/en/athletes/alfio-peraboni)\n\n[](https://www.olympics.com/en/athletes/giorgio-gorla)\n\n[### Giorgio GORLA](https://www.olympics.com/en/athletes/giorgio-gorla)\n\nResults: 43\\.5\n\nNotes:\n\n4\n\nSWE\n\n[](https://www.olympics.com/en/athletes/henrik-eyermann)\n\n[### Henrik EYERMANN](https://www.olympics.com/en/athletes/henrik-eyermann)\n\n[](https://www.olympics.com/en/athletes/kent-carlsson)\n\n[### Kent CARLSSON](https://www.olympics.com/en/athletes/kent-carlsson)\n\nResults: 43\\.7\n\nNotes:\n\n5\n\nAUT\n\n[](https://www.olympics.com/en/athletes/hubert-raudaschl)\n\n[### Hubert RAUDASCHL](https://www.olympics.com/en/athletes/hubert-raudaschl)\n\n[](https://www.olympics.com/en/athletes/karl-ferstl)\n\n[### Karl FERSTL](https://www.olympics.com/en/athletes/karl-ferstl)\n\nResults: 53\\.4\n\nNotes:\n\n6\n\nGRE\n\n[](https://www.olympics.com/en/athletes/ilias-hadzipavlis)\n\n[### Ilias HADZIPAVLIS](https://www.olympics.com/en/athletes/ilias-hadzipavlis)\n\n[](https://www.olympics.com/en/athletes/leonidas-pelekanakis-1)\n\n[### Leonidas PELEKANAKIS](https://www.olympics.com/en/athletes/leonidas-pelekanakis-1)\n\nResults: 67\\.0\n\nNotes:\n\n7\n\nESP\n\n[](https://www.olympics.com/en/athletes/antonio-gorostegui-ceballos)\n\n[### Antonio GOROSTEGUI CEBALLOS](https://www.olympics.com/en/athletes/antonio-gorostegui-ceballos)\n\n[](https://www.olympics.com/en/athletes/jose-luis-doreste)\n\n[### Jose Luis DORESTE](https://www.olympics.com/en/athletes/jose-luis-doreste)\n\nResults: 74\\.0\n\nNotes:\n\n8\n\nNED\n\n[](https://www.olympics.com/en/athletes/boudewijn-binkhorst)\n\n[### Boudewijn BINKHORST](https://www.olympics.com/en/athletes/boudewijn-binkhorst)\n\n[](https://www.olympics.com/en/athletes/willem-van-walt-meijer)\n\n[### Willem VAN WALT MEIJER](https://www.olympics.com/en/athletes/willem-van-walt-meijer)\n\nResults: 76\\.0\n\nNotes:\n\n9\n\nGBR\n\n[](https://www.olympics.com/en/athletes/iain-woolward)\n\n[### Iain WOOLWARD](https://www.olympics.com/en/athletes/iain-woolward)\n\n[](https://www.olympics.com/en/athletes/john-leyshon-maddocks)\n\n[### John Leyshon MADDOCKS](https://www.olympics.com/en/athletes/john-leyshon-maddocks)\n\nResults: 78\\.0\n\nNotes:\n\n10\n\nBAH\n\n[](https://www.olympics.com/en/athletes/montague-roscoe-higgs)\n\n[### Montague Roscoe HIGGS](https://www.olympics.com/en/athletes/montague-roscoe-higgs)\n\n[](https://www.olympics.com/en/athletes/steven-keneth-kelly)\n\n[### Steven Keneth KELLY](https://www.olympics.com/en/athletes/steven-keneth-kelly)\n\nResults: 81\\.4\n\nNotes:\n\n11\n\nAUS\n\n[](https://www.olympics.com/en/athletes/colin-beashel)\n\n[### Colin BEASHEL](https://www.olympics.com/en/athletes/colin-beashel)\n\n[](https://www.olympics.com/en/athletes/richard-coxon)\n\n[### Richard COXON](https://www.olympics.com/en/athletes/richard-coxon)\n\nResults: 81\\.7\n\nNotes:\n\n12\n\nBRA\n\n[](https://www.olympics.com/en/athletes/eduardo-de-souza-souza)\n\n[### Eduardo De Souza SOUZA](https://www.olympics.com/en/athletes/eduardo-de-souza-souza)\n\n[](https://www.olympics.com/en/athletes/roberto-luiz-souza)\n\n[### Roberto Luiz SOUZA](https://www.olympics.com/en/athletes/roberto-luiz-souza)\n\nResults: 82\\.0\n\nNotes:\n\n13\n\nCAN\n\n[](https://www.olympics.com/en/athletes/lawrence-lemieux)\n\n[### Lawrence LEMIEUX](https://www.olympics.com/en/athletes/lawrence-lemieux)\n\n[](https://www.olympics.com/en/athletes/witold-gesing)\n\n[### Witold GESING](https://www.olympics.com/en/athletes/witold-gesing)\n\nResults: 92\\.0\n\nNotes:\n\n14\n\nSUI\n\n[](https://www.olympics.com/en/athletes/josef-steinmayer)\n\n[### Josef STEINMAYER](https://www.olympics.com/en/athletes/josef-steinmayer)\n\n[](https://www.olympics.com/en/athletes/reto-heilig)\n\n[### Reto HEILIG](https://www.olympics.com/en/athletes/reto-heilig)\n\nResults: 106\\.0\n\nNotes:\n\n15\n\nVEN\n\n[](https://www.olympics.com/en/athletes/christian-flebbe-roeglim)\n\n[### Christian FLEBBE ROEGLIM](https://www.olympics.com/en/athletes/christian-flebbe-roeglim)\n\n[](https://www.olympics.com/en/athletes/john-drew-bear)\n\n[### John DREW BEAR](https://www.olympics.com/en/athletes/john-drew-bear)\n\nResults: 114\\.0\n\nNotes:\n\n16\n\nCHI\n\n[](https://www.olympics.com/en/athletes/carlos-rossi)\n\n[### Carlos ROSSI](https://www.olympics.com/en/athletes/carlos-rossi)\n\n[](https://www.olympics.com/en/athletes/rodrigo-zwazola)\n\n[### Rodrigo ZWAZOLA](https://www.olympics.com/en/athletes/rodrigo-zwazola)\n\nResults: 126\\.0\n\nNotes:\n\n17\n\nPOR\n\n[](https://www.olympics.com/en/athletes/antonio-mardel-correia)\n\n[### Antonio Mardel CORREIA](https://www.olympics.com/en/athletes/antonio-mardel-correia)\n\n[](https://www.olympics.com/en/athletes/henrique-ulrich-anjos)\n\n[### Henrique Ulrich ANJOS](https://www.olympics.com/en/athletes/henrique-ulrich-anjos)\n\nResults: 128\\.0\n\nNotes:\n\n18\n\nISV\n\n### John FOSTER, JR.\n\n### John FOSTER, SR.\n\nResults: 130\\.0\n\nNotes:\n\n19\n\nBAR\n\n[](https://www.olympics.com/en/athletes/bruce-bayley)\n\n[### Bruce BAYLEY](https://www.olympics.com/en/athletes/bruce-bayley)\n\n[](https://www.olympics.com/en/athletes/howard-palmer)\n\n[### Howard PALMER](https://www.olympics.com/en/athletes/howard-palmer)\n\nResults: 133\\.0\n\nNotes:\n\n[[Ecaterina SZABO](https://www.olympics.com/en/athletes/ecaterina-szabo) Highlights 03:07](https://www.olympics.com/en/video/szabo-bounces-back-from-retton-defeat)\n\nExclusive [### Szabo bounces back from Retton defeat](https://www.olympics.com/en/video/szabo-bounces-back-from-retton-defeat)\n\n[[Mary-Lou RETTON](https://www.olympics.com/en/athletes/mary-lou-retton) Highlights 01:48](https://www.olympics.com/en/video/american-mary-lou-retton-claims-all-around-title)\n\nExclusive [### American Mary Lou Retton Claims All Around Title](https://www.olympics.com/en/video/american-mary-lou-retton-claims-all-around-title)\n\n[[Joan BENOIT](https://www.olympics.com/en/athletes/joan-benoit) Highlights 03:17](https://www.olympics.com/en/video/joan-benoit-wins-the-first-women-s-marathon-gold)\n\nExclusive [### Joan Benoit Wins the First Women's Marathon Gold](https://www.olympics.com/en/video/joan-benoit-wins-the-first-women-s-marathon-gold)\n\n[[Mauro NUMA](https://www.olympics.com/en/athletes/mauro-numa) Highlights 02:43](https://www.olympics.com/en/video/mauro-numa-fights-his-way-to-gold-fencing-los-angeles-1984)\n\nExclusive [### Mauro Numa fights his way to gold - Fencing - Los Angeles 1984](https://www.olympics.com/en/video/mauro-numa-fights-his-way-to-gold-fencing-los-angeles-1984)\n\n[[Rhythmic Gymnastics](https://www.olympics.com/en/sports/rhythmic-gymnastics) Highlights 02:58](https://www.olympics.com/en/video/rhythmic-gymnastics-joins-the-olympic-programme)\n\nExclusive [### Rhythmic Gymnastics joins the Olympic programme](https://www.olympics.com/en/video/rhythmic-gymnastics-joins-the-olympic-programme)\n\n[[Steven REDGRAVE](https://www.olympics.com/en/athletes/steven-redgrave) Highlights 02:28](https://www.olympics.com/en/video/steve-redgrave-s-first-rowing-olympic-gold-los-angeles-1984)\n\nExclusive [### Steve Redgrave's first rowing Olympic gold - Los Angeles 1984](https://www.olympics.com/en/video/steve-redgrave-s-first-rowing-olympic-gold-los-angeles-1984)\n\n## Olympic Games\n\n[View All](https://www.olympics.com/en/olympic-games)\n\n[Athens 1896](https://www.olympics.com/en/olympic-games/athens-1896)\n\n[Paris 1900](https://www.olympics.com/en/olympic-games/paris-1900)\n\n[St. Louis 1904](https://www.olympics.com/en/olympic-games/st-louis-1904)\n\n[London 1908](https://www.olympics.com/en/olympic-games/london-1908)\n\n[Stockholm 1912](https://www.olympics.com/en/olympic-games/stockholm-1912)\n\n[Antwerp 1920](https://www.olympics.com/en/olympic-games/antwerp-1920)\n\n[Chamonix 1924](https://www.olympics.com/en/olympic-games/chamonix-1924)\n\n[Paris 1924](https://www.olympics.com/en/olympic-games/paris-1924)\n\n[St. Moritz 1928](https://www.olympics.com/en/olympic-games/st-moritz-1928)\n\n[Amsterdam 1928](https://www.olympics.com/en/olympic-games/amsterdam-1928)\n\n[Lake Placid 1932](https://www.olympics.com/en/olympic-games/lake-placid-1932)\n\n[Los Angeles 1932](https://www.olympics.com/en/olympic-games/los-angeles-1932)\n\n[Garmisch-Partenkirchen 1936](https://www.olympics.com/en/olympic-games/garmisch-partenkirchen-1936)\n\n[Berlin 1936](https://www.olympics.com/en/olympic-games/berlin-1936)\n\n[St. Moritz 1948](https://www.olympics.com/en/olympic-games/st-moritz-1948)\n\n[London 1948](https://www.olympics.com/en/olympic-games/london-1948)\n\n[Oslo 1952](https://www.olympics.com/en/olympic-games/oslo-1952)\n\n[Helsinki 1952](https://www.olympics.com/en/olympic-games/helsinki-1952)\n\n[Cortina d'Ampezzo 1956](https://www.olympics.com/en/olympic-games/cortina-d-ampezzo-1956)\n\n[Melbourne 1956](https://www.olympics.com/en/olympic-games/melbourne-1956)\n\n[Squaw Valley 1960](https://www.olympics.com/en/olympic-games/squaw-valley-1960)\n\n[Rome 1960](https://www.olympics.com/en/olympic-games/rome-1960)\n\n[Innsbruck 1964](https://www.olympics.com/en/olympic-games/innsbruck-1964)\n\n[Tokyo 1964](https://www.olympics.com/en/olympic-games/tokyo-1964)\n\n[Grenoble 1968](https://www.olympics.com/en/olympi",
+  "https://www.sailing1st.com/article.asp?ClassID=0&ID=1574": "|[Members section of The Regatta Sailing Community](https://www.sailing1st.com/login.asp) main page - Online regatta sailing service center [Find sailing events & event information around the world](https://www.sailing1st.com/eventlist.asp) [Find accommodation & travel solutions at Sailing Venues](https://www.sailing1st.com/travel.asp) [Buy & sell used boats & equipment](https://www.sailing1st.com/Marketidx.asp) [News about The Regatta Sailing Community](https://www.sailing1st.com/news.asp) [Links to all you search for](https://www.sailing1st.com/links.asp) [Contact the Online regatta sailing service center](mailto:info@sailing1st.com) |\n| --- |\n|Translate this page into [German](http://translate.google.com/translate?u=http://www.sailing1st.com/article.asp?ClassID=0&ID=1574&langpair=en|de&hl=en&ie=UTF-8&oe=UTF-8&prev=/language_tools) [French](http://translate.google.com/translate?u=http://www.sailing1st.com/article.asp?ClassID=0&ID=1574&langpair=en|fr&hl=en&ie=UTF-8&oe=UTF-8&prev=/language_tools) [Italian](http://translate.google.com/translate?u=http://www.sailing1st.com/article.asp?ClassID=0&ID=1574&langpair=en|it&hl=en&ie=UTF-8&oe=UTF-8&prev=/language_tools) [Spanish](http://translate.google.com/translate?u=http://www.sailing1st.com/article.asp?ClassID=0&ID=1574&langpair=en|es&hl=en&ie=UTF-8&oe=UTF-8&prev=/language_tools) [Portuguese](http://translate.google.com/translate?u=http://www.sailing1st.com/article.asp?ClassID=0&ID=1574&langpair=en|pt&hl=en&ie=UTF-8&oe=UTF-8&prev=/language_tools) |\n|Surf the main features of Sailing1st.com Market - Buy & Sell used Boat & Equipment Travel - Search & book at best rates worldwide News - Read news of the regatta sailing community Events - View upcoming int/nat/reg events worldwide Web Cams - Real Time view at venues worldwide Coaching - Tactical & technical issues online Notice Board - Real Time and latest regatta info MySailing - Join the Regatta Sailing Community |\n\n|**News Article** |\n| --- |\n\nSailing1st.com news - Send article to a friend or sponsor\n\n|* * * |\n| --- |\n|[Airline tickets, hotel and car rental reservations](http://service.bfast.com/bfast/click?bfmid=18566&sourceid=38312700&categoryid=travelocity) |\n|* * * |\n| |\n\nUS Sailing`s boardsailors named to 2003 Pan American Team\n\n|[**Latest Sailing News**](https://www.sailing1st.com/news.asp) **|** [**US Sailing Team News**](https://www.sailing1st.com/news.asp?eventid=771) |\n| --- |\n|[**Hotels**](http://www.ase.net/servlet/SearchPlace?aid=97&affiliate=97&country=806&name=Santa%20Domingo) [**Flights**](https://www.sailing1st.com/travel.asp) to this place **|** Get a Map of [**Santa Domingo**](http://www.sailing1st.com/outside.asp?id=mapq&countrycode=67&URL=http://www.mapquest.com/maps/) |\n\n**US Sailing Team - US Sailing`s boardsailors named to 2003 Pan American Team**\n\nPORTSMOUTH, R.I _\\-(8-11-2002)_ The Olympic Sailing Committee (OSC)\nof US SAILING, national governing body for the sport, has named Peter Wells\n(Newport Beach, Calif.) and Lanee Butler (Aliso Viejo, Calif.) as members of\nits 2003 Pan American Games Team. Wells and Butler are the respective\nwinners of the Mistral men and women\u2019s selection trials held recently at the\nUS Sailing Center-Martin County (Stuart, Fla.). Pending approval from the\nU.S. Olympic Committee (Colorado Springs, Colo.), they will represent the\nU.S.A. in the boardsailing events at the XIV Pan American Games, scheduled\nfor August 1-17, 2003, in Santo Domingo, Dominican Republic. The U.S. has\nqualified to enter all nine events featured in the sailing competition which\nwill be staged from the Santo Domingo Yacht Club: Laser (men) and Mistral\n(men and women), and the non-Olympic Laser Radial (women), Hobie 16, J/24,\nLightning, Snipe and Sunfish (all open).\n\nWells, a three-time ICSA All-American while at the University of\nCalifornia \u00ad Irvine, posted two first-place finishes to win the men\u2019s\ndivision by three points over the second-place finisher, Ben Barger (St.\nPetersburg, Fla.). Wells, a member of the US Sailing Team since 1998, faced\ntough competition from Barger, and fellow 2002 US Sailing Team members Kevin\nJewett (Deephaven, Minn.) and Phillip Muller (Ft. Pierce, Fla.), each of\nwhom won at least one race during the six-race series.\n\nIn the two years since Sydney\u2019s Olympic Regatta, Butler, a three-time\nOlympian (\u201900, \u201996, \u201992), has been absent from the U.S. boardsailing scene.\nEver competitive, Butler has just been testing the water in other ways \u00ad\nmost notably crewing aboard Maiden II when it broke the 24-hour distance\nrecord in June, 2002. Unable to resist the lure of a fourth trip to the Pan\nAm Games, Butler returned to sweep the women\u2019s division of the Mistral Pan\nAm Trials. Her closest competition came from Beth Winkler (Banana River,\nFla.), another veteran of the class, who finished the series with 11 points\nto Butler\u2019s 5. The trip to Santo Domingo will give Butler the opportunity\nto add to the three boardsailing medals (gold in \u201999 and '91; bronze in '95)\nwon in her previous trips to the Pan Am Games.\n\nUpcoming Pan Am Trials:\nNovember 14-17, 2002 - for Laser and Laser Radials at Houston Yacht Club\n(Houston, Texas)\nJanuary 4-6, 2003 - for J/24s at Key Biscayne Yacht Club (Key Biscayne,\nFla.)\nMarch 21-23, 2003 - for Snipes at Clearwater Yacht Club (Clearwater, Fla.)\nApril 25-27, 2003 - for Sunfish at the Sarasota Sailing Squadron (Sarasota,\nFla.).\n\nA multi-sport event, the Pan Am Games has been held every four years since\nits inception in 1951. Always held the summer preceding the Olympics, the\nPan Am Games has featured some of the world's finest athletes from the 41\nmember nations of the Pan American Sports Organizations from North, Central\nand South America, and the Caribbean.\n\nSource: Jan Harley, Media Pro\n\n|Get more press, result and general information about: |\n| --- |\n|**US Sailing Team** |\n|* * * |\n|**Sailing1st.com launches Sailing1st.NET** a network initiated by Sailing1st.com where partners offer their separate or joint services and share knowledge about  \"mission critical tasks\" that occur organizing and  processing events, including marketing and promotion activities. [**Sailing1st.net**](http://www.sailing1st.com/sailing1st_net/) | [**About the Network**](http://www.sailing1st.com/sailing1st_net/about.asp) | [**Web based communication tools**](http://www.sailing1st.com/sailing1st_net/webtools.asp) |\n\nFeatures\n\n[MedCapz | Internet Media, Development, Marketing and Strategy](http://www.medcapz.com/)\n\n[MedCapz | Media Captures on facebook](http://www.facebook.com/MedCapz)\n\n|[**Latest Market Postings**](https://www.sailing1st.com/marketidx.asp) |\n| --- |\n|[Add your FREE Market Advertisement](https://www.sailing1st.com/marketidx.asp) URGENTLY 470's Needed in EUROPE |\n\n|* * * |  | [Home](https://www.sailing1st.com/default.asp) | [Events&Results](https://www.sailing1st.com/eventlist.asp) | [Teams&Results](https://www.sailing1st.com/q_teams.asp) | [Webcams](https://www.sailing1st.com/webCams.asp) | [News](https://www.sailing1st.com/news.asp) | [Market](https://www.sailing1st.com/marketidx.asp) | [Hot Links](https://www.sailing1st.com/links.asp) | [Disclaimer](https://www.sailing1st.com/disclaimer.asp) | [Contact Us](mailto:info@sailing1st.com) | FAQs | All rights reserved by Sailing1st.com / [MedCapz](http://www.medcapz.com/) |\n| --- |",
+  "https://www.sailing.org/2003/07/18/pan-american-team-finalised/": "[![World Sailing](https://media.sailing.org/sailing/wp-content/uploads/2021/04/16100142/World-Sailing-Logo-2016.svg \"World Sailing\")](/)\n\n[![World Sailing](https://media.sailing.org/sailing/wp-content/uploads/2021/04/16100142/World-Sailing-Logo-2016.svg \"World Sailing\")](/)\n\n# Pan-American Team Finalised\n\nJuly 18, 2003\n\n3 minutes reading time\n\n#### The Olympic Sailing Committee (OSC) of US SAILING has finalised its team to represent the USA at the XIV Pan American Games.\n\nThe Olympic Sailing Committee (OSC) of US SAILING has finalised its team to represent the USA at the XIV Pan American Games.\n\nThe multi-sport event, held every four years since its inception in 1951, is scheduled for August 1-17, 2003, in Santo Domingo, Dominican Republic, and will be staged from Club Nautico de Santo Domingo. The Pan American Games, always held the summer preceding the Olympic Games, are attended by the world\u2019s finest athletes from 42 nations in North, Central and South America, and the Caribbean who compete in 288 events across 38 sports.\n\nThe USA is sending sailors to compete in seven classes (eight disciplines that mirror those found in the Olympics). The Laser (men) and Mistral (men and women) classes utilise the same equipment used in the Olympic Regatta. The other five are non-Olympic classes \u2014 Laser Radial (women), Hobie 16, J/24, Snipe and Sunfish (all open).\n\n**2003 U.S.A. Pan Am Games Team-Sailing**\n\nLeading the charge in the Hobie 16 (open doublehanded multihull) is the husband and wife team of Paul and Mary Ann HESS (Napa, Calif.). Tim HEALY (Newport, R.I.) will skipper the J/24 (open keelboat), with crew Nick JUDSON (Nantucket, Mass.), Gordon BORGES (Newport, R.I.) and Davenport CROCKER (Cohasset, Mass.). Returning to the Pan Am Games for the second time is Henry FILTER (Stevensville, Md.), who will team with Lisa GRIFFITH (San Diego, Calif./Phillipsburg, N.J.) in the Snipe (open doublehanded dinghy). Sailing in the Sunfish (open singlehanded dinghy) is Jeff LINTON (Tampa, Fla.).\n\nFour sailors with Olympic campaigns will also compete in Santo Domingo. Representing the USA in the Laser (men\u2019s singlehanded dinghy) is Benjamin RICHARDSON (Gloucester, Mass.), while Sally BARKOW (Pine Lake, Wisc.), who skippers a Yngling in an Olympic campaign, will compete in the Laser Radial (women\u2019s singlehanded dinghy). Sailing in the Mistral (men and women\u2019s windsurfer) are Peter WELLS (Newport Beach, Calif.) and three-time Olympian and Pan Am Games medallist Lanee BUTLER (Aliso Viejo, Calif.).\n\nAll of the sailors who qualified for the USA.\u2019s 2003 Pan Am Games Team-Sailing, including sailors Brian TABOADA (Island Heights, N.J.), Theresa PARKER COLANTUONO (Portsmouth, R.I.) and Ryan Dunn (Brick, N.J.) whose Lightning event was cut in mid-May by Pan Am organisers, automatically become members of the 2003 US Sailing Team.\n\n**Coaching and Support Staff Named**\n\nProviding coaching support to the 2003 Pan Am Games Team-Sailing will be Head Coach Scott IKLE (Geneva, N.Y.) and Assistant Coach Geoff BECKER (Annapolis, Md.).\n\nTeam Leader for the 2003 Pan American Games-Sailing delegation is US SAILING\u2019s Olympic Sailing Committee Chairman Fred HAGEDORN (Chicago, Ill.). He will be assisted by US SAILING\u2019s Olympic Programs Manager Katie RICHARDSON (Portsmouth, R.I.), who will act as Team Manager. Carl EICHENLAUB (San Diego, Calif.), whose boat repair abilities are legendary, will reprise his role as Team Boatwright. Eichenlaub, who has attended every Pan Am Games since 1979 in this capacity, has also supported the USA\u2019s Olympic Team-Sailing at the last five Olympic Regattas. In addition, Barby MACGOWAN (Middletown, R.I.) of Media Pro International, will be onsite as the US Olympic Committee\u2019s Media Liaison for the US Sailing Team.\n\n#### tags\n\n[National Authorities](/news-draft?category-id=278&category-name=National%20Authorities)\n\n[Previous Story\n\n## Latest](/2003/07/18/latest-8/ \"Latest\") [Next Story\n\n## Strong Winds Mix It Up As Spain Re-Takes The Lead](/2003/07/18/strong-winds-mix-it-up-as-spain-re-takes-the-lead/ \"Strong Winds Mix It Up As Spain Re-Takes The Lead\")\n\n### Subscribe to our Newsletter\n\n[Subscribe](/newsletter-sign-up \"Communication Sign Up\")\n\nWe use Cookies to keep our website safe and secure, to enhance your website experience, to provide social media features and to help us analyse our site. To learn more about the cookies we use and to learn how to manage your cookie preferences, please see the Cookie Policy section of our\u00a0[Privacy Policy](https://sailing.org/privacy-policy/).\n\n[Manage Settings](/privacy-policy \"Privacy Policy\")\n\n ",
+  "https://www.sailing.org/2003/08/06/usa-team-report-day-two": "# USA Team Report - Day Two\n\n#### Mistral sailor Lanee BUTLER held her lead today at the Pan Am Games by turning in two race victories, widening the gap between herself and Dominique VALLEE (CAN), who currently stands in second.\n\nButler is the veteran of the USAs 13-member Pan Am Games Team-Sailing, which completed two races on the second day of competition in Santo Domingo.\n\nIn the first race, Butler was fifth near the top mark, while Canada and Brazil were 1-2. When the J/24 class, sailing on the same circle, merged with the Mistral fleet, Canada felt the effects of a wind shadow and fell.  \nBrazil dropped her sail.\n\n*\u201cI snuck in and rounded the mark ahead of them,\u201d* said Butler. In the second race, Butler led at all marks on the two-lap windward/leeward course, but with Argentina rounding threateningly close at the second windward mark. *\u201cIt was my turn to have to wait for a J/24,\u201d* said Butler, *\u201cbut I had been affected by the J/24s yesterday that same way and knew to hold on tight to my sail.\u201d* At the finish, Butler and Argentina were overlapped with Butler only slightly ahead.\n\nIn the J/24, Tim HEALY and crew Nick JUDSON, Gordon BORGES and Davenport CROCKER posted a 1-3, leaving them second overall behind their toughest adversaries, the Brazilians.\n\n*\u201cTo be honest with you,\u201d* said Borges, *\u201cthere are two or three other teams that can get off the line and really hold a lane going upwind. Brazil has certainly proven that they are one of those teams. Everyone else ends up having to peel off.\u201d*\n\nBrazil was first to the weather mark in race one, with Healy\u2019s team close behind. After a mishap with the spinnaker that could have proven disastrous, USA recovered and managed to pass Brazil on the second windward leg. For the second race, USA led to the first mark, with Puerto Rico and Brazil following. Still in the lead near the second weather mark, USA ultimately couldn\u2019t lay it and so jibed to clear while Brazil rounded ahead of Puerto Rico.\n\n*\u201cPuerto Rico called that we had hit the mark,\u201d* said Borges, *\u201cso to avoid a controversy we did our penalty turn and still finished third. It\u2019s hard to shake some of these guys, which makes it fun.\u201d*\n\nAlso concentrating on \u201cholding my lane upwind\u201d was Peter WELLS, who moved up two positions to fifth overall after finishes of 5-4 in the Mistral Men\u2019s division. *\u201cIt\u2019s one of the most fundamental things,\u201d* said Wells, *\u201cbut I realised I had to go back to it because my boat speed wasn\u2019t good yesterday.\u201d*\n\nSnipe sailors Henry FILTER and Lisa GRIFFITH improved two positions \u2013 -to fifth \u2013 with finishes of 7-4, while Hobie 16 sailors, Paul and Mary Ann HESS maintained their fifth overall with a 3-6 today. *\u201cIn the first race, we had a good start and didn\u2019t make mistakes,\u201d* said Hess, *\u201cbut the sixth-place finish was a salvage after a terrible start.\u201d*\n\nLaser Radial sailor Sally BARKOW also maintained her fifth-place position on a 6-4 today. *\u201cIt\u2019s time in the boat,\u201d* said Barkow, who has taken time off from dinghy racing to sail a Yngling in her campaign for the 2004 Olympics. *\u201cI\u2019m fast upwind but I\u2019m losing boats downwind. Once I get the boat speed straightened out I can focus on what I need to do about the other boats in the fleet.\u201d*\n\nBen RICHARDSON, who yesterday finished third overall in the Laser, fell to fifth with finishes of 6-6. Brazil\u2019s Robert SCHEIDT, the six-time Laser world champion, has a perfect scoreline and a solid lead.\n\nIn the Sunfish, Jeff LINTON fell one position to seventh overall on a scoreline of 7-6.\n\nRacing continues with two races on Wednesday followed by a scheduled lay day on Thursday, with racing to resume on Friday and continue through Sunday.\n\nThe Pan American Games, held every four years since their inception in 1951, are always held the summer preceding the Olympic Games and are attended by athletes from 42 nations in North, Central and South America, and the Caribbean who compete in 288 events across 35 sports. The event showcases all 28 Olympic sports and seven non-Olympic events.\n\n**Three Results Day Two**\n\nHobie 16 Open\n\n|  |  |  |  |  |  |  |  |\n|---|---|---|---|---|---|---|---|\n| Position | Helm | Nation | R1 | R2 | R3 | R4 | Points |\n| 1 | E. Figueroa | PUR | 2 | 2 | 1 | 1 | 6 |\n| 2 | J.I. Maegli | GUA | 3 | 3 | 2 | 3 | 11 |\n| 3(t). | A. Noriega | MEX | 7 | 1 | 4 | 2 | 14 |\n| 3(t). | B. Arndt | BRA | 1 | 4 | 5 | 4 | 14 |\n\nJ/24 Open\n\n|  |  |  |  |  |  |  |  |\n|---|---|---|---|---|---|---|---|\n| Position | Helm | Nation | R1 | R2 | R3 | R4 | Points |\n| 1 | M. Santa Cruz | BRA, | 2 | 1 | 2 | 1 | 6 |\n| 2 | Tim Healy | USA | 1 | 2 | 1 | 3 | 7 |\n| 3 | E. Lugo | PUR | 9 | 6 | 7 | 2 | 24 |\n\nLaser \u2013 Male\n\n|  |  |  |  |  |  |  |  |\n|---|---|---|---|---|---|---|---|\n| Position | Helm | Nation | R1 | R2 | R3 | R4 | Points |\n| 1 | Robert Scheidt | BRA | 1 | 1 | 1 | 1 | 4 |\n| 2(t). | M. del Solar | CHI | 4 | 4 | 2 | 2 | 12 |\n| 2(t). | D.E. Romero | ARG | 2 | 2 | 4 | 4 | 12 |\n\nLaser Radial \u2013 Female\n\n|  |  |  |  |  |  |  |  |\n|---|---|---|---|---|---|---|---|\n| Position | Helm | Nation | R1 | R2 | R3 | R4 | Points |\n| 1 | T.E. Calles | MEX | 1 | 1 | 3 | 1 | 6 |\n| 2 | K. Rasa | CAN | 2 | 3 | 1 | 6 | 12 |\n| 3 | F. Cerntti | ARG | 3 | 5 | 2 | 3 | 13 |\n\nMistral Male\n\n|  |  |  |  |  |  |  |  |\n|---|---|---|---|---|---|---|---|\n| Position | Helm | Nation | R1 | R2 | R3 | R4 | Points |\n| 1 | M. Galvan | ARG | 2 | 1 | 1 | 1 | 5 |\n| 2 | R. Santos | BRA | 3 | 3 | 2 | 2 | 10 |\n| 3 | K. Stittle | CAN | 1 | 2 | 3 | 6 | 12 |\n\nMistral Female\n\n|  |  |  |  |  |  |  |  |\n|---|---|---|---|---|---|---|---|\n| Position | Helm | Nation | R1 | R2 | R3 | R4 | Points |\n| 1 | Lanee Butler | USA | 2 | 1 | 1 | 1 | 5 |\n| 2 | D. Vallee | CAN | 1 | 3 | 3 | 3 | 10 |\n| 3 | C. Walther | ARG | 5 | 2 | 5 | 2 | 14 |\n\nSnipe Open\n\n|  |  |  |  |  |  |  |  |\n|---|---|---|---|---|---|---|---|\n| Position | Helm | Nation | R1 | R2 | R3 | R4 | Points |\n| 1 | B. Amorim | BRA | 1 | 3 | 1 | 3 | 8 |\n| 2 | N. Manso | CUB | 3 | 1 | 2 | 2 | 8 |\n| 3 | S. Silveira | URU | 2 | 4 | 3 | 1 | 10 |\n\nSunfish Open\n\n|  |  |  |  |  |  |  |  |\n|---|---|---|---|---|---|---|---|\n| Position | Helm | Nation | R1 | R2 | R3 | R4 | Points |\n| 1 | E. Cordero | VEN | 1 | 5 | 1 | 1 | 8 |\n| 2 | M.H. Smith | BER | 2 | 3 | 2 | 7 | 14 |\n| 3 | M. Vezina | CAN | 9 | 2 | 6 | 2 | 19 |"
+ },
+ "item": {
+  "id": "frames_759",
+  "question": "I can't recall who I'm trying to think of. This person was the partner of someone in the 1984 Olympic keelboat competition. Their partner's sister was the only American who placed in the 2003 Pan American Games for sailing in the men's or women's competition (not including the open events).",
+  "gold": "Richard Coxon.",
+  "reasoning_types": "Multiple constraints",
+  "kind": "factual"
+ }
+}

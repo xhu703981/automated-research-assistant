@@ -959,5 +959,6 @@
   "gold": "The Mona Lisa",
   "reasoning_types": "Numerical reasoning | Temporal reasoning",
   "kind": "factual"
- }
+ },
+ "sources_note": "sources rebuilt from the report's own Sources list (the eval process ran stale synthesizer code that returned pre-renumbering numbering)"
 }
