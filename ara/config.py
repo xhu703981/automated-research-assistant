@@ -5,6 +5,7 @@ from dataclasses import dataclass, field, asdict
 
 GEN_MODEL = os.environ.get("GEN_MODEL", "deepseek/deepseek-v3.2")   # planner / extractor / synthesizer / rewriter
 JEV_MODEL = os.environ.get("JEV_MODEL", "~typesafe/jev-latest")      # judge: relevance, verifier, grading
+SYNTH_MODEL = os.environ.get("SYNTH_MODEL", "google/gemini-2.5-flash-lite")  # synthesizer (fast, cheap); planner/extractor/rewriter stay on GEN_MODEL
 EMBED_MODEL = os.environ.get("EMBED_MODEL", "BAAI/bge-small-en-v1.5")  # local CPU (fastembed / ONNX)
 
 OPENROUTER_CHAT = "https://openrouter.ai/api/v1/chat/completions"

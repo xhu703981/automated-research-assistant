@@ -11,7 +11,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-os.environ.setdefault("EXTRACTOR", "parallel_extract")
+# default extractor: ChainedExtractor (Tavily Extract -> hedged Parallel -> HTTP chain)
 from ara.clients import Clients
 from ara.config import Config
 from ara.runtime import run_goal

@@ -16,7 +16,7 @@ from __future__ import annotations
 import json, os, time
 from concurrent.futures import ThreadPoolExecutor
 
-from .config import Config
+from .config import Config, SYNTH_MODEL
 from .filtering import RunCache, research_subquestion
 from .goal import GoalTracker, GoalStatus
 from .metrics import Metrics
@@ -51,7 +51,7 @@ def run_goal(objective, cfg: Config, clients, kind="open", trace_path=None) -> d
             m.event("subq_done", round=rnd, subq=s.id, text=s.text, **r.stats)
 
         with m.stage("synthesize"):
-            report, answer, sources, cstats = synthesize(clients.llm, objective, notes, m)
+            report, answer, sources, cstats = synthesize(clients.llm, objective, notes, m, model=SYNTH_MODEL)
         with m.stage("verify"):
             v = verify(clients.llm, goal, kind, report, notes, cfg, m)
         status = goal.record_verdict(v)

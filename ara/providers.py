@@ -16,8 +16,9 @@ Every network call has a hard timeout; page text is truncated to `max_chars`; UR
 normalised and de-duplicated before anything is fetched.
 """
 from __future__ import annotations
-import os, re, time
-from concurrent.futures import ThreadPoolExecutor
+import hashlib, json, os, re, time
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from pathlib import Path
 from dataclasses import dataclass
 from typing import Protocol
 from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
@@ -160,60 +161,48 @@ def _truncate(pages, max_chars):
 
 
 class HttpExtractor:
-    """Keyless: async httpx + trafilatura/readability/bs4/pypdf, then r.jina.ai reader."""
+    """Keyless fallback used inside the chain: async httpx + trafilatura/readability/bs4/pypdf,
+    then r.jina.ai reader. `use_parallel` adds Parallel Extract as one more step."""
     name = "http"
 
-    def __init__(self, max_chars=12000, concurrency=16, timeout=8.0):
-        self.max_chars, self.concurrency, self.timeout = max_chars, concurrency, timeout
+    def __init__(self, max_chars=12000, concurrency=16, timeout=6.0, use_parallel=False):
+        self.max_chars, self.concurrency, self.timeout, self.use_parallel = max_chars, concurrency, timeout, use_parallel
 
     def extract(self, urls, fallback_text=None):
-        return _truncate(fetch_many(urls, fallback_text, self.concurrency, self.timeout), self.max_chars)
+        return _truncate(fetch_many(urls, fallback_text, self.concurrency, self.timeout, self.use_parallel),
+                         self.max_chars)
 
 
 class _BatchAPIExtractor:
-    """Shared logic for managed extract APIs: batches run concurrently; any URL the API can't
-    return falls through to the keyless HttpExtractor, then to the search snippet."""
-    batch = 10
+    """A managed extraction API. Batches (default 5 URLs) run concurrently."""
+    batch = 5
+    name = "api"
 
-    def __init__(self, max_chars=12000, concurrency=4):
-        self.max_chars, self.concurrency = max_chars, concurrency
-        self.fallback = HttpExtractor(max_chars)
+    def __init__(self, max_chars=12000, concurrency=6, timeout=15):
+        self.max_chars, self.concurrency, self.timeout = max_chars, concurrency, timeout
 
     def _call(self, urls) -> dict:  # url -> text
         raise NotImplementedError
 
-    def extract(self, urls, fallback_text=None):
-        urls = list(dict.fromkeys(urls))
-        batches = [urls[i:i + self.batch] for i in range(0, len(urls), self.batch)]
-        pages = {}
-        t0 = time.time()
-
-        def run(b):
-            try:
-                return b, self._call(b), None
-            except Exception as e:
-                msg = re.sub(r"[^a-z0-9]+", "_", str(e)[:24].lower()).strip("_")
-                return b, {}, f"{self.name}_error_{msg}"
-        with ThreadPoolExecutor(self.concurrency) as ex:
-            for b, got, err in ex.map(run, batches):
-                for u in b:
-                    txt = got.get(u) or ""
-                    pages[u] = Page(url=u, text=txt, method=self.name if len(txt) >= MIN_CHARS else "",
-                                    fail_reasons=[] if len(txt) >= MIN_CHARS else [err or f"{self.name}_empty"],
-                                    fetch_s=time.time() - t0)
-        missing = [u for u, p in pages.items() if not p.ok]
-        if missing:
-            for u, p in self.fallback.extract(missing, fallback_text).items():
-                p.fail_reasons = pages[u].fail_reasons + p.fail_reasons
-                pages[u] = p
-        return _truncate(pages, self.max_chars)
+    def extract_batch(self, urls) -> dict:
+        try:
+            got = self._call(urls)
+            err = None
+        except Exception as e:
+            got, err = {}, f"{self.name}_error_" + re.sub(r"[^a-z0-9]+", "_", str(e)[:24].lower()).strip("_")
+        out = {}
+        for u in urls:
+            txt = got.get(u) or ""
+            out[u] = Page(url=u, text=txt, method=self.name if len(txt) >= MIN_CHARS else "",
+                          fail_reasons=[] if len(txt) >= MIN_CHARS else [err or f"{self.name}_empty"])
+        return out
 
 
 class ParallelExtractor(_BatchAPIExtractor):
     name = "parallel_extract"
 
     def _call(self, urls):
-        d = _retry_post("https://api.parallel.ai/v1beta/extract", timeout=20, tries=2,
+        d = _retry_post("https://api.parallel.ai/v1beta/extract", timeout=self.timeout, tries=1,
                         json={"urls": urls, "excerpts": False, "full_content": True},
                         headers={"x-api-key": os.environ["PARALLEL_API_KEY"], **ParallelProvider.HDR})
         return {x["url"]: x.get("full_content") or "" for x in d.get("results", [])}
@@ -223,10 +212,165 @@ class TavilyExtractor(_BatchAPIExtractor):
     name = "tavily_extract"
 
     def _call(self, urls):
-        d = _retry_post("https://api.tavily.com/extract", timeout=20, tries=2,
+        d = _retry_post("https://api.tavily.com/extract", timeout=self.timeout, tries=1,
                         json={"urls": urls, "extract_depth": "basic"},
                         headers={"Authorization": f"Bearer {os.environ['TAVILY_API_KEY']}"})
         return {x["url"]: x.get("raw_content") or "" for x in d.get("results", [])}
+
+
+class ChainedExtractor:
+    """Latency-bounded extraction chain, pipelined per batch.
+
+    Every batch of URLs goes through the steps in order, and only the URLs still missing after a
+    step go to the next one:
+        Tavily Extract  ->  Parallel Extract (hedged: only if Tavily has not answered within
+        `hedge_s`)  ->  local HTTP chain (httpx + trafilatura/readability/bs4/pypdf, r.jina.ai)
+        ->  the search snippet (flagged method="excerpt").
+    Batches are independent, so a slow batch never blocks the others, and `extract_iter` yields
+    each batch as soon as it is done so the caller can start judging pages while others are
+    still being fetched.
+
+    Disk cache (`cache/pages/<sha1(normalized url)>.json`) stores the extracted text per URL, so
+    later rounds, rewritten queries and later eval runs reuse it without a network call.
+    """
+    name = "chained"
+
+    def __init__(self, max_chars=12000, batch=5, concurrency=8, hedge_s=6.0, cache_dir="cache/pages"):
+        import threading
+        self.max_chars, self.batch, self.concurrency, self.hedge_s = max_chars, batch, concurrency, hedge_s
+        self.cache_dir = Path(cache_dir)
+        self.cache_dir.mkdir(parents=True, exist_ok=True)
+        self.tavily = TavilyExtractor(max_chars) if os.environ.get("TAVILY_API_KEY") else None
+        self.parallel = ParallelExtractor(max_chars) if os.environ.get("PARALLEL_API_KEY") else None
+        self.http = HttpExtractor(max_chars)
+        self._lock = threading.Lock()
+
+    # ---- disk cache
+    def is_cached(self, url):
+        return self._cpath(url).exists()
+
+    def _cpath(self, url):
+        return self.cache_dir / (hashlib.sha1(normalize_url(url).encode()).hexdigest() + ".json")
+
+    def _cache_get(self, url):
+        p = self._cpath(url)
+        if p.exists():
+            try:
+                d = json.loads(p.read_text())
+                return Page(url=url, text=d["text"], title=d.get("title", ""), method=d["method"] + "+cache")
+            except Exception:
+                return None
+        return None
+
+    def _cache_put(self, p: Page):
+        if p.ok and p.method != "excerpt":
+            tmp = self._cpath(p.url).with_suffix(".tmp")
+            tmp.write_text(json.dumps({"url": p.url, "text": p.text, "title": p.title, "method": p.method}))
+            tmp.replace(self._cpath(p.url))
+
+    def _apply(self, pages, api, urls, label):
+        try:
+            got = api.extract_batch(urls)
+        except Exception as e:
+            got = {}
+        for u in urls:
+            p = got.get(u)
+            if p and p.ok:
+                p.fail_reasons = pages[u].fail_reasons + p.fail_reasons
+                pages[u] = p
+            else:
+                pages[u].fail_reasons += (p.fail_reasons if p else [f"{label}_error"])
+
+    # ---- chain for one batch
+    def _chain(self, urls, fallback_text):
+        pages = {u: Page(url=u) for u in urls}
+        primary, secondary = (self.tavily, self.parallel) if self.tavily else (self.parallel, None)
+        if primary and secondary:
+            # hedged request: start the primary; if it has not answered within hedge_s, ALSO start
+            # the secondary and use whichever finishes first with usable text (per URL)
+            ex = ThreadPoolExecutor(2)
+            fp = ex.submit(primary.extract_batch, urls)
+            try:
+                got = fp.result(timeout=self.hedge_s)
+            except Exception:
+                got = None
+            if got is not None and all(got[u].ok for u in urls):
+                for u in urls:
+                    pages[u] = got[u]
+            else:
+                fs = ex.submit(secondary.extract_batch, urls)
+                results = {}
+                order = [(fp, primary.name)] + [(fs, secondary.name)]
+                try:
+                    for f in as_completed([fp, fs], timeout=primary.timeout):
+                        name = dict((id(x), n) for x, n in order)[id(f)]
+                        try:
+                            results[name] = f.result()
+                        except Exception:
+                            results[name] = {}
+                        if all((results.get(primary.name, {}).get(u) and results[primary.name][u].ok) or
+                               (results.get(secondary.name, {}).get(u) and results[secondary.name][u].ok)
+                               for u in urls):
+                            break
+                except Exception:
+                    pass
+                for u in urls:
+                    a = results.get(primary.name, {}).get(u)
+                    b = results.get(secondary.name, {}).get(u)
+                    pick = a if (a and a.ok) else (b if (b and b.ok) else (a or b))
+                    if pick:
+                        if not pick.ok:
+                            pick.fail_reasons = (a.fail_reasons if a else []) + (b.fail_reasons if b else [])
+                        pages[u] = pick
+            ex.shutdown(wait=False)
+        elif primary:
+            self._apply(pages, primary, urls, primary.name)
+        missing = [u for u in urls if not pages[u].ok]
+        if missing:
+            for u, p in self.http.extract(missing, fallback_text).items():
+                p.fail_reasons = pages[u].fail_reasons + p.fail_reasons
+                pages[u] = p
+        for u in urls:
+            p = pages[u]
+            if not p.ok:
+                ex_txt = (fallback_text or {}).get(u, "")
+                if ex_txt:
+                    p.text, p.method = ex_txt, "excerpt"
+                else:
+                    p.method = "failed"
+            else:
+                self._cache_put(p)
+        return _truncate(pages, self.max_chars)
+
+    def extract_iter(self, urls, fallback_text=None):
+        """Yield (batch_urls, {url: Page}) as each batch completes."""
+        urls = list(dict.fromkeys(urls))
+        ready, todo = {}, []
+        for u in urls:
+            c = self._cache_get(u)
+            if c:
+                ready[u] = c
+            else:
+                todo.append(u)
+        if ready:
+            yield list(ready), _truncate(ready, self.max_chars)
+        batches = [todo[i:i + self.batch] for i in range(0, len(todo), self.batch)]
+        if not batches:
+            return
+        ex = ThreadPoolExecutor(min(self.concurrency, len(batches)))
+        futs = [ex.submit(self._chain, b, fallback_text) for b in batches]
+        try:
+            for f in as_completed(futs):
+                pages = f.result()
+                yield list(pages), pages
+        finally:
+            ex.shutdown(wait=False)
+
+    def extract(self, urls, fallback_text=None):
+        out = {}
+        for _, pages in self.extract_iter(urls, fallback_text):
+            out.update(pages)
+        return out
 
 
 class MockExtractor:
@@ -255,8 +399,10 @@ def auto_provider(name=None) -> SearchProvider:
 
 def auto_extractor(name=None, max_chars=12000) -> ContentExtractor:
     name = name or os.environ.get("EXTRACTOR")
-    if name == "tavily_extract" or (name is None and os.environ.get("TAVILY_API_KEY")):
+    if name == "tavily_extract":
         return TavilyExtractor(max_chars)
-    if name == "parallel_extract" or (name is None and os.environ.get("PARALLEL_API_KEY")):
+    if name == "parallel_extract":
         return ParallelExtractor(max_chars)
-    return HttpExtractor(max_chars)
+    if name == "http":
+        return HttpExtractor(max_chars)
+    return ChainedExtractor(max_chars)   # default: Tavily -> hedged Parallel -> HTTP chain -> snippet

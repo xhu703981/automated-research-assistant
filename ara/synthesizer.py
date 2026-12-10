@@ -41,11 +41,12 @@ def number_sources(notes):
     return idx, {i: (u, titles[u]) for u, i in idx.items()}
 
 
-def synthesize(llm, topic, notes, metrics=None):
+def synthesize(llm, topic, notes, metrics=None, model=None):
     idx, sources = number_sources(notes)
     lines = [f"[{idx[n.url]}] {n.fact}" for n in notes]
+    kw = {"model": model} if model else {}
     body = llm.chat(PROMPT.format(topic=topic, notes="\n".join(lines) or "(no evidence found)"),
-                    metrics, max_tokens=1800)
+                    metrics, max_tokens=1800, **kw)
     report, stats = validate_and_repair(body, sources)
     if metrics:
         metrics.inc("illegal_citations_removed", stats["illegal_citations"])

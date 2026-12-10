@@ -129,12 +129,12 @@ async def _jina(client, page: Page):
         page.fail_reasons.append("jina_too_short")
 
 
-async def _parallel_extract(client, pages):
+async def _parallel_extract(client, pages, timeout=20):
     key = os.environ.get("PARALLEL_API_KEY")
     if not key or not pages:
         return
     try:
-        r = await client.post("https://api.parallel.ai/v1beta/extract", timeout=60,
+        r = await client.post("https://api.parallel.ai/v1beta/extract", timeout=timeout,
                               headers={"x-api-key": key, "parallel-beta": "search-extract-2025-10-10"},
                               json={"urls": [p.url for p in pages], "excerpts": False, "full_content": True})
         by_url = {x["url"]: x for x in r.json().get("results", [])}
@@ -150,7 +150,7 @@ async def _parallel_extract(client, pages):
             p.fail_reasons.append("parallel_extract_empty")
 
 
-async def _fetch_all(urls, excerpts, concurrency, timeout):
+async def _fetch_all(urls, excerpts, concurrency, timeout, use_parallel=True):
     import time
     pages = {u: Page(url=u) for u in urls}
     sem = asyncio.Semaphore(concurrency)
@@ -170,7 +170,8 @@ async def _fetch_all(urls, excerpts, concurrency, timeout):
                     p.fail_reasons.append("deadline")
                 p.fetch_s = time.time() - t
         await asyncio.gather(*(one(p) for p in pages.values()))
-        await _parallel_extract(client, [p for p in pages.values() if not p.ok])
+        if use_parallel:
+            await _parallel_extract(client, [p for p in pages.values() if not p.ok])
     for p in pages.values():
         if not p.ok:
             ex = excerpts.get(p.url, "")
@@ -181,9 +182,9 @@ async def _fetch_all(urls, excerpts, concurrency, timeout):
     return pages
 
 
-def fetch_many(urls, excerpts=None, concurrency=16, timeout=10.0) -> dict:
+def fetch_many(urls, excerpts=None, concurrency=16, timeout=10.0, use_parallel=True) -> dict:
     """Sync entry point (each worker thread gets its own event loop)."""
     urls = list(dict.fromkeys(urls))
     if not urls:
         return {}
-    return asyncio.run(_fetch_all(urls, excerpts or {}, concurrency, timeout))
+    return asyncio.run(_fetch_all(urls, excerpts or {}, concurrency, timeout, use_parallel))

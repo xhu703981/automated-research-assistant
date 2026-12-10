@@ -141,7 +141,9 @@ def research_subquestion(sq, topic, cfg, clients, cache: RunCache, metrics) -> S
                                       "reason": f"snippet cosine {sims[i]:.3f} below top-{cfg.cosine_top_k}"})
         results = [results[i] for i in order[: cfg.cosine_top_k]]
 
-    # ---- Stage B: extract only what survived (page cache first, then budget)
+    # ---- Stage B (+ pipelined Stage C): extract pages in small batches; as soon as a batch
+    # arrives, chunk it, (cosine+judge: embed + keep top passages) and submit its Jev relevance
+    # judgement to a background pool, while the other batches are still being fetched.
     need = []
     for r in results:
         k = normalize_url(r.url)
@@ -151,57 +153,95 @@ def research_subquestion(sq, topic, cfg, clients, cache: RunCache, metrics) -> S
             cache.pages[k] = (r.url, r.title, r.content[: cfg.page_max_chars])
         else:
             need.append(r)
-    granted = cache.reserve(len(need))
-    for r in need[granted:]:
-        res.discarded.append({"url": r.url, "stage": "budget", "reason": "max_fetches budget reached"})
-        metrics.inc("skipped_budget")
-    need = need[:granted]
-    if need:
-        with metrics.stage("fetch"):
-            pages = clients.extractor.extract([r.url for r in need], {r.url: r.snippet for r in need})
-        metrics.inc("pages_fetch_attempted", len(need))
-        for r in need:
-            p = pages.get(r.url)
-            method = p.method if p else "failed"
-            metrics.inc(f"fetch_method:{method}")
-            if p and p.text and method != "failed":
-                metrics.inc("pages_fetched_ok" if method != "excerpt" else "pages_snippet_fallback")
-                cache.pages[normalize_url(r.url)] = (r.url, r.title, p.text[: cfg.page_max_chars])
-            else:
-                metrics.inc("pages_fetch_failed")
-                res.discarded.append({"url": r.url, "stage": "fetch",
-                                      "reason": "fetch failed: " + ",".join((p.fail_reasons if p else [])[:4])})
-            if p and p.fail_reasons:
-                for fr in p.fail_reasons:
-                    metrics.inc("fetch_fail_reason:" + fr.split(":")[0])
+    cached_fn = getattr(clients.extractor, "is_cached", None)
+    billable = [r for r in need if not (cached_fn and cached_fn(r.url))]
+    granted = cache.reserve(len(billable))
+    over = set(id(r) for r in billable[granted:])
+    for r in need:
+        if id(r) in over:
+            res.discarded.append({"url": r.url, "stage": "budget", "reason": "max_fetches budget reached"})
+            metrics.inc("skipped_budget")
+    need = [r for r in need if id(r) not in over]
 
-    # chunk (+ embed and select top passages per page for cosine)
-    items = []   # (norm_url, passage)
-    for r in results:
-        k = normalize_url(r.url)
-        if k not in cache.pages:
-            continue
-        _, _, text = cache.pages[k]
-        if use_cos:
-            if k not in cache.chunk_emb:
-                chunks = chunk_text(text, cfg.chunk_chars)
-                with metrics.stage("embed_chunks"):
-                    cache.chunk_emb[k] = (chunks, emb.embed(chunks))
-                metrics.inc("chunks_embedded", len(chunks))
+    by_url = {r.url: r for r in results}
+    items = []                 # (norm_url, passage)
+    judge_futs = []
+    judge_pool = ThreadPoolExecutor(cfg.concurrency)
+    qvec = None
+
+    def passages_for(keys):
+        nonlocal qvec
+        out = []
+        for k in keys:
+            if k not in cache.pages:
+                continue
+            _, _, text = cache.pages[k]
+            if use_cos:
+                if k not in cache.chunk_emb:
+                    chunks = chunk_text(text, cfg.chunk_chars)
+                    with metrics.stage("embed_chunks"):
+                        cache.chunk_emb[k] = (chunks, emb.embed(chunks))
+                    metrics.inc("chunks_embedded", len(chunks))
+                else:
+                    metrics.inc("embedding_cache_hits")
+                chunks, M = cache.chunk_emb[k]
+                if qvec is None:
+                    with metrics.stage("embed_chunks"):
+                        qvec = emb.embed([sq.text], kind="query")[0]
+                top = np.argsort(-cosine(qvec, M))[: cfg.passages_per_page]
+                out += [(k, chunks[i]) for i in sorted(top.tolist())]
             else:
-                metrics.inc("embedding_cache_hits")
-            chunks, M = cache.chunk_emb[k]
-            q = emb.embed([sq.text], kind="query")[0]
-            top = np.argsort(-cosine(q, M))[: cfg.passages_per_page]
-            items += [(k, chunks[i]) for i in sorted(top.tolist())]
+                out += [(k, c) for c in chunk_text(text, cfg.chunk_chars)]
+        return out
+
+    def submit_judge(batch_items):
+        if batch_items:
+            items.extend(batch_items)
+            judge_futs.append(judge_pool.submit(_judge_passages, llm, topic, sq.text, batch_items, cfg, metrics))
+
+    # pages already in memory (goal cache or provider content): judge immediately
+    ready_keys = [normalize_url(r.url) for r in results if r not in need and normalize_url(r.url) in cache.pages]
+    submit_judge(passages_for(ready_keys))
+
+    if need:
+        ex = clients.extractor
+        snippets = {r.url: r.snippet for r in need}
+        if hasattr(ex, "extract_iter"):
+            batches = ex.extract_iter([r.url for r in need], snippets)
         else:
-            items += [(k, c) for c in chunk_text(text, cfg.chunk_chars)]
+            batches = iter([(None, ex.extract([r.url for r in need], snippets))])
+        with metrics.stage("fetch"):
+            for _, pages in batches:
+                got_keys = []
+                for u, p in pages.items():
+                    method = p.method if p else "failed"
+                    base = method.replace("+cache", "")
+                    metrics.inc(f"fetch_method:{base}")
+                    if method.endswith("+cache"):
+                        metrics.inc("disk_cache_hits")
+                    else:
+                        metrics.inc("pages_fetch_attempted")
+                    if p and p.text and base != "failed":
+                        if not method.endswith("+cache"):
+                            metrics.inc("pages_fetched_ok" if base != "excerpt" else "pages_snippet_fallback")
+                        cache.pages[normalize_url(u)] = (u, by_url[u].title if u in by_url else "", p.text[: cfg.page_max_chars])
+                        got_keys.append(normalize_url(u))
+                    elif not method.endswith("+cache"):
+                        metrics.inc("pages_fetch_failed")
+                        res.discarded.append({"url": u, "stage": "fetch",
+                                              "reason": "fetch failed: " + ",".join((p.fail_reasons if p else [])[:4])})
+                    if p and p.fail_reasons and not method.endswith("+cache"):
+                        for fr in p.fail_reasons:
+                            metrics.inc("fetch_fail_reason:" + fr.split(":")[0])
+                submit_judge(passages_for(got_keys))
 
     # ---- Stage C: Jev batch relevance
     page_best = {}
     if items:
-        with metrics.stage("judge_relevance"):
-            scores = _judge_passages(llm, topic, sq.text, items, cfg, metrics)
+        with metrics.stage("judge_relevance"):   # only the time still waiting after fetch finished
+            scores = [x for f in judge_futs for x in f.result()]
+    judge_pool.shutdown(wait=False)
+    if items:
         for (k, p), s in zip(items, scores):
             page_best.setdefault(k, []).append((s, p))
     relevant = []
