@@ -85,7 +85,7 @@ def faithfulness(run):
 
 
 def context_scores(run, item):
-    notes = [n["fact"][:1500] for n in run["notes"]][:250]   # all evidence (baseline: 5 page heads)
+    notes = [n["fact"][:1500] for n in run["notes"]][:250]
     q = item["question"]
     out = {}
     a = jev({"question": q, "report": run["report"][:8000]},

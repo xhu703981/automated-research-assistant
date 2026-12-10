@@ -36,12 +36,12 @@ Plan → 每轮：Search →（分阶段过滤）→ Evaluate & Extract（Pydant
 Embedding 只选一个：**本地 bge-small-en-v1.5**（CPU）。基准：A 阶段单次 49ms vs OpenRouter text-embedding-3-small 648ms；批量吞吐本地 16.9 块/s、API 91.7 块/s（本地慢约 5×）；Jev 标注的 precision@6：0.786 vs 0.667；本地免费。取舍：批量分块 embed 本地更慢，样本很小（7 个查询）。
 
 ## 5. 评估怎么设计（没有单一 gold standard）
-(a) **FRAMES 子集 15 题**（多跳、有标准答案）测正确性；排除 FRAMES 相关站点防泄漏。(b) **6 个开放话题**，无标准答案，用 **RAGAS 风格指标（用 Jev 实现）**：claim 级引用忠实度（每句话对照它引用的页面）、answer relevancy、context precision/recall、rubric 覆盖。对比一次性基线（一次搜索，无规划/判官/循环）。
+(a) **FRAMES 子集 15 题**（多跳、有标准答案）测正确性；排除 FRAMES 相关站点防泄漏。(b) **6 个开放话题**，无标准答案，用 **RAGAS 风格指标（用 Jev 实现）**：claim 级引用忠实度（每句话对照它引用的页面）、answer relevancy、context precision/recall、rubric 覆盖。对比两种过滤策略：**cosine+judge** 与 **judge_only**。
 
 ## 6. 结果（真实运行）
-FRAMES 正确率：**基线 0/15，loop+cosine+judge 9/15（0.60），loop+judge_only 7/15（0.47）**。第 1 轮后的正确率只有 0.40 / 0.27，重写轮带来 +0.20：多轮的 12 个 cosine 运行里重写后变好 4 个、变差 1 个；judge_only 10 个里好 3、差 0。（基线被要求“只能根据证据回答”，所以 0 分主要说明一次搜索拿不到多跳证据。）
-开放题：rubric 覆盖 基线 0.53 → 0.87 / 0.90；忠实度 0.94-0.97；开放题 verifier 全部第 1 轮通过，所以重写路径主要被 FRAMES 验证。
-成本/时延：cosine+judge 每题 FRAMES 约 $0.0096、76k tokens、203s；judge_only $0.0238、397k tokens、121s；基线 $0.0014、32s。耗时大头是抓网页，其次是生成模型汇总；judge/verifier 可以忽略。
+FRAMES 正确率：**loop+cosine+judge 9/15（0.60），loop+judge_only 7/15（0.47）**。第 1 轮后的正确率只有 0.40 / 0.27，重写轮带来 +0.20：多轮的 12 个 cosine 运行里重写后变好 4 个、变差 1 个；judge_only 10 个里好 3、差 0。
+开放题：rubric 覆盖 cosine+judge 0.87 / judge_only 0.90；忠实度 0.94-0.97；开放题 verifier 全部第 1 轮通过，所以重写路径主要被 FRAMES 验证。
+成本/时延：cosine+judge 每题 FRAMES 约 $0.0096、76k tokens、203s；judge_only $0.0238、397k tokens、121s。耗时大头是抓网页，其次是生成模型汇总；judge/verifier 可以忽略。
 **总花费：OpenRouter 约 $1.17**（另有 ~250 次 Tavily 搜索、~2700 个 Parallel Extract URL，约 $2.7 按公开价；评测时用 Tavily 搜索 + Parallel Extract 抽取）。
 
 ## 7. 工程质量点
@@ -52,4 +52,4 @@ FRAMES 正确率：**基线 0/15，loop+cosine+judge 9/15（0.60），loop+judge
 - 离线 pytest（Mock Search/LLM）7 个用例：无关页面被过滤、重复 URL 被跳过、预算到达干净停机、轮数上限停机、非法引用被拦截。运行：`python -m pytest -q`。
 
 ## 8. 局限（面试可主动说）
-样本小、单次运行无方差；评分用 Jev，与 verifier 同一家族，有共享判官偏差（需要人工抽检）；基线很弱；verifier 对宽泛开放题偏保守（示例报告在 2 轮后被 stall 规则停止）；阈值未调优；judge_only 受预算混杂。
+样本小、单次运行无方差；评分用 Jev，与 verifier 同一家族，有共享判官偏差（需要人工抽检）；verifier 对宽泛开放题偏保守（示例报告在 2 轮后被 stall 规则停止）；阈值未调优；judge_only 受预算混杂。

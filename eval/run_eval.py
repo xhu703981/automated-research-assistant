@@ -1,6 +1,6 @@
 """Run every config on every eval item, concurrently (bounded), saving one JSON + JSONL trace per run.
 
-  python eval/run_eval.py --configs baseline,cosine+judge,judge_only --parts factual,open --workers 3
+  python eval/run_eval.py --configs cosine+judge,judge_only --parts factual,open --workers 3
 
 Search: Tavily (primary provider). Extraction: Parallel Extract (+ keyless HTTP fallback) by
 default in the eval, to keep the Tavily monthly credit budget for interactive use; override with
@@ -12,7 +12,6 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 os.environ.setdefault("EXTRACTOR", "parallel_extract")
-from ara.baseline import run_baseline
 from ara.clients import Clients
 from ara.config import Config
 from ara.runtime import run_goal
@@ -44,10 +43,9 @@ def run_one(config, item, outdir, clients):
     trace.unlink(missing_ok=True)
     t = time.time()
     try:
-        if config == "baseline":
-            res = run_baseline(item["question"], Config(), clients, item["kind"], trace_path=trace)
-        else:
-            res = run_goal(item["question"], Config(filter=config), clients, item["kind"], trace)
+        if config not in Config.FILTERS:
+            raise ValueError(f"unknown config {config!r}")
+        res = run_goal(item["question"], Config(filter=config), clients, item["kind"], trace)
     except Exception as e:
         res = {"error": f"{type(e).__name__}: {e}", "traceback": traceback.format_exc()}
     res["item"] = item
@@ -58,7 +56,7 @@ def run_one(config, item, outdir, clients):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--configs", default="baseline,cosine+judge,judge_only")
+    ap.add_argument("--configs", default="cosine+judge,judge_only")
     ap.add_argument("--parts", default="factual,open")
     ap.add_argument("--workers", type=int, default=3)
     ap.add_argument("--out", default=str(ROOT / "runs" / "eval"))
