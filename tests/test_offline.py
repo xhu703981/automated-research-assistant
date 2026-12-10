@@ -1,0 +1,158 @@
+"""Offline tests: MockSearchProvider + MockExtractor + MockLLM + HashEmbedder. No network.
+
+Run:  .venv/bin/python -m pytest -q
+"""
+import json, re
+
+import pytest
+
+from ara.citations import check_report, validate_and_repair
+from ara.clients import Clients
+from ara.config import Config
+from ara.embedder import HashEmbedder
+from ara.goal import GoalStatus
+from ara.providers import MockExtractor, MockSearchProvider, SearchResult, normalize_url
+from ara.runtime import run_goal
+
+TOPIC = "What is the capital of Freedonia and who founded it?"
+
+PAGES = {
+    "https://wiki.example/freedonia": "Freedonia is a fictional country. The capital of Freedonia is Fredville. " * 20,
+    "https://atlas.example/fredville": "Fredville, capital of Freedonia, was founded by Rufus Firefly in 1933. " * 20,
+    "https://history.example/firefly": "Rufus Firefly founded Fredville in 1933 and became its first leader. " * 20,
+    "https://cats.example/care": "How to groom a long-haired cat. Brush daily and trim claws. " * 20,
+}
+
+
+class MockLLM:
+    """Deterministic stand-in for the generator + Jev judge.
+    - plan: two sub-questions; rewrite: one new query per gap
+    - extractor: relevant iff the passage mentions Freedonia/Fredville/Firefly
+    - synthesizer: cites [1] and an illegal [99] plus a fake URL (the validator must strip them)
+    - jev: relevance by keyword; verifier answered only if notes mention 'Firefly'
+    """
+    def __init__(self, answered=True):
+        self.answered = answered
+        self.calls = {"plan": 0, "rewrite": 0, "extract": 0, "synth": 0, "jev": 0}
+
+    def chat(self, prompt, metrics=None, **kw):
+        if "Break this research topic" in prompt:
+            self.calls["plan"] += 1
+            return json.dumps({"sub_questions": ["capital of Freedonia", "founder of Fredville"]})
+        if "query rewriter" in prompt:
+            self.calls["rewrite"] += 1
+            gaps = re.findall(r"^(\w+(?:\.\w+)?): ", prompt.split("Gaps the verifier reported")[1], re.M)
+            return json.dumps({"rewrites": [{"gap": g, "query": f"{g} freedonia retry {self.calls['rewrite']}"}
+                                            for g in gaps]})
+        if "reading one web page" in prompt:
+            self.calls["extract"] += 1
+            body = prompt.split("<<<")[1]
+            rel = any(w in body for w in ("Freedonia", "Fredville", "Firefly"))
+            return json.dumps({"is_relevant": rel, "reason": "mentions topic" if rel else "about cats",
+                               "key_facts": [body.strip().split(". ")[0][:120]] if rel else []})
+        if "structured research report" in prompt:
+            self.calls["synth"] += 1
+            return ("# Freedonia\n**Answer:** Fredville, founded by Rufus Firefly [1].\n## Summary\n"
+                    "Fredville is the capital [1][2]. See also [99] and https://evil.example/fake.\n"
+                    "## References\n[99] https://evil.example/fake\n")
+        return "{}"
+
+    def chat_json(self, prompt, metrics=None, default=None, **kw):
+        return json.loads(self.chat(prompt, metrics))
+
+    def jev(self, state, questions, metrics=None):
+        self.calls["jev"] += 1
+        out = {}
+        for k, q in questions.items():
+            if k.startswith("doc_"):
+                txt = json.dumps(state["documents"][k])
+                rel = any(w in txt for w in ("Freedonia", "Fredville", "Firefly"))
+                out[k] = {"type": "score", "score": 1.9 if rel else 0.05}
+            elif k == "answered":
+                ok = self.answered and any("Firefly" in n for n in state["evidence_notes"])
+                out[k] = {"type": "noul", "noul": 0.95 if ok else 0.1}
+            elif k.startswith("cov_"):
+                out[k] = {"type": "noul", "noul": 0.9 if state["evidence_notes"] else 0.1}
+        return out
+
+
+
+
+def make_clients(corpus, llm=None, pages=PAGES):
+    return Clients(llm=llm or MockLLM(), provider=MockSearchProvider(corpus, default=[]),
+                   extractor=MockExtractor(pages), embedder=HashEmbedder())
+
+
+def R(url, title="", snippet=""):
+    return SearchResult(url, title, snippet or PAGES.get(url, "")[:200])
+
+
+CORPUS = {
+    "capital": [R("https://wiki.example/freedonia"), R("https://cats.example/care"),
+                R("https://atlas.example/fredville")],
+    "founder": [R("https://history.example/firefly"), R("https://atlas.example/fredville"),
+                R("https://cats.example/care")],
+}
+
+
+@pytest.mark.parametrize("filt", ["cosine+judge", "judge_only"])
+def test_irrelevant_page_filtered(filt, tmp_path):
+    res = run_goal(TOPIC, Config(filter=filt), make_clients(CORPUS), "factual", tmp_path / "t.jsonl")
+    note_urls = {n["url"] for n in res["notes"]}
+    assert "https://cats.example/care" not in note_urls
+    assert "https://cats.example/care" not in json.dumps(res["sources"])
+    trace = [json.loads(l) for l in open(tmp_path / "t.jsonl")]
+    discarded = [e for e in trace if e["event"] == "discarded" and "cats" in e["url"]]
+    assert discarded and all(e["reason"] for e in discarded)   # logged with a reason
+    assert res["status"] == GoalStatus.COMPLETE.value
+
+
+def test_duplicate_url_skipped(tmp_path):
+    dup = {"capital": [R("https://wiki.example/freedonia"),
+                       R("http://www.wiki.example/freedonia/?utm_source=x#history"),
+                       R("https://atlas.example/fredville")],
+           "founder": CORPUS["founder"]}
+    clients = make_clients(dup)
+    res = run_goal(TOPIC, Config(filter="judge_only"), clients, "factual", tmp_path / "t.jsonl")
+    assert normalize_url("http://www.wiki.example/freedonia/?utm_source=x#history") == \
+        normalize_url("https://wiki.example/freedonia")
+    assert res["metrics"]["counters"]["duplicate_urls_skipped"] >= 1
+    # the extractor is never asked for the same page twice, even across sub-questions
+    fetched = [normalize_url(u) for u in clients.extractor.calls]
+    assert len(fetched) == len(set(fetched))
+
+
+def test_budget_reached_clean_stop(tmp_path):
+    # verifier never satisfied -> the loop would keep going; a 2-page budget must stop it cleanly
+    many = {"": [R(f"https://site{i}.example/freedonia", snippet="Freedonia Fredville") for i in range(10)]}
+    pages = {f"https://site{i}.example/freedonia": "Freedonia capital Fredville. " * 30 for i in range(10)}
+    clients = make_clients(many, llm=MockLLM(answered=False), pages=pages)
+    cfg = Config(filter="judge_only", max_fetches=2, max_rounds=3)
+    res = run_goal(TOPIC, cfg, clients, "factual", tmp_path / "t.jsonl")
+    assert res["status"] == GoalStatus.BUDGET_LIMITED.value
+    assert len(clients.extractor.calls) == 2
+    assert res["rounds"] <= cfg.max_rounds and res["report"]          # still produced a report
+
+
+def test_round_cap_clean_stop(tmp_path):
+    clients = make_clients(CORPUS, llm=MockLLM(answered=False))
+    res = run_goal(TOPIC, Config(max_rounds=3, stall_threshold=99), clients, "factual", tmp_path / "t.jsonl")
+    assert res["status"] == GoalStatus.BACK_OFF_PAUSED.value and res["rounds"] == 3
+
+
+def test_illegal_citation_blocked(tmp_path):
+    res = run_goal(TOPIC, Config(), make_clients(CORPUS), "factual", tmp_path / "t.jsonl")
+    rep = res["report"]
+    assert "[99]" not in rep and "evil.example" not in rep
+    assert check_report(rep, [s["url"] for s in res["sources"].values()]) == []
+    assert res["metrics"]["counters"]["illegal_citations_removed"] >= 1
+
+
+def test_validator_unit():
+    srcs = {1: ("https://a.example/x", "A"), 2: ("https://b.example/y", "B")}
+    body = "Claim one [1]. Claim two [2, 7]. Bad [5-6]. Link https://z.example/q here.\n## Sources\n[7] fake"
+    rep, st = validate_and_repair(body, srcs)
+    assert st["illegal_citations"] == 3 and st["illegal_urls"] == 1
+    assert "[2]" in rep and "[5" not in rep and "z.example" not in rep and "[7]" not in rep
+    assert check_report(rep, ["https://a.example/x", "https://b.example/y"]) == []
+    assert check_report("x [3]\n\n## Sources\n[3] T - https://not-fetched.example\n", ["https://a.example"]) != []
