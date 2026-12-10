@@ -177,4 +177,6 @@ The eval is resumable. Results and traces are saved per item as `.json` and `.js
 * Context precision on FRAMES is 0.59. Many notes given to the synthesizer are not relevant to the question. A stricter relevance threshold is worth testing.
 * Rubric coverage on the open topics is 0.73. The reports miss some rubric aspects, so coverage is the weakest score.
 * 3 of 15 FRAMES runs stopped on the no progress rule. The rewriter could receive the evidence found so far, not only the gaps.
+The stop caps are set low on purpose to keep cost and latency down. `Config.max_rounds` is 3, and `Config.max_fetches` is 100 page extractions per topic. Two other caps limit how much each search keeps. `Config.cosine_top_k` is 6, so only the 6 most similar results per search are fetched. `Config.passages_per_page` is 3. For harder multi-hop questions you can raise them. There is no environment variable for these caps and no command line flag. Change the default in `ara/config.py`, or pass the values when you build the config, for example `Config(max_rounds=5, max_fetches=200)`. Raising the caps lets the loop search longer, and it raises cost and latency.
+
 * Next steps are a larger FRAMES sample, repeated runs to measure variance, and a human spot check of citations.
