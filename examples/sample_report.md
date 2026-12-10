@@ -32,4 +32,4 @@ The evidence indicates that while solid-state batteries offer substantial perfor
 [15] Solid-State Batteries for EVs: Mass-Production Readiness and Comparison with Lithium-Ion - Deeperer - https://deeperer.com/r/solid-state-batteries-for-evs-mass-production-readiness
 [16] How solid-state battery technology is changing energy storage - https://www.cas.org/resources/cas-insights/solid-state-battery-technology
 [17] Solid-State Batteries - The Infinite Unknown - https://www.jaredwatkins.com/research/energy/batteries/solid-state-batteries/
-[18] Solid-state batteries for electric vehicles: Still in R&D or on the verge of commercialization? -  Fraunhofer ISI - https://www.isi.fraunhofer.de/en/blog/themen/batterie-update/feststoffbatterien-elektro-autos-kommerzialisierung-stand-forschung-entwicklung.html
+[18] Solid-state batteries for electric vehicles: Still in R&D or on the verge of commercialization? - Fraunhofer ISI - https://www.isi.fraunhofer.de/en/blog/themen/batterie-update/feststoffbatterien-elektro-autos-kommerzialisierung-stand-forschung-entwicklung.html

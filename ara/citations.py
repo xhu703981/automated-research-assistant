@@ -71,7 +71,8 @@ def validate_and_repair(body: str, sources: dict[int, tuple[str, str]]):
     body = CITE.sub(renum, body)
 
     cited = list(range(1, len(order) + 1))
-    refs = "\n".join(f"[{remap[o]}] {sources[o][1] or sources[o][0]} - {sources[o][0]}" for o in order)
+    refs = "\n".join(f"[{remap[o]}] {' '.join((sources[o][1] or sources[o][0]).split())} - {sources[o][0]}"
+                     for o in order)
     report = body.rstrip() + "\n\n## Sources\n" + (refs or "(no citations)") + "\n"
     stats["cited"] = cited
     stats["renumber_map"] = {str(k): v for k, v in remap.items()}   # note number -> final number
