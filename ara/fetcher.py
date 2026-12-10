@@ -158,10 +158,12 @@ async def _fetch_all(urls, excerpts, concurrency, timeout):
         async def one(p):
             async with sem:
                 t = time.time()
-                try:   # hard per-page deadline across direct fetch + reader fallback
-                    await asyncio.wait_for(_direct(client, p), timeout * 1.5)
+                async def chain():
+                    await _direct(client, p)
                     if not p.ok:
-                        await asyncio.wait_for(_jina(client, p), timeout * 1.5)
+                        await _jina(client, p)
+                try:   # ONE hard per-page deadline across direct fetch + reader fallback
+                    await asyncio.wait_for(chain(), timeout * 1.5)
                 except asyncio.TimeoutError:
                     p.fail_reasons.append("deadline")
                 p.fetch_s = time.time() - t

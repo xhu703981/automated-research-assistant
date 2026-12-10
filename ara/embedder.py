@@ -33,7 +33,7 @@ class LocalEmbedder:
     def embed(self, texts, kind="passage"):
         if not texts:
             return np.zeros((0, 384), dtype=np.float32)
-        with LocalEmbedder._lock:   # ONNX session already multithreaded; serialize callers
+        if True:   # ONNX Runtime sessions are thread-safe for inference
             if kind == "query":
                 return np.array(list(LocalEmbedder._model.query_embed(texts)))
             return np.array(list(LocalEmbedder._model.embed(texts, batch_size=64)))

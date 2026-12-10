@@ -192,7 +192,8 @@ class _BatchAPIExtractor:
             try:
                 return b, self._call(b), None
             except Exception as e:
-                return b, {}, f"{self.name}_{type(e).__name__}"
+                msg = re.sub(r"[^a-z0-9]+", "_", str(e)[:24].lower()).strip("_")
+                return b, {}, f"{self.name}_error_{msg}"
         with ThreadPoolExecutor(self.concurrency) as ex:
             for b, got, err in ex.map(run, batches):
                 for u in b:
@@ -212,7 +213,7 @@ class ParallelExtractor(_BatchAPIExtractor):
     name = "parallel_extract"
 
     def _call(self, urls):
-        d = _retry_post("https://api.parallel.ai/v1beta/extract", timeout=30, tries=2,
+        d = _retry_post("https://api.parallel.ai/v1beta/extract", timeout=20, tries=2,
                         json={"urls": urls, "excerpts": False, "full_content": True},
                         headers={"x-api-key": os.environ["PARALLEL_API_KEY"], **ParallelProvider.HDR})
         return {x["url"]: x.get("full_content") or "" for x in d.get("results", [])}
@@ -222,7 +223,7 @@ class TavilyExtractor(_BatchAPIExtractor):
     name = "tavily_extract"
 
     def _call(self, urls):
-        d = _retry_post("https://api.tavily.com/extract", timeout=30, tries=2,
+        d = _retry_post("https://api.tavily.com/extract", timeout=20, tries=2,
                         json={"urls": urls, "extract_depth": "basic"},
                         headers={"Authorization": f"Bearer {os.environ['TAVILY_API_KEY']}"})
         return {x["url"]: x.get("raw_content") or "" for x in d.get("results", [])}

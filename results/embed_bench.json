@@ -1,0 +1,43 @@
+[
+ {
+  "model": "local:BAAI/bge-small-en-v1.5",
+  "load_s": 0.42,
+  "stageA_p50_ms": 49,
+  "stageB_p50_ms": 501,
+  "bulk_chunks_per_s": 16.9,
+  "cost_usd": 0.0,
+  "top6_overlap_vs_te3small": 0.48,
+  "precision@6_jev": 0.786,
+  "mean_jev_rel@6": 1.395
+ },
+ {
+  "model": "openrouter:openai/text-embedding-3-small",
+  "load_s": 0.0,
+  "stageA_p50_ms": 648,
+  "stageB_p50_ms": 305,
+  "bulk_chunks_per_s": 91.7,
+  "cost_usd": 0.00162,
+  "top6_overlap_vs_te3small": 1.0,
+  "precision@6_jev": 0.667,
+  "mean_jev_rel@6": 1.252
+ },
+ {
+  "model": "openrouter:qwen/qwen3-embedding-8b",
+  "load_s": 0.0,
+  "stageA_p50_ms": 2293,
+  "stageB_p50_ms": 984,
+  "bulk_chunks_per_s": 24.0,
+  "cost_usd": 0.000857,
+  "top6_overlap_vs_te3small": 0.26,
+  "precision@6_jev": 0.595,
+  "mean_jev_rel@6": 1.209
+ },
+ {
+  "model": "oracle (Jev top-6)",
+  "precision@6_jev": 1.0
+ },
+ {
+  "model": "random 6",
+  "precision@6_jev": 0.122
+ }
+]
