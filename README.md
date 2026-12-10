@@ -1,8 +1,10 @@
-# Automated research assistant
+# Automated research assistant: a goal-driven research agent
 
 Internal engineering report on the final version.
 
 ## Summary
+
+The system is goal-driven. The research goal is a separate runtime object with its own status, and an external verifier, not the agent that does the searching, decides when the goal is complete. The agent keeps working until the verifier says the question is answered or a budget stops it.
 
 The system takes a research topic and writes a cited report. It plans 3 to 5 sub-questions, searches the web, reads and filters pages, and extracts facts. An external verifier checks at the end of every round whether the question has been answered. If it has not, the system rewrites the open sub-questions and searches again. The loop runs for at most 3 rounds.
 
